@@ -2,3 +2,6 @@
 # Add rules with the commands above only after Git LFS has been installed.
 *.fbx filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
+
+tools/run_unity_comp_v2_r1.sh text eol=lf
+tools/run_unity_home_v10_test.sh text eol=lf
