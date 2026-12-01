@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Composition V2 Playable Slice R1: Blender export -> Unity URP -> new scene + scripted Play Mode route test (Git Bash on Windows).
 #   tools/run_unity_comp_v2_r1.sh [project_dir] [--skip-export]   (default project: unity/FavelaURPTest; the Unity Editor must NOT have it open)
-# 1. Blender: src/export_unity_composition_v2_r1.py from favela_neighborhood_composition_test_v2.blend (opened read-only, never saved)
+# 1. Blender: src/export_unity_composition_v2_r1.py from blend/approved/favela_neighborhood_composition_test_v2.blend (opened read-only, never saved)
 # 2. Copy FBX + data into <project>/Assets/Favela/{Models,Data}/CompositionV2R1/ (new folders; textures copied only if absent)
 # 3. Unity batch: FavelaCompositionV2R1Builder.Build    -> Assets/Favela/Scenes/FavelaCompositionV2PlayableR1.unity + FavelaCompV2R1Report.json
 # 4. Unity batch: FavelaCompositionV2R1Builder.PlayTest -> scripted route test -> FavelaCompV2R1PlayResult.json + Screenshots/compv2r1_*.png
@@ -25,15 +25,19 @@ win() { cygpath -w "$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"; }
 [ -e "$PROJ/Temp/UnityLockfile" ] && ! rm -f "$PROJ/Temp/UnityLockfile" 2>/dev/null && { echo "project is open in the Unity Editor: close it or pass a copy"; exit 1; }
 
 # everything that existed before R1 and must stay byte-identical (R1 writes only to its own new paths)
+BLEND_KEEP=(blend/approved/favela_stage1_v10_home.blend blend/approved/favela_neighborhood_composition_test_v2.blend blend/approved/favela_neighborhood_60x60_stageA_v3.blend)
+for file in "${BLEND_KEEP[@]}"; do
+    [ -f "$file" ] || { echo "missing protected Blender source: $file"; exit 1; }
+done
 mapfile -t KEEP < <(ls "$A"/Scenes/*.unity "$A"/Models/*.fbx "$A"/Data/*.json "$A"/Materials/*.mat "$A"/Scripts/*.cs "$PROJ"/Assets/Editor/*.cs \
-    "$PROJ/Packages/manifest.json" favela_stage1_v10_home.blend favela_neighborhood_composition_test_v2.blend favela_neighborhood_60x60_stageA_v3.blend 2>/dev/null \
+    "$PROJ/Packages/manifest.json" "${BLEND_KEEP[@]}" 2>/dev/null \
     | grep -v -e "FavelaCompositionV2PlayableR1.unity" -e "FavelaCompositionV2R1Builder.cs" -e "PlayableSelfTestCompV2R1.cs")
 sums_before="$(md5sum "${KEEP[@]}")"
 echo "protected files tracked: ${#KEEP[@]}"
 
 if [ "$SKIP_EXPORT" = no ]; then
     "$BLENDER" --background --factory-startup --python-exit-code 1 --python src/export_unity_composition_v2_r1.py -- \
-        --base favela_neighborhood_composition_test_v2.blend --out "$OUT" 2>&1 | grep -E "EXPORT_DONE|\[export_r1\]|Error|Traceback"
+        --base blend/approved/favela_neighborhood_composition_test_v2.blend --out "$OUT" 2>&1 | grep -E "EXPORT_DONE|\[export_r1\]|Error|Traceback" || { echo "Blender export failed"; exit 1; }
 fi
 FBX="$OUT/Favela_CompositionV2_R1.fbx"; DATA="$OUT/favela_comp_v2_r1_data.json"
 [ -f "$FBX" ] && [ -f "$DATA" ] || { echo "export failed"; exit 1; }

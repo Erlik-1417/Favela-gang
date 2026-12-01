@@ -1,7 +1,7 @@
 """Favela residential archetypes v1: four independent, human-scale house prototypes (Stage A redesign, prototype gate).
 
     blender -b --factory-startup --python-exit-code 1 --python src/build_archetypes_v1.py -- \
-        --out favela_residential_archetypes_v1.blend --render previews/archetypes_v1
+        --out blend/active/favela_residential_archetypes_v1.blend --render previews/archetypes_v1
 
 Independent of the Stage A v3-v6 neighbourhood generator chain; uses only src/residential_kit_v1.py.
 Deterministic: no random numbers. Every archetype is its own collection with an empty root (ARCH_*_Root) and
@@ -533,7 +533,7 @@ def main():
 
     def arg(flag, default=None):
         return argv[argv.index(flag) + 1] if flag in argv else default
-    out = Path(arg("--out", str(ROOT / "favela_residential_archetypes_v1.blend"))).resolve()
+    out = Path(arg("--out", str(ROOT / "blend" / "active" / "favela_residential_archetypes_v1.blend"))).resolve()
     if out.exists() and "--overwrite" not in argv:
         raise SystemExit(f"refusing to overwrite existing {out}")
     report, placed, total_x = build(argv)

@@ -16,9 +16,9 @@ import residential_kit_v1 as K  # noqa: E402
 from residential_kit_v1 import MB, CLEAR, SLAB, OPEN  # noqa: E402,F401
 import neighborhood_layout_v3 as L  # noqa: E402
 
-AUTH_HOME = ROOT / "favela_stage1_v10_home.blend"
+AUTH_HOME = ROOT / "blend" / "approved" / "favela_stage1_v10_home.blend"
 AUTH_MD5 = "e4e82b802c729d761a9648562bb64483"
-V3_FILE = ROOT / "favela_neighborhood_60x60_stageA_v3.blend"
+V3_FILE = ROOT / "blend" / "approved" / "favela_neighborhood_60x60_stageA_v3.blend"
 V3_OBJECTS = ["TERRAIN_District_Zones", "STAIR_District_Platforms", "WALL_District_Retaining_Rails", "BLD_M1_Mercadinho_Shell",
               "SIGN_M1_AguaGelada", "SIGN_M1_Mercadinho", "PROP_Plaza_TreeBench", "UTIL_District_Poles"]
 H = CLEAR + SLAB                      # 2.95 m floor to floor

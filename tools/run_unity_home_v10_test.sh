@@ -2,7 +2,7 @@
 # Player home v10 (7.60 x 7.00 m, enlarged west): Blender export -> Unity URP -> new playable scene + scripted Play Mode test (Git Bash on Windows).
 #   tools/run_unity_home_v10_test.sh [project_dir]     (default project: unity/FavelaURPTest; the Unity Editor must NOT have it open,
 #                                                      otherwise pass a copy of the project, see docs/UNITY_HOME_V10.md)
-# 1. Blender: export the home (src/export_unity_test.py --scope home --fbx-name Favela_PlayerHome_v10.fbx) from favela_stage1_v10_home.blend (not saved)
+# 1. Blender: export the home (src/export_unity_test.py --scope home --fbx-name Favela_PlayerHome_v10.fbx) from blend/approved/favela_stage1_v10_home.blend (not saved)
 # 2. Copy FBX + data into <project>/Assets/Favela (earlier models, scenes and materials are never touched)
 # 3. Unity batch: FavelaHomeV10Builder.Build    -> Assets/Favela/Scenes/FavelaHomeV10Playable.unity + FavelaHomeV10Report.json
 # 4. Unity batch: FavelaHomeV10Builder.PlayTest -> Play Mode scripted test -> FavelaPlayableV10Result.json + Screenshots/home10_*.png
@@ -29,7 +29,7 @@ sums_before="$(md5sum "${KEEP[@]}")"
 md5_before="$(md5sum "$PROJ/Packages/manifest.json" | cut -d' ' -f1)"
 
 "$BLENDER" --background --factory-startup --python-exit-code 1 --python src/export_unity_test.py -- \
-    --base favela_stage1_v10_home.blend --out export/unity_home_v10 --scope home --fbx-name Favela_PlayerHome_v10.fbx | grep -E "EXPORT_DONE|scope=|Error"
+    --base blend/approved/favela_stage1_v10_home.blend --out export/unity_home_v10 --scope home --fbx-name Favela_PlayerHome_v10.fbx | grep -E "EXPORT_DONE|scope=|Error" || { echo "Blender export failed"; exit 1; }
 FBX="export/unity_home_v10/Favela_PlayerHome_v10.fbx"
 [ -f "$FBX" ] || { echo "export failed"; exit 1; }
 cp "$FBX" "$PROJ/Assets/Favela/Models/"

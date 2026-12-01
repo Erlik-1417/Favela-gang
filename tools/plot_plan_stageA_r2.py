@@ -504,7 +504,7 @@ def base_map(d, site, S, P, font):
                     col = (150, 112, 82)
             d.rectangle([P(x - g / 2, y + g / 2), P(x + g / 2, y - g / 2)], fill=col)
     d.polygon([P(*p) for p in L.PLAZA], fill=(176, 200, 160), outline=(90, 120, 80))
-    for k, srec in json.load(open(ROOT / "favela_neighborhood_60x60_stageA_v3.layout.json"))["stairs"].items():
+    for k, srec in json.load(open(ROOT / "blend" / "approved" / "favela_neighborhood_60x60_stageA_v3.layout.json"))["stairs"].items():
         a, b = srec["bottom"], srec["top"]
         d.line([P(*a), P(*b)], fill=(60, 60, 60), width=int(srec["width_m"] * S))
         for q in range(srec["risers"] + 1):

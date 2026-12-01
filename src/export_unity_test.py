@@ -3,7 +3,7 @@
 Read-only on the .blend: test objects are added in memory and the file is never saved.
 
     blender --background --python-exit-code 1 --python src/export_unity_test.py -- \
-        --base favela_stage1_v4_passB.blend --out export/unity_test
+        --base blend/archive/favela_stage1_v4_passB.blend --out export/unity_test
 
 Writes
     <out>/Favela_HeroSlice.fbx         hero house + alley terrain/props/decals + test objects (meshes only)
@@ -132,7 +132,7 @@ def add_capsule(name, base, height, radius, mat, coll):
 
 def main():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
-    base = Path(argv[argv.index("--base") + 1] if "--base" in argv else "favela_stage1_v4_passB.blend").resolve()
+    base = Path(argv[argv.index("--base") + 1] if "--base" in argv else Path(__file__).resolve().parents[1] / "blend/archive/favela_stage1_v4_passB.blend").resolve()
     out = Path(argv[argv.index("--out") + 1] if "--out" in argv else "export/unity_test").resolve()
     scope = argv[argv.index("--scope") + 1] if "--scope" in argv else "full"
     assert scope in FBX_NAME, f"--scope must be one of {list(FBX_NAME)}"
@@ -214,7 +214,7 @@ def main():
         cams.append({"name": name, "loc": list(cam.matrix_world.translation),
                      "forward": list(q @ Vector((0, 0, -1))), "up": list(q @ Vector((0, 1, 0))),
                      "lens": cam.data.lens, "sensor": cam.data.sensor_width})
-    textures = sorted(p.name for p in (base.parent / "textures").glob("T_*.png"))
+    textures = sorted(p.name for p in (Path(__file__).resolve().parents[1] / "textures").glob("T_*.png"))
     data = {
         "fbx": fbx.name, "source_blend": base.name, "scope": scope,
         "materials": [material_spec(bpy.data.materials[n]) for n in mats],

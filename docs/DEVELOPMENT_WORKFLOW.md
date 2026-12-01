@@ -20,7 +20,7 @@ Start each new session with AGENTS.md (Codex) or CLAUDE.md (Claude), then curren
 6. At meaningful milestones, the authorized agent updates PROJECT_STATUS (current state and next action) and DESIGN_DECISIONS (only durable new decisions), linking real outputs. Keep historical logs but do not leave contradictory instructions in the active section. Before new context/session, leave a brief handoff with next task, pending approval, changed files, and blockers.
 
 ## Efficiency and safety
-- No simultaneous writes by Claude and Codex. When Claude is working, Codex audits without altering files; switch writers explicitly if needed. Never overwrite protected Blender files, models or Unity scenes. Separate versioned output and durable backups; `.blend1` is not the only backup. Close historical Blender tabs without saving. Confirm git status; prior handoff says no git repository, so do not assume commits exist. A git setup is a separate user decision; keep large binary archives and Unity Library out of source history if adopted.
+- No simultaneous writes by Claude and Codex. When Claude is working, Codex audits without altering files; switch writers explicitly if needed. Never overwrite protected Blender files, models or Unity scenes. Separate versioned output and durable backups; `.blend1` is not the only backup. Close historical Blender tabs without saving. Confirm the checkout and branch before editing. Blender and FBX assets are tracked with Git LFS. Keep Unity Library and local backups outside Git.
 - Use actual Blender/bpy and inspect real renders, not mockups or metadata-only "validation". Background Blender is acceptable when safer than a live MCP session. Reuse approved kit, materials and controller scripts, not old failed massing generators. Do not pretend scripts were executed or that Unity play tests ran when only source was inspected.
 - Prioritize player-facing art quality and playable routes. Avoid arbitrary house-count targets, redundant whole-map rebuilds, repetitive render passes, and needless plan-only cycles. Preserve quality, not merely tokens. Use checksums plus geometry signatures where appropriate; checksum matching does not confirm a home inside a composite scene. Maintain unit scale and correct axis conversion.
 - User conversation in Turkish, Claude task prompts preferably in English, project filenames/technical docs English, signage pt-BR. Friendly direct tone; challenge poor results respectfully. No superficial approval or overpromises. If the user asks for an opinion, give the opinion first, then a prompt only when useful/requested.
@@ -37,5 +37,13 @@ Deliver: [new filenames, brief results and limitations]
 Stop after: [specific gate; no further stage]
 ```
 
-## Current next cycle
+## Developer A and Developer B
+
+- Each developer uses a separate local clone or worktree and one branch per task. Start from the agreed main commit after fetching and pulling LFS objects. Confirm `git status --short --branch` before editing.
+- Record planned files, binary assets and Unity scenes in the task or pull request before writing. One developer owns each Blender binary, Unity scene, import and related `.meta` files during a task. Developer A and B can swap ownership after an explicit handoff.
+- Use separate Unity project directories and export folders. Keep generated caches, local settings, Blender autosaves and unpublished exports outside commits. Preserve Unity asset and folder `.meta` files with their assets.
+- Each handoff lists the branch, base commit, changed paths, protected assets, verification performed and open issues. The other developer reviews the diff and verifies changed workflows. Coordinate overlapping changes before integrating and recreate conflicting Blender or Unity binary work from the agreed source on one branch.
+- The owner approves integration through a pull request. Work on task branches, avoid direct pushes to main and keep shared history intact. Recover merged changes with a revert commit.
+
+## Historical cycle before the R1 baseline
 Codex first performs a focused read-only local orientation and produces a concise review and Claude implementation prompt for the early Composition V2 Unity test. Verify V10.1 within the actual composite before exporting. Do not restart R2 optimization or build the full neighborhood yet. Claude then implements only after the user approves the task. After the small gameplay test, review R2 residential areas visually, implement controlled sections and integrate approved street-edge method; Stage B after architectural approval. Current priority can be changed by the user, not by an old handoff.

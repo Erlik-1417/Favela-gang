@@ -1,5 +1,12 @@
 # Favela Project Status
 
+### Repository and Blender layout (2026-12-02)
+
+- Canonical repository: [Favela-gang](https://github.com/Erlik-1417/Favela-gang). Local checkout paths may differ between Developer A and B.
+- The repository stores protected sources under `blend/approved/`, prototypes under `blend/prototypes/`, and historical scenes under `blend/archive/`. Save new versioned work under `blend/active/`. See [Blender sources](../blend/README.md).
+- Original binaries are recoverable from the initial LFS baseline and the Pre-Git backup. R1 evidence is tracked in `previews/composition_v2_playable_r1/`.
+- Follow [Developer A and B workflow](DEVELOPMENT_WORKFLOW.md#developer-a-and-developer-b). Composition V2 Playable Slice R1 remains the technical baseline.
+
 ## Current milestone (updated 2026-12-02)
 **60 × 60 m Stage A: residential expansion.** The plan (`docs/STAGE_A_EXPANSION_PLAN.md`) was APPROVED 2026-11-19 with refinements R1–R3. Milestone 1 (the reusable package) was APPROVED. Milestone 2 (the street-edge method, r2) was APPROVED 2026-11-19. **Milestone 3, the residential plot plan.**
 - **DECISION (user, 2026-11-19): Plot Plan R2 is ACCEPTED as the current working plan.** This is a planning approval only, not final visual or architectural approval.
@@ -18,7 +25,7 @@
 
 ### Approved
 - **Player home V10.1** (7.40 × 7.40 m) includes the approved pantry/service-wall alignment: one straight service wall at x 6.40–6.52 from y 3.82 to 9.88.
-  - **Authoritative file: `favela_stage1_v10_home.blend`**, restored on 2026-11-19 by the user's decision (md5 `e4e82b802c729d761a9648562bb64483`).
+  - **Authoritative file: `blend/approved/favela_stage1_v10_home.blend`**, restored on 2026-11-19 by the user's decision (md5 `e4e82b802c729d761a9648562bb64483`).
     - It is byte-identical to `backups/favela_stage1_v10_1_home_APPROVED_from_blend1_20261118-1826.blend` and to the `.blend1` autosave.
     - Verification in a separate Blender 5.3 process: 0 of 124 objects differ from the approved backup. `tools/validate_home_v10.py` passed 60/60, including `service_wall_flush` (one line at x 6.40).
   - The reverted pre-alignment file (md5 `3552e87b…`) is kept as `backups/favela_stage1_v10_home_REVERTED_prealign_resaved_20261118-2025.blend`. Do not use it.
@@ -26,7 +33,7 @@
 - **Organic street layout from Stage A v3** is the approved foundation: street hierarchy, terrain, retaining walls, exterior stairs, market site and expansion connections C1–C13. v4–v6 kept it. Do not redesign it without approval.
   - **Known defect to fix:** the street and terrain material edges are jagged (they follow the 0.15 m terrain grid). The fix is planned in `STAGE_A_EXPANSION_PLAN.md` §5, and the heights and paths stay unchanged.
 - **Mercadinho market** (v3 `BLD_M1_Mercadinho_Shell`, its signs and its roof stair) is protected, and it must stay recognisable and accessible.
-- **Composition V2 is the approved architectural foundation** (user, 2026-11-19): `favela_neighborhood_composition_test_v2.blend`.
+- **Composition V2 is the approved architectural foundation** (user, 2026-11-19): `blend/approved/favela_neighborhood_composition_test_v2.blend`.
   - The residential language is defined once in `docs/ART_DIRECTION.md`, under "Approved residential language".
   - The exterior visual target (the Leartes reference, original work only) is in `ART_DIRECTION.md`, under "Exterior visual target".
 - **Future milestone, the landmark hero building** (150 × 150 m map, not Stage A):
@@ -64,7 +71,7 @@
   - No wedding-cake or bird-nest massing, skinny towers or dwarf houses.
 
 ### Neighbourhood composition test v2 (built 2026-11-19; APPROVED 2026-11-19 as the architectural foundation)
-- **File:** `favela_neighborhood_composition_test_v2.blend`, a new file; v1 is unchanged. Builder: `src/build_composition_test_v2.py`, a versioned copy of the v1 builder. Report: `favela_neighborhood_composition_test_v2.report.json`, 50/50 checks passed. Previews: `previews/composition_test_v2/` (9 renders plus `comp_v2_10_v1_vs_v2_comparison.png`).
+- **File:** `blend/approved/favela_neighborhood_composition_test_v2.blend`, a new file; v1 is unchanged. Builder: `src/build_composition_test_v2.py`, a versioned copy of the v1 builder. Report: `favela_neighborhood_composition_test_v2.report.json`, 50/50 checks passed. Previews: `previews/composition_test_v2/` (9 renders plus `comp_v2_10_v1_vs_v2_comparison.png`).
 - **Same as v1:** the protected core (an independent re-check found V10.1 94/94 meshes and 8/8 v3 layout objects identical), the 8 plots and the cameras.
 - **Changes from v1:**
   - **W2:** reduced from 3 storeys to 2, so there is no skinny tower on the 4.4 m deep strip. It is now an older plastered house with a capped parapet, a small corner stair room and a corrugated laundry roof.
@@ -81,7 +88,7 @@
 ### Integrated neighbourhood composition test v1 (built 2026-11-19; APPROVED as the visual direction)
 - **File:** `favela_neighborhood_composition_test_v1.blend`, a new file. Builder: `src/build_composition_test_v1.py`, which uses `src/residential_kit_v1.py`. The kit gained a steel roll-up shutter for openings wider than 1.8 m; the archetypes v1 geometry is unaffected. Report: `favela_neighborhood_composition_test_v1.report.json`, 51/51 checks passed. Previews: `previews/composition_test_v1/` (9 renders).
 - **Protected, reused unchanged:**
-  - The V10.1 home and houses 2–4, opened from the authoritative `favela_stage1_v10_home.blend` (md5 verified) and only parented to `BLOCK_Existing_Root` at (22, 14, 2.4), as in Stage A v3.
+  - The V10.1 home and houses 2–4, opened from the authoritative `blend/approved/favela_stage1_v10_home.blend` (md5 verified) and only parented to `BLOCK_Existing_Root` at (22, 14, 2.4), as in Stage A v3.
   - 8 v3 layout objects appended from the v3 file: terrain/streets, exterior stairs, retaining walls, Mercadinho + signs, plaza props, poles.
   - An independent re-check in a separate Blender process found 94/94 block meshes identical to V10.1 and 8/8 v3 objects identical to the v3 file. The home's interior-wall mesh has 192 vertices, the V10.1 pantry alignment. No historical file changed: the v3 md5 is the same, and the v1–v6 timestamps are unchanged.
 - **New:** 8 units around the block, on non-street, non-protected v3 ground in the test area x 13–53, y 0–37. The v3 building specs were not used.
@@ -113,7 +120,7 @@
   - New: `families` (C_expand, D_row, D_low, D_sheet and Old_plastered generators, plus the `check_unit` rule checker).
   - Data: `data/composition_v2`.
 - **Proof build:** `src/build_composition_v2_repro_r1.py` produced `favela_neighborhood_composition_v2_repro_r1.blend`, its `.report.json` and `previews/composition_v2_repro_r1/` (9 renders).
-- **Result:** IDENTICAL to the approved `favela_neighborhood_composition_test_v2.blend`.
+- **Result:** IDENTICAL to the approved `blend/approved/favela_neighborhood_composition_test_v2.blend`.
   - 208/208 objects and 96/96 materials (including node trees), plus worlds and render settings (`tools/blend_signature.py` + `tools/compare_blend_signatures.py`).
   - Renders differ by at most 1/255 (EEVEE sampling noise), and the Workbench map is pixel-exact.
   - The report's 41 shared checks give identical values. Additions: family/use labels, the R1-worded dimension check, and 8 family-rule checks (all passed).
@@ -151,7 +158,7 @@
   - **No curbs:** no primary road (with its road/sidewalk split) runs through this section. That part of the method is implemented but has not been demonstrated.
 
 ### Milestone 2: user decisions (2026-11-19, APPROVED)
-- r2 is the accepted street-edge correction method; keep `favela_street_edge_prototype_r2.blend` and the r2 code unchanged.
+- r2 is the accepted street-edge correction method; keep `blend/approved/favela_street_edge_prototype_r2.blend` and the r2 code unchanged.
 - **(a) Junction wedge:** modest rounding of the sharp path/sidewalk wedge at the Rua da Volta junction is allowed. It must stay realistic for favela street construction and keep routes, entrances and usable widths.
 - **(b) Sidewalk waviness:** subtle smoothing is allowed, about 2 cm of local deviation where needed. No redesign of the street network.
 - **(c) Shading:** improved terrain shading is approved. Stair treads, retaining walls and intentional concrete boundaries keep their sharp edges.
@@ -160,7 +167,7 @@
 
 ### Milestone 2 extension: street-edge prototype r2 (built 2026-11-19; APPROVED)
 - **Files:**
-  - `favela_street_edge_prototype_r2.blend` and its `.report.json`. Script: `src/build_street_edge_prototype_r2.py`.
+  - `blend/approved/favela_street_edge_prototype_r2.blend` and its `.report.json`. Script: `src/build_street_edge_prototype_r2.py`.
   - New functions *appended* to `src/favela_res/street_surface.py`; the r1 part is byte-identical, so r1 stays reproducible.
   - New `tools/make_compare_sheets.py`.
   - Previews in `previews/street_edge_prototype_r2/`: 9 cameras × 3 states (before = v3, after_r1, after_r2), plus three-panel sheets in `compare/`.
@@ -191,7 +198,7 @@
 
 ### Composition V2 Playable Slice R1 (2026-12-02, approved as technical baseline)
 - **Approval scope:** Preserve the delivered R1 as the technical starting point. Final visual and gameplay approval remain pending.
-- **Source:** `favela_neighborhood_composition_test_v2.blend` (md5 `dbbc540c…`), opened read-only and never saved. Its md5 is unchanged after every run.
+- **Source:** `blend/approved/favela_neighborhood_composition_test_v2.blend` (md5 `dbbc540c…`), opened read-only and never saved. Its md5 is unchanged after every run.
 - **Files (all new):**
   - Exporter: `src/export_unity_composition_v2_r1.py`. Runner: `tools/run_unity_comp_v2_r1.sh`.
   - Export directory: `export/unity_comp_v2_playable_r1/` (`Favela_CompositionV2_R1.fbx`, `favela_comp_v2_r1_data.json`).
@@ -231,13 +238,13 @@
 
 Paths are relative to the Favela project root.
 
-- **Protected Blender sources:** `favela_stage1_v10_home.blend` (V10.1 and H2–H4), `favela_neighborhood_60x60_stageA_v3.blend` and its layout JSON (approved circulation and Mercadinho reference), and `favela_neighborhood_composition_test_v2.blend` and its report JSON (approved architecture and R1 source). Keep `textures/` in its current relative location.
+- **Protected Blender sources:** `blend/approved/favela_stage1_v10_home.blend` (V10.1 and H2–H4), `blend/approved/favela_neighborhood_60x60_stageA_v3.blend` and its layout JSON (approved circulation and Mercadinho reference), and `blend/approved/favela_neighborhood_composition_test_v2.blend` and its report JSON (approved architecture and R1 source). See `blend/README.md` for the frozen texture snapshots and source paths.
 - **Historical and planning inputs:** Frozen Stage A v1–v6 Blender files and layout JSONs, the Composition V1 and V2 reproduction sources and reports, street-edge R2 source and report, `plans/`, `src/` (including `favela_res/` and `_layout_v3.pkl`), `tools/`, and `verification/`. Preserve the authoritative V10.1 recovery copy under `backups/` in the migration backup.
 - **Unity project:** Keep `unity/FavelaURPTest/Assets/` with existing asset and folder `.meta` files, `Packages/`, and `ProjectSettings/`. R1 requires its scene, `Models/CompositionV2R1/`, `Data/CompositionV2R1/`, and `Materials/CompositionV2R1/` under `Assets/Favela/`, its builder and route test, and the shared materials, textures, settings, and gameplay scripts referenced by the scene.
 - **R1 export and evidence:** Keep `src/export_unity_composition_v2_r1.py`, `tools/run_unity_comp_v2_r1.sh`, the FBX and JSON under `export/unity_comp_v2_playable_r1/`, and the two report JSONs and seven screenshots under `previews/composition_v2_playable_r1/`.
 - **Project memory:** Keep `docs/`, `design.md`, and the shared agent instructions `AGENTS.md` and `CLAUDE.md`. Check sharing rights for third-party reference images before repository upload.
 
-### Next task (authoritative, updated 2026-12-02)
+### Historical Git migration plan (2026-12-02)
 
 1. The user will set up the new private Favela repository separately from Buringo. The current project stays in place. This status update does not authorize Git initialization, an upload or a folder move.
 2. Manual gameplay validation and the Mercadinho interior design review remain open. Stage B, R2 construction, full-map export and the landmark remain outside the current scope.
@@ -245,7 +252,7 @@ Paths are relative to the Favela project root.
 ### Version-integrity findings (2026-11-19)
 Method: each `.blend` was compared with its `.blend1` in a separate Blender 5.3 process from scratch copies (per-object transforms, mesh vertex/topology/UV hashes, materials). v3–v6 were also rebuilt into scratch with the current scripts. No project file was opened for writing.
 - **Timestamps:** each builder writes the `.blend` and the `.layout.json` together, so the `.blend1` file carries the original build time. A later `.blend` time means the file was saved again afterwards.
-- **I-1 (RESOLVED 2026-11-19: V10.1 restored, see Approved above):** the approved home was reverted on disk. `favela_stage1_v10_home.blend` was re-saved at 20:25 on 11-18 with the pre-alignment interior. Only `BLD_Residential_001_Int_Walls` (pantry wall back at x 6.76–6.88; 200 vs 192 verts) and `BLD_Residential_001_Wood_Weathered` (pantry door casing) differ. The cause is not recorded. Neighborhood **v1 contains V10.1, but v2–v6 contain the PRE-alignment home** (their checks for an "identical home" compared against the reverted base). Every later neighborhood must be rebuilt from the V10.1 file.
+- **I-1 (RESOLVED 2026-11-19: V10.1 restored, see Approved above):** the approved home was reverted on disk. `blend/approved/favela_stage1_v10_home.blend` was re-saved at 20:25 on 11-18 with the pre-alignment interior. Only `BLD_Residential_001_Int_Walls` (pantry wall back at x 6.76–6.88; 200 vs 192 verts) and `BLD_Residential_001_Wood_Weathered` (pantry door casing) differ. The cause is not recorded. Neighborhood **v1 contains V10.1, but v2–v6 contain the PRE-alignment home** (their checks for an "identical home" compared against the reverted base). Every later neighborhood must be rebuilt from the V10.1 file.
 - **I-2:** `favela_neighborhood_60x60_stageA_v1.blend` was re-saved at 20:43 with one manual change: the `BLD_R17_Mass` transform was moved. The original build is in `.blend1`. v1 is superseded, so this has low impact.
 - **I-3:** v2, v3, v4 and v5 were re-saved later (v5 at 23:36, after v6 existed) with **no content change**. These were harmless saves.
 - **I-4:** the v6 final build (22:48, md5 `9ed9d94e…`) matches its `.layout.json`.
@@ -276,7 +283,7 @@ Method: each `.blend` was compared with its `.blend1` in a separate Blender 5.3 
 | favela_neighborhood_60x60_stageA_v1–v6.blend | Historical Stage A versions | Frozen; v6 is the latest but unapproved, too sparse, and contains the pre-alignment home |
 | favela_neighborhood_60x60_stageA_v3.blend | Source of the approved street layout | Streets/terrain approved; buildings not |
 | unity/FavelaURPTest/Assets/Favela/Scenes/FavelaHomeV10Playable.unity | Unity player-home scene (V10.1) | Home only |
-| unity/FavelaURPTest/Assets/Favela/Scenes/FavelaCompositionV2PlayableR1.unity | Composition V2 playable slice R1 (home → alley → Rua Principal → Mercadinho → roof stair) | Pending review; built by tools/run_unity_comp_v2_r1.sh |
+| unity/FavelaURPTest/Assets/Favela/Scenes/FavelaCompositionV2PlayableR1.unity | Composition V2 playable slice R1 (home → alley → Rua Principal → Mercadinho → roof stair) | Approved technical baseline. Manual visual and gameplay review pending. Built by tools/run_unity_comp_v2_r1.sh |
 | src/neighborhood_layout_v3.py … _v6.py, src/build_neighborhood_stageA_v3.py (+ v4–v6 wrappers) | Chained Stage A generator | v6 script edited after its build; see the reproducibility findings |
 | tools/validate_neighborhood_stageA_v3.py (--variant), tools/audit_buildings.py | Stage A validator and spec audit | Threshold checks only |
 | previews/neighborhood_stageA_v6/ | v6 renders, validation, modifications_v6.json | Reference |
