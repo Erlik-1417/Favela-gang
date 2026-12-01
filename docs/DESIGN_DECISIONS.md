@@ -1,0 +1,56 @@
+# Favela — Design decisions and creative memory
+
+Transfer from the user/ChatGPT design reviews through 2026-12-01. This is a decision record, not a new implementation brief. `PROJECT_STATUS.md` governs actual state, `ART_DIRECTION.md` governs visual standards. The latest explicit user instruction overrides prior decisions; record changes instead of silently undoing them.
+
+## 1. Game and world identity
+- Third-person narrative game following a boy growing up in a Brazilian favela. The broader concept includes childhood-to-adulthood storytelling (0–18 cinematic, 18+ playable); narrative specifics remain to be finalized by the user. This packet primarily covers the environment, not a complete narrative or gameplay specification.
+- Unity 6000.3.12f1 / URP on Windows PC; Blender 5.3, 1 unit = 1 meter. Stylized realism, readable at normal gameplay distance, not a low-poly toy scene or a photorealism contest.
+- Final ambition: 150×150 m; active scope: 60×60 m neighborhood. Earlier 15×15 proof is historical; do not restart it or impose the old 30×30 gate as a prerequisite to current work. Later expansion remains subject to approval.
+- Important spaces: player home and enterable modest Mercadinho now. Larger futsal court, school, church, bus stop, repair workshop and landmark are long-term scope; do not cram all into current 60×60. All in-world text Brazilian Portuguese, fictional branding.
+
+## 2. The approved player home is sacred
+- Authoritative `favela_stage1_v10_home.blend` V10.1, 7.40×7.40 m exterior. MD5 `e4e82b802c729d761a9648562bb64483`.
+- Ground floor: one open living/dining/American kitchen; NO bedroom. Original right-side stair ascent direction. Pantry occupies the actual under-stair volume; separate bathroom next to it, never under the stair. Pantry and bathroom front service wall aligned (x 6.40–6.52, y 3.82–9.88 in the source home coordinate system).
+- Upstairs: three independently accessed rooms, sensible shared corridor. Do not invent extra partitions, reverse stairs, alter exterior, or redesign the house in neighborhood tasks.
+- H2–H4 and the Mercadinho are also protected. Use actual geometry, not placeholder substitutes. Older Unity scenes looked unchanged because the wrong scene was open; verify the exact active scene and imported FBX when evaluating.
+- The home was accidentally reverted on disk once. V10.1 was restored byte-for-byte from a verified backup; v2–v6 historical neighborhood scenes contain the pre-alignment home. Do not use their home geometry. Composition V2 home identity must be rechecked before export despite earlier reports of matching protected meshes.
+
+## 3. Why the old neighborhood versions failed
+| Version / experiment | Decision and reason |
+|---|---|
+| Stage A v1 | Rejected as a grid-like arrangement of boxes. |
+| Stage A v2 | Rejected: curved roads and rotated buildings did not remove planned suburban parcel logic. |
+| Stage A v3 | **Street/terrain circulation foundation approved**, not residential masses. Dense organic routes, clusters, elevation and alleys were successful; too many tall thin apartment-like blocks. |
+| Stage A v4 | Reduced height but retained procedural repetition, tiny plots and nested upper floors. Not approved as architecture. |
+| Stage A v5 | Rejected: "pasta" (wedding-cake stacks), "kuş yuvası" and "cüce şehri" (birdhouse/toy dimensions). The issue was architecture, not color or floor statistics. |
+| Stage A v6 | Not approved: overcorrection from 76 new masses to 26, with large empty dirt pockets and lingering awkward forms. Latest historical neighborhood file is not the next build source. |
+| Archetypes V1 A | Rejected: pleasant detached/suburban house, tiled gable roof. |
+| Archetypes V1 B | Conditional: coherent two-storey form, but grey blocks were only context placeholders; never include them as final houses. |
+| Archetypes V1 C | Approved as strongest architectural reference: credible incremental construction, older plaster below raw brick addition, laje/terrace, functional stair. |
+| Archetypes V1 D | Approved direction with refinement: attached homes, more modest, informal and weathered ("varoş"). |
+| Composition test V1 | Approved overall integrated visual direction around the actual protected buildings. |
+| Composition test V2 | **Approved architectural benchmark**: 8 new buildings, attached cluster logic, varied roof use and realistic scale; not final materials or game-ready exterior. |
+
+Do not restart the failed v3–v6 residential patch chain. The frozen v3 street layout + approved V10.1 + Composition V2 language + R2 working plan are the combined foundation.
+
+## 4. What the user wants to see
+- **Dam, not conventional çatı:** concrete lajes, flat roof terraces, parapets, water tanks, occasional incomplete floors, hatch or stair access. Corrugated sheet is suitable for modest utility additions. Avoid suburban tiled gables as the new residential language; do not alter protected existing assets just to enforce this preference.
+- Believable primary volume, aligned structural walls, real human-scale door/window sizes, logical balconies, construction phases and stair access. Partial upper floors allowed only when they are usable and plausible; no concentric shrinking tiers, arbitrary rooftop boxes, skinny towers, giant decorative overhangs or castle-like parapets.
+- Dense connected fabric, shared walls, compact alleys, layered elevation, varied widths/depths and irregular rooflines. Avoid both overcrowded miniature housing and sparse village/suburban rows. A lower count is allowed; neither 76 nor 26 nor the current R2 count is a quota. Household footprint guidelines (4.3 m shortest side, 24 m²) are practical checks, not a universal legal or architectural minimum. Smaller shops, annexes and utility spaces are allowed with purpose; narrow attached homes can be acceptable with sufficient depth and useful area.
+- Most homes 1–3 storeys; ordinary 4-storey houses rare. Tall landmark is a deliberate exception for later. Do not flatten all homes or make every upper floor smaller than its lower floor.
+- "Varoş" means credible modest housing, imperfect material finishes, visible repair and practical self-built additions, not caricature or random trash. Distinct family lives and grounded construction matter more than procedural noise.
+- Target exterior: user's seven Leartes Studios screenshots (saved in `docs/references/exterior_target/`). The first is the specific future landmark inspiration. Closely approach their density, layered street atmosphere, material richness and silhouette while maintaining stylized-realistic readability inspired by Life is Strange: True Colors. Create original geometry, textures and layouts, never duplicate proprietary assets.
+- Stage B: old plaster, localized exposed brick, faded paint, stains and runoff, masonry repairs, readable window recesses/grilles, doors, shutters, awnings, water tank plumbing, utility conduits, satellite dishes, AC, laundry, plants and sensible household/street props. Vary finishes across the neighborhood; not every wall should be raw red brick. Place details purposefully. Richness is not indiscriminate grime. Use tileable URP PBR textures, trims/decals, selective modeled detail; no per-brick modeling at city scale.
+- Reference screenshots are the exterior quality target, not a reason to redo the approved building massing. Composition V2 has preliminary materials and details, not the final look.
+
+## 5. Future hero landmark
+The first supplied Leartes reference is especially important to the user. Later design an original tall, irregular multi-level residential/commercial structure, roughly 4–6 levels subject to scale, as a separate hero asset. Show plausible growth phases, connected terraces/balconies, structural support, multiple finishes, rooftop utilities and memorable silhouette. Reserve the uphill northeast beyond current bounds (C7/C11 / relevant v3 connections); keep selected views from plaza and Rua do Alto. Partial visibility is acceptable. Do not force every other home to two storeys or alter current streets to expose it. Do not build this landmark in the current Stage A task unless explicitly requested.
+
+## 6. Current planning decisions
+- Composition V2 reproducible modular package approved technically; family test success is not visual approval of all future variants.
+- Street-edge prototype R2 method accepted; smooth normals for terrain, preserve hard stair/wall edges. Local sidewalk waviness smoothing (~2 cm) and modest junction rounding allowed if access/widths preserved; full-map rollout pending implementation/review. Raised curbs not yet delivered.
+- Parcel Plan R1 rejected as too sparse. R2 accepted as **working layout only**: 19 new residential buildings, 26 residential units, 5 kiosks and 6 annexes per handoff, 4 attached clusters and 9 isolated houses. No new R2 geometry yet. Review isolation and real street-level density once built; do not run another blind optimization loop. Do not reopen retaining-wall bands (O4) or protected clearances without user approval.
+- Small early playable Unity test of Composition V2 is the next proposed milestone, not final Stage B or full map export. User controls whether to proceed. Final art follows architectural approval; do not claim early gameplay material appearance is final.
+
+## 7. Visual review discipline
+Ask: Does it look like a home a real family could use? Does this street feel Brazilian and lived-in, not just a generator demonstration? Is a human-scale character believable beside it? Is the composition good from the player's camera, not only overhead? Does it preserve approved assets? Compare actual screenshots at identical angles when useful. Show bad areas, not only flattering cameras. User alone grants final artistic approval. Make focused correction prompts rather than approving every new version or redesigning everything.

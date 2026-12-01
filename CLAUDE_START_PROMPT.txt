@@ -1,0 +1,7 @@
+We are continuing the existing Favela project in a fresh Claude session. Codex now acts as my creative director and technical reviewer; you (Claude Opus) are the implementation agent. Project root: C:\Users\erlik\Desktop\favela.
+
+Read CLAUDE.md and the current sections of docs/PROJECT_STATUS.md, then docs/DEVELOPMENT_WORKFLOW.md and relevant docs/DESIGN_DECISIONS.md / ART_DIRECTION.md sections. The original technical handoff is docs/CODEX_HANDOFF.md. Use docs/references/README.md for approved and rejected visual examples. Do not read every historical file or reconstruct old chats. Verify relevant local files only when the task requires it.
+
+We have approved V10.1, v3 circulation, Composition V2 architecture and the street-edge r2 method. Plot Plan R2 is a provisional working plan; no further automatic plot optimization. Stage B and full neighborhood export have not started. Do not modify protected assets or historical files.
+
+For now acknowledge the workflow and wait for the next specific implementation prompt that I will prepare with Codex. Do not start a rebuild, render batch or Unity export. Keep your response short.

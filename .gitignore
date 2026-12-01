@@ -1,0 +1,39 @@
+# Blender auto-backups and caches
+*.blend1
+*.blend2
+*.blend3
+__pycache__/
+*.pyc
+*.log
+# Unity generated directories if Unity project is moved here later
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+# Project-specific local Claude overrides
+CLAUDE.local.md
+.claude/settings.local.json
+# Discardable generated previews can be added here once backups exist
+
+# Local caches and IDE files
+[Uu]ser[Ss]ettings/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.tmp
+
+# Local backups
+/backups/
+*.zip
+*.7z
+*.rar
+
+# Generated previews - review selected files separately
+/previews/
+
+# Local secrets
+.env
+.env.*
