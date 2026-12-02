@@ -69,13 +69,48 @@ For Unity, separate automated build and scripted traversal from actual manual ga
 
 ### Environment and gameplay contract
 
-- Use Blender 5.3, Unity 6000.3.12f1, and URP 17.3.0 for the current reference. World scale is 1 unit per meter. The current importer maps Blender +X/+Y/+Z to Unity −X/−Z/+Y.
-- A provides the versioned FBX/JSON pair, walkable surfaces, thresholds, stairs, collision roles, and door openings and hinge pivots. B provides player footprint and height, movement limits, camera and interaction requirements, and test player behavior. R1's 1.8 m capsule is a reference placeholder.
-- Agree on spawn and entry points, layers, tags, and interaction bindings before changing them. Put an owner on any shared scene, prefab, or project setting. A can test with the reference player and B can use equivalent test geometry while the environment evolves.
+Unity 6000.3.12f1, URP 17.3.0, and Blender 5.3.0 are the current toolchain. World scale is 1 unit per meter. The importer maps Blender +X/+Y/+Z to Unity −X/−Z/+Y.
+
+| R1 reference | Observed values and behavior |
+| --- | --- |
+| Player capsule | 1.80 m height, 0.30 m radius, 0.90 m center height, 0.02 m skin width |
+| Traversal | 1.60 m/s walk, 3.40 m/s run, 0.30 m step offset and 50° slope limit. The Mercadinho roof stair has 14 risers, about 0.174 m rise, 0.275 m tread and 1.60 m width. |
+| Door and interaction | Pivot at the hinge. R1 moving leaves use convex colliders and kinematic rigidbodies. Legacy Input Manager uses E to toggle the nearest eligible authored DoorLeaf within 1.80 m horizontally and 2.00 m vertically, with a facing check beyond 0.60 m. The gameplay sandbox uses the same DoorLeaf with an offset box collider and a fixed swing direction. |
+| Collision and navigation | Default layers and scene-authored collision roles. Camera queries all layers and ignores triggers. R1 wires spawn and door references in the scene and uses player-controlled traversal. It has no baked NavMesh or AI Navigation package. |
+
+These are provisional reference measurements. Controller limits do not establish comfortable design targets. Final character and camera dimensions, clearances, NPC navigation, dedicated layers, and spawn and interaction-point conventions remain open.
+
+A provides the versioned FBX/JSON pair, walkable surfaces, thresholds, stairs, collision roles, openings and hinge pivots. B supplies player dimensions, movement limits, camera and interaction needs. Agree on spawn/entry points, layers, tags, and bindings before changing them. Editing a separate sandbox grants no ownership of shared materials, models, scripts, or settings.
 
 ### Developer B onboarding
 
-Use your own checkout with Git LFS and the agreed baseline commit. Open `unity/FavelaURPTest/` in the pinned Editor and verify the R1 reference scene listed in PROJECT_STATUS. Start from an assigned gameplay issue on its task branch and use that issue's sandbox and writable paths. Open only the shared instructions and task dependencies. Report missing references, compile errors, and automated or manual results using the PR fields above.
+1. Accept the private repo invite with your own GitHub account. Follow the macOS steps in the [root README](../README.md) in a new directory. Select the Editor and Git LFS for your actual chip. In Terminal at the clone root, confirm the agreed commit with `git rev-parse --short HEAD` and run `/bin/sh tools/check_setup_macos.sh`. Exit 0 means the required checks passed, possibly with a Hub version warning. Exit 1 means a required check failed. Exit 2 means the platform, Git, or checkout could not be established. Resolve LFS failures before opening Unity.
+2. In Unity Hub, use Projects > Add to add the local `unity/FavelaURPTest/` folder. Confirm `6000.3.12f1` in Hub and let Unity import packages and assets. Open the R1 reference from [Current state](PROJECT_STATUS.md#current-state), then open each sandbox under `Assets/Favela/Scenes/` separately. Check the Console, reference resolution and material appearance on this Mac.
+3. In `Sandbox_Gameplay`, enter Play Mode and click the Game view. Use WASD and mouse, then Shift to run. Walk toward the door, press E in reach, cross it, and continue over the stairs. Test the camera around the corner and the ramp to the right of the stair lane. Exit Play Mode without saving reference scenes. Record actual keyboard-and-mouse results separately.
+4. Verify `git status --short` stays clean after acceptance. Open the assigned task branch and start Claude Code or Codex at the clone root. Supply the assigned issue with the relevant prompt below.
+
+The R1 and V10 export/batch runners use Windows Git Bash and are Developer A tooling. B opens the tracked scenes and imports through Hub. Repository paths and asset names must match their tracked case. The macOS check has not yet been run on a Mac, and first import and Play Mode on B's Mac are acceptance steps.
+
+The manifest and lock use Unity packages, and the checkout has no custom native Unity plugins. The current package and path review found no obvious blocker for macOS Editor work. It does not establish macOS player build support.
+
+**Windows validation note.** Unity Search raised an `ArgumentOutOfRangeException` during startup indexing in the isolated sandbox runs. Both Play Mode tests then passed and exited 0. Treat it as a non-blocking Editor diagnostic for those runs. Investigate if it recurs on B's clean import or affects search, import, or Play Mode. Keep the first stack trace in the issue if it recurs.
+**Claude B**
+
+> Read `CLAUDE.md`. I am Developer B. Use the assigned issue below for the task, branch, scope, writable paths, and approval boundary. Use `Sandbox_Gameplay` and the shared technical contract when relevant. Report automated, manual, and unperformed checks separately in the PR fields.
+
+**Codex B**
+
+> Read `AGENTS.md`. I am Developer B. Review the assigned issue and actual checkout against the shared technical contract. Verify the branch, protected inputs, and writable paths before acting. Edit only when explicitly assigned. Report evidence and unperformed checks in the PR fields.
+
+### Initial issue drafts
+
+Use the [issue fields](#issue-and-pr-fields) when publishing these drafts. Set each workspace to the developer's own clone and start from the agreed readiness commit. Shared assets and protected references remain subject to owner approval.
+
+| Task ID and role | Scope and writable paths | Acceptance and approval |
+| --- | --- | --- |
+| **A-READY-01 · A** | Review the home front threshold and west alley slope in `Sandbox_Environment.unity` on `env/a-ready-01`. Use `favela-world-review`. Initial review is read-only. | Report approach, clearance and camera evidence. Any fixture or protected geometry change requires a scoped assignment. |
+| **B-READY-01 · B** | Complete clean-clone acceptance on `gameplay/b-ready-01`. Widen the corner-wall gap by 0.25 m to compare camera clearance. Write only `Sandbox_Gameplay.unity` and its own meta. No A-specific skill needed. | Both sandboxes open independently. Record the manual route and the corner comparison, then submit only the permitted diff. Shared settings and scripts need separate ownership and approval. |
+| **B-RND-01 · B, optional** | Research [NVIDIA MotionBricks](https://github.com/NVlabs/motionbricks) separately. Read-only and no dependencies. | Report code/model licenses and expected animation benefit. Check CUDA/TensorRT requirements against the [NVIDIA support matrix](https://docs.nvidia.com/deeplearning/tensorrt/latest/getting-started/support-matrix.html). If the runtime is unsupported on macOS, assess an offline animation export from a supported NVIDIA workstation for Unity 6000.3.12f1. Installation or integration needs separate approval. |
 
 ## Historical cycle before the R1 baseline
 Codex first performs a focused read-only local orientation and produces a concise review and Claude implementation prompt for the early Composition V2 Unity test. Verify V10.1 within the actual composite before exporting. Do not restart R2 optimization or build the full neighborhood yet. Claude then implements only after the user approves the task. After the small gameplay test, review R2 residential areas visually, implement controlled sections and integrate approved street-edge method; Stage B after architectural approval. Current priority can be changed by the user, not by an old handoff.

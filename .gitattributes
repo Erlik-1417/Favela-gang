@@ -5,3 +5,4 @@
 
 tools/run_unity_comp_v2_r1.sh text eol=lf
 tools/run_unity_home_v10_test.sh text eol=lf
+tools/check_setup_macos.sh text eol=lf
