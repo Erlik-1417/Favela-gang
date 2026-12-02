@@ -1,3 +1,5 @@
+> Historical record. The following instructions describe the retired Stage 1 pilot.
+
 > STYLE OVERRIDE: Read `docs/ART_DIRECTION.md` first. The new target is stylized realism, not photorealism. Begin with one hero house and alley, seek visual approval before 3–4 houses, and do not expand without approval.
 
 ---

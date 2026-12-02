@@ -1,5 +1,17 @@
 # Favela Project Status
 
+## Current state
+
+- Favela-gang is the shared repository. Project organization was merged at `7d51332`. Use [Blender sources](../blend/README.md) for canonical paths and [shared working rules](DEVELOPMENT_WORKFLOW.md#shared-working-rules) for roles and authorization.
+- **Protected foundation:** V10.1 and H2–H4, v3 circulation and Mercadinho, Composition V2 architecture, the Street Edge R2 reference, and existing R1/V10 Unity baselines. Historical Stage A v1–v6 files and their frozen generators are preserved. New versioned Blender assets go under `blend/active/`.
+- **Technical baseline:** [Composition V2 Playable Slice R1](../unity/FavelaURPTest/Assets/Favela/Scenes/FavelaCompositionV2PlayableR1.unity). The [Unity validation record](../verification/project-organization/README.md) contains passing R1 and V10 automated builds and traversal. Manual keyboard-and-mouse gameplay was not run. Final visual and gameplay approval remain pending. Mercadinho interior layout is an open design issue.
+- **AI skills:** In AI-SMOKE-R1 (2026-12-03), Claude discovered and used `favela-unity-pipeline` live. `favela-environment-build` has not been live-tested, and automatic triggering of either skill is unverified. The retired `favela-stage1` and `unity-import` skills are kept only as [archived records](archive/agent-skills/), outside skill discovery.
+- **Planning:** Stage A remains 60 × 60 m with Plot Plan R2 provisional. Stage B, R2 construction, full-map export, and the landmark are outside the current scope. Start development from an assigned issue.
+
+## Historical records and detailed references
+
+The dated sections below preserve earlier decisions, test evidence, and migration notes. Use the current state above for task routing.
+
 ### Repository and Blender layout (2026-12-02)
 
 - Canonical repository: [Favela-gang](https://github.com/Erlik-1417/Favela-gang). Local checkout paths may differ between Developer A and B.
@@ -7,7 +19,7 @@
 - Original binaries are recoverable from the initial LFS baseline and the Pre-Git backup. R1 evidence is tracked in `previews/composition_v2_playable_r1/`.
 - Follow [Developer A and B workflow](DEVELOPMENT_WORKFLOW.md#developer-a-and-developer-b). Composition V2 Playable Slice R1 remains the technical baseline.
 
-## Current milestone (updated 2026-12-02)
+### Stage A milestone record (2026-12-02)
 **60 × 60 m Stage A: residential expansion.** The plan (`docs/STAGE_A_EXPANSION_PLAN.md`) was APPROVED 2026-11-19 with refinements R1–R3. Milestone 1 (the reusable package) was APPROVED. Milestone 2 (the street-edge method, r2) was APPROVED 2026-11-19. **Milestone 3, the residential plot plan.**
 - **DECISION (user, 2026-11-19): Plot Plan R2 is ACCEPTED as the current working plan.** This is a planning approval only, not final visual or architectural approval.
   - The 19 new residential buildings and 26 residential units are **provisional**, not mandatory final counts.
@@ -274,7 +286,7 @@ Method: each `.blend` was compared with its `.blend1` in a separate Blender 5.3 
 ### Long-term scope
 150 × 150 m final map on Windows PC / Unity URP, gated by approvals. The football court, school, church and landmark tower belong to a later expansion. Art direction: stylized realism (`docs/ART_DIRECTION.md`, `design.md` §21–22); environment signage in pt-BR.
 
-## Current files
+### File inventory at the R1 baseline
 | File | Role | State |
 |---|---|---|
 | favela_stage1_v10_home.blend | Approved player home V10.1 (restored 2026-11-19) | Authoritative; protected; md5 e4e82b80… |
@@ -288,7 +300,7 @@ Method: each `.blend` was compared with its `.blend1` in a separate Blender 5.3 
 | tools/validate_neighborhood_stageA_v3.py (--variant), tools/audit_buildings.py | Stage A validator and spec audit | Threshold checks only |
 | previews/neighborhood_stageA_v6/ | v6 renders, validation, modifications_v6.json | Reference |
 
-## Historical Stage 1 files (15 × 15 m look-dev; kept for audit)
+### Historical Stage 1 files (15 × 15 m look-dev; kept for audit)
 File	Role	State
 favela_stage1.blend	Pass 3 baseline (4 houses)	Unchanged by Pass A (md5 13e460f1…a935ed448 before and after)
 favela_stage1_v6_home.blend	Player home 6.80 x 7.00 m (plan v3.1), from v5 via src/build_home_v6.py	Validated (27/27 + stage1); v5 favela_stage1_v5_home.blend untouched (md5 be4e8fb9…)
