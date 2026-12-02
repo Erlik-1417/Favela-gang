@@ -12,6 +12,8 @@ Use the exact scene and inputs in the issue. The project is `unity/FavelaURPTest
 | Composition V2 R1 | `src/export_unity_composition_v2_r1.py` | `tools/run_unity_comp_v2_r1.sh` |
 | V10 player home | `src/export_unity_test.py` with `--scope home` | `tools/run_unity_home_v10_test.sh` |
 
+The R1 builder is `unity/FavelaURPTest/Assets/Editor/FavelaCompositionV2R1Builder.cs`. The R1 model folder contains the imported FBX.
+
 - Verify the scene, paired FBX and JSON, importer, and material mappings. Check scale, axes, pivots, and collider roles against the existing contract. Preserve asset and folder `.meta` files and GUIDs.
 - Preserve the reference baselines. Use versioned outputs and a disposable Unity copy for authorized validation that writes assets. For read-only inspection, use the sources and existing reports.
 - Report scene build, scripted traversal, and actual keyboard-and-mouse findings separately. Include exact scene and evidence paths, failures, and unperformed checks.
