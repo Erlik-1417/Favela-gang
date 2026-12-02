@@ -1,3 +1,5 @@
+> Historical record. The following instructions describe the initial Unity import.
+
 ---
 name: unity-import
 description: Transfer a verified Blender favela environment slice to a Windows Unity URP project, test scale, materials, collision and performance. Use only after a Blender slice exists.

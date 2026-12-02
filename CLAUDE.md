@@ -1,35 +1,7 @@
-# Favela — Project Instructions
+# Favela — Claude Code entry point
 
-Stylized-realism Brazilian favela narrative game. Geometry is built in Blender 5.3 with reproducible `bpy` scripts. The engine is Unity URP on Windows PC.
+Read [Current state](docs/PROJECT_STATUS.md#current-state) and [Shared working rules](docs/DEVELOPMENT_WORKFLOW.md#shared-working-rules). Confirm the task's Developer A/B role, branch, workspace and writable paths from the issue or user request.
 
-Claude implements; Codex directs and reviews. Follow `docs/DEVELOPMENT\_WORKFLOW.md`; respect the user’s scope and do not work concurrently on the same files.
+For Developer A, Claude implements scoped environment work. Use `favela-environment-build` for Blender production and `favela-unity-pipeline` for environment import or validation. Load both only for work that spans those stages. Developer B uses the shared rules and their assigned gameplay scope.
 
-## Read first (only the sections you need)
-
-* `docs/PROJECT\_STATUS.md`: current milestone, approved files, open integrity issues and the next task. This file is the source of truth for project state.
-* `design.md` §22: current Stage A rules for residential buildings. Read other sections only when the task needs them.
-* `docs/ART\_DIRECTION.md` and `docs/DESIGN\_DECISIONS.md`: visual target, decisions and references.
-
-## Rules
-
-1. Use real Blender geometry made by deterministic, versioned scripts. Never overwrite an existing `.blend` or script; save a new version and back up the inputs first.
-2. Do not modify the approved V10.1 player home or the 60×60 m Stage A street layout (streets, terrain, stairs, market, connections) without explicit approval. Check `PROJECT\_STATUS.md` for which home file is authoritative.
-3. Houses must be believable at human scale. The number of buildings can change. Avoid miniature houses, stacked "wedding-cake" boxes and repetitive apartment-like blocks.
-4. Check measured geometry with validators, and look at real Blender renders from eye level (1.7 m) and from above. A passing automated check does not mean the design is approved.
-5. Never report work or tests as done unless you have verified them. Say what was not checked.
-6. Stop at every approval gate the user asks for. Do not start the next stage, such as Stage B or a Unity export, early.
-7. Work efficiently: no redundant planning, repeated file reads or unnecessary renders.
-8. Environment signage is in Brazilian Portuguese. Assets are original; references guide the mood only.
-
-## Context and Usage Efficiency
-9. 
-10. \- Read only relevant files, functions and documentation sections.
-11. \- Avoid dumping entire source files, large logs or JSON reports into conversation.
-12. \- Save detailed results to files and report concise summaries.
-13. \- Reuse verified code instead of rewriting working systems.
-14. \- Avoid repeated optimization loops with no meaningful improvement.
-15. \- Generate only the previews necessary for visual validation.
-16. \- Update PROJECT\_STATUS.md at meaningful checkpoints.
-17. \- Preserve approved decisions during context compaction.
-18. \- Optimize redundant work, never necessary reasoning or quality.
-
+Use the [issue and PR fields](docs/DEVELOPMENT_WORKFLOW.md#issue-and-pr-fields) for delivery. Report actual evidence and unperformed checks. Stop at the task's approval boundary.
