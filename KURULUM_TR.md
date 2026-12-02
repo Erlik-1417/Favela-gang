@@ -1,5 +1,7 @@
 # Claude + Blender + Unity başlangıç rehberi (Türkçe)
 
+> Bu belge ilk prototipin tarihsel kurulum kaydıdır. Güncel klonlama ve ekip kurulumu için [README](README.md) ve [Developer B onboarding](docs/DEVELOPMENT_WORKFLOW.md#developer-b-onboarding) adımlarını kullanın.
+
 ## Ne var?
 - `design.md`: senin orijinal, ayrıntılı favela şartnamen (değiştirilmedi).
 - `CLAUDE.md`: Claude Code'un her oturumda okuması gereken kısa proje kuralları.
