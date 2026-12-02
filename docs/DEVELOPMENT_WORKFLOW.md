@@ -96,11 +96,11 @@ The manifest and lock use Unity packages, and the checkout has no custom native 
 **Windows validation note.** Unity Search raised an `ArgumentOutOfRangeException` during startup indexing in the isolated sandbox runs. Both Play Mode tests then passed and exited 0. Treat it as a non-blocking Editor diagnostic for those runs. Investigate if it recurs on B's clean import or affects search, import, or Play Mode. Keep the first stack trace in the issue if it recurs.
 **Claude B**
 
-> Read `CLAUDE.md`. I am Developer B. Use the assigned issue below for the task, branch, scope, writable paths, and approval boundary. Use `Sandbox_Gameplay` and the shared technical contract when relevant. Report automated, manual, and unperformed checks separately in the PR fields.
+> Read `CLAUDE.md`. I am Developer B. Use the assigned issue for scope, branch, writable paths, and approvals. Work in `Sandbox_Gameplay` when relevant. Load `favela-gameplay-build` for systems or `favela-character-animation` for character motion. Use the existing PR fields for validation and handoff.
 
 **Codex B**
 
-> Read `AGENTS.md`. I am Developer B. Review the assigned issue and actual checkout against the shared technical contract. Verify the branch, protected inputs, and writable paths before acting. Edit only when explicitly assigned. Report evidence and unperformed checks in the PR fields.
+> Read `AGENTS.md`. I am Developer B. Use `favela-gameplay-review` to review the assigned issue and its evidence against the shared contract. Verify the branch and scope. Review read-only unless assigned an edit. Use the existing PR fields for findings and unperformed checks.
 
 ### Initial issue drafts
 
