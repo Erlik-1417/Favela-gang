@@ -1,7 +1,7 @@
 """Stage A milestone 2 extension: street-edge prototype r2 (shading, topology cleanup, Rua Principal sidewalk).
 
     blender -b --factory-startup --python-exit-code 1 --python src/build_street_edge_prototype_r2.py -- \
-        --out favela_street_edge_prototype_r2.blend --render previews/street_edge_prototype_r2
+        --out blend/active/favela_street_edge_prototype_r2.blend --render previews/street_edge_prototype_r2
 
 Two sections (both on the v3 0.15 m grid):
   A  Rua da Volta bend + Ladeira Oeste stair onto PLT_A + retaining walls + W2 door   (same as r1)
@@ -51,7 +51,7 @@ def main():
     from mathutils import Vector
     from mathutils.bvhtree import BVHTree
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
-    out = Path(arg(argv, "--out", str(ROOT / "favela_street_edge_prototype_r2.blend"))).resolve()
+    out = Path(arg(argv, "--out", str(ROOT / "blend" / "active" / "favela_street_edge_prototype_r2.blend"))).resolve()
     if out.exists() and "--overwrite" not in argv:
         raise SystemExit(f"refusing to overwrite {out}")
     if out.name.startswith(compose.PROTECTED_NAME_PREFIXES) or out.name.startswith("favela_street_edge_prototype_r1"):
@@ -347,7 +347,7 @@ def main():
     # stairs / walls (section A) against r2
     secA = built["A"]["r2"]
     bA = BVHTree.FromPolygons([Vector(v) for v in secA["verts"]], [tuple(f) for f in secA["faces"]])
-    sinfo = json.load(open(ROOT / "favela_neighborhood_60x60_stageA_v3.layout.json"))["stairs"]["S2_PLT_A"]
+    sinfo = json.load(open(ROOT / "blend" / "approved" / "favela_neighborhood_60x60_stageA_v3.layout.json"))["stairs"]["S2_PLT_A"]
     joints = {nm: round(abs(zhit(bA, *p) - zhit(bv3, *p)), 5) for nm, p in dict(bottom=sinfo["bottom"], top=sinfo["top"]).items()}
     stair = bpy.data.objects["STAIR_District_Platforms"]
     xA0, yA0, xA1, yA1 = SECTIONS["A"]["rect"]

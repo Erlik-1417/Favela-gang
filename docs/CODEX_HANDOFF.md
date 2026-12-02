@@ -5,7 +5,7 @@
 Read `CLAUDE.md` (project rules) first, then `docs/PROJECT_STATUS.md` (source of truth for state). This file only points to existing documentation. Do not treat anything here as newer than `PROJECT_STATUS.md`.
 
 ## 1. Project and paths
-- Project root: `C:\Users\erlik\Desktop\favela`. The goal is a stylized-realism Brazilian favela narrative game, built in Blender 5.3 with reproducible `bpy` scripts, targeting Unity URP on Windows PC. It is currently a 60 × 60 m "Stage A", and a 150 × 150 m map follows later.
+- Repository: [Favela-gang](https://github.com/Erlik-1417/Favela-gang). Use the root of your local checkout. For current asset paths, see `blend/README.md`. The goal is a stylized-realism Brazilian favela narrative game, built in Blender 5.3 with reproducible `bpy` scripts, targeting Unity URP on Windows PC. It is currently a 60 × 60 m "Stage A", and a 150 × 150 m map follows later.
 - Blender: `C:\Program Files\Blender Foundation\Blender 5.3\blender.exe`. Headless pattern: `blender.exe -b --factory-startup --python-exit-code 1 --python <script> -- <args>`.
 - Unity: editor `C:\Program Files\Unity\Hub\Editor\6000.3.12f1\Editor\Unity.exe` (URP 17.3.0). Project: `unity/FavelaURPTest/`.
 - Key folders: `src/` (builders and layouts), `src/favela_res/` (reusable package), `tools/` (validators and runners), `docs/`, `plans/`, `previews/`, `verification/`, `backups/`, `export/`, `unity/`.
@@ -14,12 +14,12 @@ Read `CLAUDE.md` (project rules) first, then `docs/PROJECT_STATUS.md` (source of
 ## 2. Approved and protected assets (do not modify; save new versions instead)
 | Asset | File | Notes |
 |---|---|---|
-| **Player home V10.1** (7.40 × 7.40 m) | `favela_stage1_v10_home.blend` (md5 `e4e82b802c729d761a9648562bb64483`) | Authoritative. Backup copy in `backups/`. The reverted pre-alignment file is in `backups/` and must **not** be used. |
+| **Player home V10.1** (7.40 × 7.40 m) | `blend/approved/favela_stage1_v10_home.blend` (md5 `e4e82b802c729d761a9648562bb64483`) | Authoritative. Backup copy in `backups/`. The reverted pre-alignment file is in `backups/` and must **not** be used. |
 | Other Stage 1 buildings H2–H4 | in the same Stage 1 block (`L.EXISTING` H1–H4) | Protected, with the block keep-out around them. |
 | Mercadinho (market) | v3 `BLD_M1_Mercadinho_Shell`, its signs and roof stair | Protected. Must stay recognisable and accessible. |
-| **Stage A v3 street network**: streets, terrain, retaining walls, exterior stairs, connections C1–C13 | `favela_neighborhood_60x60_stageA_v3.blend` + `.layout.json` (md5 `dc38fc368944d849c5a61ab3476ecd3a`); layout code `src/neighborhood_layout_v3.py` | Approved foundation. v1–v6 are frozen. v3 and v6 are not reproducible: never rebuild or repair their builders. |
-| **Composition V2** (the approved architecture) | `favela_neighborhood_composition_test_v2.blend` (md5 `dbbc540cbca4bdfcd4ea0281bcef0492`), `src/build_composition_test_v2.py`; reproduction `favela_neighborhood_composition_v2_repro_r1.blend` | 8 units: W1, W2, S1–S4, E1, E2. Data in `src/favela_res/data/composition_v2*.py`. Preserve this language. |
-| Street-Edge Prototype **R2** method | `favela_street_edge_prototype_r2.blend` (+ `.report.json`), `src/build_street_edge_prototype_r2.py`, `src/favela_res/street_surface.py` | Approved method; **not yet applied map-wide** (user decision: integrate during neighbourhood implementation after review). Keep sharp edges on stair treads, retaining walls and intentional concrete boundaries. |
+| **Stage A v3 street network**: streets, terrain, retaining walls, exterior stairs, connections C1–C13 | `blend/approved/favela_neighborhood_60x60_stageA_v3.blend` + `.layout.json` (md5 `dc38fc368944d849c5a61ab3476ecd3a`); layout code `src/neighborhood_layout_v3.py` | Approved foundation. v1–v6 are frozen. v3 and v6 are not reproducible: never rebuild or repair their builders. |
+| **Composition V2** (the approved architecture) | `blend/approved/favela_neighborhood_composition_test_v2.blend` (md5 `dbbc540cbca4bdfcd4ea0281bcef0492`), `src/build_composition_test_v2.py`; reproduction `favela_neighborhood_composition_v2_repro_r1.blend` | 8 units: W1, W2, S1–S4, E1, E2. Data in `src/favela_res/data/composition_v2*.py`. Preserve this language. |
+| Street-Edge Prototype **R2** method | `blend/approved/favela_street_edge_prototype_r2.blend` (+ `.report.json`), `src/build_street_edge_prototype_r2.py`, `src/favela_res/street_surface.py` | Approved method; **not yet applied map-wide** (user decision: integrate during neighbourhood implementation after review). Keep sharp edges on stair treads, retaining walls and intentional concrete boundaries. |
 
 Also see `docs/PROJECT_STATUS.md` → "Version-integrity findings". In short: neighborhood v2–v6 contain the **pre-alignment** home, so every later neighborhood must be built from the V10.1 file.
 
@@ -70,7 +70,7 @@ Also see `docs/PROJECT_STATUS.md` → "Version-integrity findings". In short: ne
 - **Run Unity batch tests on a copy of the project if the Editor is open** (the runner refuses to run on a locked project).
 - The V10 Unity home was reported as tested (build 17/17, Play Mode 64/64); I did not re-check it in this session.
 
-## 7. NEXT implementation task for Claude (Codex reviews): early playable Unity URP test of the Composition V2 section
+## 7. Historical brief for the Composition V2 playable test
 This is a separate validation milestone. It can run before the full neighborhood exists.
 
 **Goal.** Make an early playable Unity URP test of the approved Composition V2 neighborhood section.
@@ -118,4 +118,4 @@ The early Composition V2 Unity test (section 7) is a separate milestone and is t
 - **Never overwrite** a `.blend` or script: version new files and back up inputs. `.blend1` files are Blender autosaves (they are in `.gitignore`).
 - **Hardware / performance target** is still undecided (GPU on this PC: AMD RX 6600). Open questions are listed in `PROJECT_STATUS.md`.
 - Test-pass counts in the docs were produced by scripts. I verified the R2 plan outputs in this session, but I did not re-verify the Unity results.
-- The project is **not a git repository** (git: no). Use `backups/` for safety.
+- The project uses Git LFS. Use the baseline checkout and `FAvela_BACKUP_PreGit` for recovery.

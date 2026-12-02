@@ -4,7 +4,7 @@ Read-only on the .blend: it is opened, objects are un-parented / converted IN ME
 Reference pipeline: src/export_unity_test.py (V10 home export, kept untouched).
 
     blender --background --factory-startup --python-exit-code 1 --python src/export_unity_composition_v2_r1.py -- \
-        --base favela_neighborhood_composition_test_v2.blend --out export/unity_comp_v2_playable_r1
+        --base blend/approved/favela_neighborhood_composition_test_v2.blend --out export/unity_comp_v2_playable_r1
 
 Writes (dedicated export directory, versioned names)
     <out>/Favela_CompositionV2_R1.fbx        every visible, render-enabled mesh/text/curve object of Composition V2 (world transforms baked
@@ -122,7 +122,7 @@ def role_of(name):
 
 def main():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
-    base = Path(argv[argv.index("--base") + 1] if "--base" in argv else "favela_neighborhood_composition_test_v2.blend").resolve()
+    base = Path(argv[argv.index("--base") + 1] if "--base" in argv else Path(__file__).resolve().parents[1] / "blend/approved/favela_neighborhood_composition_test_v2.blend").resolve()
     out = Path(argv[argv.index("--out") + 1] if "--out" in argv else "export/unity_comp_v2_playable_r1").resolve()
     assert base.is_file(), f"base not found: {base}"
     md5 = hashlib.md5(base.read_bytes()).hexdigest()
@@ -205,7 +205,7 @@ def main():
     sun_dir = sun.matrix_world.to_quaternion() @ Vector((0, 0, -1))
     specs = [material_spec(bpy.data.materials[n]) for n in mats]
     textures = sorted({s[k] for s in specs for k in ("baseMap", "normalMap", "maskMap") if s[k]})
-    missing_tex = [t for t in textures if not (base.parent / "textures" / t).is_file()]
+    missing_tex = [t for t in textures if not (Path(__file__).resolve().parents[1] / "textures" / t).is_file()]
     assert not missing_tex, f"textures missing on disk: {missing_tex}"
     data = {
         "version": "composition_v2_playable_r1", "fbx": fbx.name, "source_blend": base.name, "source_md5": md5,
