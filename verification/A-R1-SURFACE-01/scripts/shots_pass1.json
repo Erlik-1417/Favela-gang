@@ -1,0 +1,52 @@
+{
+ "width": 1280, "height": 720,
+ "traceObject": "BLD_M1_Mercadinho_Shell", "traceMin": [48.9, 14.0, 0.9], "traceMax": [49.1, 15.3, 3.6],
+ "shots": [
+  {"name": "C1_door_lateral", "eye": [54.6, 14.0, 0], "target": [49.0, 14.65, 2.0], "step": [0, 0.025, 0], "frames": 24, "eyeAboveGround": 2.1,
+   "roiMin": [49.0, 14.2, 1.05], "roiMax": [49.0, 15.1, 3.15], "darkLum": 0.38,
+   "variants": [
+    {"name": "A_baseline", "ops": []},
+    {"name": "B_doorface_removed", "ops": [{"op": "remove_tris", "obj": "BLD_M1_Mercadinho_Shell", "mat": "BO_Door", "normal": [1, 0, 0], "boxMin": [48.99, 14.19, 1.04], "boxMax": [49.01, 15.11, 3.16]}]},
+    {"name": "C_doorface_offset_5mm", "ops": [{"op": "offset_tris", "obj": "BLD_M1_Mercadinho_Shell", "mat": "BO_Door", "normal": [1, 0, 0], "boxMin": [48.99, 14.19, 1.04], "boxMax": [49.01, 15.11, 3.16], "dist": 0.005}]},
+    {"name": "D_shadows_off", "ops": [{"op": "shadows_off"}]},
+    {"name": "E_near_0p3", "ops": [{"op": "near", "value": 0.3}]}
+   ]},
+  {"name": "C1_door_approach", "eye": [56.5, 14.65, 0], "target": [49.0, 14.65, 2.0], "step": [-0.12, 0, 0], "frames": 24, "eyeAboveGround": 2.1,
+   "roiMin": [49.0, 14.2, 1.05], "roiMax": [49.0, 15.1, 3.15], "darkLum": 0.38,
+   "variants": [
+    {"name": "A_baseline", "ops": []},
+    {"name": "C_doorface_offset_5mm", "ops": [{"op": "offset_tris", "obj": "BLD_M1_Mercadinho_Shell", "mat": "BO_Door", "normal": [1, 0, 0], "boxMin": [48.99, 14.19, 1.04], "boxMax": [49.01, 15.11, 3.16], "dist": 0.005}]}
+   ]},
+  {"name": "C2_retaining_wall_south", "eye": [31.5, 9.5, 0], "target": [29.0, 15.0, 2.6], "step": [0.03, 0, 0], "frames": 24, "eyeAboveGround": 2.0,
+   "roiMin": [25.0, 13.8, 1.2], "roiMax": [33.0, 14.9, 2.6],
+   "variants": [
+    {"name": "A_baseline", "ops": []},
+    {"name": "B_hide_stage1_dirt", "ops": [{"op": "hide_object", "obj": "TERRAIN_Stage1_Dirt_Ground"}]},
+    {"name": "D_shadows_off", "ops": [{"op": "shadows_off"}]}
+   ]},
+  {"name": "C3_east_alley_north", "eye": [31.2, 16.8, 0], "target": [31.2, 26.0, 3.2], "step": [0, 0.04, 0], "frames": 24, "eyeAboveGround": 1.7,
+   "variants": [
+    {"name": "A_baseline", "ops": []},
+    {"name": "D_shadows_off", "ops": [{"op": "shadows_off"}]}
+   ]},
+  {"name": "C5_v10_front_door", "eye": [25.0, 15.95, 0], "target": [25.45, 17.6, 3.4], "step": [0.03, 0, 0], "frames": 24, "eyeAboveGround": 1.7,
+   "roiMin": [24.0, 17.6, 2.4], "roiMax": [27.0, 17.6, 5.4],
+   "variants": [
+    {"name": "A_baseline", "ops": []},
+    {"name": "B_hide_facade_decals", "ops": [{"op": "hide_object", "obj": "BLD_Residential_001_Decals"}]},
+    {"name": "D_shadows_off", "ops": [{"op": "shadows_off"}]}
+   ]},
+  {"name": "C6_east_alley_south", "eye": [31.2, 24.0, 0], "target": [31.0, 17.0, 2.6], "step": [0, -0.04, 0], "frames": 24, "eyeAboveGround": 2.2,
+   "roiMin": [29.95, 18.0, 2.4], "roiMax": [30.05, 23.5, 5.4],
+   "variants": [
+    {"name": "A_baseline", "ops": []},
+    {"name": "B_hide_facade_decals", "ops": [{"op": "hide_object", "obj": "BLD_Residential_001_Decals"}]}
+   ]},
+  {"name": "C4_shopfront", "eye": [44.5, 6.8, 0], "target": [44.5, 12.7, 2.4], "step": [0.03, 0, 0], "frames": 24, "eyeAboveGround": 2.0,
+   "roiMin": [46.0, 12.6, 1.05], "roiMax": [49.05, 12.7, 3.55],
+   "variants": [
+    {"name": "A_baseline", "ops": []},
+    {"name": "D_shadows_off", "ops": [{"op": "shadows_off"}]}
+   ]}
+ ]
+}
