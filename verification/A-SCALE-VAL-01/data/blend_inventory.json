@@ -1,0 +1,5142 @@
+{
+ "file": "C:\\Users\\erlik\\Desktop\\Favela-gang-a-scale-val-01\\blend\\active\\favela_neighborhood_composition_v2_integrated_r2.blend",
+ "unit_scale": 1.0,
+ "objects": [
+  {
+   "name": "ALLEY_Decals_001",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "02_Alleyways"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.0,
+    15.6,
+    2.4
+   ],
+   "bbox_max": [
+    37.0,
+    17.6,
+    3.78
+   ],
+   "verts": 100,
+   "polys": 25,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "ALLEY_Decals_002",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "02_Alleyways"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.0,
+    17.25,
+    2.428
+   ],
+   "bbox_max": [
+    36.8,
+    26.0454,
+    2.434
+   ],
+   "verts": 60,
+   "polys": 15,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Shell",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "PROTECTED_StageA_v3_Layout"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_min": [
+    39.4,
+    12.28,
+    0.61
+   ],
+   "bbox_max": [
+    49.1,
+    20.05,
+    4.75
+   ],
+   "verts": 504,
+   "polys": 126,
+   "materials": [
+    "BO_Foundation",
+    "BO_Floor",
+    "BO_Wall_ochre",
+    "BO_Shutter",
+    "BO_Roof_Slab",
+    "BO_Furniture",
+    "BO_Door"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Brick_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.6,
+    17.6,
+    2.4
+   ],
+   "bbox_max": [
+    30.0,
+    25.0,
+    11.0
+   ],
+   "verts": 984,
+   "polys": 1066,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Concrete_Gray",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.5,
+    16.7,
+    2.4
+   ],
+   "bbox_max": [
+    31.0,
+    25.15,
+    11.2
+   ],
+   "verts": 1656,
+   "polys": 1794,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Corrugated_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    26.85,
+    17.3078,
+    11.311
+   ],
+   "bbox_max": [
+    30.15,
+    25.2882,
+    12.0388
+   ],
+   "verts": 336,
+   "polys": 364,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Decals",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.0,
+    17.596,
+    2.4
+   ],
+   "bbox_max": [
+    30.004,
+    23.32,
+    10.98
+   ],
+   "verts": 104,
+   "polys": 26,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Door_East",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    29.89,
+    19.12,
+    5.52
+   ],
+   "bbox_min": [
+    29.865,
+    19.12,
+    5.52
+   ],
+   "bbox_max": [
+    29.915,
+    19.88,
+    7.58
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Door_Front",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    25.02,
+    17.71,
+    2.43
+   ],
+   "bbox_min": [
+    25.02,
+    17.685,
+    2.43
+   ],
+   "bbox_max": [
+    25.88,
+    17.735,
+    4.64
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Fabric_Blue",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    28.3,
+    16.895,
+    5.9
+   ],
+   "bbox_max": [
+    28.7,
+    16.905,
+    6.5
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Fabric_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Fabric_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    27.675,
+    16.895,
+    5.925
+   ],
+   "bbox_max": [
+    28.125,
+    16.905,
+    6.475
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Fabric_Red"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Galvanized_Steel",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.6124,
+    16.695,
+    2.4
+   ],
+   "bbox_max": [
+    30.9838,
+    24.66,
+    11.4
+   ],
+   "verts": 1416,
+   "polys": 1528,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Gate_Balcony",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    27.42,
+    17.71,
+    5.52
+   ],
+   "bbox_min": [
+    27.42,
+    17.69,
+    5.52
+   ],
+   "bbox_max": [
+    28.48,
+    17.73,
+    7.58
+   ],
+   "verts": 312,
+   "polys": 338,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Glass_Dark",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.7,
+    17.7,
+    3.46
+   ],
+   "bbox_max": [
+    29.9,
+    24.9,
+    10.04
+   ],
+   "verts": 480,
+   "polys": 520,
+   "materials": [
+    "M_Glass_Window"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Int_Floor",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.82,
+    17.82,
+    2.4
+   ],
+   "bbox_max": [
+    29.78,
+    24.78,
+    2.42
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Int_Liner",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.71,
+    17.71,
+    2.4
+   ],
+   "bbox_max": [
+    29.89,
+    24.89,
+    8.3
+   ],
+   "verts": 560,
+   "polys": 140,
+   "materials": [
+    "M_Paint_Interior"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Int_Stair",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    28.13,
+    20.88,
+    2.4
+   ],
+   "bbox_max": [
+    29.78,
+    24.78,
+    5.3176
+   ],
+   "verts": 384,
+   "polys": 416,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Int_Walls",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.82,
+    17.82,
+    2.4
+   ],
+   "bbox_max": [
+    29.78,
+    24.78,
+    8.4
+   ],
+   "verts": 192,
+   "polys": 144,
+   "materials": [
+    "M_Paint_Interior"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Paint_Turquoise",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.6,
+    17.6,
+    5.5
+   ],
+   "bbox_max": [
+    30.0,
+    25.0,
+    8.3
+   ],
+   "verts": 504,
+   "polys": 546,
+   "materials": [
+    "M_Paint_Turquoise"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Plaster_Old_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.6,
+    17.6,
+    5.5
+   ],
+   "bbox_max": [
+    30.0,
+    25.0,
+    8.3
+   ],
+   "verts": 504,
+   "polys": 546,
+   "materials": [
+    "M_Paint_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Plastic_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.5,
+    17.5,
+    3.85
+   ],
+   "bbox_max": [
+    26.7,
+    23.5229,
+    9.9175
+   ],
+   "verts": 168,
+   "polys": 176,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Rust_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.5375,
+    17.5375,
+    3.41
+   ],
+   "bbox_max": [
+    30.0625,
+    25.0625,
+    10.09
+   ],
+   "verts": 4752,
+   "polys": 5148,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Sign_Board_Blue",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    25.0,
+    17.56,
+    4.76
+   ],
+   "bbox_max": [
+    25.9,
+    17.6,
+    4.98
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Window_Sash",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.6805,
+    17.6755,
+    3.47
+   ],
+   "bbox_max": [
+    29.9245,
+    24.9195,
+    10.03
+   ],
+   "verts": 2376,
+   "polys": 1994,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Wood_Weathered",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.685,
+    17.685,
+    2.4
+   ],
+   "bbox_max": [
+    29.915,
+    24.915,
+    10.1
+   ],
+   "verts": 2280,
+   "polys": 2470,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Brick_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.4,
+    17.6,
+    2.4
+   ],
+   "bbox_max": [
+    36.8,
+    23.2,
+    8.9
+   ],
+   "verts": 768,
+   "polys": 832,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Concrete_Gray",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.3,
+    17.5,
+    2.4
+   ],
+   "bbox_max": [
+    36.9,
+    23.3,
+    8.3
+   ],
+   "verts": 384,
+   "polys": 416,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Corrugated_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    33.02,
+    17.675,
+    2.41
+   ],
+   "bbox_max": [
+    34.98,
+    17.725,
+    4.69
+   ],
+   "verts": 504,
+   "polys": 546,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Decals",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.396,
+    17.596,
+    2.4
+   ],
+   "bbox_max": [
+    36.804,
+    23.204,
+    8.6
+   ],
+   "verts": 172,
+   "polys": 43,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Galvanized_Steel",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.6772,
+    16.7987,
+    2.4
+   ],
+   "bbox_max": [
+    36.4643,
+    22.1186,
+    9.2
+   ],
+   "verts": 288,
+   "polys": 300,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Glass_Dark",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.5,
+    17.7,
+    3.56
+   ],
+   "bbox_max": [
+    36.14,
+    23.1,
+    7.24
+   ],
+   "verts": 168,
+   "polys": 182,
+   "materials": [
+    "M_Glass_Window"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Interior_Cards",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.555,
+    17.8,
+    2.9
+   ],
+   "bbox_max": [
+    36.55,
+    23.045,
+    7.7
+   ],
+   "verts": 148,
+   "polys": 37,
+   "materials": [
+    "M_Interior_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Paint_Yellow_Dirty",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.4,
+    17.6,
+    2.4
+   ],
+   "bbox_max": [
+    36.8,
+    23.2,
+    5.2
+   ],
+   "verts": 240,
+   "polys": 260,
+   "materials": [
+    "M_Paint_Ochre"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Plastic_Blue",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    35.1547,
+    21.5284,
+    8.6
+   ],
+   "bbox_max": [
+    36.2453,
+    22.6716,
+    9.56
+   ],
+   "verts": 180,
+   "polys": 186,
+   "materials": [
+    "M_Plastic_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Plastic_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.7,
+    17.5,
+    3.74
+   ],
+   "bbox_max": [
+    35.36,
+    21.854,
+    8.6
+   ],
+   "verts": 120,
+   "polys": 130,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Rust_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.3375,
+    16.7299,
+    2.42
+   ],
+   "bbox_max": [
+    36.7892,
+    23.2625,
+    9.67
+   ],
+   "verts": 2280,
+   "polys": 2470,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Sign_Board_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    33.0,
+    17.56,
+    4.8
+   ],
+   "bbox_max": [
+    35.0,
+    17.6,
+    5.12
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Metal_Painted_Red"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Window_Sash",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.4755,
+    17.6755,
+    3.57
+   ],
+   "bbox_max": [
+    36.13,
+    23.1245,
+    7.23
+   ],
+   "verts": 840,
+   "polys": 210,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Wood_Weathered",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.485,
+    17.674,
+    2.41
+   ],
+   "bbox_max": [
+    36.28,
+    23.126,
+    7.3
+   ],
+   "verts": 864,
+   "polys": 936,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Brick_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.0,
+    25.9718,
+    2.4
+   ],
+   "bbox_max": [
+    30.0,
+    28.8942,
+    5.9394
+   ],
+   "verts": 240,
+   "polys": 260,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Concrete_Gray",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    23.9,
+    25.6757,
+    2.4
+   ],
+   "bbox_max": [
+    30.1,
+    28.852,
+    5.1
+   ],
+   "verts": 312,
+   "polys": 338,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Corrugated_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    23.65,
+    25.5656,
+    5.1465
+   ],
+   "bbox_max": [
+    30.35,
+    29.117,
+    5.9802
+   ],
+   "verts": 768,
+   "polys": 832,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Decals",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    23.996,
+    26.0237,
+    2.4
+   ],
+   "bbox_max": [
+    30.004,
+    28.8424,
+    5.08
+   ],
+   "verts": 108,
+   "polys": 27,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Galvanized_Steel",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.082,
+    25.9415,
+    2.4
+   ],
+   "bbox_max": [
+    24.158,
+    26.0074,
+    5.1
+   ],
+   "verts": 60,
+   "polys": 62,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Glass_Dark",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.1,
+    26.115,
+    3.46
+   ],
+   "bbox_max": [
+    29.9,
+    27.7317,
+    4.34
+   ],
+   "verts": 96,
+   "polys": 104,
+   "materials": [
+    "M_Glass_Window"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Interior_Cards",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.2,
+    26.1634,
+    2.8
+   ],
+   "bbox_max": [
+    29.845,
+    28.092,
+    4.8
+   ],
+   "verts": 92,
+   "polys": 23,
+   "materials": [
+    "M_Interior_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Paint_Pink_Weathered",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.0,
+    26.0272,
+    2.4
+   ],
+   "bbox_max": [
+    30.0,
+    26.2205,
+    5.1
+   ],
+   "verts": 216,
+   "polys": 234,
+   "materials": [
+    "M_Paint_Coral"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Plaster_Old_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.0,
+    25.9718,
+    2.4
+   ],
+   "bbox_max": [
+    24.22,
+    28.8942,
+    5.6855
+   ],
+   "verts": 120,
+   "polys": 130,
+   "materials": [
+    "M_Paint_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Plastic_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    29.65,
+    25.9393,
+    4.725
+   ],
+   "bbox_max": [
+    29.85,
+    26.0272,
+    4.975
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Rust_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    23.9375,
+    25.9723,
+    3.33
+   ],
+   "bbox_max": [
+    30.0625,
+    28.3934,
+    5.8383
+   ],
+   "verts": 1056,
+   "polys": 1144,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Sign_Board_Blue",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.45,
+    25.992,
+    4.6
+   ],
+   "bbox_max": [
+    25.75,
+    26.0272,
+    4.88
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Tire_Rubber",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    27.4862,
+    26.1579,
+    5.3554
+   ],
+   "bbox_max": [
+    28.1138,
+    26.7534,
+    5.6705
+   ],
+   "verts": 60,
+   "polys": 62,
+   "materials": [
+    "M_Rubber_Black"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Window_Sash",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.0755,
+    26.0935,
+    3.47
+   ],
+   "bbox_max": [
+    29.9245,
+    27.723,
+    4.33
+   ],
+   "verts": 480,
+   "polys": 120,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Wood_Weathered",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    23.75,
+    25.7109,
+    2.41
+   ],
+   "bbox_max": [
+    30.25,
+    28.8627,
+    5.8341
+   ],
+   "verts": 600,
+   "polys": 650,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Brick_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.0,
+    23.8,
+    2.4
+   ],
+   "bbox_max": [
+    36.8,
+    28.8,
+    9.5
+   ],
+   "verts": 600,
+   "polys": 650,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Concrete_Gray",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    31.9,
+    23.78,
+    2.4
+   ],
+   "bbox_max": [
+    36.9,
+    28.85,
+    10.0
+   ],
+   "verts": 528,
+   "polys": 572,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Corrugated_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    36.3177,
+    25.6,
+    8.3106
+   ],
+   "bbox_max": [
+    36.5823,
+    27.2,
+    9.4894
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Decals",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    31.996,
+    24.596,
+    2.4
+   ],
+   "bbox_max": [
+    36.804,
+    28.804,
+    8.6
+   ],
+   "verts": 180,
+   "polys": 45,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Fabric_Blue",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    33.65,
+    23.784,
+    5.855
+   ],
+   "bbox_max": [
+    34.05,
+    23.796,
+    6.305
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Fabric_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Fabric_Yellow",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.95,
+    23.784,
+    5.745
+   ],
+   "bbox_max": [
+    33.45,
+    23.796,
+    6.295
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Fabric_Yellow"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Galvanized_Steel",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.375,
+    24.4975,
+    2.4
+   ],
+   "bbox_max": [
+    36.5428,
+    25.025,
+    9.3
+   ],
+   "verts": 84,
+   "polys": 88,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Glass_Dark",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.1,
+    24.7,
+    3.46
+   ],
+   "bbox_max": [
+    36.7,
+    27.14,
+    7.24
+   ],
+   "verts": 120,
+   "polys": 130,
+   "materials": [
+    "M_Glass_Window"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Interior_Cards",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.2,
+    24.755,
+    2.8
+   ],
+   "bbox_max": [
+    36.645,
+    27.55,
+    7.7
+   ],
+   "verts": 108,
+   "polys": 27,
+   "materials": [
+    "M_Interior_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Paint_Blue_Faded",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.0,
+    24.6,
+    5.4
+   ],
+   "bbox_max": [
+    36.8,
+    28.8,
+    8.1
+   ],
+   "verts": 288,
+   "polys": 312,
+   "materials": [
+    "M_Paint_BlueFaded"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Plaster_Old_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.0,
+    24.6,
+    2.4
+   ],
+   "bbox_max": [
+    36.8,
+    28.8,
+    5.2
+   ],
+   "verts": 288,
+   "polys": 312,
+   "materials": [
+    "M_Paint_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Plastic_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.0272,
+    24.5,
+    3.74
+   ],
+   "bbox_max": [
+    35.7433,
+    25.6774,
+    9.683
+   ],
+   "verts": 108,
+   "polys": 114,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Rust_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    31.9375,
+    24.5375,
+    3.41
+   ],
+   "bbox_max": [
+    36.8625,
+    28.7708,
+    10.88
+   ],
+   "verts": 1680,
+   "polys": 1820,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Steel_Door_Blue",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.62,
+    24.685,
+    2.41
+   ],
+   "bbox_max": [
+    33.48,
+    24.735,
+    4.59
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Window_Sash",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.0755,
+    24.6755,
+    3.47
+   ],
+   "bbox_max": [
+    36.7245,
+    27.13,
+    7.23
+   ],
+   "verts": 600,
+   "polys": 150,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Wood_Weathered",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "03_Residential_Buildings"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.085,
+    24.674,
+    3.4
+   ],
+   "bbox_max": [
+    36.715,
+    27.2,
+    7.49
+   ],
+   "verts": 576,
+   "polys": 624,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "BLOCK_Existing_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "PROTECTED_Stage1_Block_Root"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ]
+  },
+  {
+   "name": "CABLE_E2_Service",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CABLE_Pole_P_0",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CABLE_Pole_P_1",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CABLE_S1_Service",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CABLE_S2_Service",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CABLE_S3_Service",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CABLE_S4_Service",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CABLE_W1_Service",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CABLE_W2_Service",
+   "type": "CURVE",
+   "parent": null,
+   "collections": [
+    "NEW_Service_Cables"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "CAM_01_Aerial_Overview",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    20.0,
+    -9.0,
+    27.0
+   ]
+  },
+  {
+   "name": "CAM_02_Street_Home_And_New",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    32.6,
+    8.7,
+    2.1076
+   ]
+  },
+  {
+   "name": "CAM_03_Street_Attached_Clusters",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    12.6,
+    10.2,
+    2.4642
+   ]
+  },
+  {
+   "name": "CAM_04_Rooftop_Level",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    11.0,
+    1.5,
+    10.5
+   ]
+  },
+  {
+   "name": "CAM_05_From_Player_Front_Door",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    25.45,
+    17.45,
+    4.08
+   ]
+  },
+  {
+   "name": "CAM_07_West_Strip_Rua_da_Volta",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    15.4,
+    16.0,
+    2.8403
+   ]
+  },
+  {
+   "name": "CAM_08_Beco_do_Mercado",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    38.6,
+    18.6,
+    2.7065
+   ]
+  },
+  {
+   "name": "CAM_09_Aerial_East_Pocket",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    58.0,
+    12.0,
+    20.0
+   ]
+  },
+  {
+   "name": "CAM_Block_Overview",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    -8.0,
+    -10.0,
+    15.0
+   ]
+  },
+  {
+   "name": "CAM_Block_Overview_NE",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    24.0,
+    25.0,
+    14.0
+   ]
+  },
+  {
+   "name": "CAM_Elevated_3Q",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    -3.5,
+    -4.0,
+    9.0
+   ]
+  },
+  {
+   "name": "CAM_Eye_Alley_East",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    4.6,
+    1.7,
+    1.65
+   ]
+  },
+  {
+   "name": "CAM_Eye_Alley_Long",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    0.4,
+    2.7,
+    1.65
+   ]
+  },
+  {
+   "name": "CAM_Eye_Alley_West",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    0.9,
+    1.7,
+    1.65
+   ]
+  },
+  {
+   "name": "CAM_Eye_Back_Passage",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    9.6,
+    10.75,
+    1.65
+   ]
+  },
+  {
+   "name": "CAM_Eye_House2",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    9.2,
+    1.75,
+    1.65
+   ]
+  },
+  {
+   "name": "CAM_Eye_House4",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    8.6,
+    9.6,
+    1.65
+   ]
+  },
+  {
+   "name": "CAM_Eye_Side_Passage",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    9.7,
+    2.3,
+    1.65
+   ]
+  },
+  {
+   "name": "CAM_Hero_Detail",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    4.3,
+    1.75,
+    2.0
+   ]
+  },
+  {
+   "name": "CAM_Home_Cut_First",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    4.3,
+    7.3,
+    14.0
+   ]
+  },
+  {
+   "name": "CAM_Home_Cut_Ground",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    4.3,
+    7.3,
+    14.0
+   ]
+  },
+  {
+   "name": "CAM_Home_Entrance",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    3.45,
+    3.88,
+    1.62
+   ]
+  },
+  {
+   "name": "CAM_Home_Section",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    -6.0,
+    7.3,
+    3.1
+   ]
+  },
+  {
+   "name": "CAM_Street_Facade",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    5.0,
+    -6.0,
+    4.4
+   ]
+  },
+  {
+   "name": "CAM_Top_Ortho",
+   "type": "CAMERA",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    7.5,
+    7.5,
+    40.0
+   ]
+  },
+  {
+   "name": "FIG_Beco_Mercado",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "REF_Human_Scale_175"
+   ],
+   "loc": [
+    39.7,
+    23.4,
+    2.1339
+   ],
+   "bbox_min": [
+    39.41,
+    23.29,
+    2.1339
+   ],
+   "bbox_max": [
+    39.99,
+    23.52,
+    3.8839
+   ],
+   "verts": 226,
+   "polys": 216,
+   "materials": [
+    "NEW_Fig_Pants",
+    "NEW_Fig_Shoes",
+    "NEW_Fig_Shirt",
+    "NEW_Fig_Skin",
+    "NEW_Fig_Hair"
+   ]
+  },
+  {
+   "name": "FIG_Escada",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "REF_Human_Scale_175"
+   ],
+   "loc": [
+    26.9,
+    4.5,
+    0.082
+   ],
+   "bbox_min": [
+    26.61,
+    4.39,
+    0.082
+   ],
+   "bbox_max": [
+    27.19,
+    4.62,
+    1.832
+   ],
+   "verts": 226,
+   "polys": 216,
+   "materials": [
+    "NEW_Fig_Pants",
+    "NEW_Fig_Shoes",
+    "NEW_Fig_Shirt",
+    "NEW_Fig_Skin",
+    "NEW_Fig_Hair"
+   ]
+  },
+  {
+   "name": "FIG_FrontDoor",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "REF_Human_Scale_175"
+   ],
+   "loc": [
+    24.3,
+    17.15,
+    2.43
+   ],
+   "bbox_min": [
+    24.01,
+    17.03,
+    2.43
+   ],
+   "bbox_max": [
+    24.59,
+    17.26,
+    4.18
+   ],
+   "verts": 226,
+   "polys": 216,
+   "materials": [
+    "NEW_Fig_Pants",
+    "NEW_Fig_Shoes",
+    "NEW_Fig_Shirt",
+    "NEW_Fig_Skin",
+    "NEW_Fig_Hair"
+   ]
+  },
+  {
+   "name": "FIG_Ring_Road",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "REF_Human_Scale_175"
+   ],
+   "loc": [
+    51.4,
+    24.6,
+    1.796
+   ],
+   "bbox_min": [
+    51.11,
+    24.49,
+    1.796
+   ],
+   "bbox_max": [
+    51.69,
+    24.72,
+    3.546
+   ],
+   "verts": 226,
+   "polys": 216,
+   "materials": [
+    "NEW_Fig_Pants",
+    "NEW_Fig_Shoes",
+    "NEW_Fig_Shirt",
+    "NEW_Fig_Skin",
+    "NEW_Fig_Hair"
+   ]
+  },
+  {
+   "name": "FIG_RuaPrincipal",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "REF_Human_Scale_175"
+   ],
+   "loc": [
+    27.6,
+    11.6,
+    1.5756
+   ],
+   "bbox_min": [
+    27.31,
+    11.49,
+    1.5756
+   ],
+   "bbox_max": [
+    27.89,
+    11.72,
+    3.3256
+   ],
+   "verts": 226,
+   "polys": 216,
+   "materials": [
+    "NEW_Fig_Pants",
+    "NEW_Fig_Shoes",
+    "NEW_Fig_Shirt",
+    "NEW_Fig_Skin",
+    "NEW_Fig_Hair"
+   ]
+  },
+  {
+   "name": "FIG_S_Cluster",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "REF_Human_Scale_175"
+   ],
+   "loc": [
+    18.6,
+    8.3,
+    0.598
+   ],
+   "bbox_min": [
+    18.31,
+    8.19,
+    0.598
+   ],
+   "bbox_max": [
+    18.89,
+    8.42,
+    2.348
+   ],
+   "verts": 226,
+   "polys": 216,
+   "materials": [
+    "NEW_Fig_Pants",
+    "NEW_Fig_Shoes",
+    "NEW_Fig_Shirt",
+    "NEW_Fig_Skin",
+    "NEW_Fig_Hair"
+   ]
+  },
+  {
+   "name": "FIG_Terrace_S3",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "REF_Human_Scale_175"
+   ],
+   "loc": [
+    34.0,
+    6.5,
+    6.433
+   ],
+   "bbox_min": [
+    33.71,
+    6.39,
+    6.433
+   ],
+   "bbox_max": [
+    34.29,
+    6.62,
+    8.183
+   ],
+   "verts": 226,
+   "polys": 216,
+   "materials": [
+    "NEW_Fig_Pants",
+    "NEW_Fig_Shoes",
+    "NEW_Fig_Shirt",
+    "NEW_Fig_Skin",
+    "NEW_Fig_Hair"
+   ]
+  },
+  {
+   "name": "FIG_West_Strip",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "REF_Human_Scale_175"
+   ],
+   "loc": [
+    16.2,
+    21.6,
+    1.6049
+   ],
+   "bbox_min": [
+    15.91,
+    21.49,
+    1.6049
+   ],
+   "bbox_max": [
+    16.49,
+    21.72,
+    3.3549
+   ],
+   "verts": 226,
+   "polys": 216,
+   "materials": [
+    "NEW_Fig_Pants",
+    "NEW_Fig_Shoes",
+    "NEW_Fig_Shirt",
+    "NEW_Fig_Skin",
+    "NEW_Fig_Hair"
+   ]
+  },
+  {
+   "name": "FX_Haze_PreviewOnly",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_min": [
+    -27.5,
+    -27.5,
+    -1.0
+   ],
+   "bbox_max": [
+    42.5,
+    42.5,
+    25.0
+   ],
+   "verts": 24,
+   "polys": 6,
+   "materials": [
+    "FX_Haze_Volume"
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Bath",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    29.15,
+    19.3,
+    4.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Corridor",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    25.5,
+    20.8,
+    7.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Dining",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    25.4,
+    22.0,
+    4.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Hall",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    28.5,
+    19.0,
+    7.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Kitchen",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    25.2,
+    24.1,
+    4.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Living",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    24.0,
+    19.6,
+    4.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Multiuse",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    24.0,
+    23.1,
+    7.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Pantry",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    29.33,
+    21.3,
+    4.3
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Protagonist",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    24.6,
+    19.0,
+    7.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Siblings",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    27.0,
+    23.1,
+    7.95
+   ]
+  },
+  {
+   "name": "FX_HomeBulb_Stair",
+   "type": "LIGHT",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    27.9,
+    23.9,
+    4.95
+   ]
+  },
+  {
+   "name": "NEW_E1_Details",
+   "type": "MESH",
+   "parent": "NEW_E1_Root",
+   "collections": [
+    "NEW_E1"
+   ],
+   "loc": [
+    40.8,
+    25.8,
+    2.341
+   ],
+   "bbox_min": [
+    40.0,
+    20.9,
+    2.2052
+   ],
+   "bbox_max": [
+    45.35,
+    25.725,
+    11.591
+   ],
+   "verts": 136,
+   "polys": 86,
+   "materials": [
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Meter",
+    "NEW_PVC",
+    "NEW_Metal_Dark"
+   ]
+  },
+  {
+   "name": "NEW_E1_Openings",
+   "type": "MESH",
+   "parent": "NEW_E1_Root",
+   "collections": [
+    "NEW_E1"
+   ],
+   "loc": [
+    40.8,
+    25.8,
+    2.341
+   ],
+   "bbox_min": [
+    40.75,
+    21.15,
+    2.341
+   ],
+   "bbox_max": [
+    44.85,
+    25.85,
+    10.341
+   ],
+   "verts": 824,
+   "polys": 618,
+   "materials": [
+    "NEW_Frame_White",
+    "NEW_Door_Metal_Green",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Concrete",
+    "NEW_Door_Metal_Grey"
+   ]
+  },
+  {
+   "name": "NEW_E1_Roof",
+   "type": "MESH",
+   "parent": "NEW_E1_Root",
+   "collections": [
+    "NEW_E1"
+   ],
+   "loc": [
+    40.8,
+    25.8,
+    2.341
+   ],
+   "bbox_min": [
+    39.95,
+    20.55,
+    4.896
+   ],
+   "bbox_max": [
+    45.7,
+    25.8,
+    10.886
+   ],
+   "verts": 192,
+   "polys": 144,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_E1_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "NEW_E1"
+   ],
+   "loc": [
+    40.8,
+    25.8,
+    2.341
+   ]
+  },
+  {
+   "name": "NEW_E1_Structure",
+   "type": "MESH",
+   "parent": "NEW_E1_Root",
+   "collections": [
+    "NEW_E1"
+   ],
+   "loc": [
+    40.8,
+    25.8,
+    2.341
+   ],
+   "bbox_min": [
+    40.5,
+    20.68,
+    0.7128
+   ],
+   "bbox_max": [
+    45.62,
+    25.82,
+    10.641
+   ],
+   "verts": 40,
+   "polys": 30,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_E1_Walls",
+   "type": "MESH",
+   "parent": "NEW_E1_Root",
+   "collections": [
+    "NEW_E1"
+   ],
+   "loc": [
+    40.8,
+    25.8,
+    2.341
+   ],
+   "bbox_min": [
+    40.8,
+    20.7,
+    2.341
+   ],
+   "bbox_max": [
+    45.6,
+    25.8,
+    10.541
+   ],
+   "verts": 296,
+   "polys": 222,
+   "materials": [
+    "NEW_PlasterOld_Turq",
+    "NEW_Brick",
+    "NEW_PlasterInc_Turq",
+    "NEW_PlasterInc_Grey"
+   ]
+  },
+  {
+   "name": "NEW_E2_Details",
+   "type": "MESH",
+   "parent": "NEW_E2_Root",
+   "collections": [
+    "NEW_E2"
+   ],
+   "loc": [
+    50.6,
+    20.7,
+    2.036
+   ],
+   "bbox_min": [
+    44.7,
+    20.7,
+    2.6318
+   ],
+   "bbox_max": [
+    51.4,
+    26.95,
+    8.886
+   ],
+   "verts": 1288,
+   "polys": 950,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Rebar",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_E2_Openings",
+   "type": "MESH",
+   "parent": "NEW_E2_Root",
+   "collections": [
+    "NEW_E2"
+   ],
+   "loc": [
+    50.6,
+    20.7,
+    2.036
+   ],
+   "bbox_min": [
+    46.45,
+    21.25,
+    2.036
+   ],
+   "bbox_max": [
+    50.65,
+    26.05,
+    7.186
+   ],
+   "verts": 552,
+   "polys": 414,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Metal_Maroon",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Door_Metal_Grey",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_E2_Roof",
+   "type": "MESH",
+   "parent": "NEW_E2_Root",
+   "collections": [
+    "NEW_E2"
+   ],
+   "loc": [
+    50.6,
+    20.7,
+    2.036
+   ],
+   "bbox_min": [
+    50.58,
+    21.05,
+    4.591
+   ],
+   "bbox_max": [
+    51.45,
+    22.45,
+    4.796
+   ],
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_E2_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "NEW_E2"
+   ],
+   "loc": [
+    50.6,
+    20.7,
+    2.036
+   ]
+  },
+  {
+   "name": "NEW_E2_Structure",
+   "type": "MESH",
+   "parent": "NEW_E2_Root",
+   "collections": [
+    "NEW_E2"
+   ],
+   "loc": [
+    50.6,
+    20.7,
+    2.036
+   ],
+   "bbox_min": [
+    44.7,
+    20.68,
+    0.7125
+   ],
+   "bbox_max": [
+    51.5,
+    26.95,
+    7.936
+   ],
+   "verts": 272,
+   "polys": 204,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_E2_Walls",
+   "type": "MESH",
+   "parent": "NEW_E2_Root",
+   "collections": [
+    "NEW_E2"
+   ],
+   "loc": [
+    50.6,
+    20.7,
+    2.036
+   ],
+   "bbox_min": [
+    45.6,
+    20.7,
+    2.036
+   ],
+   "bbox_max": [
+    50.6,
+    26.0,
+    7.486
+   ],
+   "verts": 208,
+   "polys": 156,
+   "materials": [
+    "NEW_PlasterInc_Pink",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "NEW_S1_Details",
+   "type": "MESH",
+   "parent": "NEW_S1_Root",
+   "collections": [
+    "NEW_S1"
+   ],
+   "loc": [
+    25.1,
+    7.0,
+    0.629
+   ],
+   "bbox_min": [
+    19.7,
+    0.8,
+    0.386
+   ],
+   "bbox_max": [
+    25.025,
+    7.7,
+    8.779
+   ],
+   "verts": 592,
+   "polys": 428,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_S1_Openings",
+   "type": "MESH",
+   "parent": "NEW_S1_Root",
+   "collections": [
+    "NEW_S1"
+   ],
+   "loc": [
+    25.1,
+    7.0,
+    0.629
+   ],
+   "bbox_min": [
+    19.75,
+    0.55,
+    0.629
+   ],
+   "bbox_max": [
+    25.15,
+    7.05,
+    5.779
+   ],
+   "verts": 1152,
+   "polys": 864,
+   "materials": [
+    "NEW_Frame_White",
+    "NEW_Door_Metal_Blue",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S1_Roof",
+   "type": "MESH",
+   "parent": "NEW_S1_Root",
+   "collections": [
+    "NEW_S1"
+   ],
+   "loc": [
+    25.1,
+    7.0,
+    0.629
+   ],
+   "bbox_min": [
+    19.4,
+    0.6,
+    6.529
+   ],
+   "bbox_max": [
+    25.1,
+    7.0,
+    8.849
+   ],
+   "verts": 104,
+   "polys": 78,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_S1_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "NEW_S1"
+   ],
+   "loc": [
+    25.1,
+    7.0,
+    0.629
+   ]
+  },
+  {
+   "name": "NEW_S1_Structure",
+   "type": "MESH",
+   "parent": "NEW_S1_Root",
+   "collections": [
+    "NEW_S1"
+   ],
+   "loc": [
+    25.1,
+    7.0,
+    0.629
+   ],
+   "bbox_min": [
+    19.38,
+    0.58,
+    -0.529
+   ],
+   "bbox_max": [
+    25.12,
+    7.7,
+    6.749
+   ],
+   "verts": 56,
+   "polys": 42,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S1_Walls",
+   "type": "MESH",
+   "parent": "NEW_S1_Root",
+   "collections": [
+    "NEW_S1"
+   ],
+   "loc": [
+    25.1,
+    7.0,
+    0.629
+   ],
+   "bbox_min": [
+    19.4,
+    0.6,
+    0.629
+   ],
+   "bbox_max": [
+    25.1,
+    7.0,
+    6.379
+   ],
+   "verts": 360,
+   "polys": 270,
+   "materials": [
+    "NEW_PlasterInc_Coral",
+    "NEW_Brick",
+    "NEW_PlasterOld_Coral"
+   ]
+  },
+  {
+   "name": "NEW_S2_Details",
+   "type": "MESH",
+   "parent": "NEW_S2_Root",
+   "collections": [
+    "NEW_S2"
+   ],
+   "loc": [
+    19.4,
+    7.6,
+    0.772
+   ],
+   "bbox_min": [
+    13.1,
+    1.137,
+    0.6407
+   ],
+   "bbox_max": [
+    19.363,
+    7.7,
+    5.522
+   ],
+   "verts": 632,
+   "polys": 458,
+   "materials": [
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Rebar",
+    "NEW_Metal_Dark",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC",
+    "NEW_Sign_Board"
+   ]
+  },
+  {
+   "name": "NEW_S2_Openings",
+   "type": "MESH",
+   "parent": "NEW_S2_Root",
+   "collections": [
+    "NEW_S2"
+   ],
+   "loc": [
+    19.4,
+    7.6,
+    0.772
+   ],
+   "bbox_min": [
+    13.95,
+    1.05,
+    0.772
+   ],
+   "bbox_max": [
+    19.0,
+    7.72,
+    3.292
+   ],
+   "verts": 624,
+   "polys": 468,
+   "materials": [
+    "NEW_Frame_White",
+    "NEW_Shutter_Steel",
+    "NEW_Door_Wood",
+    "NEW_Grille",
+    "NEW_Glass",
+    "NEW_Concrete_Sill"
+   ]
+  },
+  {
+   "name": "NEW_S2_Roof",
+   "type": "MESH",
+   "parent": "NEW_S2_Root",
+   "collections": [
+    "NEW_S2"
+   ],
+   "loc": [
+    19.4,
+    7.6,
+    0.772
+   ],
+   "bbox_min": [
+    14.0,
+    1.1,
+    3.722
+   ],
+   "bbox_max": [
+    19.4,
+    7.6,
+    4.272
+   ],
+   "verts": 104,
+   "polys": 78,
+   "materials": [
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "NEW_S2_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "NEW_S2"
+   ],
+   "loc": [
+    19.4,
+    7.6,
+    0.772
+   ]
+  },
+  {
+   "name": "NEW_S2_Sign_PTBR",
+   "type": "FONT",
+   "parent": "NEW_S2_Root",
+   "collections": [
+    "NEW_S2"
+   ],
+   "loc": [
+    17.82,
+    7.69,
+    3.392
+   ]
+  },
+  {
+   "name": "NEW_S2_Structure",
+   "type": "MESH",
+   "parent": "NEW_S2_Root",
+   "collections": [
+    "NEW_S2"
+   ],
+   "loc": [
+    19.4,
+    7.6,
+    0.772
+   ],
+   "bbox_min": [
+    13.1,
+    1.08,
+    -0.3176
+   ],
+   "bbox_max": [
+    19.42,
+    7.9,
+    4.072
+   ],
+   "verts": 224,
+   "polys": 168,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S2_Walls",
+   "type": "MESH",
+   "parent": "NEW_S2_Root",
+   "collections": [
+    "NEW_S2"
+   ],
+   "loc": [
+    19.4,
+    7.6,
+    0.772
+   ],
+   "bbox_min": [
+    14.0,
+    1.1,
+    0.772
+   ],
+   "bbox_max": [
+    19.4,
+    7.6,
+    3.572
+   ],
+   "verts": 136,
+   "polys": 102,
+   "materials": [
+    "NEW_PlasterOld_White",
+    "NEW_Brick",
+    "NEW_PlasterInc_Grey"
+   ]
+  },
+  {
+   "name": "NEW_S3_Details",
+   "type": "MESH",
+   "parent": "NEW_S3_Root",
+   "collections": [
+    "NEW_S3"
+   ],
+   "loc": [
+    35.0,
+    7.7,
+    0.533
+   ],
+   "bbox_min": [
+    28.837,
+    1.237,
+    0.4015
+   ],
+   "bbox_max": [
+    35.95,
+    8.5,
+    10.333
+   ],
+   "verts": 696,
+   "polys": 506,
+   "materials": [
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Rebar",
+    "NEW_Metal_Dark",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_S3_Openings",
+   "type": "MESH",
+   "parent": "NEW_S3_Root",
+   "collections": [
+    "NEW_S3"
+   ],
+   "loc": [
+    35.0,
+    7.7,
+    0.533
+   ],
+   "bbox_min": [
+    28.75,
+    1.15,
+    0.533
+   ],
+   "bbox_max": [
+    35.05,
+    7.75,
+    8.633
+   ],
+   "verts": 1544,
+   "polys": 1158,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Wood",
+    "NEW_Grille",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Concrete",
+    "NEW_Door_Metal_Maroon",
+    "NEW_Door_Metal_Grey"
+   ]
+  },
+  {
+   "name": "NEW_S3_Roof",
+   "type": "MESH",
+   "parent": "NEW_S3_Root",
+   "collections": [
+    "NEW_S3"
+   ],
+   "loc": [
+    35.0,
+    7.7,
+    0.533
+   ],
+   "bbox_min": [
+    28.8,
+    4.7,
+    3.088
+   ],
+   "bbox_max": [
+    35.0,
+    8.55,
+    7.333
+   ],
+   "verts": 64,
+   "polys": 48,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_S3_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "NEW_S3"
+   ],
+   "loc": [
+    35.0,
+    7.7,
+    0.533
+   ]
+  },
+  {
+   "name": "NEW_S3_Structure",
+   "type": "MESH",
+   "parent": "NEW_S3_Root",
+   "collections": [
+    "NEW_S3"
+   ],
+   "loc": [
+    35.0,
+    7.7,
+    0.533
+   ],
+   "bbox_min": [
+    28.78,
+    1.18,
+    -0.5858
+   ],
+   "bbox_max": [
+    35.95,
+    8.0,
+    9.383
+   ],
+   "verts": 288,
+   "polys": 216,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S3_Walls",
+   "type": "MESH",
+   "parent": "NEW_S3_Root",
+   "collections": [
+    "NEW_S3"
+   ],
+   "loc": [
+    35.0,
+    7.7,
+    0.533
+   ],
+   "bbox_min": [
+    28.8,
+    1.2,
+    0.533
+   ],
+   "bbox_max": [
+    35.0,
+    7.7,
+    8.933
+   ],
+   "verts": 520,
+   "polys": 390,
+   "materials": [
+    "NEW_PlasterOld_Blue",
+    "NEW_PlasterInc_Blue",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "NEW_S4_Details",
+   "type": "MESH",
+   "parent": "NEW_S4_Root",
+   "collections": [
+    "NEW_S4"
+   ],
+   "loc": [
+    41.45,
+    6.9,
+    0.518
+   ],
+   "bbox_min": [
+    36.35,
+    1.7,
+    -0.2349
+   ],
+   "bbox_max": [
+    43.0,
+    7.7,
+    4.918
+   ],
+   "verts": 184,
+   "polys": 122,
+   "materials": [
+    "NEW_Meter",
+    "NEW_PVC",
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue"
+   ]
+  },
+  {
+   "name": "NEW_S4_Openings",
+   "type": "MESH",
+   "parent": "NEW_S4_Root",
+   "collections": [
+    "NEW_S4"
+   ],
+   "loc": [
+    41.45,
+    6.9,
+    0.518
+   ],
+   "bbox_min": [
+    37.0,
+    1.25,
+    0.518
+   ],
+   "bbox_max": [
+    41.5,
+    6.95,
+    5.668
+   ],
+   "verts": 976,
+   "polys": 732,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Metal_Green",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S4_Roof",
+   "type": "MESH",
+   "parent": "NEW_S4_Root",
+   "collections": [
+    "NEW_S4"
+   ],
+   "loc": [
+    41.45,
+    6.9,
+    0.518
+   ],
+   "bbox_min": [
+    35.93,
+    1.05,
+    3.073
+   ],
+   "bbox_max": [
+    41.57,
+    7.75,
+    6.7644
+   ],
+   "verts": 344,
+   "polys": 258,
+   "materials": [
+    "NEW_Wood",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_S4_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "NEW_S4"
+   ],
+   "loc": [
+    41.45,
+    6.9,
+    0.518
+   ]
+  },
+  {
+   "name": "NEW_S4_Structure",
+   "type": "MESH",
+   "parent": "NEW_S4_Root",
+   "collections": [
+    "NEW_S4"
+   ],
+   "loc": [
+    41.45,
+    6.9,
+    0.518
+   ],
+   "bbox_min": [
+    36.03,
+    1.28,
+    -0.558
+   ],
+   "bbox_max": [
+    41.47,
+    7.2,
+    3.468
+   ],
+   "verts": 24,
+   "polys": 18,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S4_Walls",
+   "type": "MESH",
+   "parent": "NEW_S4_Root",
+   "collections": [
+    "NEW_S4"
+   ],
+   "loc": [
+    41.45,
+    6.9,
+    0.518
+   ],
+   "bbox_min": [
+    36.05,
+    1.3,
+    0.518
+   ],
+   "bbox_max": [
+    41.45,
+    6.9,
+    6.668
+   ],
+   "verts": 316,
+   "polys": 238,
+   "materials": [
+    "NEW_PlasterOld_White",
+    "NEW_Brick",
+    "NEW_PlasterInc_Grey"
+   ]
+  },
+  {
+   "name": "NEW_W1_Details",
+   "type": "MESH",
+   "parent": "NEW_W1_Root",
+   "collections": [
+    "NEW_W1"
+   ],
+   "loc": [
+    16.9,
+    25.0,
+    1.997
+   ],
+   "bbox_min": [
+    16.1,
+    19.075,
+    1.4261
+   ],
+   "bbox_max": [
+    20.42,
+    24.78,
+    9.697
+   ],
+   "verts": 296,
+   "polys": 206,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_W1_Openings",
+   "type": "MESH",
+   "parent": "NEW_W1_Root",
+   "collections": [
+    "NEW_W1"
+   ],
+   "loc": [
+    16.9,
+    25.0,
+    1.997
+   ],
+   "bbox_min": [
+    16.85,
+    18.95,
+    1.997
+   ],
+   "bbox_max": [
+    21.25,
+    24.6,
+    7.147
+   ],
+   "verts": 1000,
+   "polys": 750,
+   "materials": [
+    "NEW_Frame_Alu",
+    "NEW_Door_Metal_Green",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_W1_Roof",
+   "type": "MESH",
+   "parent": "NEW_W1_Root",
+   "collections": [
+    "NEW_W1"
+   ],
+   "loc": [
+    16.9,
+    25.0,
+    1.997
+   ],
+   "bbox_min": [
+    16.05,
+    19.0,
+    4.552
+   ],
+   "bbox_max": [
+    21.2,
+    25.0,
+    8.847
+   ],
+   "verts": 96,
+   "polys": 72,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_W1_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "NEW_W1"
+   ],
+   "loc": [
+    16.9,
+    25.0,
+    1.997
+   ]
+  },
+  {
+   "name": "NEW_W1_Structure",
+   "type": "MESH",
+   "parent": "NEW_W1_Root",
+   "collections": [
+    "NEW_W1"
+   ],
+   "loc": [
+    16.9,
+    25.0,
+    1.997
+   ],
+   "bbox_min": [
+    16.3,
+    18.98,
+    1.1215
+   ],
+   "bbox_max": [
+    21.22,
+    25.02,
+    8.117
+   ],
+   "verts": 48,
+   "polys": 36,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_W1_Walls",
+   "type": "MESH",
+   "parent": "NEW_W1_Root",
+   "collections": [
+    "NEW_W1"
+   ],
+   "loc": [
+    16.9,
+    25.0,
+    1.997
+   ],
+   "bbox_min": [
+    16.9,
+    19.0,
+    1.997
+   ],
+   "bbox_max": [
+    21.2,
+    25.0,
+    7.747
+   ],
+   "verts": 320,
+   "polys": 240,
+   "materials": [
+    "NEW_PlasterInc_Sage",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "NEW_W2_Details",
+   "type": "MESH",
+   "parent": "NEW_W2_Root",
+   "collections": [
+    "NEW_W2"
+   ],
+   "loc": [
+    16.8,
+    31.0,
+    2.502
+   ],
+   "bbox_min": [
+    16.0,
+    27.4,
+    2.3744
+   ],
+   "bbox_max": [
+    20.806,
+    30.925,
+    11.752
+   ],
+   "verts": 456,
+   "polys": 326,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_W2_Openings",
+   "type": "MESH",
+   "parent": "NEW_W2_Root",
+   "collections": [
+    "NEW_W2"
+   ],
+   "loc": [
+    16.8,
+    31.0,
+    2.502
+   ],
+   "bbox_min": [
+    16.75,
+    25.95,
+    2.502
+   ],
+   "bbox_max": [
+    21.25,
+    31.05,
+    10.502
+   ],
+   "verts": 976,
+   "polys": 732,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Wood",
+    "NEW_Grille",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Door_Metal_Grey",
+    "NEW_Frame_Alu"
+   ]
+  },
+  {
+   "name": "NEW_W2_Roof",
+   "type": "MESH",
+   "parent": "NEW_W2_Root",
+   "collections": [
+    "NEW_W2"
+   ],
+   "loc": [
+    16.8,
+    31.0,
+    2.502
+   ],
+   "bbox_min": [
+    16.775,
+    24.975,
+    8.402
+   ],
+   "bbox_max": [
+    21.3,
+    31.15,
+    11.047
+   ],
+   "verts": 168,
+   "polys": 126,
+   "materials": [
+    "NEW_PlasterInc_Ochre",
+    "NEW_Concrete_Sill",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_W2_Root",
+   "type": "EMPTY",
+   "parent": null,
+   "collections": [
+    "NEW_W2"
+   ],
+   "loc": [
+    16.8,
+    31.0,
+    2.502
+   ]
+  },
+  {
+   "name": "NEW_W2_Structure",
+   "type": "MESH",
+   "parent": "NEW_W2_Root",
+   "collections": [
+    "NEW_W2"
+   ],
+   "loc": [
+    16.8,
+    31.0,
+    2.502
+   ],
+   "bbox_min": [
+    16.0,
+    24.98,
+    1.5851
+   ],
+   "bbox_max": [
+    21.22,
+    31.02,
+    10.802
+   ],
+   "verts": 56,
+   "polys": 42,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_W2_Walls",
+   "type": "MESH",
+   "parent": "NEW_W2_Root",
+   "collections": [
+    "NEW_W2"
+   ],
+   "loc": [
+    16.8,
+    31.0,
+    2.502
+   ],
+   "bbox_min": [
+    16.8,
+    25.0,
+    2.502
+   ],
+   "bbox_max": [
+    21.2,
+    31.0,
+    10.702
+   ],
+   "verts": 352,
+   "polys": 264,
+   "materials": [
+    "NEW_PlasterOld_Ochre",
+    "NEW_PlasterInc_Ochre",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "PROP_Electrical_Cable_Black",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "17_Electrical_Network"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.5931,
+    15.1891,
+    5.0166
+   ],
+   "bbox_max": [
+    36.5112,
+    25.9985,
+    8.7602
+   ],
+   "verts": 5640,
+   "polys": 5828,
+   "materials": [
+    "M_Cable_Black"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Cable_Black",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    29.9996,
+    22.7946,
+    7.6143
+   ],
+   "bbox_max": [
+    32.4004,
+    22.8054,
+    7.7055
+   ],
+   "verts": 360,
+   "polys": 372,
+   "materials": [
+    "M_Cable_Black"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Concrete_Gray",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    25.005,
+    25.045,
+    2.405
+   ],
+   "bbox_max": [
+    25.815,
+    25.235,
+    2.795
+   ],
+   "verts": 96,
+   "polys": 104,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Fabric_Blue",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    31.7,
+    22.794,
+    6.99
+   ],
+   "bbox_max": [
+    32.1,
+    22.806,
+    7.64
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Fabric_Blue"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Fabric_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    30.475,
+    22.794,
+    7.04
+   ],
+   "bbox_max": [
+    30.925,
+    22.806,
+    7.64
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Fabric_Red"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Galvanized_Steel",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    34.2437,
+    23.3433,
+    3.0
+   ],
+   "bbox_max": [
+    34.3563,
+    23.4567,
+    3.1
+   ],
+   "verts": 60,
+   "polys": 62,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Plastic_Blue",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.3202,
+    25.5771,
+    2.4
+   ],
+   "bbox_max": [
+    24.6798,
+    25.9501,
+    2.72
+   ],
+   "verts": 60,
+   "polys": 62,
+   "materials": [
+    "M_Plastic_Blue"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Plastic_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.77,
+    22.794,
+    2.4
+   ],
+   "bbox_max": [
+    31.55,
+    25.9949,
+    7.64
+   ],
+   "verts": 84,
+   "polys": 88,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Rust_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    34.1478,
+    23.2425,
+    2.4
+   ],
+   "bbox_max": [
+    34.4522,
+    23.5575,
+    3.0
+   ],
+   "verts": 60,
+   "polys": 62,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Wood_Weathered",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    35.9798,
+    23.247,
+    2.4
+   ],
+   "bbox_max": [
+    36.6202,
+    23.753,
+    2.8
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "PROP_Plaza_TreeBench",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "PROTECTED_StageA_v3_Layout"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_min": [
+    26.2111,
+    30.2987,
+    2.6539
+   ],
+   "bbox_max": [
+    33.4,
+    33.7013,
+    9.0539
+   ],
+   "verts": 132,
+   "polys": 48,
+   "materials": [
+    "BO_TreeTrunk",
+    "BO_TreeLeaf",
+    "BO_Wood",
+    "BO_Column"
+   ]
+  },
+  {
+   "name": "PROP_Street_Brick_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    31.285,
+    15.9346,
+    2.4
+   ],
+   "bbox_max": [
+    31.8238,
+    16.155,
+    2.54
+   ],
+   "verts": 72,
+   "polys": 78,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "PROP_Street_Chair_Plastic_Red",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    36.39,
+    17.035,
+    2.4
+   ],
+   "bbox_max": [
+    36.81,
+    17.46,
+    3.28
+   ],
+   "verts": 144,
+   "polys": 156,
+   "materials": [
+    "M_Plastic_Red"
+   ]
+  },
+  {
+   "name": "PROP_Street_Concrete_Gray",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.0,
+    15.14,
+    2.4
+   ],
+   "bbox_max": [
+    37.0,
+    17.35,
+    9.6
+   ],
+   "verts": 120,
+   "polys": 130,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "PROP_Street_Plastic_White",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    32.5201,
+    17.1633,
+    2.4
+   ],
+   "bbox_max": [
+    32.8799,
+    17.5367,
+    2.7
+   ],
+   "verts": 60,
+   "polys": 62,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "PROP_Street_Rust_Metal",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    24.2337,
+    16.8225,
+    2.4
+   ],
+   "bbox_max": [
+    24.7663,
+    17.3775,
+    3.3
+   ],
+   "verts": 60,
+   "polys": 62,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "PROP_Street_Tire_Rubber",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    34.6861,
+    15.6725,
+    2.4
+   ],
+   "bbox_max": [
+    35.3139,
+    16.3275,
+    3.0
+   ],
+   "verts": 180,
+   "polys": 186,
+   "materials": [
+    "M_Rubber_Black"
+   ]
+  },
+  {
+   "name": "PROP_Street_Wood_Weathered",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "16_Street_Props"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    23.95,
+    16.95,
+    2.4
+   ],
+   "bbox_max": [
+    24.5915,
+    17.4656,
+    3.19
+   ],
+   "verts": 48,
+   "polys": 52,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "SIGN_M1_AguaGelada",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "PROTECTED_StageA_v3_Layout"
+   ],
+   "loc": [
+    41.1,
+    12.28,
+    2.4
+   ],
+   "bbox_min": [
+    40.5733,
+    12.25,
+    2.2834
+   ],
+   "bbox_max": [
+    41.6232,
+    12.31,
+    2.5263
+   ],
+   "verts": 5144,
+   "polys": 3854,
+   "materials": [
+    "BO_SignText"
+   ]
+  },
+  {
+   "name": "SIGN_M1_Mercadinho",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "PROTECTED_StageA_v3_Layout"
+   ],
+   "loc": [
+    42.9,
+    12.27,
+    4.25
+   ],
+   "bbox_min": [
+    41.1271,
+    12.24,
+    4.08
+   ],
+   "bbox_max": [
+    44.6883,
+    12.3,
+    4.4651
+   ],
+   "verts": 1624,
+   "polys": 1194,
+   "materials": [
+    "BO_SignText"
+   ]
+  },
+  {
+   "name": "SIGN_PTBR_Armarinho",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "19_Signage_PTBR"
+   ],
+   "loc": [
+    33.5608,
+    17.555,
+    4.8905
+   ],
+   "bbox_min": [
+    33.5608,
+    17.551,
+    4.8887
+   ],
+   "bbox_max": [
+    34.4392,
+    17.559,
+    5.0277
+   ],
+   "verts": 2656,
+   "polys": 1964,
+   "materials": [
+    "M_Sign_Text_Cream"
+   ]
+  },
+  {
+   "name": "SIGN_PTBR_Entrada",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "19_Signage_PTBR"
+   ],
+   "loc": [
+    25.2399,
+    17.555,
+    4.8216
+   ],
+   "bbox_min": [
+    25.2504,
+    17.551,
+    4.8204
+   ],
+   "bbox_max": [
+    25.6706,
+    17.559,
+    4.9171
+   ],
+   "verts": 2432,
+   "polys": 1808,
+   "materials": [
+    "M_Sign_Text_Cream"
+   ]
+  },
+  {
+   "name": "SIGN_PTBR_Fechado",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "19_Signage_PTBR"
+   ],
+   "loc": [
+    33.8042,
+    17.64,
+    3.8585
+   ],
+   "bbox_min": [
+    33.8133,
+    17.636,
+    3.8575
+   ],
+   "bbox_max": [
+    34.2049,
+    17.644,
+    3.9404
+   ],
+   "verts": 2448,
+   "polys": 1824,
+   "materials": [
+    "M_Sign_Text_Dark"
+   ]
+  },
+  {
+   "name": "SIGN_PTBR_Vende_se_gelo",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "19_Signage_PTBR"
+   ],
+   "loc": [
+    24.7309,
+    25.9876,
+    4.6807
+   ],
+   "bbox_min": [
+    24.7309,
+    25.9836,
+    4.6508
+   ],
+   "bbox_max": [
+    25.4691,
+    25.9916,
+    4.7694
+   ],
+   "verts": 4128,
+   "polys": 3080,
+   "materials": [
+    "M_Sign_Text_Cream"
+   ]
+  },
+  {
+   "name": "STAIR_District_Platforms",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "PROTECTED_StageA_v3_Layout"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_min": [
+    5.7259,
+    17.4,
+    0.6196
+   ],
+   "bbox_max": [
+    52.9,
+    57.3033,
+    6.1938
+   ],
+   "verts": 984,
+   "polys": 246,
+   "materials": [
+    "BO_Stair"
+   ]
+  },
+  {
+   "name": "SUN_Composition_North",
+   "type": "LIGHT",
+   "parent": null,
+   "collections": [
+    "CAMERAS_LIGHTS_Composition"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "SUN_Neutral",
+   "type": "LIGHT",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "SUN_Warm",
+   "type": "LIGHT",
+   "parent": null,
+   "collections": [
+    "22_Lighting"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "TERRAIN_District_Zones",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "PROTECTED_StageA_v3_Layout"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_min": [
+    0.0,
+    0.0,
+    -2.6
+   ],
+   "bbox_max": [
+    60.0,
+    60.0,
+    6.5918
+   ],
+   "verts": 162401,
+   "polys": 161601,
+   "materials": [
+    "BO_Ground_dirt",
+    "BO_Lane_sidewalk",
+    "BO_Lane_road",
+    "BO_Lane_path",
+    "BO_Lane_largo",
+    "BO_Wall_Concrete"
+   ]
+  },
+  {
+   "name": "TERRAIN_Stage1_Concrete_Gray",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "00_Terrain"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.0,
+    14.78,
+    2.4
+   ],
+   "bbox_max": [
+    37.0,
+    24.6,
+    3.9
+   ],
+   "verts": 72,
+   "polys": 78,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "TERRAIN_Stage1_Dirt_Ground",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "00_Terrain"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.0,
+    14.0,
+    2.2
+   ],
+   "bbox_max": [
+    37.0,
+    29.0,
+    2.4
+   ],
+   "verts": 24,
+   "polys": 26,
+   "materials": [
+    "M_Dirt_Ground"
+   ]
+  },
+  {
+   "name": "TERRAIN_Stage1_Pavement_Worn",
+   "type": "MESH",
+   "parent": "BLOCK_Existing_Root",
+   "collections": [
+    "00_Terrain"
+   ],
+   "loc": [
+    22.0,
+    14.0,
+    2.4
+   ],
+   "bbox_min": [
+    22.0,
+    15.6,
+    2.4
+   ],
+   "bbox_max": [
+    37.0,
+    26.0272,
+    2.43
+   ],
+   "verts": 96,
+   "polys": 104,
+   "materials": [
+    "M_Concrete_Ground"
+   ]
+  },
+  {
+   "name": "UTIL_District_Poles",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "PROTECTED_StageA_v3_Layout"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_min": [
+    12.1152,
+    6.9044,
+    0.4255
+   ],
+   "bbox_max": [
+    57.9867,
+    28.0311,
+    9.0319
+   ],
+   "verts": 432,
+   "polys": 96,
+   "materials": [
+    "BO_Pole"
+   ]
+  },
+  {
+   "name": "WALL_District_Retaining_Rails",
+   "type": "MESH",
+   "parent": null,
+   "collections": [
+    "PROTECTED_StageA_v3_Layout"
+   ],
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_min": [
+    -0.4962,
+    31.1006,
+    3.5205
+   ],
+   "bbox_max": [
+    60.245,
+    60.2337,
+    7.3825
+   ],
+   "verts": 984,
+   "polys": 246,
+   "materials": [
+    "BO_Wall_Concrete"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3355 @@
+{
+ "source": "C:\\Users\\erlik\\Desktop\\Favela-gang-a-scale-val-01\\blend\\active\\favela_neighborhood_composition_v2_integrated_r2.blend",
+ "blender": "5.3.0",
+ "always_skipped": [
+  "FX_",
+  "FIG_"
+ ],
+ "heights": [
+  0.3,
+  1.0,
+  1.675
+ ],
+ "probes": {
+  "D01": {
+   "label": "Door_Front (home ground entrance)",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 2.4,
+   "floor_hit": "TERRAIN_Stage1_Dirt_Ground",
+   "widths": {
+    "0.3": {
+     "width": 0.9,
+     "plus": 0.47,
+     "plus_hit": "BLD_Residential_001_Brick_Red",
+     "minus": 0.43,
+     "minus_hit": "BLD_Residential_001_Brick_Red"
+    },
+    "1.0": {
+     "width": 0.916,
+     "plus": 0.478,
+     "plus_hit": "BLD_Residential_001_Brick_Red",
+     "minus": 0.438,
+     "minus_hit": "BLD_Residential_001_Brick_Red"
+    },
+    "1.675": {
+     "width": 0.9,
+     "plus": 0.47,
+     "plus_hit": "BLD_Residential_001_Brick_Red",
+     "minus": 0.43,
+     "minus_hit": "BLD_Residential_001_Brick_Red"
+    }
+   },
+   "min_width": 0.9,
+   "clear_height": 2.25,
+   "ceiling_hit": "BLD_Residential_001_Brick_Red"
+  },
+  "D02": {
+   "label": "Door_East (home upper exterior door)",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 0.8,
+     "plus": 0.42,
+     "plus_hit": "BLD_Residential_001_Paint_Turquoise",
+     "minus": 0.38,
+     "minus_hit": "BLD_Residential_001_Paint_Turquoise"
+    },
+    "1.0": {
+     "width": 0.8,
+     "plus": 0.42,
+     "plus_hit": "BLD_Residential_001_Paint_Turquoise",
+     "minus": 0.38,
+     "minus_hit": "BLD_Residential_001_Paint_Turquoise"
+    },
+    "1.675": {
+     "width": 0.8,
+     "plus": 0.42,
+     "plus_hit": "BLD_Residential_001_Paint_Turquoise",
+     "minus": 0.38,
+     "minus_hit": "BLD_Residential_001_Paint_Turquoise"
+    }
+   },
+   "min_width": 0.8,
+   "clear_height": 2.1,
+   "ceiling_hit": "BLD_Residential_001_Paint_Turquoise"
+  },
+  "D03": {
+   "label": "Gate_Balcony (home upper balcony door)",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 1.1,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Paint_Turquoise",
+     "minus": 0.53,
+     "minus_hit": "BLD_Residential_001_Paint_Turquoise"
+    },
+    "1.0": {
+     "width": 1.1,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Paint_Turquoise",
+     "minus": 0.53,
+     "minus_hit": "BLD_Residential_001_Paint_Turquoise"
+    },
+    "1.675": {
+     "width": 1.1,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Paint_Turquoise",
+     "minus": 0.53,
+     "minus_hit": "BLD_Residential_001_Paint_Turquoise"
+    }
+   },
+   "min_width": 1.1,
+   "clear_height": 2.1,
+   "ceiling_hit": "BLD_Residential_001_Paint_Turquoise"
+  },
+  "D04": {
+   "label": "Mercadinho shopfront entrance",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 1.03,
+   "floor_hit": "BLD_M1_Mercadinho_Shell",
+   "widths": {
+    "0.3": {
+     "width": 5.2,
+     "plus": 2.6,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 2.6,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.0": {
+     "width": 5.2,
+     "plus": 2.6,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 2.6,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.675": {
+     "width": 5.2,
+     "plus": 2.6,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 2.6,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    }
+   },
+   "min_width": 5.2,
+   "clear_height": 2.02,
+   "ceiling_hit": "BLD_M1_Mercadinho_Shell"
+  },
+  "D05": {
+   "label": "Mercadinho stockroom door (front room -> stockroom)",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 1.05,
+   "floor_hit": "BLD_M1_Mercadinho_Shell",
+   "widths": {
+    "0.3": {
+     "width": 0.9,
+     "plus": 0.45,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.45,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.0": {
+     "width": 0.9,
+     "plus": 0.45,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.45,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.675": {
+     "width": 0.9,
+     "plus": 0.45,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.45,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    }
+   },
+   "min_width": 0.9,
+   "clear_height": 1.8,
+   "ceiling_hit": "BLD_M1_Mercadinho_Shell"
+  },
+  "D06": {
+   "label": "Home ground: bathroom doorway (service wall)",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 2.42,
+   "floor_hit": "BLD_Residential_001_Int_Floor",
+   "widths": {
+    "0.3": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.675": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    }
+   },
+   "min_width": 0.8,
+   "clear_height": 2.08,
+   "ceiling_hit": "BLD_Residential_001_Int_Walls"
+  },
+  "D07": {
+   "label": "Home ground: pantry doorway (under stair)",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 2.42,
+   "floor_hit": "BLD_Residential_001_Int_Floor",
+   "widths": {
+    "0.3": {
+     "width": 0.64,
+     "plus": 0.32,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.32,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.0": {
+     "width": 0.64,
+     "plus": 0.32,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.32,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.675": {
+     "width": 0.64,
+     "plus": 0.32,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.32,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    }
+   },
+   "min_width": 0.64,
+   "clear_height": 2.08,
+   "ceiling_hit": "BLD_Residential_001_Int_Walls"
+  },
+  "D08": {
+   "label": "Home upper: south bedroom doorway",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.0": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.675": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    }
+   },
+   "min_width": 0.8,
+   "clear_height": 2.1,
+   "ceiling_hit": "BLD_Residential_001_Wood_Weathered"
+  },
+  "D09": {
+   "label": "Home upper: north-west room doorway",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.0": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.675": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    }
+   },
+   "min_width": 0.8,
+   "clear_height": 2.1,
+   "ceiling_hit": "BLD_Residential_001_Wood_Weathered"
+  },
+  "D10": {
+   "label": "Home upper: north-east room doorway",
+   "cat": "1_doors",
+   "type": "opening",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.0": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    },
+    "1.675": {
+     "width": 0.8,
+     "plus": 0.4,
+     "plus_hit": "BLD_Residential_001_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Wood_Weathered"
+    }
+   },
+   "min_width": 0.8,
+   "clear_height": 2.1,
+   "ceiling_hit": "BLD_Residential_001_Wood_Weathered"
+  },
+  "S01": {
+   "label": "Rua Principal x=20",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 0.5886,
+   "floor_hit": "TERRAIN_District_Zones",
+   "widths": {
+    "0.3": {
+     "width": 3.6724,
+     "plus": 2.1724,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": 1.5,
+     "minus_hit": "NEW_S1_Walls"
+    },
+    "1.0": {
+     "width": 5.271,
+     "plus": 3.771,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": 1.5,
+     "minus_hit": "NEW_S1_Walls"
+    },
+    "1.675": {
+     "width": 11.93,
+     "plus": 10.5,
+     "plus_hit": "NEW_W1_Walls",
+     "minus": 1.43,
+     "minus_hit": "NEW_S1_Details"
+    }
+   },
+   "min_width": 3.6724,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 10.5,
+    "plus_edge": "wall: NEW_W1_Walls",
+    "minus": 1.5,
+    "minus_edge": "wall: NEW_S1_Walls",
+    "width": 12.0,
+    "capsule_centre_corridor": 11.4
+   }
+  },
+  "S02": {
+   "label": "Rua Principal x=27 (below the home block)",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 0.474,
+   "floor_hit": "TERRAIN_District_Zones",
+   "widths": {
+    "0.3": {
+     "width": null,
+     "plus": 1.7473,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.0": {
+     "width": null,
+     "plus": 2.9399,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.675": {
+     "width": null,
+     "plus": 4.1429,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": null,
+     "minus_hit": null
+    }
+   },
+   "min_width": null,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 6.3,
+    "plus_edge": "wall: TERRAIN_Stage1_Concrete_Gray",
+    "minus": 8.45,
+    "minus_edge": "no floor",
+    "width": 14.75,
+    "capsule_centre_corridor": 14.15
+   }
+  },
+  "S03": {
+   "label": "Rua Principal x=34",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 0.4373,
+   "floor_hit": "TERRAIN_District_Zones",
+   "widths": {
+    "0.3": {
+     "width": 2.5608,
+     "plus": 1.7208,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": 0.84,
+     "minus_hit": "NEW_S3_Openings"
+    },
+    "1.0": {
+     "width": 3.7399,
+     "plus": 2.8999,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": 0.84,
+     "minus_hit": "NEW_S3_Openings"
+    },
+    "1.675": {
+     "width": 4.901,
+     "plus": 4.061,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": 0.84,
+     "minus_hit": "NEW_S3_Openings"
+    }
+   },
+   "min_width": 2.5608,
+   "clear_height": 2.661,
+   "ceiling_hit": "NEW_S3_Roof",
+   "walk": {
+    "plus": 6.3,
+    "plus_edge": "wall: TERRAIN_Stage1_Concrete_Gray",
+    "minus": 0.84,
+    "minus_edge": "wall: NEW_S3_Openings",
+    "width": 7.14,
+    "capsule_centre_corridor": 6.54
+   }
+  },
+  "S04": {
+   "label": "Rua Principal x=43 (Mercadinho front)",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 0.6377,
+   "floor_hit": "TERRAIN_District_Zones",
+   "widths": {
+    "0.3": {
+     "width": null,
+     "plus": 1.4121,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.0": {
+     "width": null,
+     "plus": 6.1,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.675": {
+     "width": null,
+     "plus": 6.1,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": null,
+     "minus_hit": null
+    }
+   },
+   "min_width": null,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 6.1,
+    "plus_edge": "wall: BLD_M1_Mercadinho_Shell",
+    "minus": 9.45,
+    "minus_edge": "no floor",
+    "width": 15.55,
+    "capsule_centre_corridor": 14.95
+   }
+  },
+  "S05": {
+   "label": "Mercadinho SE corner, N-S section",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 0.9628,
+   "floor_hit": "TERRAIN_District_Zones",
+   "widths": {
+    "0.3": {
+     "width": 5.3077,
+     "plus": 1.4,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 3.9077,
+     "minus_hit": "UTIL_District_Poles"
+    },
+    "1.0": {
+     "width": 5.3077,
+     "plus": 1.4,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 3.9077,
+     "minus_hit": "UTIL_District_Poles"
+    },
+    "1.675": {
+     "width": 5.3077,
+     "plus": 1.4,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 3.9077,
+     "minus_hit": "UTIL_District_Poles"
+    }
+   },
+   "min_width": 5.3077,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 1.4,
+    "plus_edge": "wall: BLD_M1_Mercadinho_Shell",
+    "minus": 3.9076,
+    "minus_edge": "wall: UTIL_District_Poles",
+    "width": 5.3076,
+    "capsule_centre_corridor": 4.7076
+   }
+  },
+  "S06": {
+   "label": "Mercadinho SE corner, E-W section",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 0.9599,
+   "floor_hit": "TERRAIN_District_Zones",
+   "widths": {
+    "0.3": {
+     "width": null,
+     "plus": null,
+     "plus_hit": null,
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.0": {
+     "width": null,
+     "plus": null,
+     "plus_hit": null,
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.675": {
+     "width": null,
+     "plus": null,
+     "plus_hit": null,
+     "minus": null,
+     "minus_hit": null
+    }
+   },
+   "min_width": null,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 10.0,
+    "plus_edge": "no floor",
+    "minus": 30.0,
+    "minus_edge": "open (>= 30 m)",
+    "width": 40.0,
+    "capsule_centre_corridor": 39.4
+   }
+  },
+  "S07": {
+   "label": "Beco da Casa (east alley) x=23.4",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.43,
+   "floor_hit": "TERRAIN_Stage1_Pavement_Worn",
+   "widths": {
+    "0.3": {
+     "width": 1.996,
+     "plus": 1.3,
+     "plus_hit": "BLD_Residential_001_Brick_Red",
+     "minus": 0.696,
+     "minus_hit": "ALLEY_Decals_001"
+    },
+    "1.0": {
+     "width": 1.9335,
+     "plus": 1.2375,
+     "plus_hit": "BLD_Residential_001_Rust_Metal",
+     "minus": 0.696,
+     "minus_hit": "ALLEY_Decals_001"
+    },
+    "1.675": {
+     "width": 10.5375,
+     "plus": 1.2375,
+     "plus_hit": "BLD_Residential_001_Rust_Metal",
+     "minus": 9.3,
+     "minus_hit": "NEW_S1_Walls"
+    }
+   },
+   "min_width": 1.9335,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 1.2375,
+    "plus_edge": "wall: BLD_Residential_001_Rust_Metal",
+    "minus": 0.696,
+    "minus_edge": "wall: ALLEY_Decals_001",
+    "width": 1.9335,
+    "capsule_centre_corridor": 1.3335
+   }
+  },
+  "S08": {
+   "label": "Beco da Casa (east alley) x=25.4, at Door_Front",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.43,
+   "floor_hit": "TERRAIN_Stage1_Pavement_Worn",
+   "widths": {
+    "0.3": {
+     "width": 2.081,
+     "plus": 1.385,
+     "plus_hit": "BLD_Residential_001_Door_Front",
+     "minus": 0.696,
+     "minus_hit": "ALLEY_Decals_001"
+    },
+    "1.0": {
+     "width": 2.085,
+     "plus": 1.385,
+     "plus_hit": "BLD_Residential_001_Door_Front",
+     "minus": 0.7,
+     "minus_hit": "TERRAIN_Stage1_Concrete_Gray"
+    },
+    "1.675": {
+     "width": null,
+     "plus": 1.385,
+     "plus_hit": "BLD_Residential_001_Door_Front",
+     "minus": null,
+     "minus_hit": null
+    }
+   },
+   "min_width": 2.081,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 1.385,
+    "plus_edge": "wall: BLD_Residential_001_Door_Front",
+    "minus": 0.696,
+    "minus_edge": "wall: ALLEY_Decals_001",
+    "width": 2.081,
+    "capsule_centre_corridor": 1.481
+   }
+  },
+  "S09": {
+   "label": "Beco da Casa (east alley) x=28.4, under the balcony",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.43,
+   "floor_hit": "TERRAIN_Stage1_Pavement_Worn",
+   "widths": {
+    "0.3": {
+     "width": 1.992,
+     "plus": 1.296,
+     "plus_hit": "BLD_Residential_001_Decals",
+     "minus": 0.696,
+     "minus_hit": "ALLEY_Decals_001"
+    },
+    "1.0": {
+     "width": 2.0,
+     "plus": 1.3,
+     "plus_hit": "BLD_Residential_001_Brick_Red",
+     "minus": 0.7,
+     "minus_hit": "TERRAIN_Stage1_Concrete_Gray"
+    },
+    "1.675": {
+     "width": null,
+     "plus": 1.3,
+     "plus_hit": "BLD_Residential_001_Brick_Red",
+     "minus": null,
+     "minus_hit": null
+    }
+   },
+   "min_width": 1.992,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 1.296,
+    "plus_edge": "wall: BLD_Residential_001_Decals",
+    "minus": 0.696,
+    "minus_edge": "wall: ALLEY_Decals_001",
+    "width": 1.992,
+    "capsule_centre_corridor": 1.392
+   }
+  },
+  "S10": {
+   "label": "Beco da Casa (east alley) x=31.5",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.43,
+   "floor_hit": "TERRAIN_Stage1_Pavement_Worn",
+   "widths": {
+    "0.3": {
+     "width": 16.7853,
+     "plus": 16.0893,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": 0.696,
+     "minus_hit": "ALLEY_Decals_001"
+    },
+    "1.0": {
+     "width": 26.205,
+     "plus": 25.505,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": 0.7,
+     "minus_hit": "TERRAIN_Stage1_Concrete_Gray"
+    },
+    "1.675": {
+     "width": 44.8572,
+     "plus": 36.2572,
+     "plus_hit": "TERRAIN_District_Zones",
+     "minus": 8.6,
+     "minus_hit": "NEW_S3_Walls"
+    }
+   },
+   "min_width": 16.7853,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 16.7,
+    "plus_edge": "step up 0.52 m: PROP_Plaza_TreeBench",
+    "minus": 0.696,
+    "minus_edge": "wall: ALLEY_Decals_001",
+    "width": 17.396,
+    "capsule_centre_corridor": 16.796
+   }
+  },
+  "S11": {
+   "label": "Beco da Casa (east alley) x=35.0",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 3.0,
+   "floor_hit": "PROP_Street_Tire_Rubber",
+   "widths": {
+    "0.3": {
+     "width": 2.008,
+     "plus": 1.308,
+     "plus_hit": "BLD_Residential_002_Paint_Yellow_Dirty",
+     "minus": 0.7,
+     "minus_hit": "TERRAIN_Stage1_Concrete_Gray"
+    },
+    "1.0": {
+     "width": 9.908,
+     "plus": 1.308,
+     "plus_hit": "BLD_Residential_002_Paint_Yellow_Dirty",
+     "minus": 8.6,
+     "minus_hit": "NEW_S3_Walls"
+    },
+    "1.675": {
+     "width": 9.908,
+     "plus": 1.308,
+     "plus_hit": "BLD_Residential_002_Paint_Yellow_Dirty",
+     "minus": 8.6,
+     "minus_hit": "NEW_S3_Walls"
+    }
+   },
+   "min_width": 2.008,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 0.0,
+    "plus_edge": "drop 0.57 m to TERRAIN_Stage1_Pavement_Worn",
+    "minus": 0.6,
+    "minus_edge": "drop 0.57 m to ALLEY_Decals_001",
+    "width": 0.6,
+    "capsule_centre_corridor": 0.0
+   }
+  },
+  "S12": {
+   "label": "Side passage (home ext. stair <-> house 2) y=20.5",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.424,
+   "floor_hit": "TERRAIN_Stage1_Pavement_Worn",
+   "widths": {
+    "0.3": {
+     "width": 1.396,
+     "plus": 0.746,
+     "plus_hit": "BLD_Residential_002_Decals",
+     "minus": 0.65,
+     "minus_hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    "1.0": {
+     "width": 1.396,
+     "plus": 0.746,
+     "plus_hit": "BLD_Residential_002_Decals",
+     "minus": 0.65,
+     "minus_hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    "1.675": {
+     "width": 1.5,
+     "plus": 0.85,
+     "plus_hit": "BLD_Residential_002_Glass_Dark",
+     "minus": 0.65,
+     "minus_hit": "BLD_Residential_001_Concrete_Gray"
+    }
+   },
+   "min_width": 1.396,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 0.65,
+    "plus_edge": "step up 1.14 m: BLD_Residential_002_Concrete_Gray",
+    "minus": 0.65,
+    "minus_edge": "wall: BLD_Residential_001_Concrete_Gray",
+    "width": 1.3,
+    "capsule_centre_corridor": 0.7
+   }
+  },
+  "S13": {
+   "label": "Side passage (home ext. stair <-> house 2) y=22.5",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.424,
+   "floor_hit": "TERRAIN_Stage1_Pavement_Worn",
+   "widths": {
+    "0.3": {
+     "width": 1.396,
+     "plus": 0.746,
+     "plus_hit": "BLD_Residential_002_Decals",
+     "minus": 0.65,
+     "minus_hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    "1.0": {
+     "width": 1.4,
+     "plus": 0.75,
+     "plus_hit": "BLD_Residential_002_Paint_Yellow_Dirty",
+     "minus": 0.65,
+     "minus_hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    "1.675": {
+     "width": 2.4,
+     "plus": 0.75,
+     "plus_hit": "BLD_Residential_002_Paint_Yellow_Dirty",
+     "minus": 1.65,
+     "minus_hit": "BLD_Residential_001_Brick_Red"
+    }
+   },
+   "min_width": 1.396,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 0.746,
+    "plus_edge": "wall: BLD_Residential_002_Decals",
+    "minus": 0.65,
+    "minus_edge": "wall: BLD_Residential_001_Concrete_Gray",
+    "width": 1.396,
+    "capsule_centre_corridor": 0.796
+   }
+  },
+  "S14": {
+   "label": "Side passage (gap houses 3/4) y=24.75",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.4,
+   "floor_hit": "TERRAIN_Stage1_Dirt_Ground",
+   "widths": {
+    "0.3": {
+     "width": 1.975,
+     "plus": 0.975,
+     "plus_hit": "BLD_Residential_004_Concrete_Gray",
+     "minus": 1.0,
+     "minus_hit": "BLD_Residential_001_Brick_Red"
+    },
+    "1.0": {
+     "width": 1.975,
+     "plus": 0.975,
+     "plus_hit": "BLD_Residential_004_Concrete_Gray",
+     "minus": 1.0,
+     "minus_hit": "BLD_Residential_001_Brick_Red"
+    },
+    "1.675": {
+     "width": 1.975,
+     "plus": 0.975,
+     "plus_hit": "BLD_Residential_004_Concrete_Gray",
+     "minus": 1.0,
+     "minus_hit": "BLD_Residential_001_Brick_Red"
+    }
+   },
+   "min_width": 1.975,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 0.975,
+    "plus_edge": "wall: BLD_Residential_004_Concrete_Gray",
+    "minus": 1.0,
+    "minus_edge": "wall: BLD_Residential_001_Brick_Red",
+    "width": 1.975,
+    "capsule_centre_corridor": 1.375
+   }
+  },
+  "S15": {
+   "label": "Side passage (gap houses 3/4) y=26.5",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.4,
+   "floor_hit": "TERRAIN_Stage1_Dirt_Ground",
+   "widths": {
+    "0.3": {
+     "width": 1.992,
+     "plus": 0.996,
+     "plus_hit": "BLD_Residential_004_Decals",
+     "minus": 0.996,
+     "minus_hit": "BLD_Residential_003_Decals"
+    },
+    "1.0": {
+     "width": 1.996,
+     "plus": 0.996,
+     "plus_hit": "BLD_Residential_004_Decals",
+     "minus": 1.0,
+     "minus_hit": "BLD_Residential_003_Brick_Red"
+    },
+    "1.675": {
+     "width": 2.1,
+     "plus": 1.1,
+     "plus_hit": "BLD_Residential_004_Glass_Dark",
+     "minus": 1.0,
+     "minus_hit": "BLD_Residential_003_Brick_Red"
+    }
+   },
+   "min_width": 1.992,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 0.9,
+    "plus_edge": "step up 1.20 m: BLD_Residential_004_Concrete_Gray",
+    "minus": 0.996,
+    "minus_edge": "wall: BLD_Residential_003_Decals",
+    "width": 1.896,
+    "capsule_centre_corridor": 1.296
+   }
+  },
+  "S16": {
+   "label": "Back gap home <-> house 3 (not a route)",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.424,
+   "floor_hit": "TERRAIN_Stage1_Pavement_Worn",
+   "widths": {
+    "0.3": {
+     "width": 1.1019,
+     "plus": 0.7019,
+     "plus_hit": "BLD_Residential_003_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    "1.0": {
+     "width": 1.1019,
+     "plus": 0.7019,
+     "plus_hit": "BLD_Residential_003_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    "1.675": {
+     "width": 1.1019,
+     "plus": 0.7019,
+     "plus_hit": "BLD_Residential_003_Wood_Weathered",
+     "minus": 0.4,
+     "minus_hit": "BLD_Residential_001_Concrete_Gray"
+    }
+   },
+   "min_width": 1.1019,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 0.7019,
+    "plus_edge": "wall: BLD_Residential_003_Wood_Weathered",
+    "minus": 0.4,
+    "minus_edge": "wall: BLD_Residential_001_Concrete_Gray",
+    "width": 1.1019,
+    "capsule_centre_corridor": 0.5019
+   }
+  },
+  "S17": {
+   "label": "Beco do Mercado y=18.6",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 1.059,
+   "floor_hit": "TERRAIN_District_Zones",
+   "widths": {
+    "0.3": {
+     "width": 1.4517,
+     "plus": 0.9,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.5517,
+     "minus_hit": "TERRAIN_District_Zones"
+    },
+    "1.0": {
+     "width": 2.3379,
+     "plus": 0.9,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 1.4379,
+     "minus_hit": "TERRAIN_District_Zones"
+    },
+    "1.675": {
+     "width": 2.696,
+     "plus": 0.9,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 1.796,
+     "minus_hit": "BLD_Residential_002_Decals"
+    }
+   },
+   "min_width": 1.4517,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 0.9,
+    "plus_edge": "wall: BLD_M1_Mercadinho_Shell",
+    "minus": 1.796,
+    "minus_edge": "wall: BLD_Residential_002_Decals",
+    "width": 2.696,
+    "capsule_centre_corridor": 2.096
+   }
+  },
+  "S18": {
+   "label": "Beco do Mercado y=23.4",
+   "cat": "2_streets",
+   "type": "walk",
+   "floor_z": 2.1339,
+   "floor_hit": "TERRAIN_District_Zones",
+   "widths": {
+    "0.3": {
+     "width": 4.1885,
+     "plus": 1.1,
+     "plus_hit": "NEW_E1_Walls",
+     "minus": 3.0885,
+     "minus_hit": "PROP_Passage_Wood_Weathered"
+    },
+    "1.0": {
+     "width": 10.8,
+     "plus": 1.1,
+     "plus_hit": "NEW_E1_Walls",
+     "minus": 9.7,
+     "minus_hit": "BLD_Residential_001_Brick_Red"
+    },
+    "1.675": {
+     "width": 9.8817,
+     "plus": 1.154,
+     "plus_hit": "NEW_E1_Openings",
+     "minus": 8.7277,
+     "minus_hit": "BLD_Residential_001_Galvanized_Steel"
+    }
+   },
+   "min_width": 4.1885,
+   "clear_height": null,
+   "ceiling_hit": null,
+   "walk": {
+    "plus": 1.05,
+    "plus_edge": "step up 0.35 m: NEW_E1_Structure",
+    "minus": 3.0885,
+    "minus_edge": "wall: PROP_Passage_Wood_Weathered",
+    "width": 4.1385,
+    "capsule_centre_corridor": 3.5385
+   }
+  },
+  "I01": {
+   "label": "Home ground: living room, E-W",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 2.42,
+   "floor_hit": "BLD_Residential_001_Int_Floor",
+   "widths": {
+    "0.3": {
+     "width": 6.952,
+     "plus": 4.276,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 2.676,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.0": {
+     "width": 6.952,
+     "plus": 4.276,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 2.676,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.675": {
+     "width": 6.952,
+     "plus": 4.276,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 2.676,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    }
+   },
+   "min_width": 6.952,
+   "clear_height": 2.88,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I02": {
+   "label": "Home ground: living room, N-S",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 2.42,
+   "floor_hit": "BLD_Residential_001_Int_Floor",
+   "widths": {
+    "0.3": {
+     "width": 7.041,
+     "plus": 3.576,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 3.465,
+     "minus_hit": "BLD_Residential_001_Door_Front"
+    },
+    "1.0": {
+     "width": 7.041,
+     "plus": 3.576,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 3.465,
+     "minus_hit": "BLD_Residential_001_Door_Front"
+    },
+    "1.675": {
+     "width": 7.041,
+     "plus": 3.576,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 3.465,
+     "minus_hit": "BLD_Residential_001_Door_Front"
+    }
+   },
+   "min_width": 7.041,
+   "clear_height": 2.88,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I03": {
+   "label": "Home ground: dining/kitchen side, N-S",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 2.42,
+   "floor_hit": "BLD_Residential_001_Int_Floor",
+   "widths": {
+    "0.3": {
+     "width": 6.952,
+     "plus": 5.776,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 1.176,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.0": {
+     "width": 6.952,
+     "plus": 5.776,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 1.176,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.675": {
+     "width": 7.056,
+     "plus": 5.88,
+     "plus_hit": "BLD_Residential_001_Glass_Dark",
+     "minus": 1.176,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    }
+   },
+   "min_width": 6.952,
+   "clear_height": 2.88,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I04": {
+   "label": "Home ground: bathroom, E-W",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 2.42,
+   "floor_hit": "BLD_Residential_001_Int_Floor",
+   "widths": {
+    "0.3": {
+     "width": 1.256,
+     "plus": 0.676,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 0.58,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 1.256,
+     "plus": 0.676,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 0.58,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.675": {
+     "width": 1.36,
+     "plus": 0.78,
+     "plus_hit": "BLD_Residential_001_Glass_Dark",
+     "minus": 0.58,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    }
+   },
+   "min_width": 1.256,
+   "clear_height": 2.88,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I05": {
+   "label": "Home ground: bathroom, N-S",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 2.42,
+   "floor_hit": "BLD_Residential_001_Int_Floor",
+   "widths": {
+    "0.3": {
+     "width": 2.936,
+     "plus": 1.46,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.476,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.0": {
+     "width": 2.936,
+     "plus": 1.46,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.476,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.675": {
+     "width": 2.936,
+     "plus": 1.46,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.476,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    }
+   },
+   "min_width": 2.936,
+   "clear_height": 2.88,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I06": {
+   "label": "Home ground: pantry under stair, E-W",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 2.42,
+   "floor_hit": "BLD_Residential_001_Int_Floor",
+   "widths": {
+    "0.3": {
+     "width": 1.256,
+     "plus": 0.876,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 0.38,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 1.256,
+     "plus": 0.876,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 0.38,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.675": {
+     "width": 0.896,
+     "plus": 0.876,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 0.02,
+     "minus_hit": "BLD_Residential_001_Int_Stair"
+    }
+   },
+   "min_width": 0.896,
+   "clear_height": 1.4712,
+   "ceiling_hit": "BLD_Residential_001_Int_Stair"
+  },
+  "I07": {
+   "label": "Home upper: corridor x=25.6",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 1.14,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.57,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 1.14,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.57,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.675": {
+     "width": 1.14,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.57,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    }
+   },
+   "min_width": 1.14,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I08": {
+   "label": "Home upper: corridor x=23.2",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 1.14,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.57,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 1.14,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.57,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.675": {
+     "width": 1.14,
+     "plus": 0.57,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 0.57,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    }
+   },
+   "min_width": 1.14,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I09": {
+   "label": "Home upper: south bedroom, E-W",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 4.416,
+     "plus": 2.24,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 2.176,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.0": {
+     "width": 4.52,
+     "plus": 2.24,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 2.28,
+     "minus_hit": "BLD_Residential_001_Glass_Dark"
+    },
+    "1.675": {
+     "width": 4.52,
+     "plus": 2.24,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 2.28,
+     "minus_hit": "BLD_Residential_001_Glass_Dark"
+    }
+   },
+   "min_width": 4.416,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I10": {
+   "label": "Home upper: south bedroom, N-S",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 2.296,
+     "plus": 1.12,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.176,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.0": {
+     "width": 2.3995,
+     "plus": 1.12,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.2795,
+     "minus_hit": "BLD_Residential_001_Window_Sash"
+    },
+    "1.675": {
+     "width": 2.3995,
+     "plus": 1.12,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.2795,
+     "minus_hit": "BLD_Residential_001_Window_Sash"
+    }
+   },
+   "min_width": 2.296,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I11": {
+   "label": "Home upper: north-west room, E-W",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 2.416,
+     "plus": 1.24,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.176,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.0": {
+     "width": 2.52,
+     "plus": 1.24,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.28,
+     "minus_hit": "BLD_Residential_001_Glass_Dark"
+    },
+    "1.675": {
+     "width": 2.52,
+     "plus": 1.24,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.28,
+     "minus_hit": "BLD_Residential_001_Glass_Dark"
+    }
+   },
+   "min_width": 2.416,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I12": {
+   "label": "Home upper: north-west room, N-S",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 3.276,
+     "plus": 1.776,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 1.5,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 3.276,
+     "plus": 1.776,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 1.5,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.675": {
+     "width": 3.276,
+     "plus": 1.776,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 1.5,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    }
+   },
+   "min_width": 3.276,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I13": {
+   "label": "Home upper: north-east room, E-W",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 3.4,
+     "plus": 1.76,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.64,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 3.4,
+     "plus": 1.76,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.64,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.675": {
+     "width": 3.4,
+     "plus": 1.76,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.64,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    }
+   },
+   "min_width": 3.4,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I14": {
+   "label": "Home upper: north-east room, N-S",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 3.276,
+     "plus": 1.776,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 1.5,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 3.276,
+     "plus": 1.776,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 1.5,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.675": {
+     "width": 3.276,
+     "plus": 1.776,
+     "plus_hit": "BLD_Residential_001_Int_Liner",
+     "minus": 1.5,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    }
+   },
+   "min_width": 3.276,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I15": {
+   "label": "Home upper: landing hall (Door_East / Gate), E-W",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 2.505,
+     "plus": 1.365,
+     "plus_hit": "BLD_Residential_001_Door_East",
+     "minus": 1.14,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.0": {
+     "width": 2.505,
+     "plus": 1.365,
+     "plus_hit": "BLD_Residential_001_Door_East",
+     "minus": 1.14,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    },
+    "1.675": {
+     "width": 2.505,
+     "plus": 1.365,
+     "plus_hit": "BLD_Residential_001_Door_East",
+     "minus": 1.14,
+     "minus_hit": "BLD_Residential_001_Int_Walls"
+    }
+   },
+   "min_width": 2.505,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "I16": {
+   "label": "Home upper: landing hall, N-S",
+   "cat": "3_interior",
+   "type": "width",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "widths": {
+    "0.3": {
+     "width": 3.556,
+     "plus": 2.08,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.476,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.0": {
+     "width": 3.556,
+     "plus": 2.08,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.476,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    },
+    "1.675": {
+     "width": 3.556,
+     "plus": 2.08,
+     "plus_hit": "BLD_Residential_001_Int_Walls",
+     "minus": 1.476,
+     "minus_hit": "BLD_Residential_001_Int_Liner"
+    }
+   },
+   "min_width": 3.556,
+   "clear_height": 2.8,
+   "ceiling_hit": "BLD_Residential_001_Concrete_Gray"
+  },
+  "T01": {
+   "label": "Home interior stair, main flight (landing -> upper floor)",
+   "cat": "4_stairs",
+   "type": "stair",
+   "plateaus": [
+    {
+     "s0": 0.0,
+     "s1": 0.82,
+     "z": 3.1294,
+     "n": 83,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.83,
+     "headroom": 5.1706,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 6.952
+    },
+    {
+     "s0": 0.83,
+     "s1": 1.06,
+     "z": 3.3118,
+     "n": 24,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.24,
+     "headroom": 4.9882,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 1.256
+    },
+    {
+     "s0": 1.07,
+     "s1": 1.32,
+     "z": 3.4861,
+     "n": 26,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.26,
+     "headroom": 4.8139,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 1.256
+    },
+    {
+     "s0": 1.33,
+     "s1": 1.57,
+     "z": 3.6765,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 4.6235,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 1.256
+    },
+    {
+     "s0": 1.58,
+     "s1": 1.82,
+     "z": 3.8588,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 4.4412,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 1.256
+    },
+    {
+     "s0": 1.83,
+     "s1": 2.07,
+     "z": 4.0412,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 4.2588,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 1.256
+    },
+    {
+     "s0": 2.08,
+     "s1": 2.32,
+     "z": 4.2235,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 4.0765,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 1.256
+    },
+    {
+     "s0": 2.33,
+     "s1": 2.57,
+     "z": 4.4059,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 3.8941,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 0.9
+    },
+    {
+     "s0": 2.58,
+     "s1": 2.82,
+     "z": 4.5882,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 3.7118,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 0.896
+    },
+    {
+     "s0": 2.83,
+     "s1": 3.07,
+     "z": 4.7706,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 3.5294,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 0.896
+    },
+    {
+     "s0": 3.08,
+     "s1": 3.32,
+     "z": 4.9529,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 3.3471,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 0.896
+    },
+    {
+     "s0": 3.33,
+     "s1": 3.57,
+     "z": 5.1353,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 3.1647,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 0.896
+    },
+    {
+     "s0": 3.58,
+     "s1": 3.82,
+     "z": 5.3176,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 2.9824,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 0.896
+    },
+    {
+     "s0": 3.83,
+     "s1": 4.0,
+     "z": 5.5,
+     "n": 18,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.18,
+     "headroom": 2.8,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 6.952
+    }
+   ],
+   "risers": {
+    "n": 13,
+    "min": 0.1744,
+    "max": 0.1904,
+    "mean": 0.1824
+   },
+   "treads": {
+    "n": 12,
+    "min": 0.24,
+    "max": 0.26,
+    "mean": 0.25
+   },
+   "headroom": {
+    "n": 12,
+    "min": 2.9824,
+    "max": 4.9882,
+    "mean": 3.986
+   },
+   "width": {
+    "n": 12,
+    "min": 0.896,
+    "max": 1.256,
+    "mean": 1.0763
+   },
+   "total_rise": 2.3706,
+   "riser_list": [
+    0.1824,
+    0.1744,
+    0.1904,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824
+   ],
+   "tread_list": [
+    0.24,
+    0.26,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  "T02": {
+   "label": "Home interior stair, lower winder steps (ground -> landing)",
+   "cat": "4_stairs",
+   "type": "stair",
+   "plateaus": [
+    {
+     "s0": 0.0,
+     "s1": 0.23,
+     "z": 2.42,
+     "n": 24,
+     "hit": "BLD_Residential_001_Int_Floor",
+     "len": 0.24,
+     "headroom": 2.88,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 6.952
+    },
+    {
+     "s0": 0.24,
+     "s1": 0.47,
+     "z": 2.5824,
+     "n": 24,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.24,
+     "headroom": 2.7176,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 6.952
+    },
+    {
+     "s0": 0.48,
+     "s1": 0.72,
+     "z": 2.7567,
+     "n": 25,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.25,
+     "headroom": 2.5433,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 0.896
+    },
+    {
+     "s0": 0.73,
+     "s1": 0.98,
+     "z": 2.9391,
+     "n": 26,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.26,
+     "headroom": 2.3609,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 0.896
+    },
+    {
+     "s0": 0.99,
+     "s1": 1.5,
+     "z": 3.1294,
+     "n": 52,
+     "hit": "BLD_Residential_001_Int_Stair",
+     "len": 0.52,
+     "headroom": 5.1706,
+     "head_hit": "BLD_Residential_001_Concrete_Gray",
+     "width": 1.146
+    }
+   ],
+   "risers": {
+    "n": 4,
+    "min": 0.1624,
+    "max": 0.1904,
+    "mean": 0.1774
+   },
+   "treads": {
+    "n": 3,
+    "min": 0.24,
+    "max": 0.26,
+    "mean": 0.25
+   },
+   "headroom": {
+    "n": 3,
+    "min": 2.3609,
+    "max": 2.7176,
+    "mean": 2.5406
+   },
+   "width": {
+    "n": 3,
+    "min": 0.896,
+    "max": 6.952,
+    "mean": 2.9147
+   },
+   "total_rise": 0.7094,
+   "riser_list": [
+    0.1624,
+    0.1744,
+    0.1824,
+    0.1904
+   ],
+   "tread_list": [
+    0.24,
+    0.25,
+    0.26
+   ]
+  },
+  "T03": {
+   "label": "Home exterior stair (Beco da Casa side -> Door_East)",
+   "cat": "4_stairs",
+   "type": "stair",
+   "plateaus": [
+    {
+     "s0": 0.0,
+     "s1": 0.49,
+     "z": 2.4,
+     "n": 50,
+     "hit": "TERRAIN_Stage1_Dirt_Ground",
+     "len": 0.5,
+     "headroom": null,
+     "head_hit": null,
+     "width": 1.975
+    },
+    {
+     "s0": 0.5,
+     "s1": 0.77,
+     "z": 2.5744,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 0.78,
+     "s1": 1.06,
+     "z": 2.7567,
+     "n": 29,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.29,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 1.07,
+     "s1": 1.33,
+     "z": 2.9471,
+     "n": 27,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.27,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 1.34,
+     "s1": 1.61,
+     "z": 3.1214,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 1.62,
+     "s1": 1.89,
+     "z": 3.3038,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 1.9,
+     "s1": 2.17,
+     "z": 3.4861,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 2.18,
+     "s1": 2.45,
+     "z": 3.6685,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 2.46,
+     "s1": 2.73,
+     "z": 3.8508,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 2.74,
+     "s1": 3.01,
+     "z": 4.0332,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 3.02,
+     "s1": 3.29,
+     "z": 4.2155,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 3.3,
+     "s1": 3.57,
+     "z": 4.3979,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 3.59,
+     "s1": 3.85,
+     "z": 4.5882,
+     "n": 27,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.27,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 3.86,
+     "s1": 4.13,
+     "z": 4.7626,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 4.14,
+     "s1": 4.41,
+     "z": 4.9449,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 4.42,
+     "s1": 4.69,
+     "z": 5.1273,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 4.7,
+     "s1": 4.97,
+     "z": 5.3096,
+     "n": 28,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": 0.94
+    },
+    {
+     "s0": 4.98,
+     "s1": 5.6,
+     "z": 5.492,
+     "n": 63,
+     "hit": "BLD_Residential_001_Concrete_Gray",
+     "len": 0.63,
+     "headroom": null,
+     "head_hit": null,
+     "width": 2.485
+    }
+   ],
+   "risers": {
+    "n": 17,
+    "min": 0.1744,
+    "max": 0.1904,
+    "mean": 0.1819
+   },
+   "treads": {
+    "n": 16,
+    "min": 0.27,
+    "max": 0.29,
+    "mean": 0.2794
+   },
+   "headroom": null,
+   "width": {
+    "n": 16,
+    "min": 0.94,
+    "max": 0.94,
+    "mean": 0.94
+   },
+   "total_rise": 3.092,
+   "riser_list": [
+    0.1744,
+    0.1824,
+    0.1904,
+    0.1744,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1904,
+    0.1744,
+    0.1824,
+    0.1824,
+    0.1824,
+    0.1824
+   ],
+   "tread_list": [
+    0.28,
+    0.29,
+    0.27,
+    0.28,
+    0.28,
+    0.28,
+    0.28,
+    0.28,
+    0.28,
+    0.28,
+    0.28,
+    0.27,
+    0.28,
+    0.28,
+    0.28,
+    0.28
+   ]
+  },
+  "T04": {
+   "label": "Mercadinho exterior roof stair (Escada Leste, street -> market roof)",
+   "cat": "4_stairs",
+   "type": "stair",
+   "plateaus": [
+    {
+     "s0": 0.0,
+     "s1": 0.691,
+     "z": 1.3142,
+     "n": 70,
+     "hit": "TERRAIN_District_Zones",
+     "len": 0.701,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 0.701,
+     "s1": 0.972,
+     "z": 1.4932,
+     "n": 28,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.281,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 0.982,
+     "s1": 1.243,
+     "z": 1.6668,
+     "n": 27,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.271,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 1.253,
+     "s1": 1.523,
+     "z": 1.8404,
+     "n": 28,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 1.533,
+     "s1": 1.794,
+     "z": 2.014,
+     "n": 27,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.271,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 1.804,
+     "s1": 2.074,
+     "z": 2.1876,
+     "n": 28,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 2.084,
+     "s1": 2.345,
+     "z": 2.3612,
+     "n": 27,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.271,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 2.355,
+     "s1": 2.615,
+     "z": 2.5348,
+     "n": 27,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.27,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 2.625,
+     "s1": 2.896,
+     "z": 2.7084,
+     "n": 28,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.281,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 2.906,
+     "s1": 3.167,
+     "z": 2.882,
+     "n": 27,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.271,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 3.177,
+     "s1": 3.447,
+     "z": 3.0556,
+     "n": 28,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 3.457,
+     "s1": 3.718,
+     "z": 3.2292,
+     "n": 27,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.271,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 3.728,
+     "s1": 3.998,
+     "z": 3.4028,
+     "n": 28,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.28,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 4.008,
+     "s1": 4.269,
+     "z": 3.5764,
+     "n": 27,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.271,
+     "headroom": null,
+     "head_hit": null,
+     "width": null
+    },
+    {
+     "s0": 4.279,
+     "s1": 4.8,
+     "z": 3.75,
+     "n": 53,
+     "hit": "STAIR_District_Platforms",
+     "len": 0.531,
+     "headroom": null,
+     "head_hit": null,
+     "width": 4.3
+    }
+   ],
+   "risers": {
+    "n": 14,
+    "min": 0.1736,
+    "max": 0.179,
+    "mean": 0.174
+   },
+   "treads": {
+    "n": 13,
+    "min": 0.27,
+    "max": 0.281,
+    "mean": 0.2752
+   },
+   "headroom": null,
+   "width": null,
+   "total_rise": 2.4358,
+   "riser_list": [
+    0.179,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736,
+    0.1736
+   ],
+   "tread_list": [
+    0.281,
+    0.271,
+    0.28,
+    0.271,
+    0.28,
+    0.271,
+    0.27,
+    0.281,
+    0.271,
+    0.28,
+    0.271,
+    0.28,
+    0.271
+   ]
+  },
+  "M01": {
+   "label": "Mercadinho front room, E-W",
+   "cat": "6_mercadinho",
+   "type": "width",
+   "floor_z": 1.05,
+   "floor_hit": "BLD_M1_Mercadinho_Shell",
+   "widths": {
+    "0.3": {
+     "width": 8.2,
+     "plus": 4.0,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 4.2,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.0": {
+     "width": 8.2,
+     "plus": 4.0,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 4.2,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.675": {
+     "width": 8.2,
+     "plus": 4.0,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 4.2,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    }
+   },
+   "min_width": 8.2,
+   "clear_height": 2.5,
+   "ceiling_hit": "BLD_M1_Mercadinho_Shell"
+  },
+  "M02": {
+   "label": "Mercadinho front room, N-S (front zone, x=41.5)",
+   "cat": "6_mercadinho",
+   "type": "width",
+   "floor_z": 1.05,
+   "floor_hit": "BLD_M1_Mercadinho_Shell",
+   "widths": {
+    "0.3": {
+     "width": null,
+     "plus": 3.5,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.0": {
+     "width": null,
+     "plus": 3.5,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.675": {
+     "width": null,
+     "plus": 3.5,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": null,
+     "minus_hit": null
+    }
+   },
+   "min_width": null,
+   "clear_height": 2.5,
+   "ceiling_hit": "BLD_M1_Mercadinho_Shell"
+  },
+  "M03": {
+   "label": "Mercadinho: aisle front wall -> shelf run 1",
+   "cat": "6_mercadinho",
+   "type": "width",
+   "floor_z": 1.05,
+   "floor_hit": "BLD_M1_Mercadinho_Shell",
+   "widths": {
+    "0.3": {
+     "width": null,
+     "plus": 1.4,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.0": {
+     "width": null,
+     "plus": 1.4,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": null,
+     "minus_hit": null
+    },
+    "1.675": {
+     "width": null,
+     "plus": 1.4,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": null,
+     "minus_hit": null
+    }
+   },
+   "min_width": null,
+   "clear_height": 2.5,
+   "ceiling_hit": "BLD_M1_Mercadinho_Shell"
+  },
+  "M04": {
+   "label": "Mercadinho: aisle between shelf runs 1 and 2",
+   "cat": "6_mercadinho",
+   "type": "width",
+   "floor_z": 1.05,
+   "floor_hit": "BLD_M1_Mercadinho_Shell",
+   "widths": {
+    "0.3": {
+     "width": 1.4,
+     "plus": 0.65,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.75,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.0": {
+     "width": 1.4,
+     "plus": 0.65,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.75,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.675": {
+     "width": 1.4,
+     "plus": 0.65,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.75,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    }
+   },
+   "min_width": 1.4,
+   "clear_height": 2.5,
+   "ceiling_hit": "BLD_M1_Mercadinho_Shell"
+  },
+  "M05": {
+   "label": "Mercadinho: counter -> shelf run 1 west end",
+   "cat": "6_mercadinho",
+   "type": "width",
+   "floor_z": 1.05,
+   "floor_hit": "BLD_M1_Mercadinho_Shell",
+   "widths": {
+    "0.3": {
+     "width": 1.85,
+     "plus": 0.9,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.95,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.0": {
+     "width": 1.85,
+     "plus": 0.9,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 0.95,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.675": {
+     "width": 2.6,
+     "plus": 0.9,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 1.7,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    }
+   },
+   "min_width": 1.85,
+   "clear_height": 2.5,
+   "ceiling_hit": "BLD_M1_Mercadinho_Shell"
+  },
+  "M07": {
+   "label": "Mercadinho stockroom, N-S",
+   "cat": "6_mercadinho",
+   "type": "width",
+   "floor_z": 1.05,
+   "floor_hit": "BLD_M1_Mercadinho_Shell",
+   "widths": {
+    "0.3": {
+     "width": 2.0,
+     "plus": 1.0,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 1.0,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.0": {
+     "width": 2.0,
+     "plus": 1.0,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 1.0,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    },
+    "1.675": {
+     "width": 2.0,
+     "plus": 1.0,
+     "plus_hit": "BLD_M1_Mercadinho_Shell",
+     "minus": 1.0,
+     "minus_hit": "BLD_M1_Mercadinho_Shell"
+    }
+   },
+   "min_width": 2.0,
+   "clear_height": 2.5,
+   "ceiling_hit": "BLD_M1_Mercadinho_Shell"
+  },
+  "R01": {
+   "label": "Home balcony railing (top rail above balcony slab)",
+   "cat": "5_proportions",
+   "type": "rail",
+   "top_z": 6.525,
+   "top_hit": "BLD_Residential_001_Galvanized_Steel",
+   "floor_z": 5.5,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "height": 1.025
+  },
+  "R02": {
+   "label": "Home exterior stair handrail at y=20.5",
+   "cat": "5_proportions",
+   "type": "rail",
+   "top_z": 5.5932,
+   "top_hit": "BLD_Residential_001_Galvanized_Steel",
+   "floor_z": 4.9529,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "height": 0.6402
+  },
+  "R03": {
+   "label": "Home exterior stair handrail at y=22.5",
+   "cat": "5_proportions",
+   "type": "rail",
+   "top_z": 4.4829,
+   "top_hit": "BLD_Residential_001_Galvanized_Steel",
+   "floor_z": 3.6765,
+   "floor_hit": "BLD_Residential_001_Concrete_Gray",
+   "height": 0.8064
+  },
+  "R04": {
+   "label": "Alley parapet (Beco da Casa -> Rua Principal drop)",
+   "cat": "5_proportions",
+   "type": "rail",
+   "scan_floor_z": 2.43,
+   "barrier_dist": 0.396,
+   "barrier_hit": "ALLEY_Decals_001",
+   "barrier_at": [
+    25.0,
+    15.574
+   ],
+   "top_z": 3.9,
+   "top_hit": "TERRAIN_Stage1_Concrete_Gray",
+   "floor_z_at_barrier": 2.434,
+   "height": 1.466
+  },
+  "R05": {
+   "label": "Rua Principal downhill (south) wall/railing x=27",
+   "cat": "5_proportions",
+   "type": "rail",
+   "floor_z": 0.474,
+   "error": "no barrier within 30 m"
+  },
+  "R06": {
+   "label": "Rua Principal downhill (south) wall/railing x=40",
+   "cat": "5_proportions",
+   "type": "rail",
+   "scan_floor_z": 0.49,
+   "barrier_dist": 1.6,
+   "barrier_hit": "NEW_S4_Walls",
+   "barrier_at": [
+    40.0,
+    6.87
+   ],
+   "top_z": 4.468,
+   "top_hit": "NEW_S4_Walls",
+   "floor_z_at_barrier": 0.518,
+   "height": 3.95
+  },
+  "L01": {
+   "label": "Door_Front threshold: alley / sill / ground floor",
+   "cat": "5_proportions",
+   "type": "levels",
+   "points": [
+    {
+     "name": "alley",
+     "p": [
+      25.43,
+      16.9
+     ],
+     "z": 2.43,
+     "hit": "TERRAIN_Stage1_Pavement_Worn"
+    },
+    {
+     "name": "sill",
+     "p": [
+      25.43,
+      17.55
+     ],
+     "z": 2.44,
+     "hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    {
+     "name": "inside",
+     "p": [
+      25.43,
+      18.3
+     ],
+     "z": 2.42,
+     "hit": "BLD_Residential_001_Int_Floor"
+    }
+   ],
+   "steps": [
+    {
+     "from": "alley",
+     "to": "sill",
+     "delta": 0.01
+    },
+    {
+     "from": "sill",
+     "to": "inside",
+     "delta": -0.02
+    }
+   ]
+  },
+  "L02": {
+   "label": "Mercadinho entrance: street / threshold / shop floor",
+   "cat": "5_proportions",
+   "type": "levels",
+   "points": [
+    {
+     "name": "street",
+     "p": [
+      42.9,
+      11.6
+     ],
+     "z": 1.0062,
+     "hit": "TERRAIN_District_Zones"
+    },
+    {
+     "name": "sill",
+     "p": [
+      42.9,
+      12.55
+     ],
+     "z": 1.03,
+     "hit": "BLD_M1_Mercadinho_Shell"
+    },
+    {
+     "name": "inside",
+     "p": [
+      42.9,
+      13.3
+     ],
+     "z": 1.05,
+     "hit": "BLD_M1_Mercadinho_Shell"
+    }
+   ],
+   "steps": [
+    {
+     "from": "street",
+     "to": "sill",
+     "delta": 0.0238
+    },
+    {
+     "from": "sill",
+     "to": "inside",
+     "delta": 0.02
+    }
+   ]
+  },
+  "L03": {
+   "label": "Door_East: exterior landing / upper hall",
+   "cat": "5_proportions",
+   "type": "levels",
+   "points": [
+    {
+     "name": "landing",
+     "p": [
+      30.55,
+      19.4
+     ],
+     "z": 5.5,
+     "hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    {
+     "name": "inside",
+     "p": [
+      29.4,
+      19.4
+     ],
+     "z": 5.5,
+     "hit": "BLD_Residential_001_Concrete_Gray"
+    }
+   ],
+   "steps": [
+    {
+     "from": "landing",
+     "to": "inside",
+     "delta": 0.0
+    }
+   ]
+  },
+  "L04": {
+   "label": "Gate_Balcony: balcony / upper hall",
+   "cat": "5_proportions",
+   "type": "levels",
+   "points": [
+    {
+     "name": "balcony",
+     "p": [
+      27.93,
+      17.15
+     ],
+     "z": 5.5,
+     "hit": "BLD_Residential_001_Concrete_Gray"
+    },
+    {
+     "name": "inside",
+     "p": [
+      27.93,
+      18.3
+     ],
+     "z": 5.5,
+     "hit": "BLD_Residential_001_Concrete_Gray"
+    }
+   ],
+   "steps": [
+    {
+     "from": "balcony",
+     "to": "inside",
+     "delta": 0.0
+    }
+   ]
+  }
+ },
+ "windows_home": [
+  {
+   "level": "ground",
+   "x": [
+    26.56,
+    27.44
+   ],
+   "y": [
+    17.7,
+    17.72
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.98,
+   "sill": 1.04,
+   "head": 2.02,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.345
+  },
+  {
+   "level": "ground",
+   "x": [
+    28.66,
+    28.94
+   ],
+   "y": [
+    17.7,
+    17.72
+   ],
+   "glass_w": 0.28,
+   "glass_h": 0.23,
+   "sill": 2.24,
+   "head": 2.47,
+   "eye_in_glass": false,
+   "eye_minus_head": -0.795
+  },
+  {
+   "level": "upper",
+   "x": [
+    24.56,
+    25.44
+   ],
+   "y": [
+    17.7,
+    17.72
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.88,
+   "sill": 0.86,
+   "head": 1.74,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.065
+  },
+  {
+   "level": "upper",
+   "x": [
+    29.88,
+    29.9
+   ],
+   "y": [
+    22.46,
+    23.34
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.88,
+   "sill": 0.86,
+   "head": 1.74,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.065
+  },
+  {
+   "level": "third (inaccessible)",
+   "x": [
+    27.86,
+    28.74
+   ],
+   "y": [
+    17.7,
+    17.72
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.88,
+   "sill": 0.66,
+   "head": 1.54,
+   "eye_in_glass": false,
+   "eye_minus_head": 0.135
+  },
+  {
+   "level": "third (inaccessible)",
+   "x": [
+    29.88,
+    29.9
+   ],
+   "y": [
+    21.66,
+    22.54
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.88,
+   "sill": 0.66,
+   "head": 1.54,
+   "eye_in_glass": false,
+   "eye_minus_head": 0.135
+  },
+  {
+   "level": "ground",
+   "x": [
+    22.96,
+    23.84
+   ],
+   "y": [
+    17.7,
+    17.72
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.98,
+   "sill": 1.04,
+   "head": 2.02,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.345
+  },
+  {
+   "level": "upper",
+   "x": [
+    23.06,
+    23.74
+   ],
+   "y": [
+    17.7,
+    17.72
+   ],
+   "glass_w": 0.68,
+   "glass_h": 0.88,
+   "sill": 0.86,
+   "head": 1.74,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.065
+  },
+  {
+   "level": "ground",
+   "x": [
+    22.7,
+    22.72
+   ],
+   "y": [
+    19.06,
+    20.14
+   ],
+   "glass_w": 1.08,
+   "glass_h": 0.98,
+   "sill": 1.04,
+   "head": 2.02,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.345
+  },
+  {
+   "level": "ground",
+   "x": [
+    22.7,
+    22.72
+   ],
+   "y": [
+    22.46,
+    23.34
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.98,
+   "sill": 1.04,
+   "head": 2.02,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.345
+  },
+  {
+   "level": "upper",
+   "x": [
+    22.7,
+    22.72
+   ],
+   "y": [
+    18.66,
+    19.54
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.88,
+   "sill": 0.86,
+   "head": 1.74,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.065
+  },
+  {
+   "level": "upper",
+   "x": [
+    22.7,
+    22.72
+   ],
+   "y": [
+    20.51,
+    21.09
+   ],
+   "glass_w": 0.58,
+   "glass_h": 0.58,
+   "sill": 0.96,
+   "head": 1.54,
+   "eye_in_glass": false,
+   "eye_minus_head": 0.135
+  },
+  {
+   "level": "upper",
+   "x": [
+    22.7,
+    22.72
+   ],
+   "y": [
+    22.66,
+    23.54
+   ],
+   "glass_w": 0.88,
+   "glass_h": 0.88,
+   "sill": 0.86,
+   "head": 1.74,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.065
+  },
+  {
+   "level": "ground",
+   "x": [
+    23.86,
+    24.54
+   ],
+   "y": [
+    24.88,
+    24.9
+   ],
+   "glass_w": 0.68,
+   "glass_h": 0.68,
+   "sill": 1.24,
+   "head": 1.92,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.245
+  },
+  {
+   "level": "ground",
+   "x": [
+    25.66,
+    26.34
+   ],
+   "y": [
+    24.88,
+    24.9
+   ],
+   "glass_w": 0.68,
+   "glass_h": 0.68,
+   "sill": 1.24,
+   "head": 1.92,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.245
+  },
+  {
+   "level": "ground",
+   "x": [
+    27.46,
+    27.89
+   ],
+   "y": [
+    24.88,
+    24.9
+   ],
+   "glass_w": 0.43,
+   "glass_h": 0.48,
+   "sill": 1.54,
+   "head": 2.02,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.345
+  },
+  {
+   "level": "upper",
+   "x": [
+    23.66,
+    24.34
+   ],
+   "y": [
+    24.88,
+    24.9
+   ],
+   "glass_w": 0.68,
+   "glass_h": 0.58,
+   "sill": 0.96,
+   "head": 1.54,
+   "eye_in_glass": false,
+   "eye_minus_head": 0.135
+  },
+  {
+   "level": "upper",
+   "x": [
+    26.86,
+    27.54
+   ],
+   "y": [
+    24.88,
+    24.9
+   ],
+   "glass_w": 0.68,
+   "glass_h": 0.88,
+   "sill": 0.86,
+   "head": 1.74,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.065
+  },
+  {
+   "level": "third (inaccessible)",
+   "x": [
+    28.66,
+    29.34
+   ],
+   "y": [
+    24.88,
+    24.9
+   ],
+   "glass_w": 0.68,
+   "glass_h": 0.88,
+   "sill": 0.66,
+   "head": 1.54,
+   "eye_in_glass": false,
+   "eye_minus_head": 0.135
+  },
+  {
+   "level": "ground",
+   "x": [
+    29.88,
+    29.9
+   ],
+   "y": [
+    18.16,
+    18.84
+   ],
+   "glass_w": 0.68,
+   "glass_h": 0.38,
+   "sill": 1.64,
+   "head": 2.02,
+   "eye_in_glass": true,
+   "eye_minus_head": -0.345
+  }
+ ],
+ "mercadinho_fixtures": {
+  "floor_z": 1.05,
+  "fixtures": [
+   {
+    "top_z": 3.05,
+    "height": 2.0,
+    "x": [
+     40.3,
+     45.5
+    ],
+    "y": [
+     12.4,
+     12.7
+    ],
+    "w": 5.2,
+    "d": 0.3,
+    "kind": "other"
+   },
+   {
+    "top_z": 3.05,
+    "height": 2.0,
+    "x": [
+     40.4,
+     45.4
+    ],
+    "y": [
+     12.28,
+     12.4
+    ],
+    "w": 5.0,
+    "d": 0.12,
+    "kind": "other"
+   },
+   {
+    "top_z": 2.05,
+    "height": 1.0,
+    "x": [
+     39.85,
+     40.55
+    ],
+    "y": [
+     15.0,
+     17.8
+    ],
+    "w": 0.7,
+    "d": 2.8,
+    "kind": "counter"
+   },
+   {
+    "top_z": 2.85,
+    "height": 1.8,
+    "x": [
+     42.4,
+     48.4
+    ],
+    "y": [
+     15.6,
+     16.1
+    ],
+    "w": 6.0,
+    "d": 0.5,
+    "kind": "shelf run"
+   },
+   {
+    "top_z": 2.85,
+    "height": 1.8,
+    "x": [
+     42.4,
+     48.4
+    ],
+    "y": [
+     17.6,
+     18.1
+    ],
+    "w": 6.0,
+    "d": 0.5,
+    "kind": "shelf run"
+   },
+   {
+    "top_z": 2.95,
+    "height": 1.9,
+    "x": [
+     48.0,
+     48.65
+    ],
+    "y": [
+     13.2,
+     14.6
+    ],
+    "w": 0.65,
+    "d": 1.4,
+    "kind": "cooler"
+   },
+   {
+    "top_z": 2.95,
+    "height": 1.9,
+    "x": [
+     48.0,
+     48.65
+    ],
+    "y": [
+     14.9,
+     16.3
+    ],
+    "w": 0.65,
+    "d": 1.4,
+    "kind": "cooler"
+   },
+   {
+    "top_z": 3.15,
+    "height": 2.1,
+    "x": [
+     44.2,
+     45.1
+    ],
+    "y": [
+     17.48,
+     17.72
+    ],
+    "w": 0.9,
+    "d": 0.24,
+    "kind": "door leaf"
+   },
+   {
+    "top_z": 3.15,
+    "height": 2.1,
+    "x": [
+     48.94,
+     49.005
+    ],
+    "y": [
+     14.2,
+     15.1
+    ],
+    "w": 0.065,
+    "d": 0.9,
+    "kind": "flat panel (door leaf / decal)"
+   }
+  ],
+  "clashes": [
+   {
+    "a": "counter @x39.85-40.55 y15.00-17.80",
+    "b": "partition (front room / stockroom)",
+    "overlap_x": 0.7,
+    "overlap_y": 0.2
+   },
+   {
+    "a": "shelf run @x42.40-48.40 y15.60-16.10",
+    "b": "cooler @x48.00-48.65 y14.90-16.30",
+    "overlap_x": 0.4,
+    "overlap_y": 0.5
+   },
+   {
+    "a": "shelf run @x42.40-48.40 y17.60-18.10",
+    "b": "partition (front room / stockroom)",
+    "overlap_x": 6.0,
+    "overlap_y": 0.1
+   }
+  ]
+ },
+ "door_leaves": {
+  "BLD_Residential_001_Door_Front": {
+   "w": 0.86,
+   "h": 2.21,
+   "bottom_z": 2.43,
+   "top_z": 4.64
+  },
+  "BLD_Residential_001_Door_East": {
+   "w": 0.76,
+   "h": 2.06,
+   "bottom_z": 5.52,
+   "top_z": 7.58
+  },
+  "BLD_Residential_001_Gate_Balcony": {
+   "w": 1.06,
+   "h": 2.06,
+   "bottom_z": 5.52,
+   "top_z": 7.58
+  },
+  "BLD_Residential_004_Steel_Door_Blue": {
+   "w": 0.86,
+   "h": 2.18,
+   "bottom_z": 2.41,
+   "top_z": 4.59
+  }
+ }
+}
