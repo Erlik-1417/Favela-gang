@@ -1,0 +1,100 @@
+scene camera component: Favela.HybridCameraV2 target=Player controller=Player
+settle per segment: 4 s
+variant P3: production HybridCameraV2 as serialized in scene Assets/Favela/Scenes/FavelaCompositionV2IntegratedR2_CameraR1.unity
+HybridCameraV2.CastNoSelf present: True
+mannequin runtime bounds: height=1,8000 soles=0,0000 renderers=27 colliders=0
+player collider: Player type=CharacterController layer=0 enabled=True trigger=False height=1,8 radius=0,3 center=(0.00, 0.90, 0.00) skin=0,02
+body renderer: Player/PlayerMannequin_180cm/Foot_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Ankle_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Shin_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Knee_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Thigh_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Foot_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Ankle_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Shin_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Knee_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Thigh_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Pelvis hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Abdomen hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Chest hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Neck hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Head hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Brow hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Nose hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_L/Shoulder_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_L/UpperArm_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_L/Elbow_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_L/Forearm_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_L/Hand_L hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_R/Shoulder_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_R/UpperArm_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_R/Elbow_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_R/Forearm_R hasCollider=False
+body renderer: Player/PlayerMannequin_180cm/Arm_R/Hand_R hasCollider=False
+open_street_rua_principal: spawn Unity (-24.000, 0.952, -10.500) yaw -90,0 ground snapped +0,078 m from the guess; doors open: 
+doorway_front_outbound: spawn Unity (-25.450, 2.450, -19.200) yaw 0,0 ground snapped +0,000 m from the guess; doors open: Door_Front
+doorway_front_inbound: spawn Unity (-25.450, 2.460, -16.400) yaw -180,0 ground snapped -0,010 m from the guess; doors open: Door_Front
+interior_ground_room: spawn Unity (-24.000, 2.450, -20.000) yaw -90,0 ground snapped +0,000 m from the guess; doors open: 
+interior_upper_corridor: spawn Unity (-29.330, 5.530, -20.550) yaw 90,0 ground snapped -0,200 m from the guess; doors open: 
+interior_stair_up: spawn Unity (-28.960, 3.159, -24.400) yaw 0,0 ground snapped -0,709 m from the guess; doors open: 
+interior_stair_down: spawn Unity (-28.960, 5.530, -20.750) yaw -180,0 ground snapped -0,200 m from the guess; doors open: 
+alley_east: spawn Unity (-23.400, 2.460, -16.300) yaw -90,0 ground snapped -0,010 m from the guess; doors open: 
+mercadinho_se_corner: spawn Unity (-47.500, 0.993, -11.000) yaw -90,0 ground snapped -0,063 m from the guess; doors open: 
+roof_stair_up: spawn Unity (-53.900, 1.342, -18.200) yaw 90,0 ground snapped -0,112 m from the guess; doors open: 
+roof_stair_down: spawn Unity (-48.000, 3.780, -18.200) yaw -90,0 ground snapped +0,020 m from the guess; doors open: 
+--- SnapLog (first 12, production cap) ---
+doorway_front_inbound/S_back/act: t=123,35s player(25,45,15,94,y2,45) distance 1,00->0,30 want 0,00 desired 3,40 extraPitch 14 shoulder 0,00
+doorway_front_inbound/idle_yawSweep/act: t=148,15s player(25,45,16,40,y2,45) distance 3,02->2,89 want 2,69 desired 3,40 extraPitch 1 shoulder 0,45
+interior_ground_room/W_run/settle: t=162,67s player(24,00,20,00,y2,45) distance 2,56->1,12 want 0,94 desired 2,56 extraPitch 0 shoulder 0,34
+interior_ground_room/W_run/act: t=168,57s player(28,91,19,70,y2,44) distance 1,85->0,62 want 0,28 desired 2,84 extraPitch 14 shoulder 0,01
+interior_ground_room/idle_yawSweep/settle: t=192,93s player(24,00,20,00,y2,45) distance 2,42->1,10 want 0,93 desired 2,42 extraPitch 0 shoulder 0,32
+interior_upper_corridor/idle/settle: t=199,47s player(29,33,20,55,y5,53) distance 2,52->0,30 want 0,09 desired 2,54 extraPitch 0 shoulder 0,31
+interior_upper_corridor/idle_yawSweep/settle: t=237,53s player(29,33,20,55,y5,53) distance 1,54->0,30 want 0,09 desired 2,30 extraPitch 2 shoulder 0,24
+interior_stair_up/idle/settle: t=244,07s player(28,96,24,40,y3,16) distance 1,87->0,30 want 0,01 desired 2,33 extraPitch 0 shoulder 0,28
+interior_stair_up/W_run/settle: t=256,53s player(28,96,24,40,y3,16) distance 0,71->0,30 want 0,03 desired 2,30 extraPitch 23 shoulder 0,08
+interior_stair_up/S_back/settle: t=262,17s player(28,96,24,40,y3,16) distance 0,57->0,30 want 0,06 desired 2,33 extraPitch 36 shoulder 0,05
+interior_stair_up/idle_yawSweep/settle: t=284,77s player(28,96,24,40,y3,16) distance 1,03->0,29 want 0,03 desired 2,43 extraPitch 21 shoulder 0,28
+interior_stair_down/idle/settle: t=291,32s player(29,05,20,61,y5,52) distance 0,41->0,24 want 0,04 desired 2,69 extraPitch 37 shoulder 0,31
+--- captures ---
+P3_open_street_rua_principal_idle_t1.9
+P3_open_street_rua_principal_W_walk_t0.7
+P3_open_street_rua_principal_W_walk_t1.5
+P3_open_street_rua_principal_W_run_t1.2
+P3_doorway_front_outbound_idle_t1.9
+P3_doorway_front_outbound_W_walk_t0.7
+P3_doorway_front_outbound_W_walk_t1.5
+P3_doorway_front_outbound_W_run_t1.2
+P3_doorway_front_inbound_idle_t1.9
+P3_doorway_front_inbound_W_walk_t0.7
+P3_doorway_front_inbound_W_walk_t1.5
+P3_doorway_front_inbound_W_run_t1.2
+P3_interior_ground_room_idle_t1.9
+P3_interior_ground_room_W_walk_t0.7
+P3_interior_ground_room_W_walk_t1.5
+P3_interior_ground_room_W_run_t1.2
+P3_interior_upper_corridor_idle_t1.9
+P3_interior_upper_corridor_W_walk_t0.7
+P3_interior_upper_corridor_W_walk_t0.9
+P3_interior_upper_corridor_W_run_t0.7
+P3_interior_stair_up_idle_t1.9
+P3_interior_stair_up_W_walk_t0.7
+P3_interior_stair_up_W_walk_t1.2
+P3_interior_stair_up_W_run_t1.0
+P3_interior_stair_down_idle_t1.9
+P3_interior_stair_down_W_walk_t0.7
+P3_interior_stair_down_W_walk_t1.2
+P3_alley_east_idle_t1.9
+P3_alley_east_W_walk_t0.7
+P3_alley_east_W_walk_t1.5
+P3_alley_east_W_run_t1.2
+P3_mercadinho_se_corner_idle_t1.9
+P3_mercadinho_se_corner_W_walk_t0.7
+P3_mercadinho_se_corner_W_walk_t1.5
+P3_mercadinho_se_corner_W_run_t1.2
+P3_roof_stair_up_idle_t1.9
+P3_roof_stair_up_W_walk_t0.7
+P3_roof_stair_up_W_walk_t1.5
+P3_roof_stair_up_W_run_t1.2
+P3_roof_stair_down_idle_t1.9
+P3_roof_stair_down_W_walk_t0.7
+P3_roof_stair_down_W_walk_t1.2

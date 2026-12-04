@@ -145,7 +145,7 @@ namespace Favela
                 if (!resolved)
                 {
                     float len = offset.magnitude;
-                    if (Physics.SphereCast(pivot, collisionRadius, offset / len, out var hit, len + collisionPadding, ~0, QueryTriggerInteraction.Ignore))
+                    if (CastNoSelf(pivot, collisionRadius, offset / len, out var hit, len + collisionPadding, ~0, QueryTriggerInteraction.Ignore))
                     {
                         float safe = Mathf.Max(minDistance, hit.distance - collisionPadding);
                         offset *= Mathf.Clamp01(safe / len);
@@ -176,7 +176,26 @@ namespace Favela
         bool Blocked(Vector3 from, Vector3 offset)
         {
             float len = offset.magnitude;
-            return len > 0.001f && Physics.SphereCast(from, collisionRadius, offset / len, out _, len + collisionPadding, ~0, QueryTriggerInteraction.Ignore);
+            return len > 0.001f && CastNoSelf(from, collisionRadius, offset / len, out _, len + collisionPadding, ~0, QueryTriggerInteraction.Ignore);
+        }
+
+        // Physics.SphereCast that ignores the target's own colliders (its CharacterController and any child collider). Without this the
+        // look-ahead fit, cast back from in front of a walking player, hit the player's own capsule (A-TEMP-CAMERA-01).
+        readonly RaycastHit[] castBuffer = new RaycastHit[32];
+
+        bool CastNoSelf(Vector3 origin, float radius, Vector3 direction, out RaycastHit hit, float maxDistance, int layerMask, QueryTriggerInteraction triggers)
+        {
+            hit = default;
+            float best = float.MaxValue;
+            int n = Physics.SphereCastNonAlloc(origin, radius, direction, castBuffer, maxDistance, layerMask, triggers);
+            for (int i = 0; i < n; i++)
+            {
+                var h = castBuffer[i];
+                if (h.collider == null || (target != null && h.collider.transform.IsChildOf(target))) continue;
+                if (h.distance <= 0f && h.point == Vector3.zero) continue;   // initial overlap: Physics.SphereCast ignores these too
+                if (h.distance < best) { best = h.distance; hit = h; }
+            }
+            return best < float.MaxValue;
         }
 
         /// <summary>Where the pivot will be in <c>lookAheadTime</c> seconds at the current velocity (stopped at the first wall).</summary>
@@ -187,7 +206,7 @@ namespace Favela
             Vector3 step = v * lookAheadTime;
             float len = step.magnitude;
             if (len < 0.05f) return pivot;
-            if (Physics.SphereCast(pivot, 0.25f, step / len, out var h, len, ~0, QueryTriggerInteraction.Ignore)) return pivot + step / len * Mathf.Max(0f, h.distance - 0.05f);
+            if (CastNoSelf(pivot, 0.25f, step / len, out var h, len, ~0, QueryTriggerInteraction.Ignore)) return pivot + step / len * Mathf.Max(0f, h.distance - 0.05f);
             return pivot + step;
         }
         readonly Collider[] overlapBuffer = new Collider[8];
@@ -197,14 +216,14 @@ namespace Favela
         {
             if (ownCollider == null) ownCollider = target.GetComponent<Collider>();
             int n = Physics.OverlapSphereNonAlloc(p, 0.12f, overlapBuffer, ~0, QueryTriggerInteraction.Ignore);
-            for (int i = 0; i < n; i++) if (overlapBuffer[i] != ownCollider) return true;
+            for (int i = 0; i < n; i++) if (overlapBuffer[i] != ownCollider && !(target != null && overlapBuffer[i].transform.IsChildOf(target))) return true;
             return false;
         }
 
         /// <summary>Distance (up to <paramref name="want"/>) that is free along <paramref name="dir"/> from the pivot.</summary>
         float Fit(Vector3 pivot, Vector3 dir, float want)
         {
-            if (Physics.SphereCast(pivot, collisionRadius + feelerExtraRadius, dir, out var hit, want + collisionPadding, ~0, QueryTriggerInteraction.Ignore))
+            if (CastNoSelf(pivot, collisionRadius + feelerExtraRadius, dir, out var hit, want + collisionPadding, ~0, QueryTriggerInteraction.Ignore))
                 return Mathf.Clamp(hit.distance - collisionPadding, 0f, want);
             return want;
         }

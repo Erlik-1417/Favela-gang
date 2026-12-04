@@ -1,0 +1,40 @@
+scene camera component: Favela.HybridCameraV2 target=Player controller=Player
+variant C: lookAheadTime set to 0 in memory
+player collider: Player type=CharacterController layer=0 enabled=True trigger=False height=1,8 radius=0,3 center=(0.00, 0.90, 0.00) skin=0,02
+body renderer: Player/PlayerBody hasCollider=False
+body renderer: Player/PlayerFacingMarker hasCollider=False
+--- SnapLog (first 12, production cap) ---
+confined_corner_pocket/idle_yawSweep/act: t=54,25s player(3,60,-5,30,y0,02) distance 2,42->2,04 want 1,66 desired 3,40 extraPitch 0 shoulder 0,45
+outside_corner_wallA/D_right/act: t=104,48s player(2,36,-4,20,y0,02) distance 3,13->1,00 want 0,81 desired 3,40 extraPitch 4 shoulder 0,00
+outside_corner_wallA/D_right/act: t=105,52s player(0,71,-4,21,y0,02) distance 0,89->0,30 want 3,40 desired 3,40 extraPitch 37 shoulder 0,01
+stairs_up/idle/settle: t=114,58s player(0,00,-4,60,y0,02) distance 2,29->1,49 want 1,34 desired 3,40 extraPitch 19 shoulder 0,45
+stairs_up/W_walk/act: t=119,75s player(0,00,-5,32,y0,16) distance 3,05->2,26 want 1,97 desired 3,40 extraPitch -5 shoulder 0,30
+stairs_up/W_run/settle: t=122,30s player(0,00,-4,60,y0,02) distance 3,34->1,30 want 1,16 desired 3,40 extraPitch 0 shoulder 0,45
+stairs_up/W_run/act: t=124,15s player(0,00,-5,46,y0,19) distance 3,21->2,37 want 2,10 desired 3,75 extraPitch -6 shoulder 0,22
+stairs_up/S_back/settle: t=125,80s player(0,00,-4,60,y0,03) distance 3,73->1,42 want 1,25 desired 3,40 extraPitch 0 shoulder 0,45
+stairs_up/A_left/settle: t=129,33s player(0,00,-4,60,y0,03) distance 3,40->1,53 want 1,28 desired 3,40 extraPitch 0 shoulder 0,44
+stairs_up/A_left/act: t=131,13s player(0,38,-4,60,y0,02) distance 2,84->0,51 want 0,29 desired 3,40 extraPitch 0 shoulder 0,45
+stairs_up/D_right/settle: t=132,67s player(0,00,-4,60,y0,03) distance 3,32->1,41 want 1,28 desired 3,40 extraPitch 15 shoulder 0,44
+stairs_up/D_right/act: t=134,43s player(-0,32,-4,60,y0,02) distance 3,08->1,36 want 1,18 desired 3,40 extraPitch -4 shoulder 0,00
+--- captures ---
+C_open_ground_idle_t1.9
+C_open_ground_W_walk_t0.7
+C_open_ground_W_walk_t1.5
+C_open_ground_W_run_t1.2
+C_confined_corner_pocket_idle_t1.9
+C_confined_corner_pocket_W_walk_t0.7
+C_confined_corner_pocket_W_walk_t0.9
+C_confined_corner_pocket_W_run_t0.7
+C_doorway_idle_t1.9
+C_doorway_W_walk_t0.7
+C_doorway_W_walk_t1.5
+C_doorway_W_run_t1.2
+C_outside_corner_wallA_idle_t1.9
+C_outside_corner_wallA_W_walk_t0.7
+C_outside_corner_wallA_W_walk_t1.5
+C_outside_corner_wallA_W_run_t1.2
+C_stairs_up_idle_t1.9
+C_stairs_up_W_walk_t0.7
+C_stairs_up_W_walk_t1.5
+C_stairs_up_W_run_t1.2
+C_stairs_down_W_walk_t1.2
