@@ -1,0 +1,1263 @@
+{
+ "r1": {
+  "file": "favela_neighborhood_composition_v2_integrated_r1.blend",
+  "md5": "7fd203177b768b722ae0deb12b85c304"
+ },
+ "r2": {
+  "file": "favela_neighborhood_composition_v2_integrated_r2.blend",
+  "md5": "ff6f234f62e29eb3bd38784a65a9919e"
+ },
+ "compare_r2_vs_r1": {
+  "objects_changed": {
+   "BLD_Residential_001_Brick_Red": {
+    "fields": [],
+    "vertices_changed": [
+     630,
+     631,
+     632,
+     633,
+     634,
+     635,
+     642,
+     643,
+     644,
+     645,
+     646,
+     647,
+     702,
+     703,
+     704,
+     705,
+     706,
+     707,
+     714,
+     715,
+     716,
+     717,
+     718,
+     719,
+     726,
+     727,
+     728,
+     729,
+     730,
+     731,
+     738,
+     739,
+     740,
+     741,
+     742,
+     743,
+     846,
+     847,
+     848,
+     849,
+     850,
+     851,
+     858,
+     859,
+     860,
+     861,
+     862,
+     863,
+     894,
+     895,
+     896,
+     897,
+     898,
+     899,
+     906,
+     907,
+     908,
+     909,
+     910,
+     911,
+     918,
+     919,
+     920,
+     921,
+     922,
+     923,
+     930,
+     931,
+     932,
+     933,
+     934,
+     935
+    ],
+    "normals_changed_gt_1e-5": 0
+   },
+   "BLD_Residential_001_Concrete_Gray": {
+    "fields": [],
+    "vertices_changed": [
+     1590,
+     1591,
+     1592,
+     1593,
+     1594,
+     1595,
+     1596,
+     1597,
+     1598,
+     1599,
+     1600,
+     1601,
+     1602,
+     1603,
+     1604,
+     1605,
+     1606,
+     1607,
+     1608,
+     1609,
+     1610,
+     1611,
+     1612,
+     1613,
+     1614,
+     1615,
+     1616,
+     1617,
+     1618,
+     1619,
+     1626,
+     1627,
+     1628,
+     1629,
+     1630,
+     1631
+    ],
+    "normals_changed_gt_1e-5": 0
+   }
+  },
+  "materials_changed": [],
+  "images_file_changed": [],
+  "images_unresolved_b": []
+ },
+ "checks": {
+  "only_two_objects_changed": true,
+  "no_field_changes": true,
+  "no_normals_changed": true,
+  "concrete_gray_delta_equals_36_logged": true,
+  "brick_red_delta_equals_72_logged": true,
+  "materials_unchanged": true,
+  "images_unchanged_and_resolved": true,
+  "mercadinho_bit_identical": true,
+  "hf_sw_mid_columns_bit_identical": true,
+  "object_count_208": true,
+  "edited_islands_closed": true,
+  "no_coplanar_pair_involving_edited_meshes": true,
+  "no_exposed_coplanar_pair": true,
+  "brick_caps_6_fully_seated": true,
+  "no_new_overlaps": true,
+  "ne_column_cable_clearance_gt_5mm_no_overlap": true,
+  "all_edited_cable_clearance_positive": true,
+  "r1_md5_unchanged": true
+ },
+ "hf_column_vertex_count_checked": 50,
+ "edited_islands": {
+  "Concrete_Gray#67": {
+   "open_edges": 0,
+   "faces": 26,
+   "verts": 24
+  },
+  "Concrete_Gray#66": {
+   "open_edges": 0,
+   "faces": 26,
+   "verts": 24
+  },
+  "Brick_Red#26": {
+   "open_edges": 0,
+   "faces": 26,
+   "verts": 24
+  },
+  "Brick_Red#29": {
+   "open_edges": 0,
+   "faces": 26,
+   "verts": 24
+  },
+  "Brick_Red#30": {
+   "open_edges": 0,
+   "faces": 26,
+   "verts": 24
+  },
+  "Brick_Red#35": {
+   "open_edges": 0,
+   "faces": 26,
+   "verts": 24
+  },
+  "Brick_Red#37": {
+   "open_edges": 0,
+   "faces": 26,
+   "verts": 24
+  },
+  "Brick_Red#38": {
+   "open_edges": 0,
+   "faces": 26,
+   "verts": 24
+  }
+ },
+ "coplanar_pairs_r2": [
+  {
+   "plane": "Y+ 25.0",
+   "a": [
+    "Paint_Turquoise",
+    544,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    496,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    29.788,
+    29.992001
+   ],
+   "z": [
+    5.508,
+    6.292
+   ],
+   "area_m2": 0.15994,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1780"
+   ]
+  },
+  {
+   "plane": "Y+ 25.0",
+   "a": [
+    "Paint_Turquoise",
+    544,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    508,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    29.788,
+    29.992001
+   ],
+   "z": [
+    6.308,
+    6.392
+   ],
+   "area_m2": 0.01714,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1780"
+   ]
+  },
+  {
+   "plane": "Y+ 25.0",
+   "a": [
+    "Paint_Turquoise",
+    544,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    526,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    29.788,
+    29.992001
+   ],
+   "z": [
+    6.408,
+    7.092
+   ],
+   "area_m2": 0.13954,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1780"
+   ]
+  },
+  {
+   "plane": "Y+ 25.0",
+   "a": [
+    "Paint_Turquoise",
+    544,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    538,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    29.788,
+    29.992001
+   ],
+   "z": [
+    7.108,
+    7.292
+   ],
+   "area_m2": 0.03754,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1780"
+   ]
+  },
+  {
+   "plane": "Y+ 25.0",
+   "a": [
+    "Paint_Turquoise",
+    544,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    544,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    29.788,
+    29.992001
+   ],
+   "z": [
+    7.308,
+    8.292
+   ],
+   "area_m2": 0.20074,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1780"
+   ]
+  },
+  {
+   "plane": "X+ 30.0",
+   "a": [
+    "Paint_Turquoise",
+    545,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    497,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    24.788002,
+    24.992001
+   ],
+   "z": [
+    5.508,
+    6.292
+   ],
+   "area_m2": 0.15993,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1781"
+   ]
+  },
+  {
+   "plane": "X+ 30.0",
+   "a": [
+    "Paint_Turquoise",
+    545,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    509,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    24.788002,
+    24.992001
+   ],
+   "z": [
+    6.308,
+    6.392
+   ],
+   "area_m2": 0.01714,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1781"
+   ]
+  },
+  {
+   "plane": "X+ 30.0",
+   "a": [
+    "Paint_Turquoise",
+    545,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    527,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    24.788002,
+    24.992001
+   ],
+   "z": [
+    6.408,
+    7.092
+   ],
+   "area_m2": 0.13954,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1781"
+   ]
+  },
+  {
+   "plane": "X+ 30.0",
+   "a": [
+    "Paint_Turquoise",
+    545,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    539,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    24.788002,
+    24.992001
+   ],
+   "z": [
+    7.108,
+    7.292
+   ],
+   "area_m2": 0.03754,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1781"
+   ]
+  },
+  {
+   "plane": "X+ 30.0",
+   "a": [
+    "Paint_Turquoise",
+    545,
+    "M_Paint_Turquoise"
+   ],
+   "b": [
+    "Plaster_Old_White",
+    545,
+    "M_Paint_OffWhite"
+   ],
+   "u": [
+    24.788002,
+    24.992001
+   ],
+   "z": [
+    7.308,
+    8.292
+   ],
+   "area_m2": 0.20073,
+   "exposed_fraction": 0.0,
+   "occluded_by": [
+    "Concrete_Gray:1781"
+   ]
+  }
+ ],
+ "coplanar_summary": {
+  "raw_pairs": 10,
+  "raw_pairs_involving_edited_meshes": 0,
+  "exposed_pairs": 0,
+  "max_exposed_fraction": 0.0
+ },
+ "brick_cap_seating": [
+  {
+   "brick_face": 980,
+   "x": [
+    22.608,
+    22.812
+   ],
+   "z": [
+    2.408,
+    3.392
+   ],
+   "covered_fraction_by_rear_wall_solid_blocks": 1.0
+  },
+  {
+   "brick_face": 998,
+   "x": [
+    22.608,
+    22.812
+   ],
+   "z": [
+    3.408,
+    4.492
+   ],
+   "covered_fraction_by_rear_wall_solid_blocks": 1.0
+  },
+  {
+   "brick_face": 1004,
+   "x": [
+    22.608,
+    22.812
+   ],
+   "z": [
+    4.508,
+    5.292
+   ],
+   "covered_fraction_by_rear_wall_solid_blocks": 1.0
+  },
+  {
+   "brick_face": 1034,
+   "x": [
+    29.788,
+    29.992001
+   ],
+   "z": [
+    2.408,
+    3.992
+   ],
+   "covered_fraction_by_rear_wall_solid_blocks": 1.0
+  },
+  {
+   "brick_face": 1046,
+   "x": [
+    29.788,
+    29.992001
+   ],
+   "z": [
+    4.008,
+    4.492
+   ],
+   "covered_fraction_by_rear_wall_solid_blocks": 1.0
+  },
+  {
+   "brick_face": 1052,
+   "x": [
+    29.788,
+    29.992001
+   ],
+   "z": [
+    4.508,
+    5.292
+   ],
+   "covered_fraction_by_rear_wall_solid_blocks": 1.0
+  }
+ ],
+ "clearance_r1": {
+  "Concrete_Gray#67": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.008485,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 0.005656,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Plaster_Old_White": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 73,
+    "volumetric_island_overlaps": [
+     0,
+     3,
+     7,
+     10,
+     11,
+     12,
+     13,
+     15,
+     18,
+     20
+    ]
+   }
+  },
+  "Concrete_Gray#66": {
+   "PROP_Electrical_Cable_Black": {
+    "min_distance_m": 0.02364,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.008485,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 0.005656,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Plaster_Old_White": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 37,
+    "volumetric_island_overlaps": [
+     12,
+     14,
+     17,
+     19,
+     20
+    ]
+   },
+   "BLD_Residential_001_Paint_Turquoise": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 1,
+    "volumetric_island_overlaps": [
+     20
+    ]
+   }
+  },
+  "Brick_Red#26": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045632,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.06,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 48,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Galvanized_Steel": {
+    "min_distance_m": 0.012391,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 4,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#29": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045633,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.059999,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 10,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 4,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#30": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045632,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.06,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 48,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Galvanized_Steel": {
+    "min_distance_m": 0.030317,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 8,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 9,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Plaster_Old_White": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Paint_Turquoise": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#35": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045632,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.06,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 24,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 11,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 6,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Stair": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 48,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Decals": {
+    "min_distance_m": 0.004,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#37": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045631,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.059999,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 10,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 4,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 0.100319,
+    "overlap_tri_pairs": 8,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Stair": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 29,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#38": {
+   "PROP_Electrical_Cable_Black": {
+    "min_distance_m": 0.654409,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045632,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.06,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 24,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Door_East": {
+    "min_distance_m": 0.22,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Galvanized_Steel": {
+    "min_distance_m": 0.280278,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 11,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 20,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Stair": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 32,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Plaster_Old_White": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Paint_Turquoise": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Decals": {
+    "min_distance_m": 0.015553,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   }
+  }
+ },
+ "clearance_r2": {
+  "Concrete_Gray#67": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.008485,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 0.005656,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Plaster_Old_White": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 129,
+    "volumetric_island_overlaps": [
+     0,
+     3,
+     7,
+     10,
+     11,
+     12,
+     13,
+     15,
+     18,
+     20
+    ]
+   }
+  },
+  "Concrete_Gray#66": {
+   "PROP_Electrical_Cable_Black": {
+    "min_distance_m": 0.016569,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.008485,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 0.005656,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Plaster_Old_White": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 70,
+    "volumetric_island_overlaps": [
+     12,
+     14,
+     17,
+     19,
+     20
+    ]
+   },
+   "BLD_Residential_001_Paint_Turquoise": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 13,
+    "volumetric_island_overlaps": [
+     20
+    ]
+   }
+  },
+  "Brick_Red#26": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045632,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.06,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 48,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Galvanized_Steel": {
+    "min_distance_m": 0.012391,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 4,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#29": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045633,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.059999,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 10,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.00283,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#30": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045632,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.06,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 48,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Galvanized_Steel": {
+    "min_distance_m": 0.030317,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 8,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 13,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Plaster_Old_White": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Paint_Turquoise": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#35": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045632,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.06,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 24,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 6,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 8,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Stair": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 46,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Decals": {
+    "min_distance_m": 0.004,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#37": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045631,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.059999,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 10,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.002827,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 0.100319,
+    "overlap_tri_pairs": 8,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Stair": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 29,
+    "volumetric_island_overlaps": []
+   }
+  },
+  "Brick_Red#38": {
+   "BLD_Residential_001_Rust_Metal": {
+    "min_distance_m": 0.045632,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Window_Sash": {
+    "min_distance_m": 0.07,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Glass_Dark": {
+    "min_distance_m": 0.06,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Wood_Weathered": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 24,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Door_East": {
+    "min_distance_m": 0.22,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Galvanized_Steel": {
+    "min_distance_m": 0.280278,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Liner": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 8,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Walls": {
+    "min_distance_m": 2e-06,
+    "overlap_tri_pairs": 18,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Int_Stair": {
+    "min_distance_m": 0.0,
+    "overlap_tri_pairs": 31,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Plaster_Old_White": {
+    "min_distance_m": 0.200639,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Paint_Turquoise": {
+    "min_distance_m": 0.2,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "BLD_Residential_001_Decals": {
+    "min_distance_m": 0.015553,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   }
+  }
+ },
+ "triangle_contact_change_info": {
+  "Concrete_Gray#67": {
+   "BLD_Residential_001_Plaster_Old_White": [
+    73,
+    129
+   ]
+  },
+  "Concrete_Gray#66": {
+   "BLD_Residential_001_Plaster_Old_White": [
+    37,
+    70
+   ],
+   "BLD_Residential_001_Paint_Turquoise": [
+    1,
+    13
+   ]
+  },
+  "Brick_Red#26": {},
+  "Brick_Red#29": {
+   "BLD_Residential_001_Int_Liner": [
+    4,
+    0
+   ]
+  },
+  "Brick_Red#30": {
+   "BLD_Residential_001_Int_Walls": [
+    9,
+    13
+   ]
+  },
+  "Brick_Red#35": {
+   "BLD_Residential_001_Int_Liner": [
+    11,
+    6
+   ],
+   "BLD_Residential_001_Int_Walls": [
+    6,
+    8
+   ],
+   "BLD_Residential_001_Int_Stair": [
+    48,
+    46
+   ]
+  },
+  "Brick_Red#37": {
+   "BLD_Residential_001_Int_Liner": [
+    4,
+    0
+   ]
+  },
+  "Brick_Red#38": {
+   "BLD_Residential_001_Int_Liner": [
+    11,
+    8
+   ],
+   "BLD_Residential_001_Int_Walls": [
+    20,
+    18
+   ],
+   "BLD_Residential_001_Int_Stair": [
+    32,
+    31
+   ]
+  }
+ },
+ "new_overlaps_r2_vs_r1": {},
+ "cable": {
+  "Concrete_Gray#66": {
+   "r1": {
+    "min_distance_m": 0.02364,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   },
+   "r2": {
+    "min_distance_m": 0.016569,
+    "overlap_tri_pairs": 0,
+    "volumetric_island_overlaps": []
+   }
+  }
+ },
+ "r1_md5_after": "7fd203177b768b722ae0deb12b85c304",
+ "pass": true
+}

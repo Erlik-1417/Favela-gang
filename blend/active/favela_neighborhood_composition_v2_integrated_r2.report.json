@@ -1,0 +1,18 @@
+{
+ "task": "A-R1-INTEGRATE-02",
+ "file": "favela_neighborhood_composition_v2_integrated_r2.blend",
+ "md5": "ff6f234f62e29eb3bd38784a65a9919e",
+ "derived_from": {
+  "start_copy": {"file": "blend/active/favela_neighborhood_composition_v2_integrated_r1.blend (checkpoint fa3d9c9)", "md5": "7fd203177b768b722ae0deb12b85c304", "saved": false},
+  "baseline": {"file": "blend/approved/favela_neighborhood_composition_test_v2.blend", "md5": "dbbc540cbca4bdfcd4ea0281bcef0492", "saved": false}
+ },
+ "change": {
+  "summary": "Player home (BLD_Residential_001) rear facade and NW/NE corner z-fighting. (1) Concrete_Gray upper-floor corner columns (Z 5.5-8.3): NW island 67 -X cap X 22.600 -> 22.595 and +Y cap Y 25.000 -> 25.005; NE island 66 +X cap X 30.000 -> 30.005 and +Y cap Y 25.000 -> 25.005 (cap + 8 mm chamfer ring, 18 vertices per column, 36 total). (2) Brick_Red ground-floor side-wall islands 26, 29, 30 (west) and 35, 37, 38 (east), Z 2.4-5.3: +Y cap + chamfer ring Y 25.000 -> 24.780, flush with the Concrete_Gray rear-wall inner face (12 vertices per island, 72 total). Topology, normals, material indices and UVs unchanged. C1 (Mercadinho) and HF (SW/MID columns) bit-identical to IntegratedR1; every other object, transform, material and texture equals IntegratedR1.",
+  "concrete_gray_moved_vertices": 36,
+  "brick_red_moved_vertices": 72
+ },
+ "texture_paths": "unchanged from IntegratedR1; 0 unresolved images",
+ "edit_script": "verification/A-R1-INTEGRATE-02/scripts/make_r2_source.py",
+ "edit_log": "verification/A-R1-INTEGRATE-02/data/r2_source_edit_log.json",
+ "verification": "verification/A-R1-INTEGRATE-02/data/r2_source_verification.json"
+}

@@ -1,0 +1,248 @@
+{
+    "passed": true,
+    "unityVersion": "6000.3.12f1",
+    "scene": "FavelaCompositionV2IntegratedR2",
+    "firstCameraViolation": "",
+    "firstSinkEvent": "",
+    "walkSpeed": 1.600001573562622,
+    "runSpeed": 3.399998188018799,
+    "cameraInsideMarketAvg": 1.1648651361465455,
+    "cameraAfterLeavingMarket": 3.399731397628784,
+    "outdoorCameraAvg": 2.788841485977173,
+    "minCameraDistance": 0.20196278393268586,
+    "maxCameraOutwardStepPerFrame": 0.2590911388397217,
+    "lowestFeetY": 0.690301775932312,
+    "worstSinkBelowGround": 0.0,
+    "worstGroundedHover": 0.05237627029418945,
+    "cameraFrames": 4029,
+    "cameraInsideGeometry": 0,
+    "cameraViewBlocked": 0,
+    "groundFrames": 4029,
+    "sinkFrames": 0,
+    "cameraSnaps": 2,
+    "constrainedFrames": 615,
+    "checks": [
+        {
+            "name": "scene_wiring",
+            "detail": "HybridCameraV2=True, hud=True, doors=3, camera target is the player=True",
+            "pass": true
+        },
+        {
+            "name": "start_inside_home_on_floor",
+            "detail": "grounded=True, Blender (25,45, 19,20), feet z 2,44",
+            "pass": true
+        },
+        {
+            "name": "closed_front_door_blocks_from_inside",
+            "detail": "stopped at Blender (25,45, 18,06), feet z 2,44",
+            "pass": true
+        },
+        {
+            "name": "prompt_open_front_door",
+            "detail": "prompt '[E]  Open front door'",
+            "pass": true
+        },
+        {
+            "name": "E_opens_front_door_away_from_player",
+            "detail": "IsOpen=True, swung 90,0 deg, openAngle 90",
+            "pass": true
+        },
+        {
+            "name": "threshold_walk_out_of_home",
+            "detail": "Blender (25,45, 16,48), feet z 2,45",
+            "pass": true
+        },
+        {
+            "name": "prompt_close_front_door_from_alley",
+            "detail": "prompt '[E]  Close front door'",
+            "pass": true
+        },
+        {
+            "name": "E_closes_front_door",
+            "detail": "IsOpen=False",
+            "pass": true
+        },
+        {
+            "name": "closed_front_door_blocks_from_alley",
+            "detail": "stopped at Blender (25,45, 17,37), feet z 2,45",
+            "pass": true
+        },
+        {
+            "name": "door_opens_inward_from_alley",
+            "detail": "openAngle -90",
+            "pass": true
+        },
+        {
+            "name": "threshold_walk_back_in",
+            "detail": "Blender (25,45, 19,58), feet z 2,44",
+            "pass": true
+        },
+        {
+            "name": "threshold_walk_out_again",
+            "detail": "Blender (25,45, 16,71), feet z 2,45",
+            "pass": true
+        },
+        {
+            "name": "retaining_wall_blocks",
+            "detail": "stopped at Blender (28,44, 15,94), feet z 2,45 (wall face ~15.5)",
+            "pass": true
+        },
+        {
+            "name": "route_alley_to_west_end",
+            "detail": "reached, feet z 2,38 (expected 2,20..2,50)",
+            "pass": true
+        },
+        {
+            "name": "route_slope_down_to_rua_principal",
+            "detail": "reached, feet z 1,17 (expected 0,60..1,30)",
+            "pass": true
+        },
+        {
+            "name": "walk_speed",
+            "detail": "1,60 m/s (set 1,6) on Rua Principal",
+            "pass": true
+        },
+        {
+            "name": "shift_runs",
+            "detail": "3,40 m/s (set 3,4)",
+            "pass": true
+        },
+        {
+            "name": "direction_W_forward",
+            "detail": "moved 0,72 m, alignment 1,00",
+            "pass": true
+        },
+        {
+            "name": "direction_S_back",
+            "detail": "moved 0,72 m, alignment 1,00",
+            "pass": true
+        },
+        {
+            "name": "direction_D_right",
+            "detail": "moved 0,72 m, alignment 1,00",
+            "pass": true
+        },
+        {
+            "name": "direction_A_left",
+            "detail": "moved 0,72 m, alignment 1,00",
+            "pass": true
+        },
+        {
+            "name": "route_rua_principal_to_mercadinho",
+            "detail": "reached, feet z 0,90 (expected 0,75..1,15)",
+            "pass": true
+        },
+        {
+            "name": "route_mercadinho_threshold",
+            "detail": "reached, feet z 1,03 (expected 0,95..1,12)",
+            "pass": true
+        },
+        {
+            "name": "route_inside_mercadinho",
+            "detail": "reached, feet z 1,07 (expected 1,00..1,12)",
+            "pass": true
+        },
+        {
+            "name": "route_leave_mercadinho",
+            "detail": "reached, feet z 0,91 (expected 0,75..1,12)",
+            "pass": true
+        },
+        {
+            "name": "camera_closes_in_indoors_and_recovers_outdoors",
+            "detail": "inside the Mercadinho 1,16 m, 2.5 s after stepping out 3,40 m (outdoor setting 3,4)",
+            "pass": true
+        },
+        {
+            "name": "building_wall_blocks",
+            "detail": "stopped at Blender (47,14, 12,08), feet z 1,03 (wall face 12.4)",
+            "pass": true
+        },
+        {
+            "name": "route_to_roof_stair_foot",
+            "detail": "reached, feet z 1,33 (expected 0,90..1,60)",
+            "pass": true
+        },
+        {
+            "name": "route_stair_up_to_market_roof",
+            "detail": "reached, feet z 3,77 (expected 3,68..3,86)",
+            "pass": true
+        },
+        {
+            "name": "route_stair_down_running",
+            "detail": "reached, feet z 1,33 (expected 0,90..1,60)",
+            "pass": true
+        },
+        {
+            "name": "route_stair_up_running",
+            "detail": "reached, feet z 3,77 (expected 3,68..3,86)",
+            "pass": true
+        },
+        {
+            "name": "route_stair_down_walking",
+            "detail": "reached, feet z 1,33 (expected 0,90..1,60)",
+            "pass": true
+        },
+        {
+            "name": "camera_never_inside_geometry",
+            "detail": "4029 frames, inside geometry 0; first: ",
+            "pass": true
+        },
+        {
+            "name": "camera_view_to_player_never_blocked",
+            "detail": "0 of 4029 frames with a collider between pivot and camera",
+            "pass": true
+        },
+        {
+            "name": "camera_eases_outward",
+            "detail": "max outward step 0,259 m per 20 ms frame; min distance 0,20 m; outdoor avg 2,79 m; constrained frames 615; snaps > 0.12 m 2",
+            "pass": true
+        },
+        {
+            "name": "feet_never_sink_into_terrain_or_floors",
+            "detail": "4029 frames sampled, 0 below surface (worst 0,000 m); first: ",
+            "pass": true
+        },
+        {
+            "name": "no_fall_through_world",
+            "detail": "lowest feet z 0,69 m (lowest route ground ~0.5 m)",
+            "pass": true
+        },
+        {
+            "name": "grounded_contact_tight",
+            "detail": "worst grounded gap above surface 0,052 m (skin width 0.02, edge of steps can read higher)",
+            "pass": true
+        },
+        {
+            "name": "hud_text_defined",
+            "detail": "WASD   move | Mouse  look around | Shift  run | E      open / close door (when the prompt shows) | Esc    release mouse  -  click to capture it again",
+            "pass": true
+        }
+    ],
+    "notVerified": [
+        "physical keyboard and mouse reads (PlayableController.ReadDevices): not exercised, input is injected",
+        "on-screen HUD pixels: OnGUI is not executed in batch mode",
+        "frame rate / performance: Time.captureFramerate fixes the frame step, so timings are not meaningful"
+    ],
+    "screenshots": [
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-integrate-r2\\FavelaURPTest\\Screenshots\\compv2r1_01_home_frontage.png | player Blender (27,55, 16,31), feet z 2,45, camera distance 3,33 m, yaw 119",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-integrate-r2\\FavelaURPTest\\Screenshots\\compv2r1_02_alley_towards_armarinho.png | player Blender (23,44, 16,30), feet z 2,45, camera distance 3,40 m, yaw -93",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-integrate-r2\\FavelaURPTest\\Screenshots\\compv2r1_03_rua_principal_south_cluster.png | player Blender (21,50, 10,79), feet z 1,17, camera distance 3,40 m, yaw 24",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-integrate-r2\\FavelaURPTest\\Screenshots\\compv2r1_04_mercadinho_approach.png | player Blender (42,79, 10,60), feet z 0,90, camera distance 3,40 m, yaw 180",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-integrate-r2\\FavelaURPTest\\Screenshots\\compv2r1_05_mercadinho_interior.png | player Blender (41,68, 13,86), feet z 1,07, camera distance 1,18 m, yaw 180",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-integrate-r2\\FavelaURPTest\\Screenshots\\compv2r1_06_exterior_stair_foot.png | player Blender (53,90, 18,08), feet z 1,33, camera distance 3,40 m, yaw 90",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-integrate-r2\\FavelaURPTest\\Screenshots\\compv2r1_07_market_roof_view.png | player Blender (48,17, 18,20), feet z 3,77, camera distance 3,40 m, yaw 59"
+    ],
+    "routeLog": [
+        "alley_to_west_end: ok at Blender (21,61, 16,04), feet z 2,38",
+        "slope_down_to_rua_principal: ok at Blender (21,50, 10,79), feet z 1,17",
+        "rua_principal_to_mercadinho: ok at Blender (42,79, 10,60), feet z 0,90",
+        "mercadinho_threshold: ok at Blender (42,90, 12,11), feet z 1,03",
+        "inside_mercadinho: ok at Blender (41,68, 13,86), feet z 1,07",
+        "leave_mercadinho: ok at Blender (42,90, 10,62), feet z 0,91",
+        "to_roof_stair_foot: ok at Blender (53,90, 18,08), feet z 1,33",
+        "stair_up_to_market_roof: ok at Blender (48,17, 18,20), feet z 3,77",
+        "stair_down_running: ok at Blender (54,08, 18,20), feet z 1,33",
+        "stair_up_running: ok at Blender (48,46, 18,20), feet z 3,77",
+        "stair_down_walking: ok at Blender (53,73, 18,20), feet z 1,33"
+    ]
+}

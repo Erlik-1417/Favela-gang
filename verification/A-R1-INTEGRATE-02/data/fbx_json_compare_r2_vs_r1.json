@@ -1,0 +1,132 @@
+{
+ "r1_fbx": "Favela_CompositionV2_IntegratedR1.fbx",
+ "r2_fbx": "Favela_CompositionV2_IntegratedR2.fbx",
+ "mesh_objects": [
+  155,
+  155
+ ],
+ "changed_objects": [
+  "BLD_Residential_001_Brick_Red",
+  "BLD_Residential_001_Concrete_Gray"
+ ],
+ "fields_changed": {
+  "BLD_Residential_001_Brick_Red": [],
+  "BLD_Residential_001_Concrete_Gray": []
+ },
+ "concrete_gray": {
+  "changed": 36,
+  "invalid": [],
+  "sample": [
+   {
+    "i": 1590,
+    "a": [
+     29.788,
+     24.992,
+     5.5
+    ],
+    "b": [
+     29.788,
+     24.997,
+     5.5
+    ]
+   },
+   {
+    "i": 1591,
+    "a": [
+     29.78,
+     24.992,
+     5.508
+    ],
+    "b": [
+     29.78,
+     24.997,
+     5.508
+    ]
+   },
+   {
+    "i": 1592,
+    "a": [
+     29.788,
+     25.0,
+     5.508
+    ],
+    "b": [
+     29.788,
+     25.005,
+     5.508
+    ]
+   }
+  ]
+ },
+ "brick_red": {
+  "changed": 72,
+  "invalid": [],
+  "sample": [
+   {
+    "i": 630,
+    "a": [
+     22.608,
+     24.992,
+     2.4
+    ],
+    "b": [
+     22.608,
+     24.772,
+     2.4
+    ]
+   },
+   {
+    "i": 631,
+    "a": [
+     22.6,
+     24.992,
+     2.408
+    ],
+    "b": [
+     22.6,
+     24.772,
+     2.408
+    ]
+   },
+   {
+    "i": 632,
+    "a": [
+     22.608,
+     25.0,
+     2.408
+    ],
+    "b": [
+     22.608,
+     24.78,
+     2.408
+    ]
+   }
+  ]
+ },
+ "json_top_level_keys_changed": [
+  "fbx",
+  "rear_facade_fix",
+  "source_blend",
+  "source_md5",
+  "version"
+ ],
+ "json_preserved_blocks_equal": true,
+ "json_objects_equal": true,
+ "json_materials_equal": true,
+ "json_provenance": {
+  "fbx": [
+   "Favela_CompositionV2_IntegratedR1.fbx",
+   "Favela_CompositionV2_IntegratedR2.fbx"
+  ],
+  "source_blend": [
+   "favela_neighborhood_composition_v2_integrated_r1.blend",
+   "favela_neighborhood_composition_v2_integrated_r2.blend"
+  ],
+  "source_md5": [
+   "7fd203177b768b722ae0deb12b85c304",
+   "ff6f234f62e29eb3bd38784a65a9919e"
+  ],
+  "ok": true
+ },
+ "pass": true
+}
