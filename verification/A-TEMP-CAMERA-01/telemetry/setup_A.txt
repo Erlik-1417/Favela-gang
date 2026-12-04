@@ -1,0 +1,39 @@
+scene camera component: Favela.HybridCameraV2 target=Player controller=Player
+player collider: Player type=CharacterController layer=0 enabled=True trigger=False height=1,8 radius=0,3 center=(0.00, 0.90, 0.00) skin=0,02
+body renderer: Player/PlayerBody hasCollider=False
+body renderer: Player/PlayerFacingMarker hasCollider=False
+--- SnapLog (first 12, production cap) ---
+confined_corner_pocket/idle_yawSweep/act: t=54,25s player(3,60,-5,30,y0,02) distance 2,42->2,04 want 1,66 desired 3,40 extraPitch 0 shoulder 0,45
+doorway/W_run/act: t=64,93s player(0,00,-3,42,y0,02) distance 1,18->0,66 want 0,42 desired 3,75 extraPitch 19 shoulder 0,01
+outside_corner_wallA/D_right/act: t=104,48s player(2,36,-4,20,y0,02) distance 2,78->1,03 want 0,77 desired 3,40 extraPitch 9 shoulder 0,00
+outside_corner_wallA/D_right/act: t=105,52s player(0,71,-4,21,y0,02) distance 1,33->0,30 want 3,40 desired 3,40 extraPitch 37 shoulder 0,00
+stairs_up/idle/settle: t=114,58s player(0,00,-4,60,y0,02) distance 2,29->1,49 want 1,34 desired 3,40 extraPitch 19 shoulder 0,45
+stairs_up/W_walk/act: t=119,45s player(0,00,-4,84,y0,02) distance 3,05->1,92 want 0,16 desired 3,40 extraPitch -3 shoulder 0,05
+stairs_up/W_walk/act: t=119,47s player(0,00,-4,87,y0,02) distance 1,92->1,74 want 0,17 desired 3,40 extraPitch -2 shoulder 0,04
+stairs_up/W_run/settle: t=122,50s player(0,00,-4,60,y0,02) distance 3,28->1,48 want 1,32 desired 3,40 extraPitch 18 shoulder 0,45
+stairs_up/W_run/act: t=123,98s player(0,00,-4,90,y0,02) distance 2,86->1,93 want 0,79 desired 3,63 extraPitch -3 shoulder 0,05
+stairs_up/W_run/act: t=124,00s player(0,00,-4,95,y0,02) distance 1,93->1,78 want 0,93 desired 3,68 extraPitch -2 shoulder 0,03
+stairs_up/S_back/settle: t=125,80s player(0,00,-4,60,y0,03) distance 3,71->1,38 want 1,23 desired 3,40 extraPitch 1 shoulder 0,45
+stairs_up/A_left/settle: t=129,33s player(0,00,-4,60,y0,03) distance 3,40->1,53 want 1,28 desired 3,40 extraPitch 0 shoulder 0,44
+--- captures ---
+A_open_ground_idle_t1.9
+A_open_ground_W_walk_t0.7
+A_open_ground_W_walk_t1.5
+A_open_ground_W_run_t1.2
+A_confined_corner_pocket_idle_t1.9
+A_confined_corner_pocket_W_walk_t0.7
+A_confined_corner_pocket_W_walk_t0.9
+A_confined_corner_pocket_W_run_t0.7
+A_doorway_idle_t1.9
+A_doorway_W_walk_t0.7
+A_doorway_W_walk_t1.5
+A_doorway_W_run_t1.2
+A_outside_corner_wallA_idle_t1.9
+A_outside_corner_wallA_W_walk_t0.7
+A_outside_corner_wallA_W_walk_t1.5
+A_outside_corner_wallA_W_run_t1.2
+A_stairs_up_idle_t1.9
+A_stairs_up_W_walk_t0.7
+A_stairs_up_W_walk_t1.5
+A_stairs_up_W_run_t1.2
+A_stairs_down_W_walk_t1.2

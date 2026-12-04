@@ -1,0 +1,86 @@
+{
+    "passed": true,
+    "checks": [
+        {
+            "name": "missing scripts in CameraR1 scene",
+            "pass": true,
+            "detail": "0"
+        },
+        {
+            "name": "CharacterController 1.80/0.30/(0,0.90,0)/0.02/step 0.30/slope 50",
+            "pass": true,
+            "detail": "h=1,8 r=0,3 c=(0.00, 0.90, 0.00) skin=0,02 step=0,3 slope=50"
+        },
+        {
+            "name": "camera rig is production Favela.HybridCameraV2",
+            "pass": true,
+            "detail": "Favela.HybridCameraV2"
+        },
+        {
+            "name": "mannequin is a child of Player (prefab instance)",
+            "pass": true,
+            "detail": "Assets/Favela/Prefabs/PlayerMannequin_180cm.prefab"
+        },
+        {
+            "name": "old PlayerBody / PlayerFacingMarker removed",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "zero colliders on mannequin hierarchy",
+            "pass": true,
+            "detail": "0"
+        },
+        {
+            "name": "only collider on Player hierarchy is the CharacterController",
+            "pass": true,
+            "detail": "CharacterController"
+        },
+        {
+            "name": "mannequin height 1.80 m +- 0.01",
+            "pass": true,
+            "detail": "height=1,8000 soles=0,0000 crown=1,8000 (relative to Player transform)"
+        },
+        {
+            "name": "soles at Player y = 0 (+-0.005)",
+            "pass": true,
+            "detail": "0,0000"
+        },
+        {
+            "name": "bounds width/depth",
+            "pass": true,
+            "detail": "x=0,601 z=0,290"
+        },
+        {
+            "name": "shoulder span 0.44-0.46 m",
+            "pass": true,
+            "detail": "0,450"
+        },
+        {
+            "name": "eye line 1.67-1.68 m (just below brow)",
+            "pass": true,
+            "detail": "1,675"
+        },
+        {
+            "name": "bodyRenderers = all mannequin MeshRenderers",
+            "pass": true,
+            "detail": "27 entries, 27 mannequin renderers"
+        },
+        {
+            "name": "material URP Lit, mid gray, matte",
+            "pass": true,
+            "detail": "Universal Render Pipeline/Lit base=RGBA(0.500, 0.500, 0.500, 1.000) smooth=0,15 metal=0"
+        },
+        {
+            "name": "all mannequin renderers use M_Mannequin_MatteGray",
+            "pass": true,
+            "detail": ""
+        }
+    ],
+    "guids": [
+        "Assets/Favela/Materials/M_Mannequin_MatteGray.mat 86bddfc25746e034e9d72b5d6acfcf1e",
+        "Assets/Favela/Prefabs/PlayerMannequin_180cm.prefab 8cd68b38cf8373d4da49075d49d4033a",
+        "Assets/Favela/Scenes/Sandbox_Gameplay_CameraR1.unity e1614604bc4d35f49902b1c70efcd238",
+        "Assets/Favela/Prefabs 7911c7f8c3ec96d44a675f7c3946864a"
+    ]
+}
