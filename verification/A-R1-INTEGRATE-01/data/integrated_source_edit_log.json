@@ -1,0 +1,472 @@
+{
+ "task": "A-R1-INTEGRATE-01",
+ "inputs": {
+  "approved": {
+   "file": "favela_neighborhood_composition_test_v2.blend",
+   "md5": "dbbc540cbca4bdfcd4ea0281bcef0492"
+  },
+  "c1": {
+   "file": "favela_neighborhood_composition_v2_c1fix_r1.blend",
+   "md5": "3134f408831eb862237c3a2f13b51865"
+  },
+  "hf": {
+   "file": "favela_neighborhood_composition_v2_hffix_r1.blend",
+   "md5": "353451ed03ba73a2a0d8f341caf17df8"
+  }
+ },
+ "out": "favela_neighborhood_composition_v2_integrated_r1.blend",
+ "object": "BLD_Residential_001_Concrete_Gray",
+ "hf_delta_vertices": [
+  1560,
+  1561,
+  1562,
+  1563,
+  1564,
+  1565,
+  1566,
+  1567,
+  1568,
+  1569,
+  1570,
+  1571,
+  1572,
+  1573,
+  1574,
+  1575,
+  1576,
+  1577,
+  1632,
+  1633,
+  1634,
+  1635,
+  1636,
+  1637,
+  1644,
+  1645,
+  1646,
+  1647,
+  1648,
+  1649
+ ],
+ "copy_md5_pre_edit": "032bb2d3b44d64b3da23affa8666b1ae",
+ "moved_vertices": [
+  {
+   "vertex": 1560,
+   "before": [
+    0.608,
+    3.608,
+    3.1
+   ],
+   "after": [
+    0.603,
+    3.603,
+    3.1
+   ]
+  },
+  {
+   "vertex": 1561,
+   "before": [
+    0.608,
+    3.6,
+    3.108
+   ],
+   "after": [
+    0.603,
+    3.595,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1562,
+   "before": [
+    0.6,
+    3.608,
+    3.108
+   ],
+   "after": [
+    0.595,
+    3.603,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1563,
+   "before": [
+    0.608,
+    3.6,
+    5.892
+   ],
+   "after": [
+    0.603,
+    3.595,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1564,
+   "before": [
+    0.608,
+    3.608,
+    5.9
+   ],
+   "after": [
+    0.603,
+    3.603,
+    5.9
+   ]
+  },
+  {
+   "vertex": 1565,
+   "before": [
+    0.6,
+    3.608,
+    5.892
+   ],
+   "after": [
+    0.595,
+    3.603,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1566,
+   "before": [
+    0.608,
+    3.812,
+    3.1
+   ],
+   "after": [
+    0.603,
+    3.812,
+    3.1
+   ]
+  },
+  {
+   "vertex": 1567,
+   "before": [
+    0.6,
+    3.812,
+    3.108
+   ],
+   "after": [
+    0.595,
+    3.812,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1568,
+   "before": [
+    0.608,
+    3.82,
+    3.108
+   ],
+   "after": [
+    0.603,
+    3.82,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1569,
+   "before": [
+    0.608,
+    3.812,
+    5.9
+   ],
+   "after": [
+    0.603,
+    3.812,
+    5.9
+   ]
+  },
+  {
+   "vertex": 1570,
+   "before": [
+    0.608,
+    3.82,
+    5.892
+   ],
+   "after": [
+    0.603,
+    3.82,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1571,
+   "before": [
+    0.6,
+    3.812,
+    5.892
+   ],
+   "after": [
+    0.595,
+    3.812,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1572,
+   "before": [
+    0.812,
+    3.6,
+    3.108
+   ],
+   "after": [
+    0.812,
+    3.595,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1573,
+   "before": [
+    0.812,
+    3.608,
+    3.1
+   ],
+   "after": [
+    0.812,
+    3.603,
+    3.1
+   ]
+  },
+  {
+   "vertex": 1574,
+   "before": [
+    0.82,
+    3.608,
+    3.108
+   ],
+   "after": [
+    0.82,
+    3.603,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1575,
+   "before": [
+    0.812,
+    3.6,
+    5.892
+   ],
+   "after": [
+    0.812,
+    3.595,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1576,
+   "before": [
+    0.82,
+    3.608,
+    5.892
+   ],
+   "after": [
+    0.82,
+    3.603,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1577,
+   "before": [
+    0.812,
+    3.608,
+    5.9
+   ],
+   "after": [
+    0.812,
+    3.603,
+    5.9
+   ]
+  },
+  {
+   "vertex": 1632,
+   "before": [
+    2.008,
+    3.608,
+    3.1
+   ],
+   "after": [
+    2.008,
+    3.603,
+    3.1
+   ]
+  },
+  {
+   "vertex": 1633,
+   "before": [
+    2.008,
+    3.6,
+    3.108
+   ],
+   "after": [
+    2.008,
+    3.595,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1634,
+   "before": [
+    2.0,
+    3.608,
+    3.108
+   ],
+   "after": [
+    2.0,
+    3.603,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1635,
+   "before": [
+    2.008,
+    3.6,
+    5.892
+   ],
+   "after": [
+    2.008,
+    3.595,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1636,
+   "before": [
+    2.008,
+    3.608,
+    5.9
+   ],
+   "after": [
+    2.008,
+    3.603,
+    5.9
+   ]
+  },
+  {
+   "vertex": 1637,
+   "before": [
+    2.0,
+    3.608,
+    5.892
+   ],
+   "after": [
+    2.0,
+    3.603,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1644,
+   "before": [
+    2.212,
+    3.6,
+    3.108
+   ],
+   "after": [
+    2.212,
+    3.595,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1645,
+   "before": [
+    2.212,
+    3.608,
+    3.1
+   ],
+   "after": [
+    2.212,
+    3.603,
+    3.1
+   ]
+  },
+  {
+   "vertex": 1646,
+   "before": [
+    2.22,
+    3.608,
+    3.108
+   ],
+   "after": [
+    2.22,
+    3.603,
+    3.108
+   ]
+  },
+  {
+   "vertex": 1647,
+   "before": [
+    2.212,
+    3.6,
+    5.892
+   ],
+   "after": [
+    2.212,
+    3.595,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1648,
+   "before": [
+    2.22,
+    3.608,
+    5.892
+   ],
+   "after": [
+    2.22,
+    3.603,
+    5.892
+   ]
+  },
+  {
+   "vertex": 1649,
+   "before": [
+    2.212,
+    3.608,
+    5.9
+   ],
+   "after": [
+    2.212,
+    3.603,
+    5.9
+   ]
+  }
+ ],
+ "concrete_gray_bit_identical_to_hf": true,
+ "out_md5": "7fd203177b768b722ae0deb12b85c304",
+ "inputs_md5_after": {
+  "approved": "dbbc540cbca4bdfcd4ea0281bcef0492",
+  "c1": "3134f408831eb862237c3a2f13b51865",
+  "hf": "353451ed03ba73a2a0d8f341caf17df8"
+ },
+ "images": {
+  "count": 29,
+  "unresolved": [],
+  "sample": [
+   [
+    "T_BrickCeramic_BaseColor.png",
+    "//..\\..\\..\\Favela-gang-a-r1-c1-fix-01\\blend\\approved\\textures\\T_BrickCeramic_BaseColor.png",
+    true
+   ],
+   [
+    "T_BrickCeramic_Mask.png",
+    "//..\\..\\..\\Favela-gang-a-r1-c1-fix-01\\blend\\approved\\textures\\T_BrickCeramic_Mask.png",
+    true
+   ],
+   [
+    "T_BrickCeramic_Normal.png",
+    "//..\\..\\..\\Favela-gang-a-r1-c1-fix-01\\blend\\approved\\textures\\T_BrickCeramic_Normal.png",
+    true
+   ]
+  ]
+ }
+}

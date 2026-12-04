@@ -1,0 +1,13 @@
+00:01.000  blend            | Read blend: "C:\Users\erlik\Desktop\Favela-gang-a-r1-integrate-01\blend\active\favela_neighborhood_composition_v2_integrated_r1.blend"
+[export_r1] opened C:\Users\erlik\Desktop\Favela-gang-a-r1-integrate-01\blend\active\favela_neighborhood_composition_v2_integrated_r1.blend md5 7fd203177b768b722ae0deb12b85c304 (will NOT be saved)
+[export_r1] 151 candidate objects, skipped ['FIG_Beco_Mercado', 'FIG_Escada', 'FIG_FrontDoor', 'FIG_Ring_Road', 'FIG_RuaPrincipal', 'FIG_S_Cluster', 'FIG_Terrace_S3', 'FIG_West_Strip', 'FX_Haze_PreviewOnly']
+
+FBX export starting... 'C:\\Users\\erlik\\Desktop\\Favela-gang-a-r1-integrate-01\\export\\unity_comp_v2_integrated_r1\\Favela_CompositionV2_IntegratedR1.fbx'
+export finished in 0.2701 sec.
+[export_r1] exported 155 objects -> C:\Users\erlik\Desktop\Favela-gang-a-r1-integrate-01\export\unity_comp_v2_integrated_r1\Favela_CompositionV2_IntegratedR1.fbx (7244300 bytes)
+[export_r1] data: 90 materials, 155 objects {'static': 107, 'door': 2, 'visual': 46}, 29 textures, converted ['CABLE_E2_Service', 'CABLE_Pole_P_0', 'CABLE_Pole_P_1', 'CABLE_S1_Service', 'CABLE_S2_Service', 'CABLE_S3_Service', 'CABLE_S4_Service', 'CABLE_W1_Service', 'CABLE_W2_Service', 'NEW_S2_Sign_PTBR']
+EXPORT_DONE {"fbx": "C:\\Users\\erlik\\Desktop\\Favela-gang-a-r1-integrate-01\\export\\unity_comp_v2_integrated_r1\\Favela_CompositionV2_IntegratedR1.fbx", "objects": 155, "materials": 90, "roles": {"static": 107, "door": 2, "visual": 46}, "tris": 442438}
+INT_EXPORT_DONE Favela_CompositionV2_IntegratedR1.fbx favela_comp_v2_integrated_r1_data.json
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

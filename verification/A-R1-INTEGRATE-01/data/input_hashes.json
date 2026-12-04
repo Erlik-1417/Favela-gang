@@ -1,0 +1,11 @@
+{
+ "recorded": "2026-12-04, before integration (read directly from the uncommitted candidate worktrees)",
+ "approved_source": {"path": "blend/approved/favela_neighborhood_composition_test_v2.blend", "md5": "dbbc540cbca4bdfcd4ea0281bcef0492"},
+ "r1_export": {"fbx": "a87bf834fa878aad5a3c6f65b15a6804", "json": "107cc4bc011b01b99bec38c38f4ed3dc"},
+ "c1_candidate": {"worktree": "C:/Users/erlik/Desktop/Favela-gang-a-r1-c1-fix-01", "branch": "env/a-r1-c1-fix-01",
+   "source": {"path": "blend/active/favela_neighborhood_composition_v2_c1fix_r1.blend", "md5": "3134f408831eb862237c3a2f13b51865"},
+   "fbx": "91900bf6644e1b13e1b8c1813a7ade87", "json": "f4f6f0ad429bd7a987b76ea3b29e3dec", "report": "verification/A-R1-C1-FIX-01/README.md"},
+ "hf_candidate": {"worktree": "C:/Users/erlik/Desktop/Favela-gang-a-r1-home-facade-fix-01", "branch": "env/a-r1-home-facade-fix-01",
+   "source": {"path": "blend/active/favela_neighborhood_composition_v2_hffix_r1.blend", "md5": "353451ed03ba73a2a0d8f341caf17df8"},
+   "fbx": "d4d52db454dac0bec150df7dec1dc117", "json": "4042a288dac44e3576f2cfeaf1a3f0ac", "report": "verification/A-R1-HOME-FACADE-FIX-01/README.md"}
+}

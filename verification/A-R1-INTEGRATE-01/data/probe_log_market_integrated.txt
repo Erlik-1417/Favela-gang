@@ -1,0 +1,24 @@
+scene Assets/Favela/Scenes/FavelaCompositionV2IntegratedR1.unity
+unity 6000.3.12f1; graphics Direct3D11 AMD Radeon(TM) Graphics; reversedZ True
+urp asset FavelaURP: shadowDistance 60, cascades 4, mainShadowRes 2048, depthBias 1, normalBias 1, msaa 1
+TRACE object 'BLD_M1_Mercadinho_Shell' path 'CompositionV2_IntegratedR1/BLD_M1_Mercadinho_Shell', mesh 'BLD_M1_Mercadinho_Shell' asset 'Assets/Favela/Models/CompositionV2IntegratedR1/Favela_CompositionV2_IntegratedR1.fbx', verts 466, submeshes 7, pos [0.0000,0.0000,0.0000] rot [0.0000,0.0000,0.0000] scale [1.0000,1.0000,1.0000], renderer bounds [-49.1000,0.6100,-20.0500]..[-39.4000,4.7500,-12.2800], shadowCasting TwoSided, collider True
+  submesh 0: material 'BO_Foundation', triangles 12
+    tri 6 (idx 12,13,14) n [-1.0000,0.0000,0.0000] unity [-49.0500,0.6100,-20.0500]..[-49.0500,1.0300,-12.3500] blender [49.0500,12.3500,0.6100]..[49.0500,20.0500,1.0300]
+    tri 7 (idx 12,14,15) n [-1.0000,0.0000,0.0000] unity [-49.0500,0.6100,-20.0500]..[-49.0500,1.0300,-12.3500] blender [49.0500,12.3500,0.6100]..[49.0500,20.0500,1.0300]
+  submesh 1: material 'BO_Floor', triangles 12
+  submesh 2: material 'BO_Wall_ochre', triangles 120
+    tri 44 (idx 115,114,116) n [-1.0000,0.0000,0.0000] unity [-49.0000,1.0500,-19.7000]..[-49.0000,3.5500,-12.7000] blender [49.0000,12.7000,1.0500]..[49.0000,19.7000,3.5500]
+    tri 45 (idx 115,116,117) n [-1.0000,0.0000,0.0000] unity [-49.0000,1.0500,-19.7000]..[-49.0000,3.5500,-12.7000] blender [49.0000,12.7000,1.0500]..[49.0000,19.7000,3.5500]
+  submesh 3: material 'BO_Shutter', triangles 36
+  submesh 4: material 'BO_Roof_Slab', triangles 12
+    tri 6 (idx 338,182,339) n [-1.0000,0.0000,0.0000] unity [-49.1000,3.5500,-20.0000]..[-49.1000,3.7500,-12.3000] blender [49.1000,12.3000,3.5500]..[49.1000,20.0000,3.7500]
+    tri 7 (idx 338,339,340) n [-1.0000,0.0000,0.0000] unity [-49.1000,3.5500,-20.0000]..[-49.1000,3.7500,-12.3000] blender [49.1000,12.3000,3.5500]..[49.1000,20.0000,3.7500]
+  submesh 5: material 'BO_Furniture', triangles 36
+  submesh 6: material 'BO_Door', triangles 24
+    tri 18 (idx 454,455,456) n [-1.0000,0.0000,0.0000] unity [-49.0050,1.0500,-15.1000]..[-49.0050,3.1500,-14.2000] blender [49.0050,14.2000,1.0500]..[49.0050,15.1000,3.1500]
+    tri 19 (idx 454,456,457) n [-1.0000,0.0000,0.0000] unity [-49.0050,1.0500,-15.1000]..[-49.0050,3.1500,-14.2000] blender [49.0050,14.2000,1.0500]..[49.0050,15.1000,3.1500]
+    tri 22 (idx 462,463,464) n [1.0000,0.0000,0.0000] unity [-48.9400,1.0500,-15.1000]..[-48.9400,3.1500,-14.2000] blender [48.9400,14.2000,1.0500]..[48.9400,15.1000,3.1500]
+    tri 23 (idx 462,464,465) n [1.0000,0.0000,0.0000] unity [-48.9400,1.0500,-15.1000]..[-48.9400,3.1500,-14.2000] blender [48.9400,14.2000,1.0500]..[48.9400,15.1000,3.1500]
+probe camera: fov 62, near 0.05, far 200, postFX True, AA None
+sun SUN_Warm: shadows Soft, bias 0.05, normalBias 0.4, rot [25.0000,235.0000,0.0000]
+render target 1280x720, depthStencil D32_SFloat_S8_UInt

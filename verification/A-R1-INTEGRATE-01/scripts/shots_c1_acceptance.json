@@ -1,0 +1,21 @@
+{
+ "width": 1280, "height": 720,
+ "traceObject": "BLD_M1_Mercadinho_Shell", "traceMin": [48.9, 14.0, 0.9], "traceMax": [49.1, 15.3, 3.6],
+ "shots": [
+  {"name": "C1_door_lateral", "eye": [54.6, 14.0, 0], "target": [49.0, 14.65, 2.0], "step": [0, 0.025, 0], "frames": 24, "eyeAboveGround": 2.1,
+   "roiMin": [49.0, 14.2, 1.05], "roiMax": [49.0, 15.1, 3.15], "darkLum": 0.38,
+   "variants": [ {"name": "A_baseline", "ops": []} ]},
+  {"name": "C1_door_approach", "eye": [56.5, 14.65, 0], "target": [49.0, 14.65, 2.0], "step": [-0.12, 0, 0], "frames": 24, "eyeAboveGround": 2.1,
+   "roiMin": [49.0, 14.2, 1.05], "roiMax": [49.0, 15.1, 3.15], "darkLum": 0.38,
+   "variants": [ {"name": "A_baseline", "ops": []} ]},
+  {"name": "C1_oblique_north", "eye": [50.3, 16.3, 0], "target": [49.0, 14.65, 2.1], "step": [0, -0.01, 0], "frames": 12, "eyeAboveGround": 1.6,
+   "roiMin": [49.0, 14.15, 1.0], "roiMax": [49.01, 15.15, 3.2], "darkLum": 0.38,
+   "variants": [ {"name": "A_baseline", "ops": []} ]},
+  {"name": "C1_oblique_south", "eye": [50.3, 13.0, 0], "target": [49.0, 14.65, 2.1], "step": [0, 0.01, 0], "frames": 12, "eyeAboveGround": 1.6,
+   "roiMin": [49.0, 14.15, 1.0], "roiMax": [49.01, 15.15, 3.2], "darkLum": 0.38,
+   "variants": [ {"name": "A_baseline", "ops": []} ]},
+  {"name": "C1_oblique_top_close", "eye": [49.7, 15.7, 0], "target": [49.0, 14.65, 2.6], "step": [0.01, 0, 0], "frames": 12, "eyeAboveGround": 2.9,
+   "roiMin": [49.0, 14.15, 2.6], "roiMax": [49.01, 15.15, 3.2], "darkLum": 0.38,
+   "variants": [ {"name": "A_baseline", "ops": []} ]}
+ ]
+}

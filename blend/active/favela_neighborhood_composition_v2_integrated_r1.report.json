@@ -1,0 +1,18 @@
+{
+ "task": "A-R1-INTEGRATE-01",
+ "file": "favela_neighborhood_composition_v2_integrated_r1.blend",
+ "md5": "7fd203177b768b722ae0deb12b85c304",
+ "derived_from": {
+  "start_copy": {"file": "blend/active/favela_neighborhood_composition_v2_c1fix_r1.blend (worktree Favela-gang-a-r1-c1-fix-01, uncommitted)", "md5": "3134f408831eb862237c3a2f13b51865", "saved": false},
+  "transferred_from": {"file": "blend/active/favela_neighborhood_composition_v2_hffix_r1.blend (worktree Favela-gang-a-r1-home-facade-fix-01, uncommitted)", "md5": "353451ed03ba73a2a0d8f341caf17df8", "saved": false},
+  "baseline": {"file": "blend/approved/favela_neighborhood_composition_test_v2.blend", "md5": "dbbc540cbca4bdfcd4ea0281bcef0492", "saved": false}
+ },
+ "change": {
+  "summary": "Union of two reviewed edits on the approved Composition V2 source: (1) A-R1-C1-FIX-01, BLD_M1_Mercadinho_Shell locked east side-door panel front plane X 49.000 -> 49.005 (12 vertices; kept from the C1 start copy); (2) A-R1-HOME-FACADE-FIX-01, BLD_Residential_001_Concrete_Gray MID column outer plane Y 17.600 -> 17.595 and SW corner column X 22.600 -> 22.595 / Y 17.600 -> 17.595 (30 vertices; HF coordinates written bit-exactly after topology, UV, slot and matrix equality checks). Every other object, transform, material and texture equals R1.",
+  "mercadinho_moved_vertices": [482, 483, 485, 486, 489, 490, 492, 493, 494, 495, 496, 499],
+  "concrete_gray_moved_vertices": 30
+ },
+ "texture_paths": "29 image paths //../approved/textures/... (inherited from the C1 copy); all resolve to files identical (md5) to the approved snapshot",
+ "generator": "none run; built by verification/A-R1-INTEGRATE-01/scripts/make_integrated_source.py",
+ "verification": "verification/A-R1-INTEGRATE-01/README.md"
+}

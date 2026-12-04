@@ -1,0 +1,16 @@
+{ "width": 1182, "height": 682,
+  "shots": [
+  {"name": "HF_strip1_column_lateral", "eye": [17.6, 11.6, 0], "target": [25.0, 17.6, 5.6], "step": [0.03, -0.037, 0], "frames": 24, "eyeAboveGround": 2.2,
+   "roiMin": [24.0, 17.6, 5.5], "roiMax": [24.22, 17.6, 8.3], "variants": [{"name": "HF_candidate", "ops": []}]},
+  {"name": "HF_strip2_corner_lateral", "eye": [17.6, 11.6, 0], "target": [25.0, 17.6, 5.6], "step": [0.03, -0.037, 0], "frames": 24, "eyeAboveGround": 2.2,
+   "roiMin": [22.6, 17.6, 5.5], "roiMax": [22.6, 17.82, 8.3], "variants": [{"name": "HF_candidate", "ops": []}]},
+  {"name": "HF_wide_lateral", "eye": [17.6, 11.6, 0], "target": [25.0, 17.6, 5.6], "step": [0.03, -0.037, 0], "frames": 24, "eyeAboveGround": 2.2,
+   "roiMin": [22.595, 17.595, 5.5], "roiMax": [24.3, 17.82, 8.3], "variants": [{"name": "HF_candidate", "ops": []}]},
+  {"name": "HF_oblique_corner", "eye": [20.6, 15.4, 0], "target": [22.6, 17.6, 6.9], "step": [0.012, -0.012, 0], "frames": 12, "eyeAboveGround": 2.2,
+   "roiMin": [22.595, 17.595, 5.5], "roiMax": [22.82, 17.82, 8.3], "variants": [{"name": "HF_candidate", "ops": []}]},
+  {"name": "HF_oblique_south", "eye": [24.6, 16.0, 0], "target": [24.1, 17.6, 6.9], "step": [-0.02, 0, 0], "frames": 12, "eyeAboveGround": 2.2,
+   "roiMin": [22.595, 17.595, 5.5], "roiMax": [24.22, 17.595, 8.3], "variants": [{"name": "HF_candidate", "ops": []}]},
+  {"name": "HF_oblique_west", "eye": [21.9, 12.5, 0], "target": [22.6, 19.0, 6.9], "step": [0, 0.02, 0], "frames": 12, "eyeAboveGround": 2.2,
+   "roiMin": [22.595, 17.595, 5.5], "roiMax": [22.595, 17.82, 8.3], "variants": [{"name": "HF_candidate", "ops": []}]}
+  ]
+}

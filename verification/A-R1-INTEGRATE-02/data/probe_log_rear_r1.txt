@@ -1,0 +1,6 @@
+scene Assets/Favela/Scenes/FavelaCompositionV2IntegratedR1.unity
+unity 6000.3.12f1; graphics Direct3D11 AMD Radeon(TM) Graphics; reversedZ True
+urp asset FavelaURP: shadowDistance 60, cascades 4, mainShadowRes 2048, depthBias 1, normalBias 1, msaa 1
+probe camera: fov 62, near 0.05, far 200, postFX True, AA None
+sun SUN_Warm: shadows Soft, bias 0.05, normalBias 0.4, rot [25.0000,235.0000,0.0000]
+render target 1182x682, depthStencil D32_SFloat_S8_UInt
