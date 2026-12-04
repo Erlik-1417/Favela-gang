@@ -1,0 +1,15 @@
+{
+ "width": 1280, "height": 720,
+ "shots": [
+  {"name": "C2b_retaining_wall_owner_view", "eye": [30.2, 11.0, 0], "target": [29.6, 14.8, 2.9], "step": [0.03, 0.0, 0], "frames": 24, "eyeAboveGround": 2.4,
+   "roiMin": [26.0, 13.6, 1.4], "roiMax": [33.0, 14.8, 2.4],
+   "variants": [
+    {"name": "A_baseline", "ops": []},
+    {"name": "B_hide_stage1_dirt", "ops": [{"op": "hide_object", "obj": "TERRAIN_Stage1_Dirt_Ground"}]},
+    {"name": "D_shadows_off", "ops": [{"op": "shadows_off"}]}
+   ]},
+  {"name": "C2c_retaining_wall_owner_view_forward", "eye": [30.2, 10.4, 0], "target": [29.6, 14.8, 2.9], "step": [0.0, 0.06, 0], "frames": 24, "eyeAboveGround": 2.4,
+   "roiMin": [26.0, 13.6, 1.4], "roiMax": [33.0, 14.8, 2.4],
+   "variants": [ {"name": "A_baseline", "ops": []} ]}
+ ]
+}
