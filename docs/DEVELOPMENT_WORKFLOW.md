@@ -4,6 +4,7 @@ Effective user decision 2026-12-01. This supersedes the earlier Claude-to-Codex 
 
 ## Shared working rules
 
+- Once the developer approves a task, Codex must provide a standalone, copy-ready English implementation prompt for the assigned Claude agent using the existing issue fields and stating the approved stop condition.
 - **Developer A** owns architecture, environment, world and art direction, Blender production, and Unity environment integration. Codex A directs, plans, and reviews independently. It defaults to read-only and edits only when explicitly assigned. Claude A implements the approved environment task.
 - **Developer B** owns gameplay, player and camera systems, NPCs, animation, interactions, dialogue, and quests. B's agents follow the assigned task scope. Both developers participate in creative decisions, with final approvals from the owner.
 - The issue or explicit user request defines authorization. A skill never expands it. One writer owns each shared file for the task. Work on a task branch. AI agents require explicit user approval to push to or merge into `main`.
