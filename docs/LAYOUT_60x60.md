@@ -60,7 +60,7 @@ Every height change on a walking route has a stair; the only ramped surface is t
 ## 4. Enterable buildings (only two)
 | ID | Building | Size (outer) | Entry | Interior (plan level) |
 |---|---|---|---|---|
-| **H1** | **Casa do Jogador** (existing hero house) | 6.0 × 6.4 m, 2 floors (third level unfinished, inaccessible) | front door from Beco da Casa; internal L-shaped stair; the exterior stair stays as a secondary entrance | Family of 5. **Ground:** living room + kitchen 17.2 m², parents' bedroom 7.4 m², shared bathroom 3.2 m², internal stair. **First floor:** siblings' shared bedroom 12.0 m², protagonist's bedroom 5.9 m², hall, storage 3.7 m². Checked against the real shell: `docs/PLAYER_HOME_PLAN.md` (v2). |
+| **H1** | **Casa do Jogador** (existing hero house) | 6.0 × 6.4 m, 2 floors (third level unfinished, inaccessible) | front door from Beco da Casa; internal L-shaped stair; the exterior stair stays as a secondary entrance | Family of 5. **Ground:** living room + kitchen 17.2 m², parents' bedroom 7.4 m², shared bathroom 3.2 m², internal stair. **First floor:** siblings' shared bedroom 12.0 m², protagonist's bedroom 5.9 m², hall, storage 3.7 m². Checked against the real shell: `docs/archive/PLAYER_HOME_PLAN.md` (v2). |
 | **M1** | **Mercadinho** | 9.5 × 7.6 m, 1 floor | roll-up shutters to the street | shop floor ~8 × 5 m, aisles 1.3–1.5 m, counter with owner NPC, fridge, shelves; stockroom door locked; roof = public walkway (Laje do Mercado) |
 
 Third-person note: real favela rooms are small. The home keeps ≥ 0.9 m doorways and ≥ 2.7 m clear room width where possible; interiors will need a tighter camera setup (tested in the blockout phase).
@@ -139,7 +139,7 @@ Rules: every connection is an existing route at the map edge with its terrace he
 5. **L5 Dressing and events:** cable network, props, NPC/event markers, lighting; first Unity performance baseline.
 
 ## 11. Open questions for the user
-1. Player-home questions (resolved in floor plan v2: internal stair, sign removed, storage kept, third level inaccessible): see `docs/PLAYER_HOME_PLAN.md`.
+1. Player-home questions (resolved in floor plan v2: internal stair, sign removed, storage kept, third level inaccessible): see `docs/archive/PLAYER_HOME_PLAN.md`.
 2. House number "47" and the market name are placeholders (user: keep as placeholders; do not finalise story-significant names).
 3. Decided by the user: family of 5 (parents + 3 children); turquoise is not exclusive to the home.
 
