@@ -1,0 +1,8 @@
+scene Assets/Favela/Scenes/FavelaCompositionV2IntegratedR2_CameraR1.unity; unity 6000.3.12f1; queriesHitBackfaces=true
+player CharacterController height=1,8 radius=0,3 stepOffset=0,3 slopeLimit=50 skin=0,02
+door opened: BLD_Residential_001_Door_East
+door opened: BLD_Residential_001_Door_Front
+door opened: BLD_Residential_001_Gate_Balcony
+enabled non-trigger colliders in scene: 110
+probes measured: 64
+capture camera Main Camera: scene fov 65,77686 near 0,05; HybridCameraV2 disabled for fixed poses
