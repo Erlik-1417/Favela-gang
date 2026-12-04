@@ -1,0 +1,244 @@
+{
+    "scene": "FavelaCompositionV2IntegratedR1",
+    "collider": "BLD_M1_Mercadinho_Shell",
+    "colliderVerts": 466,
+    "colliderSharesRenderMesh": false,
+    "colliderPanelPlaneBx": 49.005001068115237,
+    "rays": [
+        {
+            "name": "panel_centre",
+            "fromB": [
+                50.5,
+                14.649999618530274,
+                2.0
+            ],
+            "hitObject": "BLD_M1_Mercadinho_Shell",
+            "hitBx": 49.005001068115237
+        },
+        {
+            "name": "panel_near_top",
+            "fromB": [
+                50.5,
+                14.649999618530274,
+                3.0999999046325685
+            ],
+            "hitObject": "BLD_M1_Mercadinho_Shell",
+            "hitBx": 49.005001068115237
+        },
+        {
+            "name": "panel_near_south_edge",
+            "fromB": [
+                50.5,
+                14.220000267028809,
+                2.0
+            ],
+            "hitObject": "BLD_M1_Mercadinho_Shell",
+            "hitBx": 49.005001068115237
+        },
+        {
+            "name": "wall_south_of_panel",
+            "fromB": [
+                50.5,
+                14.100000381469727,
+                2.0
+            ],
+            "hitObject": "BLD_M1_Mercadinho_Shell",
+            "hitBx": 49.0
+        },
+        {
+            "name": "wall_north_of_panel",
+            "fromB": [
+                50.5,
+                15.199999809265137,
+                2.0
+            ],
+            "hitObject": "BLD_M1_Mercadinho_Shell",
+            "hitBx": 49.0
+        }
+    ],
+    "runs": [
+        {
+            "name": "push_west_panel_centre_walk",
+            "speed": 1.600000023841858,
+            "startB": [
+                50.599998474121097,
+                14.649999618530274,
+                1.0611000061035157
+            ],
+            "dirB": [
+                -1.0,
+                0.0
+            ],
+            "seconds": 2.0,
+            "endB": [
+                49.32500076293945,
+                14.649999618530274,
+                1.0299999713897706
+            ],
+            "minBx": 49.32500076293945,
+            "zoneMinSpeed": 0.0,
+            "zoneMeanSpeed": 0.0,
+            "outsideMeanSpeed": 0.0,
+            "stallFrames": 0,
+            "bxInZone": 0.0,
+            "bxOutsideZone": 0.0
+        },
+        {
+            "name": "push_west_wall_south_of_panel_walk",
+            "speed": 1.600000023841858,
+            "startB": [
+                50.599998474121097,
+                13.699999809265137,
+                1.0379999876022339
+            ],
+            "dirB": [
+                -1.0,
+                0.0
+            ],
+            "seconds": 2.0,
+            "endB": [
+                49.31999969482422,
+                13.699999809265137,
+                1.0299999713897706
+            ],
+            "minBx": 49.31999969482422,
+            "zoneMinSpeed": 0.0,
+            "zoneMeanSpeed": 0.0,
+            "outsideMeanSpeed": 0.0,
+            "stallFrames": 0,
+            "bxInZone": 0.0,
+            "bxOutsideZone": 0.0
+        },
+        {
+            "name": "push_west_panel_centre_run",
+            "speed": 3.4000000953674318,
+            "startB": [
+                50.599998474121097,
+                14.649999618530274,
+                1.0611000061035157
+            ],
+            "dirB": [
+                -1.0,
+                0.0
+            ],
+            "seconds": 1.2000000476837159,
+            "endB": [
+                49.32500076293945,
+                14.649999618530274,
+                1.0299999713897706
+            ],
+            "minBx": 49.32500076293945,
+            "zoneMinSpeed": 0.0,
+            "zoneMeanSpeed": 0.0,
+            "outsideMeanSpeed": 0.0,
+            "stallFrames": 0,
+            "bxInZone": 0.0,
+            "bxOutsideZone": 0.0
+        },
+        {
+            "name": "slide_north_walk",
+            "speed": 1.600000023841858,
+            "startB": [
+                49.599998474121097,
+                13.0,
+                1.0299999713897706
+            ],
+            "dirB": [
+                -0.3499999940395355,
+                1.0
+            ],
+            "seconds": 2.5999999046325685,
+            "endB": [
+                49.30659866333008,
+                16.924100875854493,
+                1.0299999713897706
+            ],
+            "minBx": 49.30659866333008,
+            "zoneMinSpeed": 1.3799999952316285,
+            "zoneMeanSpeed": 1.5069999694824219,
+            "outsideMeanSpeed": 1.5099999904632569,
+            "stallFrames": 0,
+            "bxInZone": 49.310298919677737,
+            "bxOutsideZone": 49.31800079345703
+        },
+        {
+            "name": "slide_south_walk",
+            "speed": 1.600000023841858,
+            "startB": [
+                49.599998474121097,
+                16.299999237060548,
+                1.0302000045776368
+            ],
+            "dirB": [
+                -0.3499999940395355,
+                -1.0
+            ],
+            "seconds": 2.5999999046325685,
+            "endB": [
+                49.304500579833987,
+                12.375800132751465,
+                1.0299999713897706
+            ],
+            "minBx": 49.304500579833987,
+            "zoneMinSpeed": 1.3799999952316285,
+            "zoneMeanSpeed": 1.5069999694824219,
+            "outsideMeanSpeed": 1.5099999904632569,
+            "stallFrames": 0,
+            "bxInZone": 49.310298919677737,
+            "bxOutsideZone": 49.31800079345703
+        },
+        {
+            "name": "slide_north_run",
+            "speed": 3.4000000953674318,
+            "startB": [
+                49.599998474121097,
+                13.0,
+                1.0299999713897706
+            ],
+            "dirB": [
+                -0.3499999940395355,
+                1.0
+            ],
+            "seconds": 1.25,
+            "endB": [
+                49.30659866333008,
+                17.010099411010743,
+                1.0299999713897706
+            ],
+            "minBx": 49.30659866333008,
+            "zoneMinSpeed": 3.134000062942505,
+            "zoneMeanSpeed": 3.2060000896453859,
+            "outsideMeanSpeed": 3.2090001106262209,
+            "stallFrames": 0,
+            "bxInZone": 49.308799743652347,
+            "bxOutsideZone": 49.31850051879883
+        },
+        {
+            "name": "slide_south_run",
+            "speed": 3.4000000953674318,
+            "startB": [
+                49.599998474121097,
+                16.299999237060548,
+                1.0302000045776368
+            ],
+            "dirB": [
+                -0.3499999940395355,
+                -1.0
+            ],
+            "seconds": 1.25,
+            "endB": [
+                49.28260040283203,
+                12.288700103759766,
+                1.0299999713897706
+            ],
+            "minBx": 49.28260040283203,
+            "zoneMinSpeed": 3.134000062942505,
+            "zoneMeanSpeed": 3.2060000896453859,
+            "outsideMeanSpeed": 3.2109999656677248,
+            "stallFrames": 0,
+            "bxInZone": 49.308799743652347,
+            "bxOutsideZone": 49.31850051879883
+        }
+    ],
+    "error": ""
+}

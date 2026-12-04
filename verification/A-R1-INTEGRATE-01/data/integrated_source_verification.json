@@ -1,0 +1,378 @@
+{
+ "approved": {
+  "file": "favela_neighborhood_composition_test_v2.blend",
+  "md5": "dbbc540cbca4bdfcd4ea0281bcef0492"
+ },
+ "c1": {
+  "file": "favela_neighborhood_composition_v2_c1fix_r1.blend",
+  "md5": "3134f408831eb862237c3a2f13b51865"
+ },
+ "hf": {
+  "file": "favela_neighborhood_composition_v2_hffix_r1.blend",
+  "md5": "353451ed03ba73a2a0d8f341caf17df8"
+ },
+ "int": {
+  "file": "favela_neighborhood_composition_v2_integrated_r1.blend",
+  "md5": "7fd203177b768b722ae0deb12b85c304"
+ },
+ "comparisons": {
+  "int_vs_c1": {
+   "objects_changed": {
+    "BLD_Residential_001_Concrete_Gray": {
+     "fields": [],
+     "vertices_changed": [
+      1560,
+      1561,
+      1562,
+      1563,
+      1564,
+      1565,
+      1566,
+      1567,
+      1568,
+      1569,
+      1570,
+      1571,
+      1572,
+      1573,
+      1574,
+      1575,
+      1576,
+      1577,
+      1632,
+      1633,
+      1634,
+      1635,
+      1636,
+      1637,
+      1644,
+      1645,
+      1646,
+      1647,
+      1648,
+      1649
+     ],
+     "normals_changed_gt_1e-5": 0
+    }
+   },
+   "materials_changed": [],
+   "images_file_changed": [],
+   "images_unresolved_b": []
+  },
+  "int_vs_hf": {
+   "objects_changed": {
+    "BLD_M1_Mercadinho_Shell": {
+     "fields": [],
+     "vertices_changed": [
+      482,
+      483,
+      485,
+      486,
+      489,
+      490,
+      492,
+      493,
+      494,
+      495,
+      496,
+      499
+     ],
+     "normals_changed_gt_1e-5": 0
+    }
+   },
+   "materials_changed": [],
+   "images_file_changed": [],
+   "images_unresolved_b": []
+  },
+  "int_vs_r1": {
+   "objects_changed": {
+    "BLD_M1_Mercadinho_Shell": {
+     "fields": [],
+     "vertices_changed": [
+      482,
+      483,
+      485,
+      486,
+      489,
+      490,
+      492,
+      493,
+      494,
+      495,
+      496,
+      499
+     ],
+     "normals_changed_gt_1e-5": 0
+    },
+    "BLD_Residential_001_Concrete_Gray": {
+     "fields": [],
+     "vertices_changed": [
+      1560,
+      1561,
+      1562,
+      1563,
+      1564,
+      1565,
+      1566,
+      1567,
+      1568,
+      1569,
+      1570,
+      1571,
+      1572,
+      1573,
+      1574,
+      1575,
+      1576,
+      1577,
+      1632,
+      1633,
+      1634,
+      1635,
+      1636,
+      1637,
+      1644,
+      1645,
+      1646,
+      1647,
+      1648,
+      1649
+     ],
+     "normals_changed_gt_1e-5": 0
+    }
+   },
+   "materials_changed": [],
+   "images_file_changed": [],
+   "images_unresolved_b": []
+  },
+  "c1_vs_r1": {
+   "objects_changed": {
+    "BLD_M1_Mercadinho_Shell": {
+     "fields": [],
+     "vertices_changed": [
+      482,
+      483,
+      485,
+      486,
+      489,
+      490,
+      492,
+      493,
+      494,
+      495,
+      496,
+      499
+     ],
+     "normals_changed_gt_1e-5": 0
+    }
+   },
+   "materials_changed": [],
+   "images_file_changed": [],
+   "images_unresolved_b": []
+  },
+  "hf_vs_r1": {
+   "objects_changed": {
+    "BLD_Residential_001_Concrete_Gray": {
+     "fields": [],
+     "vertices_changed": [
+      1560,
+      1561,
+      1562,
+      1563,
+      1564,
+      1565,
+      1566,
+      1567,
+      1568,
+      1569,
+      1570,
+      1571,
+      1572,
+      1573,
+      1574,
+      1575,
+      1576,
+      1577,
+      1632,
+      1633,
+      1634,
+      1635,
+      1636,
+      1637,
+      1644,
+      1645,
+      1646,
+      1647,
+      1648,
+      1649
+     ],
+     "normals_changed_gt_1e-5": 0
+    }
+   },
+   "materials_changed": [],
+   "images_file_changed": [],
+   "images_unresolved_b": []
+  }
+ },
+ "checks": {
+  "int_vs_c1_only_concrete_gray": true,
+  "int_vs_hf_only_mercadinho": true,
+  "int_vs_r1_only_two_meshes": true,
+  "mercadinho_bit_identical_to_c1": true,
+  "concrete_gray_bit_identical_to_hf": true,
+  "mercadinho_delta_is_c1_delta": true,
+  "concrete_gray_delta_is_hf_delta": true,
+  "panel_planes": true,
+  "panel_perimeter_continuous": true,
+  "column_planes": true,
+  "columns_closed": true,
+  "columns_no_coplanar_exposure": true,
+  "downpipe_clearance_positive": true
+ },
+ "object_counts": {
+  "approved": 208,
+  "c1": 208,
+  "hf": 208,
+  "int": 208
+ },
+ "panel": {
+  "faces": {
+   "front": 123,
+   "rear": 125,
+   "sides": [
+    120,
+    121,
+    122,
+    124
+   ],
+   "wall": [
+    51
+   ]
+  },
+  "front_x": [
+   49.005001
+  ],
+  "wall_x": [
+   49.0
+  ],
+  "rear_x": [
+   48.939999
+  ],
+  "front_bounds_yz": [
+   [
+    14.2,
+    15.1
+   ],
+   [
+    1.05,
+    3.15
+   ]
+  ],
+  "perimeter": [
+   {
+    "front_edge": [
+     492,
+     493
+    ],
+    "matches": [
+     {
+      "side_face": 120,
+      "max_endpoint_distance_m": 0.0
+     }
+    ]
+   },
+   {
+    "front_edge": [
+     493,
+     494
+    ],
+    "matches": [
+     {
+      "side_face": 124,
+      "max_endpoint_distance_m": 0.0
+     }
+    ]
+   },
+   {
+    "front_edge": [
+     494,
+     495
+    ],
+    "matches": [
+     {
+      "side_face": 121,
+      "max_endpoint_distance_m": 0.0
+     }
+    ]
+   },
+   {
+    "front_edge": [
+     495,
+     492
+    ],
+    "matches": [
+     {
+      "side_face": 122,
+      "max_endpoint_distance_m": 0.0
+     }
+    ]
+   }
+  ],
+  "other_faces_in_front_plane": []
+ },
+ "columns": {
+  "MID": {
+   "faces": 26,
+   "open_edges": 0,
+   "planes": {
+    "-X": [
+     24.0
+    ],
+    "-Y": [
+     17.594999
+    ]
+   }
+  },
+  "SW": {
+   "faces": 26,
+   "open_edges": 0,
+   "planes": {
+    "-X": [
+     22.594999
+    ],
+    "-Y": [
+     17.594999
+    ]
+   },
+   "outside_corner_chamfer": [
+    [
+     [
+      22.594999,
+      17.603001
+     ],
+     [
+      22.594999,
+      17.603001
+     ],
+     [
+      22.603001,
+      17.594999
+     ],
+     [
+      22.603001,
+      17.594999
+     ]
+    ]
+   ]
+  }
+ },
+ "coplanar_exposed_columns": [],
+ "downpipe_clearance_m": 0.007387,
+ "downpipe_overlap": false,
+ "pass": true,
+ "inputs_md5_after": {
+  "approved": "dbbc540cbca4bdfcd4ea0281bcef0492",
+  "c1": "3134f408831eb862237c3a2f13b51865",
+  "hf": "353451ed03ba73a2a0d8f341caf17df8"
+ }
+}

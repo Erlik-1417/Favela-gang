@@ -1,0 +1,18 @@
+{
+ "top_level_diff_vs_r1": [
+  "c1_fix",
+  "fbx",
+  "hf_fix",
+  "integration",
+  "source_blend",
+  "source_md5",
+  "version"
+ ],
+ "objects": 155,
+ "object_records_changed_vs_r1": [],
+ "vs_c1": [],
+ "vs_hf": [],
+ "c1_fix_block_equal": true,
+ "hf_fix_block_equal": true,
+ "materials_equal_r1": true
+}
