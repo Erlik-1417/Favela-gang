@@ -9,6 +9,16 @@ Effective user decision 2026-12-01. This supersedes the earlier Claude-to-Codex 
 - The issue or explicit user request defines authorization. A skill never expands it. One writer owns each shared file for the task. Work on a task branch. AI agents require explicit user approval to push to or merge into `main`.
 - Preserve the approved assets, the frozen historical Stage A generators, and the R1/V10 reference scenes and imports. The current state and preservation list identify these inputs. Active generators and tooling may be edited within authorized writable paths. Keep versioned outputs and preserve Unity asset and folder `.meta` GUIDs.
 
+### Context and tool efficiency
+
+Developer A, Developer B, Codex and Claude follow these rules in every task and session.
+
+- Read only the relevant sections of large files. Reuse earlier findings while the underlying files are unchanged.
+- Process Blender mesh data, Unity YAML, FBX metadata and diagnostic logs programmatically. Prefer a deterministic script when the same inspection would take repeated exploratory tool calls.
+- Save full diagnostic output to task evidence files within the authorized scope. In conversation, link the evidence and include only the relevant summary and short excerpts.
+- Limit screenshots and renders to what the acceptance criteria require. Reuse valid test results and retry when a changed input, a transient failure or a specific diagnostic question justifies another run. Preserve diagnostic accuracy and evidence quality.
+- At a natural task boundary before context compaction or session replacement, use the [session checkpoint fields](#pr-or-session-checkpoint) for a concise handoff covering findings, evidence, changed files, blockers, pending approvals and the next action.
+
 ## Sources of truth and handoff
 Start with AGENTS.md or CLAUDE.md, the current state at the top of PROJECT_STATUS, and the assigned issue. Open only task-relevant sections of DESIGN_DECISIONS for decisions, ART_DIRECTION for visual criteria, and `blend/README.md` for Blender sources. CODEX_HANDOFF, PROJECT_REVIEW, and the [retired pilot](archive/agent-skills/favela-stage1.md) and [first import](archive/agent-skills/unity-import.md) are historical references. Read `design.md` for relevant long-term requirements. Record new decisions in the shared files. Each agent starts from the issue or PR checkpoint and the current checkout.
 
@@ -18,7 +28,7 @@ Start with AGENTS.md or CLAUDE.md, the current state at the top of PROJECT_STATU
 3. Codex drafts a concise Claude prompt: exact goal, approved input, protected assets, permissible changes, explicit non-goals, tests/previews, versioned output, stop condition. Include detailed instructions only for genuinely ambiguous or high-risk work. Routine fixes inside approved scope do not need a new approval at every minor operation.
 4. Claude implements, validates and delivers a short report with actual paths, meaningful numbers, real renders, and untested limitations. Prefer small, verifiable sections for major massing or gameplay changes. A test pass does not equal art approval. Do not expand to the next major scope without user approval.
 5. Codex independently reviews the changes. Verify that claimed output files exist, exact active scene, version hashes and what tests actually measure. No expensive duplicate builds unless needed and authorized. Escalate inconsistencies; if evidence is adequate, move forward rather than polishing forever.
-6. At meaningful milestones, the authorized agent updates PROJECT_STATUS (current state and next action) and DESIGN_DECISIONS (only durable new decisions), linking real outputs. Keep historical logs but do not leave contradictory instructions in the active section. Before new context/session, leave a brief handoff with next task, pending approval, changed files, and blockers.
+6. At meaningful milestones, the authorized agent updates PROJECT_STATUS (current state and next action) and DESIGN_DECISIONS (only durable new decisions), linking real outputs. Keep historical logs but do not leave contradictory instructions in the active section.
 
 ## Efficiency and safety
 - Agents can work in parallel on separate branches and workspaces with disjoint writable paths. A reviewer reads a live task's files until an explicit writer handoff. Preserve protected Blender files, models, and Unity scenes. Use versioned outputs and durable backups. Close historical Blender tabs without saving. Track Blender and FBX assets with Git LFS. Keep Unity Library and local backups outside Git.
