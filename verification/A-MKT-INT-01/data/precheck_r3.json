@@ -1,0 +1,1684 @@
+{
+ "task": "A-MKT-INT-01",
+ "r2": {
+  "file": "favela_neighborhood_composition_v2_integrated_r2.blend",
+  "md5": "ff6f234f62e29eb3bd38784a65a9919e"
+ },
+ "r3": {
+  "file": "favela_neighborhood_composition_v2_integrated_r3_mkt_v2.blend",
+  "md5": "b452ed20fb2cf9a81355ce87c17cd3a2"
+ },
+ "checks": [
+  {
+   "name": "shell_exterior_faces_identical",
+   "pass": true,
+   "detail": "R2 faces 0-77 + 120-125 (84 faces: foundation, floor slab, outer walls, lintel, sign board, roof, parapets, C1 east door panel) == R3 faces 0-83: True"
+  },
+  {
+   "name": "c1_east_door_panel_preserved",
+   "pass": true,
+   "detail": "C1 panel x 48.939999-49.005001, y 14.2-15.1, material BO_Door"
+  },
+  {
+   "name": "shell_transform_identity",
+   "pass": true,
+   "detail": "matrix_world == I"
+  },
+  {
+   "name": "shell_material_slots_all_used",
+   "pass": true,
+   "detail": "slots ['BO_Door', 'BO_Floor', 'BO_Foundation', 'BO_Roof_Slab', 'BO_Shutter', 'BO_Wall_ochre']"
+  },
+  {
+   "name": "partition_rebuilt_with_opening",
+   "pass": true,
+   "detail": "13 partition faces (2 x 5 wall quads, 2 reveals, 1 soffit), normals outward True"
+  },
+  {
+   "name": "stockroom_doorway_clear_size",
+   "pass": true,
+   "detail": "opening x 44.2-45.1 = 0.900 m wide, clear height 2.100 m (floor 1.05 -> soffit 3.15)"
+  },
+  {
+   "name": "fixtures_inside_rooms_clear_of_walls_partition_ceiling",
+   "pass": true,
+   "detail": "596 loose parts in 9 fixture objects; interior parts >= 0.02 m from walls, partition and ceiling, floor contact only (no bottom faces); produce stand parts in the frontage box (45.5, 49.0, 11.3, 12.35) west of x 46.73. failures: []"
+  },
+  {
+   "name": "fixture_face_normals_outward",
+   "pass": true,
+   "detail": "596 parts, inward faces: []"
+  },
+  {
+   "name": "cooler_glass_panes_face_room",
+   "pass": true,
+   "detail": "3 single-face glass panes, normals -X; 9 single-face parts in total (the other 6 are the two faces of each open-ended cooler back panel)"
+  },
+  {
+   "name": "zero_fixture_interpenetration",
+   "pass": true,
+   "detail": "min gap between fixture objects 0.070 m; interpenetrations: []"
+  },
+  {
+   "name": "doorway_prism_unobstructed",
+   "pass": true,
+   "detail": "x 44.2-45.1, y 16.50-18.70, z 1.05-3.1500000000000004: obstructing parts []"
+  },
+  {
+   "name": "counter_height_and_separation",
+   "pass": true,
+   "detail": "counter top 1.000 m, 1.13 m clear of the partition (F4 resolved), 1.63 m from the front wall"
+  },
+  {
+   "name": "gondolas_low_and_island",
+   "pass": true,
+   "detail": "heights A 1.4, B 1.4; footprints A [0.6, 2.0], B [0.6, 2.0] (x, y)"
+  },
+  {
+   "name": "aisles_ge_1_40",
+   "pass": true,
+   "detail": {
+    "counter_to_gondola_A": 1.4,
+    "gondola_A_to_B_central_aisle": 1.55,
+    "gondola_B_to_coolers": 2.24,
+    "gondolas_to_front_wall": 1.4,
+    "gondolas_to_partition": 1.4
+   }
+  },
+  {
+   "name": "direct_path_to_stockroom_ge_1_50",
+   "pass": true,
+   "detail": "central aisle x 43.570-45.120 (1.550 m) runs straight from the shopfront (x 40.30-45.50) to the doorway x 44.2-45.1"
+  },
+  {
+   "name": "coolers_clear_of_gondolas_and_c1_panel",
+   "pass": true,
+   "detail": "coolers x 47.960-48.660 (east wall inner face 48.70, C1 panel 48.94-49.005 inside the wall), height 1.9 m; F3 resolved"
+  },
+  {
+   "name": "stockroom_aisle_ge_1_20",
+   "pass": true,
+   "detail": "partition north face 17.70 -> shelving 19.230 = 1.530 m over x 40.70-47.80 (stacks at both ends)"
+  },
+  {
+   "name": "produce_stand_on_frontage_clear_of_opening_and_route",
+   "pass": true,
+   "detail": "produce x 45.72-46.68, y 11.70-12.33, top 0.851 m above the paving; 0.22 m east of the opening, 0.07 m west of the wall-test capsule (incl. 0.15 arrive tolerance), 0.52 m from the nearest route self-test segment centreline (capsule r 0.30), back 0.020 m from the foundation lip (0.070 m from the ochre wall face)"
+  },
+  {
+   "name": "produce_stand_grounded_on_paving",
+   "pass": true,
+   "detail": "8 base corners; paving above base bottom (sink depth, hit): [(0.0093, 'TERRAIN_District_Zones'), (0.01, 'TERRAIN_District_Zones')]"
+  },
+  {
+   "name": "produce_stand_no_intersection_except_paving_contact",
+   "pass": true,
+   "detail": "overlapping objects (triangle pairs): {'TERRAIN_District_Zones': 49}; terrain contact only on the sunk base side faces: True"
+  },
+  {
+   "name": "capsule_r030_reaches_all_zones",
+   "pass": true,
+   "detail": {
+    "shopfront_threshold": true,
+    "entrance_west_counter_front": true,
+    "selftest_waypoint_41.6_13.9": true,
+    "counter_customer_aisle": true,
+    "behind_counter": true,
+    "central_aisle": true,
+    "east_aisle_coolers": true,
+    "produce_front": true,
+    "north_aisle": true,
+    "doorway": true,
+    "stockroom_centre": true,
+    "stockroom_west": true,
+    "stockroom_east": true,
+    "front_room_SE": true
+   }
+  },
+  {
+   "name": "coplanar_zfighting_exposed_same_facing_r3_zero",
+   "pass": true,
+   "detail": "R3: 0 exposed same-facing coplanar pairs (1 raw, all inside the preserved exterior shell: [([['BLD_M1_Mercadinho_Shell', 48], ['BLD_M1_Mercadinho_Shell', 78]], ['BO_Wall_ochre', 'BO_Door'], 1.05, {'samples': 540, 'exposed': 0})]) over 5806 triangles in 10 Mercadinho meshes; R2 baseline: 0 exposed / 6 raw"
+  },
+  {
+   "name": "coplanar_new_geometry_zero_pairs",
+   "pass": true,
+   "detail": "pairs involving the rebuilt partition or any new fixture (either facing): 0; back-to-back coincident pairs left only inside the preserved exterior shell: 19 (R2: 29)"
+  }
+ ],
+ "fixture_min_gaps": {
+  "Coolers|Counter": 6.39,
+  "Coolers|CounterShelf": 7.84,
+  "Coolers|EastShelf": 0.08,
+  "Coolers|Gondola_A": 4.39,
+  "Coolers|Gondola_B": 2.24,
+  "Coolers|Produce": 2.4338,
+  "Coolers|StockCrates": 1.18,
+  "Coolers|StockShelf": 2.65,
+  "Counter|CounterShelf": 0.07,
+  "Counter|EastShelf": 6.7362,
+  "Counter|Gondola_A": 1.4,
+  "Counter|Gondola_B": 3.55,
+  "Counter|Produce": 4.6233,
+  "Counter|StockCrates": 1.4202,
+  "Counter|StockShelf": 2.8626,
+  "CounterShelf|EastShelf": 8.18,
+  "CounterShelf|Gondola_A": 2.85,
+  "CounterShelf|Gondola_B": 5.0,
+  "CounterShelf|Produce": 6.2476,
+  "CounterShelf|StockCrates": 0.54,
+  "CounterShelf|StockShelf": 2.03,
+  "EastShelf|Gondola_A": 4.763,
+  "EastShelf|Gondola_B": 2.6401,
+  "EastShelf|Produce": 4.6231,
+  "EastShelf|StockCrates": 0.36,
+  "EastShelf|StockShelf": 1.83,
+  "Gondola_A|Gondola_B": 1.55,
+  "Gondola_A|Produce": 2.7849,
+  "Gondola_A|StockCrates": 2.8122,
+  "Gondola_A|StockShelf": 3.13,
+  "Gondola_B|Produce": 1.77,
+  "Gondola_B|StockCrates": 2.6612,
+  "Gondola_B|StockShelf": 3.13,
+  "Produce|StockCrates": 5.5443,
+  "Produce|StockShelf": 6.9006,
+  "StockCrates|StockShelf": 0.71
+ },
+ "clearances_m": {
+  "counter_to_gondola_A": 1.4,
+  "gondola_A_to_B_central_aisle": 1.55,
+  "gondola_B_to_coolers": 2.24,
+  "gondola_B_to_east_shelf": 2.58,
+  "gondolas_to_front_wall": 1.4,
+  "gondolas_to_partition": 1.4,
+  "front_wall_to_counter": 1.63,
+  "counter_to_partition": 1.13,
+  "behind_counter_work_aisle": 0.75,
+  "produce_to_shopfront_opening_x45.50": 0.22,
+  "produce_to_walltest_capsule_x46.75": 0.07,
+  "produce_back_to_foundation_lip_y12.35": 0.02,
+  "produce_back_to_wall_face_y12.40": 0.07,
+  "produce_to_route_segments_min": 0.52,
+  "shopfront_clear_x_40.30_45.50_depth_to_first_fixture": 1.4,
+  "stockroom_aisle_partition_to_shelving": 1.53,
+  "stockroom_aisle_beside_stacks_x": [
+   40.7,
+   47.8
+  ],
+  "central_aisle_covers_doorway": [
+   43.57,
+   45.12
+  ]
+ },
+ "fixture_heights_m": {
+  "Counter": 1.35,
+  "Gondola_A": 1.4,
+  "Gondola_B": 1.4,
+  "Coolers": 1.9,
+  "EastShelf": 1.8,
+  "CounterShelf": 2.0,
+  "StockShelf": 2.0,
+  "Produce_above_frontage_paving_1.01": 0.851
+ },
+ "fixture_footprints_m": {
+  "counter_long_leg_x": 0.68,
+  "gondola_A": [
+   0.6,
+   2.0
+  ],
+  "gondola_B": [
+   0.6,
+   2.0
+  ],
+  "coolers_depth": 0.7
+ },
+ "free_space": {
+  "radius": 0.32,
+  "grid": 0.02,
+  "free_cells": 82723,
+  "reachable_cells": 82102,
+  "targets": {
+   "shopfront_threshold": [
+    42.9,
+    12.7
+   ],
+   "entrance_west_counter_front": [
+    41.9,
+    13.9
+   ],
+   "selftest_waypoint_41.6_13.9": [
+    41.6,
+    13.9
+   ],
+   "counter_customer_aisle": [
+    42.27,
+    15.4
+   ],
+   "behind_counter": [
+    40.5,
+    15.9
+   ],
+   "central_aisle": [
+    44.35,
+    15.1
+   ],
+   "east_aisle_coolers": [
+    46.8,
+    15.4
+   ],
+   "produce_front": [
+    47.6,
+    14.05
+   ],
+   "north_aisle": [
+    44.0,
+    16.8
+   ],
+   "doorway": [
+    44.65,
+    17.6
+   ],
+   "stockroom_centre": [
+    44.65,
+    18.5
+   ],
+   "stockroom_west": [
+    41.4,
+    18.5
+   ],
+   "stockroom_east": [
+    47.3,
+    18.5
+   ],
+   "front_room_SE": [
+    46.2,
+    13.3
+   ]
+  }
+ },
+ "coplanar": {
+  "r2": {
+   "objects": [
+    "BLD_M1_Mercadinho_Shell"
+   ],
+   "triangles": 252,
+   "same_facing": [
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       48
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       120
+      ]
+     ],
+     "same_facing": true,
+     "area": 0.054001,
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Door"
+     ],
+     "exposure": {
+      "samples": 540,
+      "exposed": 0
+     }
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       78
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       108
+      ]
+     ],
+     "same_facing": true,
+     "area": 0.140001,
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Furniture",
+      "BO_Wall_ochre"
+     ],
+     "exposure": {
+      "samples": 1400,
+      "exposed": 0
+     }
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       84
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       102
+      ]
+     ],
+     "same_facing": true,
+     "area": 0.200001,
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Furniture",
+      "BO_Shutter"
+     ],
+     "exposure": {
+      "samples": 2000,
+      "exposed": 0
+     }
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       90
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       108
+      ]
+     ],
+     "same_facing": true,
+     "area": 0.600002,
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Furniture",
+      "BO_Wall_ochre"
+     ],
+     "exposure": {
+      "samples": 6000,
+      "exposed": 0
+     }
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       90
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       114
+      ]
+     ],
+     "same_facing": true,
+     "area": 0.107999,
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Furniture",
+      "BO_Door"
+     ],
+     "exposure": {
+      "samples": 1080,
+      "exposed": 0
+     }
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       108
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       114
+      ]
+     ],
+     "same_facing": true,
+     "area": 0.18,
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Door"
+     ],
+     "exposure": {
+      "samples": 1800,
+      "exposed": 0
+     }
+    }
+   ],
+   "opposite_facing": [
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       1
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       6
+      ]
+     ],
+     "same_facing": false,
+     "area": 62.300019,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.03,
+     "materials": [
+      "BO_Foundation",
+      "BO_Floor"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       7
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       84
+      ]
+     ],
+     "same_facing": false,
+     "area": 3.0,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Floor",
+      "BO_Furniture"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       7
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       90
+      ]
+     ],
+     "same_facing": false,
+     "area": 3.0,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Floor",
+      "BO_Furniture"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       7
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       96
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.910003,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Floor",
+      "BO_Shutter"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       7
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       102
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.910002,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Floor",
+      "BO_Shutter"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       7
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       108
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.780007,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Floor",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       7
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       78
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.960002,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Floor",
+      "BO_Furniture"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       7
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       114
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.215999,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Floor",
+      "BO_Door"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       16
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       44
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.749998,
+     "normal": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "plane": 12.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       22
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       50
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.749998,
+     "normal": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "plane": 12.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       53
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       111
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.500002,
+     "normal": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "plane": 48.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       38
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       46
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.749998,
+     "normal": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "plane": 19.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       38
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       52
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.749998,
+     "normal": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "plane": 19.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       45
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       113
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.500002,
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "plane": 39.8,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       13
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.24,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       19
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.050001,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       25
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.560001,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       37
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 2.849993,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       43
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 2.099995,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       49
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 2.099995,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       109
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.780007,
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Roof_Slab",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       26
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       34
+      ]
+     ],
+     "same_facing": false,
+     "area": 2.25,
+     "normal": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "plane": 12.4,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Shutter"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       15
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       29
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.15,
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "plane": 40.3,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       23
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       27
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.15,
+     "normal": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "plane": 45.5,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       55
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       60
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.939998,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.75,
+     "materials": [
+      "BO_Roof_Slab",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       55
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       72
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.779988,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.75,
+     "materials": [
+      "BO_Roof_Slab",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       55
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       66
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.499977,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.75,
+     "materials": [
+      "BO_Roof_Slab",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       64
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       68
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.179997,
+     "normal": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "plane": 12.5,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       64
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       74
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.179997,
+     "normal": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "plane": 12.5,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    }
+   ],
+   "sign_context_pairs": 394,
+   "sign_context_same_facing": 0
+  },
+  "r3": {
+   "objects": [
+    "BLD_M1_Mercadinho_Int_Coolers",
+    "BLD_M1_Mercadinho_Int_Counter",
+    "BLD_M1_Mercadinho_Int_CounterShelf",
+    "BLD_M1_Mercadinho_Int_EastShelf",
+    "BLD_M1_Mercadinho_Int_Gondola_A",
+    "BLD_M1_Mercadinho_Int_Gondola_B",
+    "BLD_M1_Mercadinho_Int_Produce",
+    "BLD_M1_Mercadinho_Int_StockCrates",
+    "BLD_M1_Mercadinho_Int_StockShelf",
+    "BLD_M1_Mercadinho_Shell"
+   ],
+   "triangles": 5806,
+   "same_facing": [
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       48
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       78
+      ]
+     ],
+     "same_facing": true,
+     "area": 0.054001,
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "plane": 1.05,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Door"
+     ],
+     "exposure": {
+      "samples": 540,
+      "exposed": 0
+     }
+    }
+   ],
+   "opposite_facing": [
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       15
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       29
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.15,
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "plane": 40.3,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       1
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       6
+      ]
+     ],
+     "same_facing": false,
+     "area": 62.300019,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 1.03,
+     "materials": [
+      "BO_Foundation",
+      "BO_Floor"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       16
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       44
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.749998,
+     "normal": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "plane": 12.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       22
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       50
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.749998,
+     "normal": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "plane": 12.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       38
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       46
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.749998,
+     "normal": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "plane": 19.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       38
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       52
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.749998,
+     "normal": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "plane": 19.7,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       13
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.24,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       19
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.050001,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       25
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.560001,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       37
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 2.849993,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       43
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 2.099995,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       49
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       54
+      ]
+     ],
+     "same_facing": false,
+     "area": 2.099995,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.55,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Roof_Slab"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       26
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       34
+      ]
+     ],
+     "same_facing": false,
+     "area": 2.25,
+     "normal": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "plane": 12.4,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Shutter"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       23
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       27
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.15,
+     "normal": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "plane": 45.5,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       55
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       60
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.939998,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.75,
+     "materials": [
+      "BO_Roof_Slab",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       55
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       72
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.779988,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.75,
+     "materials": [
+      "BO_Roof_Slab",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       55
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       66
+      ]
+     ],
+     "same_facing": false,
+     "area": 1.499977,
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "plane": 3.75,
+     "materials": [
+      "BO_Roof_Slab",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       64
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       68
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.179997,
+     "normal": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "plane": 12.5,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    },
+    {
+     "faces": [
+      [
+       "BLD_M1_Mercadinho_Shell",
+       64
+      ],
+      [
+       "BLD_M1_Mercadinho_Shell",
+       74
+      ]
+     ],
+     "same_facing": false,
+     "area": 0.179997,
+     "normal": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "plane": 12.5,
+     "materials": [
+      "BO_Wall_ochre",
+      "BO_Wall_ochre"
+     ]
+    }
+   ],
+   "sign_context_pairs": 394,
+   "sign_context_same_facing": 0
+  },
+  "r3_new_geometry_pairs": []
+ },
+ "passed": true
+}

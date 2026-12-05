@@ -1,0 +1,368 @@
+{
+    "passed": true,
+    "scene": "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR3_MktV2.unity",
+    "nearPlaneCornerDistance": 0.07908978313207627,
+    "sweeps": [
+        {
+            "path": "shopfront_x40.75-45.05 (40,75,12,55)->(45,05,12,55)",
+            "radius": 0.30000001192092898,
+            "samples": 44,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "shopfront_inner_x40.75-45.05 (40,75,12,95)->(45,05,12,95)",
+            "radius": 0.30000001192092898,
+            "samples": 44,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "south_aisle (41,95,13,40)->(46,30,13,40)",
+            "radius": 0.30000001192092898,
+            "samples": 44,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "counter_customer_aisle (42,27,13,20)->(42,27,17,10)",
+            "radius": 0.30000001192092898,
+            "samples": 40,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "behind_counter_aisle (40,50,15,45)->(40,50,17,10)",
+            "radius": 0.30000001192092898,
+            "samples": 18,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "behind_counter_entry (40,50,16,90)->(42,27,16,90)",
+            "radius": 0.30000001192092898,
+            "samples": 19,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "central_aisle_to_doorway (44,35,12,60)->(44,35,17,10)",
+            "radius": 0.30000001192092898,
+            "samples": 46,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "doorway_into_stockroom (44,65,16,90)->(44,65,18,70)",
+            "radius": 0.30000001192092898,
+            "samples": 19,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "stockroom_aisle (41,10,18,45)->(47,40,18,45)",
+            "radius": 0.30000001192092898,
+            "samples": 64,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "north_aisle (41,95,16,80)->(47,30,16,80)",
+            "radius": 0.30000001192092898,
+            "samples": 54,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "east_aisle_coolers (46,85,14,10)->(46,85,17,10)",
+            "radius": 0.30000001192092898,
+            "samples": 31,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "produce_front (46,05,14,00)->(47,40,14,00)",
+            "radius": 0.30000001192092898,
+            "samples": 15,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "street_frontage_past_produce_stand (44,00,11,25)->(48,60,11,25)",
+            "radius": 0.30000001192092898,
+            "samples": 47,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "shopfront_x40.75-45.05 (40,75,12,55)->(45,05,12,55)",
+            "radius": 0.3199999928474426,
+            "samples": 44,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "shopfront_inner_x40.75-45.05 (40,75,12,95)->(45,05,12,95)",
+            "radius": 0.3199999928474426,
+            "samples": 44,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "south_aisle (41,95,13,40)->(46,30,13,40)",
+            "radius": 0.3199999928474426,
+            "samples": 44,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "counter_customer_aisle (42,27,13,20)->(42,27,17,10)",
+            "radius": 0.3199999928474426,
+            "samples": 40,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "behind_counter_aisle (40,50,15,45)->(40,50,17,10)",
+            "radius": 0.3199999928474426,
+            "samples": 18,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "behind_counter_entry (40,50,16,90)->(42,27,16,90)",
+            "radius": 0.3199999928474426,
+            "samples": 19,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "central_aisle_to_doorway (44,35,12,60)->(44,35,17,10)",
+            "radius": 0.3199999928474426,
+            "samples": 46,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "doorway_into_stockroom (44,65,16,90)->(44,65,18,70)",
+            "radius": 0.3199999928474426,
+            "samples": 19,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "stockroom_aisle (41,10,18,45)->(47,40,18,45)",
+            "radius": 0.3199999928474426,
+            "samples": 64,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "north_aisle (41,95,16,80)->(47,30,16,80)",
+            "radius": 0.3199999928474426,
+            "samples": 54,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "east_aisle_coolers (46,85,14,10)->(46,85,17,10)",
+            "radius": 0.3199999928474426,
+            "samples": 31,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "produce_front (46,05,14,00)->(47,40,14,00)",
+            "radius": 0.3199999928474426,
+            "samples": 15,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "street_frontage_past_produce_stand (44,00,11,25)->(48,60,11,25)",
+            "radius": 0.3199999928474426,
+            "samples": 47,
+            "blocked": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        }
+    ],
+    "phases": [
+        {
+            "phase": "walk_street_to_counter",
+            "frames": 266,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.32899999618530276,
+            "sumDist": 570.7836303710938,
+            "minDist": 1.0853478908538819,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_behind_counter",
+            "frames": 224,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.21299999952316285,
+            "sumDist": 281.6533508300781,
+            "minDist": 0.6145983338356018,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_gondola_aisles",
+            "frames": 373,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2150000035762787,
+            "sumDist": 560.6444702148438,
+            "minDist": 0.8573683500289917,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_into_stockroom",
+            "frames": 603,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.20100000500679017,
+            "sumDist": 766.3056640625,
+            "minDist": 0.48552554845809939,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_coolers_produce",
+            "frames": 297,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2199999988079071,
+            "sumDist": 402.827392578125,
+            "minDist": 0.6228945851325989,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_out_to_street",
+            "frames": 209,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.34599998593330386,
+            "sumDist": 355.6624450683594,
+            "minDist": 0.6128207445144653,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_street_past_produce_stand",
+            "frames": 344,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2150000035762787,
+            "sumDist": 1121.3017578125,
+            "minDist": 2.2595343589782717,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_counter_aisle",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.335999995470047,
+            "sumDist": 676.729736328125,
+            "minDist": 1.8797147274017335,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_central_aisle",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.3370000123977661,
+            "sumDist": 676.6939697265625,
+            "minDist": 1.8797130584716797,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_stockroom",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.21799999475479127,
+            "sumDist": 334.8094177246094,
+            "minDist": 0.6434763073921204,
+            "worstOccluder": ""
+        }
+    ],
+    "routeLog": [
+        "walk_street_to_counter: end at (42,27,16,75) feet 1,070",
+        "walk_behind_counter: end at (41,56,16,94) feet 1,070",
+        "walk_gondola_aisles: end at (44,35,16,75) feet 1,070",
+        "walk_into_stockroom: end at (44,65,16,97) feet 1,070",
+        "walk_coolers_produce: end at (45,91,13,37) feet 1,070",
+        "walk_out_to_street: end at (42,90,10,56) feet 0,896",
+        "walk_street_past_produce_stand: end at (44,55,11,10) feet 0,989"
+    ],
+    "captures": [
+        "U01_street_view_looking_in: player Blender (42,90,10,30,0,83) heading (0,1) yaw -180,0 pitch 10,0; camera Blender (43,35,6,95,2,92) distance 3,40 m, body visible True",
+        "U02_entrance_overview: player Blender (43,50,12,95,1,07) heading (0,1) yaw -180,0 pitch 14,0; camera Blender (43,82,10,54,3,04) distance 2,45 m, body visible True",
+        "U03_checkout_counter: player Blender (42,35,15,20,1,07) heading (-1,-0,15) yaw 81,5 pitch 14,0; camera Blender (44,05,15,76,3,21) distance 1,88 m, body visible True",
+        "U04_gondola_aisles: player Blender (44,35,13,30,1,07) heading (0,1) yaw -180,0 pitch 14,0; camera Blender (44,67,10,84,2,87) distance 2,48 m, body visible True",
+        "U05_coolers_produce: player Blender (46,40,13,95,1,07) heading (1,0,25) yaw -104,0 pitch 14,0; camera Blender (44,75,13,22,3,21) distance 1,89 m, body visible True",
+        "U06_stockroom_entry: player Blender (44,65,16,60,1,07) heading (0,1) yaw -180,0 pitch 14,0; camera Blender (44,95,14,82,3,21) distance 1,89 m, body visible True",
+        "U07_stockroom_aisle: player Blender (45,60,18,45,1,07) heading (-1,0) yaw 90,0 pitch 14,0; camera Blender (47,37,18,75,3,21) distance 1,88 m, body visible True",
+        "U01b_street_oblique_coolers: player Blender (40,60,9,90,0,71) heading (0,79,0,61) yaw -127,7 pitch 8,0; camera Blender (38,21,7,49,2,68) distance 3,40 m, body visible True",
+        "U08_frontage_produce_stand: player Blender (47,70,10,90,0,97) heading (-0,55,1) yaw 151,2 pitch 12,0; camera Blender (49,70,8,20,3,18) distance 3,40 m, body visible True"
+    ],
+    "setup": [
+        "camera Favela.HybridCameraV2 fov 62 near 0,05 -> near-plane corner distance 0,079 m at 1280x720",
+        "CharacterController h 1,8 r 0,3 center (0.00, 0.90, 0.00) skin 0,02 step 0,3; walk 1,6 m/s"
+    ],
+    "checks": [
+        "PASS capsule r0.30 h1.80 sweeps: 485/485 samples free on 13 paths",
+        "PASS scripted interior walk reached every waypoint (7 segments)",
+        "PASS wall clipping: 0 of 3396 sampled frames with camera clearance < near-plane corner 0,079 m",
+        "PASS occluded frames (pivot -> camera blocked): 0 of 3396",
+        "PASS frames with mannequin visible but chest and head line of sight blocked: 0 of 3396"
+    ]
+}
