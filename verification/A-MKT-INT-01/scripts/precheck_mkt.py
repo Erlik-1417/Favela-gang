@@ -13,6 +13,9 @@
 6. Capsule free space (r 0.30 + 0.02 skin, plan view, 0.02 m grid): flood fill from the shopfront; reachability of every zone.
 7. Outward face normals on every fixture box; partition faces' normals as designed.
 8. Shell preservation: R2 faces 0-77 and 120-125 identical (coordinates and materials) to R3 faces 0-83.
+Revision 1: the produce stand is outside on the frontage: its parts must lie in the FRONTAGE box (solid east wall section, >= 0.02 m from the
+foundation lip y 12.35, clear of the opening x <= 45.50 and of the route self-test wall-collision capsule at x 47.2 + 0.30), sit on the paving
+(sunk 0-0.02 m, no floating corner) and not intersect any other scene object (BVH overlap; terrain contact = the sunk bases only).
 """
 import hashlib, json, sys, math
 from pathlib import Path
@@ -26,6 +29,11 @@ md5 = lambda p: hashlib.md5(Path(p).read_bytes()).hexdigest()
 SHELL, INT = "BLD_M1_Mercadinho_Shell", "BLD_M1_Mercadinho_Int_"
 F0, CEIL = 1.05, 3.55
 ROOMS = {"front": (39.80, 48.70, 12.70, 17.50), "stock": (39.80, 48.70, 17.70, 19.70)}
+FRONTAGE = (45.50, 49.00, 11.30, 12.35)   # outside, in front of the solid east front-wall section (x 45.50-49.00); y bound = foundation lip
+WALLTEST_X = 47.20 - 0.15 - 0.30          # PlayableSelfTestCompV2R1 'building_wall_blocks': capsule (r 0.30) pushed north into the wall at x 47.2, arrive tol 0.15
+# PlayableSelfTestCompV2R1 exterior route segments around the Mercadinho front (Blender x, y): approach, threshold, wall test, diagonal to the stair
+ROUTE_SEGS = [((39.5, 10.6), (42.9, 10.6)), ((42.9, 10.6), (42.9, 12.15)), ((42.9, 12.4), (42.9, 10.5)), ((42.9, 10.5), (47.2, 10.9)),
+              ((47.2, 10.9), (47.2, 12.1)), ((47.2, 12.1), (48.5, 11.0)), ((48.5, 11.0), (53.6, 12.6))]
 GAP = 0.02 - 1e-6
 DOOR = (44.20, 45.10)
 res = {"task": "A-MKT-INT-01", "r2": {"file": Path(A["r2"]).name, "md5": md5(A["r2"])}, "r3": {"file": Path(A["r3"]).name, "md5": md5(A["r3"])}, "checks": []}
@@ -243,6 +251,14 @@ for name, ps in parts.items():
         mn, mx = p["min"], p["max"]
         if p["inward_faces"]: inward.append(f"{name}#{k} {p['inward_faces']}")
         room = None
+        if name == INT + "Produce":
+            x0, x1, y0, y1 = FRONTAGE
+            if mn[0] >= x0 + GAP and mx[0] <= WALLTEST_X - GAP and mn[1] >= y0 and mx[1] <= y1 - GAP and mn[2] >= 0.985 and mx[2] < 3.55 - GAP:
+                room = "frontage"
+            if room is None:
+                env_fail.append(f"{name}#{k} {[round(v, 3) for v in mn]}-{[round(v, 3) for v in mx]}")
+            room_of.setdefault(name, set()).add(room)
+            continue
         for rn, (x0, x1, y0, y1) in ROOMS.items():
             if mn[0] >= x0 + GAP and mx[0] <= x1 - GAP and mn[1] >= y0 + GAP and mx[1] <= y1 - GAP:
                 room = rn
@@ -250,7 +266,8 @@ for name, ps in parts.items():
             env_fail.append(f"{name}#{k} {[round(v, 3) for v in mn]}-{[round(v, 3) for v in mx]}")
         room_of.setdefault(name, set()).add(room)
 check("fixtures_inside_rooms_clear_of_walls_partition_ceiling", not env_fail,
-      f"{nparts} loose parts in {len(fix)} fixture objects; all >= 0.02 m from walls, partition and ceiling; floor contact only (no bottom faces). "
+      f"{nparts} loose parts in {len(fix)} fixture objects; interior parts >= 0.02 m from walls, partition and ceiling, floor contact only (no bottom faces); "
+      f"produce stand parts in the frontage box {FRONTAGE} west of x {WALLTEST_X - GAP:.2f}. "
       f"failures: {env_fail[:8]}")
 check("fixture_face_normals_outward", not inward, f"{nparts} parts, inward faces: {inward[:8]}")
 glass = [p for ps in parts.values() for p in ps if p["mats"] == ["M_Glass_Window"] and p["single_normal"] is not None]
@@ -299,15 +316,22 @@ cl = {
     "front_wall_to_counter": cnt[0][1] - 12.70,
     "counter_to_partition": 17.50 - cnt[1][1],
     "behind_counter_work_aisle": min(p["min"][0] for p in parts[INT + "Counter"] if p["mats"] == ["NEW_Wood"] and p["min"][0] > 40.5) - csh[1][0],
-    "produce_to_coolers": cool[0][1] - prod[1][1],
-    "produce_to_gondola_B_diagonal": math.hypot(max(0, prod[0][0] - gB[1][0]), max(0, gB[0][1] - prod[1][1])),
+    "produce_to_shopfront_opening_x45.50": prod[0][0] - 45.50,
+    "produce_to_walltest_capsule_x46.75": WALLTEST_X - prod[1][0],
+    "produce_back_to_foundation_lip_y12.35": 12.35 - prod[1][1],
+    "produce_back_to_wall_face_y12.40": 12.40 - prod[1][1],
+    "produce_to_route_segments_min": min(
+        math.hypot(*[max(lo - c, 0.0, c - hi) for c, lo, hi in zip(
+            (a[0] + t / 200 * (b2[0] - a[0]), a[1] + t / 200 * (b2[1] - a[1])), (prod[0][0], prod[0][1]), (prod[1][0], prod[1][1]))])
+        for a, b2 in ROUTE_SEGS for t in range(201)),
     "shopfront_clear_x_40.30_45.50_depth_to_first_fixture": min(cnt[0][1], gA[0][1], gB[0][1]) - 12.70,
     "stockroom_aisle_partition_to_shelving": sshelf[0][1] - 17.70,
     "stockroom_aisle_beside_stacks_x": [round(crw[1][0], 3), round(cre[0][0], 3)],
     "central_aisle_covers_doorway": [round(gA[1][0], 3), round(gB[0][0], 3)],
 }
 res["clearances_m"] = {k: (round(v, 3) if isinstance(v, float) else v) for k, v in cl.items()}
-heights = {n: round(bb(n)[1][2] - F0, 3) for n in ("Counter", "Gondola_A", "Gondola_B", "Coolers", "Produce", "EastShelf", "CounterShelf", "StockShelf")}
+heights = {n: round(bb(n)[1][2] - F0, 3) for n in ("Counter", "Gondola_A", "Gondola_B", "Coolers", "EastShelf", "CounterShelf", "StockShelf")}
+heights["Produce_above_frontage_paving_1.01"] = round(prod[1][2] - 1.01, 3)
 depths = {"counter_long_leg_x": round(0.68, 3), "gondola_A": [round(gA[1][0] - gA[0][0], 3), round(gA[1][1] - gA[0][1], 3)],
           "gondola_B": [round(gB[1][0] - gB[0][0], 3), round(gB[1][1] - gB[0][1], 3)], "coolers_depth": round(cool[1][0] - cool[0][0], 3)}
 res["fixture_heights_m"] = heights; res["fixture_footprints_m"] = depths
@@ -324,8 +348,45 @@ check("coolers_clear_of_gondolas_and_c1_panel", cl["gondola_B_to_coolers"] >= 1.
       f"coolers x {cool[0][0]:.3f}-{cool[1][0]:.3f} (east wall inner face 48.70, C1 panel 48.94-49.005 inside the wall), height {heights['Coolers']} m; F3 resolved")
 check("stockroom_aisle_ge_1_20", cl["stockroom_aisle_partition_to_shelving"] >= 1.20 and crw[1][0] < DOOR[0] - 1.0 and cre[0][0] > DOOR[1] + 1.0,
       f"partition north face 17.70 -> shelving {sshelf[0][1]:.3f} = {cl['stockroom_aisle_partition_to_shelving']:.3f} m over x {crw[1][0]:.2f}-{cre[0][0]:.2f} (stacks at both ends)")
-check("produce_stand_low_and_out_of_shopfront", 0.80 <= heights["Produce"] <= 1.10 and prod[0][0] >= 45.50,
-      f"produce x {prod[0][0]:.2f}-{prod[1][0]:.2f}, y {prod[0][1]:.2f}-{prod[1][1]:.2f}, top {heights['Produce']} m; behind the solid front wall (shopfront opening x 40.30-45.50 untouched)")
+hp = heights["Produce_above_frontage_paving_1.01"]
+check("produce_stand_on_frontage_clear_of_opening_and_route", 0.80 <= hp <= 1.10 and cl["produce_to_shopfront_opening_x45.50"] >= 0.20
+      and cl["produce_to_walltest_capsule_x46.75"] >= 0.05 and 0.02 - 1e-6 <= cl["produce_back_to_foundation_lip_y12.35"] <= 0.03
+      and cl["produce_to_route_segments_min"] >= 0.30 + 0.05,
+      f"produce x {prod[0][0]:.2f}-{prod[1][0]:.2f}, y {prod[0][1]:.2f}-{prod[1][1]:.2f}, top {hp} m above the paving; "
+      f"{cl['produce_to_shopfront_opening_x45.50']:.2f} m east of the opening, {cl['produce_to_walltest_capsule_x46.75']:.2f} m west of the wall-test capsule (incl. 0.15 arrive tolerance), "
+      f"{cl['produce_to_route_segments_min']:.2f} m from the nearest route self-test segment centreline (capsule r 0.30), "
+      f"back {cl['produce_back_to_foundation_lip_y12.35']:.3f} m from the foundation lip ({cl['produce_back_to_wall_face_y12.40']:.3f} m from the ochre wall face)")
+# grounding: every base corner sunk 0..0.02 m below the evaluated paving surface; stand vs every other scene object (BVH)
+from mathutils.bvhtree import BVHTree
+dg = bpy.context.evaluated_depsgraph_get()
+po = bpy.data.objects[INT + "Produce"]
+sink = []
+for pp in parts[INT + "Produce"]:
+    if pp["min"][2] < 1.009:
+        for cx in (pp["min"][0] + 0.001, pp["max"][0] - 0.001):
+            for cy in (pp["min"][1] + 0.001, pp["max"][1] - 0.001):
+                # cast upward from just below the base bottom: the first surface above must be the paving, 0..0.02 m up
+                hit, loc, nn, idx, hob, _ = bpy.context.scene.ray_cast(dg, Vector((cx, cy, pp["min"][2] + 0.0005)), Vector((0, 0, 1)))
+                sink.append((round(loc.z - pp["min"][2], 4) if hit else None, hob.name if hit else None))
+sink_ok = bool(sink) and all(h is not None and h == "TERRAIN_District_Zones" and 0.0 <= d <= 0.02 for d, h in sink)
+check("produce_stand_grounded_on_paving", sink_ok, f"{len(sink)} base corners; paving above base bottom (sink depth, hit): {sorted(set(sink))}")
+bv_p = BVHTree.FromPolygons([po.matrix_world @ v.co for v in po.data.vertices], [list(f.vertices) for f in po.data.polygons])   # indices = polygon indices
+pmn, pmx = prod
+hits = {}
+for ob in bpy.data.objects:
+    if ob.type != "MESH" or ob == po or not ob.visible_get():
+        continue
+    bbw = [ob.matrix_world @ Vector(c) for c in ob.bound_box]
+    if min(v.x for v in bbw) > pmx[0] or max(v.x for v in bbw) < pmn[0] or min(v.y for v in bbw) > pmx[1] or max(v.y for v in bbw) < pmn[1] \
+            or min(v.z for v in bbw) > pmx[2] or max(v.z for v in bbw) < pmn[2]:
+        continue
+    ov = bv_p.overlap(BVHTree.FromObject(ob, dg))
+    if ov:
+        hits[ob.name] = len(ov)
+ter_faces = {pi for pi, _ in bv_p.overlap(BVHTree.FromObject(bpy.data.objects["TERRAIN_District_Zones"], dg))} if "TERRAIN_District_Zones" in hits else set()
+base_faces_only = all(po.data.materials[po.data.polygons[i].material_index].name == "BO_Wood" for i in ter_faces)
+check("produce_stand_no_intersection_except_paving_contact", set(hits) <= {"TERRAIN_District_Zones"} and base_faces_only,
+      f"overlapping objects (triangle pairs): {hits}; terrain contact only on the sunk base side faces: {base_faces_only}")
 
 # capsule free space (plan view)
 R = 0.30 + 0.02

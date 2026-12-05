@@ -2,7 +2,7 @@
  "version": "composition_v2_integrated_r3_mkt_v2",
  "fbx": "favela_composition_v2_integrated_r3_mkt_v2.fbx",
  "source_blend": "favela_neighborhood_composition_v2_integrated_r3_mkt_v2.blend",
- "source_md5": "fb0ef246c77fab437ba7dbaa247c299f",
+ "source_md5": "b452ed20fb2cf9a81355ce87c17cd3a2",
  "materials": [
   {
    "name": "BO_Column",
@@ -1525,7 +1525,7 @@
     15.35,
     1.725
    ],
-   "polygons": 73,
+   "polygons": 63,
    "materials": [
     "NEW_Wood",
     "NEW_Frame_White",
@@ -1655,26 +1655,23 @@
    "role": "static",
    "door": null,
    "dims": [
-    1.92,
-    0.88,
-    0.95368
+    0.96,
+    0.63,
+    0.86143
    ],
    "center": [
-    47.66,
-    13.18,
-    1.52684
+    46.2,
+    12.015,
+    1.43071
    ],
-   "polygons": 90,
+   "polygons": 50,
    "materials": [
     "BO_Wood",
     "NEW_Wood",
     "NEW_Cloth_Red",
     "M_Fabric_Yellow",
     "BO_TreeLeaf",
-    "NEW_Door_Wood",
-    "M_Plastic_Red",
-    "NEW_Cloth_Yellow",
-    "M_Fabric_Red"
+    "NEW_Door_Wood"
    ]
   },
   {
@@ -5075,7 +5072,7 @@
   },
   "fixtures": {
    "BLD_M1_Mercadinho_Int_Counter": {
-    "faces": 73,
+    "faces": 63,
     "materials": [
      "NEW_Wood",
      "NEW_Frame_White",
@@ -5163,17 +5160,14 @@
     ]
    },
    "BLD_M1_Mercadinho_Int_Produce": {
-    "faces": 90,
+    "faces": 50,
     "materials": [
      "BO_Wood",
      "NEW_Wood",
      "NEW_Cloth_Red",
      "M_Fabric_Yellow",
      "BO_TreeLeaf",
-     "NEW_Door_Wood",
-     "M_Plastic_Red",
-     "NEW_Cloth_Yellow",
-     "M_Fabric_Red"
+     "NEW_Door_Wood"
     ]
    },
    "BLD_M1_Mercadinho_Int_StockShelf": {

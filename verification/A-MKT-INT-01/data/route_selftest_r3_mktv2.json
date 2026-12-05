@@ -6,9 +6,9 @@
     "firstSinkEvent": "",
     "walkSpeed": 1.600001573562622,
     "runSpeed": 3.399998188018799,
-    "cameraInsideMarketAvg": 1.1395153999328614,
+    "cameraInsideMarketAvg": 1.1587715148925782,
     "cameraAfterLeavingMarket": 3.399921417236328,
-    "outdoorCameraAvg": 3.301424741744995,
+    "outdoorCameraAvg": 3.301492929458618,
     "minCameraDistance": 0.20650699734687806,
     "maxCameraOutwardStepPerFrame": 0.09097599983215332,
     "lowestFeetY": 0.690301775932312,
@@ -20,7 +20,7 @@
     "groundFrames": 4029,
     "sinkFrames": 0,
     "cameraSnaps": 3,
-    "constrainedFrames": 233,
+    "constrainedFrames": 231,
     "checks": [
         {
             "name": "scene_wiring",
@@ -149,7 +149,7 @@
         },
         {
             "name": "camera_closes_in_indoors_and_recovers_outdoors",
-            "detail": "inside the Mercadinho 1,14 m, 2.5 s after stepping out 3,40 m (outdoor setting 3,4)",
+            "detail": "inside the Mercadinho 1,16 m, 2.5 s after stepping out 3,40 m (outdoor setting 3,4)",
             "pass": true
         },
         {
@@ -194,7 +194,7 @@
         },
         {
             "name": "camera_eases_outward",
-            "detail": "max outward step 0,091 m per 20 ms frame; min distance 0,21 m; outdoor avg 3,30 m; constrained frames 233; snaps > 0.12 m 3",
+            "detail": "max outward step 0,091 m per 20 ms frame; min distance 0,21 m; outdoor avg 3,30 m; constrained frames 231; snaps > 0.12 m 3",
             "pass": true
         },
         {
@@ -228,7 +228,7 @@
         "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-mkt-int-01\\FavelaURPTest\\Screenshots\\compv2r1_02_alley_towards_armarinho.png | player Blender (23,44, 16,30), feet z 2,45, camera distance 3,40 m, yaw -93",
         "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-mkt-int-01\\FavelaURPTest\\Screenshots\\compv2r1_03_rua_principal_south_cluster.png | player Blender (21,50, 10,79), feet z 1,17, camera distance 3,40 m, yaw 24",
         "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-mkt-int-01\\FavelaURPTest\\Screenshots\\compv2r1_04_mercadinho_approach.png | player Blender (42,79, 10,60), feet z 0,90, camera distance 3,40 m, yaw 180",
-        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-mkt-int-01\\FavelaURPTest\\Screenshots\\compv2r1_05_mercadinho_interior.png | player Blender (41,68, 13,86), feet z 1,07, camera distance 1,15 m, yaw 180",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-mkt-int-01\\FavelaURPTest\\Screenshots\\compv2r1_05_mercadinho_interior.png | player Blender (41,68, 13,86), feet z 1,07, camera distance 1,17 m, yaw 180",
         "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-mkt-int-01\\FavelaURPTest\\Screenshots\\compv2r1_06_exterior_stair_foot.png | player Blender (53,90, 18,08), feet z 1,33, camera distance 3,40 m, yaw 90",
         "C:\\Users\\erlik\\AppData\\Local\\Temp\\favela-mkt-int-01\\FavelaURPTest\\Screenshots\\compv2r1_07_market_roof_view.png | player Blender (48,17, 18,20), feet z 3,77, camera distance 3,40 m, yaw 59"
     ],

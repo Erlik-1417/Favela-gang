@@ -1,10 +1,10 @@
 {
-    "timestamp": "2026-12-05T01:49:26",
+    "timestamp": "2026-12-05T18:56:43",
     "unityVersion": "6000.3.12f1",
     "urpVersion": "17.3.0",
     "fbx": "favela_composition_v2_integrated_r3_mkt_v2.fbx",
     "sourceBlend": "favela_neighborhood_composition_v2_integrated_r3_mkt_v2.blend",
-    "sourceMd5": "fb0ef246c77fab437ba7dbaa247c299f",
+    "sourceMd5": "b452ed20fb2cf9a81355ce87c17cd3a2",
     "axisMapping": "Blender +X -> Unity (-1, 0, 0), +Y -> (0, 0, -1), +Z -> (0, 1, 0), origin -> (0, 0, 0)",
     "scenePath": "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR3_MktV2.unity",
     "materialsCreated": 0,
@@ -12,7 +12,7 @@
     "staticColliders": 116,
     "doorLeaves": 2,
     "visualOnly": 42,
-    "triangles": 447616,
+    "triangles": 447516,
     "reusedMaterials": [
         "R1:BO_Column",
         "R1:BO_Door",

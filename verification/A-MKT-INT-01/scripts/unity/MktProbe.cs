@@ -144,7 +144,8 @@ namespace Favela.MktProbe
                 Sweep("stockroom_aisle", (41.10f, 18.45f), (47.40f, 18.45f), r);
                 Sweep("north_aisle", (41.95f, 16.80f), (47.30f, 16.80f), r);
                 Sweep("east_aisle_coolers", (46.85f, 14.10f), (46.85f, 17.10f), r);
-                Sweep("produce_front", (46.05f, 14.00f), (47.40f, 14.00f), r);   // starts 0.33 m east of the gondola B corner (45.72, 14.10)
+                Sweep("produce_front", (46.05f, 14.00f), (47.40f, 14.00f), r);   // interior SE corner (stand moved outside in Revision 1)
+                Sweep("street_frontage_past_produce_stand", (44.00f, 11.25f), (48.60f, 11.25f), r);   // Revision 1: stand front y 11.70
             }
         }
 
@@ -262,6 +263,7 @@ namespace Favela.MktProbe
             yield return Walk("walk_into_stockroom", new[] { (44.65f, 17.1f), (44.65f, 18.45f), (41.2f, 18.45f), (47.3f, 18.45f), (44.65f, 18.45f), (44.65f, 16.9f) });
             yield return Walk("walk_coolers_produce", new[] { (46.85f, 16.8f), (46.85f, 14.2f), (47.4f, 14.0f), (46.0f, 14.0f), (45.9f, 13.3f) });
             yield return Walk("walk_out_to_street", new[] { (43.6f, 13.0f), (42.9f, 12.4f), (42.9f, 10.5f) });
+            yield return Walk("walk_street_past_produce_stand", new[] { (44.5f, 11.1f), (48.0f, 11.1f), (44.5f, 11.1f) });   // Revision 1
             yield return YawSweep("yawsweep_counter_aisle", 42.27f, 15.0f);
             yield return YawSweep("yawsweep_central_aisle", 44.35f, 15.1f);
             yield return YawSweep("yawsweep_stockroom", 44.65f, 18.45f);
@@ -270,10 +272,11 @@ namespace Favela.MktProbe
             yield return Shot("U02_entrance_overview", 43.5f, 12.95f, 0f, 1f);
             yield return Shot("U03_checkout_counter", 42.35f, 15.2f, -1f, -0.15f);
             yield return Shot("U04_gondola_aisles", 44.35f, 13.3f, 0f, 1f);
-            yield return Shot("U05_coolers_produce", 46.4f, 13.95f, 1f, 0.25f);   // east aisle south end, between gondola B and the produce stand
+            yield return Shot("U05_coolers_produce", 46.4f, 13.95f, 1f, 0.25f);   // east aisle south end; Revision 1: SE corner now open, coolers in view
             yield return Shot("U06_stockroom_entry", 44.65f, 16.6f, 0f, 1f);
             yield return Shot("U07_stockroom_aisle", 45.6f, 18.45f, -1f, 0f);
             yield return Shot("U01b_street_oblique_coolers", 40.6f, 9.9f, 0.79f, 0.61f, 8f);   // west half of Rua Principal, sight line through the shopfront to the east-wall coolers
+            yield return Shot("U08_frontage_produce_stand", 47.7f, 10.9f, -0.55f, 1f, 12f);   // Revision 1: produce stand on the frontage
             Finish();
         }
 

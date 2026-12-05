@@ -6,7 +6,7 @@
  },
  "r3": {
   "file": "favela_neighborhood_composition_v2_integrated_r3_mkt_v2.blend",
-  "md5": "fb0ef246c77fab437ba7dbaa247c299f"
+  "md5": "b452ed20fb2cf9a81355ce87c17cd3a2"
  },
  "checks": [
   {
@@ -42,12 +42,12 @@
   {
    "name": "fixtures_inside_rooms_clear_of_walls_partition_ceiling",
    "pass": true,
-   "detail": "606 loose parts in 9 fixture objects; all >= 0.02 m from walls, partition and ceiling; floor contact only (no bottom faces). failures: []"
+   "detail": "596 loose parts in 9 fixture objects; interior parts >= 0.02 m from walls, partition and ceiling, floor contact only (no bottom faces); produce stand parts in the frontage box (45.5, 49.0, 11.3, 12.35) west of x 46.73. failures: []"
   },
   {
    "name": "fixture_face_normals_outward",
    "pass": true,
-   "detail": "606 parts, inward faces: []"
+   "detail": "596 parts, inward faces: []"
   },
   {
    "name": "cooler_glass_panes_face_room",
@@ -101,9 +101,19 @@
    "detail": "partition north face 17.70 -> shelving 19.230 = 1.530 m over x 40.70-47.80 (stacks at both ends)"
   },
   {
-   "name": "produce_stand_low_and_out_of_shopfront",
+   "name": "produce_stand_on_frontage_clear_of_opening_and_route",
    "pass": true,
-   "detail": "produce x 46.70-48.62, y 12.74-13.62, top 0.954 m; behind the solid front wall (shopfront opening x 40.30-45.50 untouched)"
+   "detail": "produce x 45.72-46.68, y 11.70-12.33, top 0.851 m above the paving; 0.22 m east of the opening, 0.07 m west of the wall-test capsule (incl. 0.15 arrive tolerance), 0.52 m from the nearest route self-test segment centreline (capsule r 0.30), back 0.020 m from the foundation lip (0.070 m from the ochre wall face)"
+  },
+  {
+   "name": "produce_stand_grounded_on_paving",
+   "pass": true,
+   "detail": "8 base corners; paving above base bottom (sink depth, hit): [(0.0093, 'TERRAIN_District_Zones'), (0.01, 'TERRAIN_District_Zones')]"
+  },
+  {
+   "name": "produce_stand_no_intersection_except_paving_contact",
+   "pass": true,
+   "detail": "overlapping objects (triangle pairs): {'TERRAIN_District_Zones': 49}; terrain contact only on the sunk base side faces: True"
   },
   {
    "name": "capsule_r030_reaches_all_zones",
@@ -128,7 +138,7 @@
   {
    "name": "coplanar_zfighting_exposed_same_facing_r3_zero",
    "pass": true,
-   "detail": "R3: 0 exposed same-facing coplanar pairs (1 raw, all inside the preserved exterior shell: [([['BLD_M1_Mercadinho_Shell', 48], ['BLD_M1_Mercadinho_Shell', 78]], ['BO_Wall_ochre', 'BO_Door'], 1.05, {'samples': 540, 'exposed': 0})]) over 5906 triangles in 10 Mercadinho meshes; R2 baseline: 0 exposed / 6 raw"
+   "detail": "R3: 0 exposed same-facing coplanar pairs (1 raw, all inside the preserved exterior shell: [([['BLD_M1_Mercadinho_Shell', 48], ['BLD_M1_Mercadinho_Shell', 78]], ['BO_Wall_ochre', 'BO_Door'], 1.05, {'samples': 540, 'exposed': 0})]) over 5806 triangles in 10 Mercadinho meshes; R2 baseline: 0 exposed / 6 raw"
   },
   {
    "name": "coplanar_new_geometry_zero_pairs",
@@ -142,36 +152,36 @@
   "Coolers|EastShelf": 0.08,
   "Coolers|Gondola_A": 4.39,
   "Coolers|Gondola_B": 2.24,
-  "Coolers|Produce": 0.78,
+  "Coolers|Produce": 2.4338,
   "Coolers|StockCrates": 1.18,
   "Coolers|StockShelf": 2.65,
   "Counter|CounterShelf": 0.07,
   "Counter|EastShelf": 6.7362,
   "Counter|Gondola_A": 1.4,
   "Counter|Gondola_B": 3.55,
-  "Counter|Produce": 5.1959,
+  "Counter|Produce": 4.6233,
   "Counter|StockCrates": 1.4202,
   "Counter|StockShelf": 2.8626,
   "CounterShelf|EastShelf": 8.18,
   "CounterShelf|Gondola_A": 2.85,
   "CounterShelf|Gondola_B": 5.0,
-  "CounterShelf|Produce": 6.7444,
+  "CounterShelf|Produce": 6.2476,
   "CounterShelf|StockCrates": 0.54,
   "CounterShelf|StockShelf": 2.03,
   "EastShelf|Gondola_A": 4.763,
   "EastShelf|Gondola_B": 2.6401,
-  "EastShelf|Produce": 3.04,
+  "EastShelf|Produce": 4.6231,
   "EastShelf|StockCrates": 0.36,
   "EastShelf|StockShelf": 1.83,
   "Gondola_A|Gondola_B": 1.55,
-  "Gondola_A|Produce": 3.1666,
+  "Gondola_A|Produce": 2.7849,
   "Gondola_A|StockCrates": 2.8122,
   "Gondola_A|StockShelf": 3.13,
-  "Gondola_B|Produce": 1.0912,
+  "Gondola_B|Produce": 1.77,
   "Gondola_B|StockCrates": 2.6612,
   "Gondola_B|StockShelf": 3.13,
-  "Produce|StockCrates": 4.14,
-  "Produce|StockShelf": 5.61,
+  "Produce|StockCrates": 5.5443,
+  "Produce|StockShelf": 6.9006,
   "StockCrates|StockShelf": 0.71
  },
  "clearances_m": {
@@ -184,8 +194,11 @@
   "front_wall_to_counter": 1.63,
   "counter_to_partition": 1.13,
   "behind_counter_work_aisle": 0.75,
-  "produce_to_coolers": 0.78,
-  "produce_to_gondola_B_diagonal": 1.091,
+  "produce_to_shopfront_opening_x45.50": 0.22,
+  "produce_to_walltest_capsule_x46.75": 0.07,
+  "produce_back_to_foundation_lip_y12.35": 0.02,
+  "produce_back_to_wall_face_y12.40": 0.07,
+  "produce_to_route_segments_min": 0.52,
   "shopfront_clear_x_40.30_45.50_depth_to_first_fixture": 1.4,
   "stockroom_aisle_partition_to_shelving": 1.53,
   "stockroom_aisle_beside_stacks_x": [
@@ -202,10 +215,10 @@
   "Gondola_A": 1.4,
   "Gondola_B": 1.4,
   "Coolers": 1.9,
-  "Produce": 0.954,
   "EastShelf": 1.8,
   "CounterShelf": 2.0,
-  "StockShelf": 2.0
+  "StockShelf": 2.0,
+  "Produce_above_frontage_paving_1.01": 0.851
  },
  "fixture_footprints_m": {
   "counter_long_leg_x": 0.68,
@@ -222,8 +235,8 @@
  "free_space": {
   "radius": 0.32,
   "grid": 0.02,
-  "free_cells": 78897,
-  "reachable_cells": 78897,
+  "free_cells": 82723,
+  "reachable_cells": 82102,
   "targets": {
    "shopfront_threshold": [
     42.9,
@@ -1173,7 +1186,7 @@
     "BLD_M1_Mercadinho_Int_StockShelf",
     "BLD_M1_Mercadinho_Shell"
    ],
-   "triangles": 5906,
+   "triangles": 5806,
    "same_facing": [
     {
      "faces": [

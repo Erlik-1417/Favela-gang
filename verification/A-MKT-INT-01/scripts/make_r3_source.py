@@ -14,7 +14,11 @@ Shell edit (BLD_M1_Mercadinho_Shell, one object, 126 disconnected quads in R2):
     without T-junctions; faces hidden against the floor slab, roof slab and side walls are omitted (no coincident pairs);
   * the now-unused BO_Furniture material slot is dropped (BO_Shutter stays: the preserved sign board uses it); every kept face keeps its material by name.
 New fixture objects (collection MKT_Interior_V2, flat-shaded box blockout, no bottom faces on floor/shelf contact, >= 0.02 m from walls):
-  counter (L, west), behind-counter shelving, gondolas A/B, coolers (3), east wall shelving, produce stand (SE), stockroom shelving + crates.
+  counter (L, west), behind-counter shelving, gondolas A/B, coolers (3), east wall shelving, produce stand, stockroom shelving + crates.
+Revision 1 (Owner Play Mode tweaks): the produce stand moves outside, onto the shop frontage against the solid east part of the front wall
+(x 45.72-46.68, right beside the 5.20 m opening, west of the route self-test wall-collision capsule at x 47.2 (arrive tolerance 0.15, r 0.30) and clear of the
+route's diagonal from that wall stop to the roof-stair approach); the cash register moves onto the
+long counter leg directly in front of the shopkeeper's behind-counter aisle (bread case shortened and shifted north to make room).
 Never overwrites an existing output.
 """
 import hashlib, json, random, sys
@@ -199,14 +203,16 @@ c.box(SX0, LX0, LY0 - 0.02, SY1, 2.02, 2.05, "NEW_Frame_White", omit=("+X",), un
 # 12 mm accent boards on the customer faces (back faces omitted: they would coincide with the body faces)
 c.box(LX1, LX1 + 0.012, LY0 + 0.10, LY1 - 0.10, 1.10, 1.95, "BO_Furniture", omit=("-X",), unit="counter_front_panel")
 c.box(SX0 + 0.10, LX0 - 0.10, LY0 - 0.012, LY0, 1.10, 1.95, "BO_Furniture", omit=("+Y",), unit="counter_front_panel")
-# cash register (long leg, shopkeeper corner) and scale (short leg, toward the street)
-c.box(40.97, 41.37, 14.45, 14.77, 2.05, 2.17, "NEW_Metal_Dark", unit="register_base")
-c.sloped(41.02, 41.32, 14.50, 14.72, 2.17, 2.22, 2.30, "M_Rubber_Black", unit="register_keys_display")
+# cash register (Revision 1): long leg, directly in front of the shopkeeper standing in the behind-counter aisle (x 40.12-40.87, y >= 15.03);
+# keys low on the shopkeeper side (west), display rising toward the customer side (east); scale stays on the short leg toward the street
+c.box(40.95, 41.35, 15.12, 15.44, 2.05, 2.17, "NEW_Metal_Dark", unit="register_base")
+c.hexa([(41.00, 15.17, 2.17), (41.30, 15.17, 2.17), (41.30, 15.39, 2.17), (41.00, 15.39, 2.17)],
+       [(41.00, 15.17, 2.22), (41.30, 15.17, 2.30), (41.30, 15.39, 2.30), (41.00, 15.39, 2.22)], "M_Rubber_Black", omit=("-Z",), unit="register_keys_display")
 c.box(40.20, 40.56, 14.47, 14.79, 2.05, 2.12, "NEW_Frame_Alu", unit="scale_base")
 c.box(40.24, 40.52, 14.51, 14.75, 2.12, 2.135, "M_Plastic_OffWhite", unit="scale_plate")
-# low glass display / bread case on the long leg
-c.box(40.93, 41.49, 14.95, 16.15, 2.05, 2.40, "M_Glass_Window", unit="bread_case_glass")
-for i, (y0, y1) in enumerate([(15.00, 15.26), (15.30, 15.58), (15.62, 15.86), (15.90, 16.10)]):
+# low glass display / bread case on the long leg (Revision 1: north part of the leg, 0.20 m clear of the register)
+c.box(40.93, 41.49, 15.64, 16.29, 2.05, 2.40, "M_Glass_Window", unit="bread_case_glass")
+for i, (y0, y1) in enumerate([(15.69, 15.95), (15.99, 16.24)]):
     c.box(40.99 + 0.02 * (i % 2), 41.40, y0, y1, 2.05, 2.05 + 0.08 + 0.02 * (i % 3), "NEW_Door_Wood" if i % 2 == 0 else "M_Fabric_Yellow",
           unit="bread_case_goods")
 link_object(P + "Counter", c, coll)
@@ -280,27 +286,32 @@ for z in (1.10, 1.45, 1.80, 2.15, 2.50, 2.83):
         goods_row_y(e, EX0 + 0.03, EX1 - 0.04, EY0 + 0.025, EY1 - 0.025, z + 0.02, 0.26, "eshelf_goods")
 link_object(P + "EastShelf", e, coll)
 
-# 2f. tiered, angled wooden produce stand (hortifruti) in the SE front corner: crates slope down toward the room (0.85-1.05 m)
+# 2f. tiered, angled wooden produce stand (hortifruti) - Revision 1: outside on the shop frontage, against the solid east part of the front wall
+# (wall face y 12.40, foundation lip y 12.35 up to z 1.03; frontage paving z 1.01 for y >= 11.9, 1.0094 at y 11.70). Back 0.02 m clear of the
+# foundation lip, x 45.72-46.68 (opening ends at x 45.50; the route self-test pushes the capsule into the wall at x 47.2 +- 0.15, r 0.30 -> 46.75,
+# then walks diagonally (47.2, 12.1) -> (48.5, 11.0): the part of the frontage east of x 46.75 is on the route).
+# Bases are sunk 0.01 m below the paving (no bottom faces, no floating edge); crates slope down toward the street (-Y).
 p = Builder()
-PX0, PX1 = 46.70, 48.62
-TIERS = [("back", 12.74, 13.16, F0 + 0.72), ("front", 13.18, 13.62, F0 + 0.55)]
+G = 1.01                       # frontage paving level
+PX0, PX1, PZ0 = 45.72, 46.68, 1.00
+TIERS = [("back", 12.01, 12.33, G + 0.62), ("front", 11.70, 11.99, G + 0.45)]
 PRODUCE = ["NEW_Cloth_Red", "M_Fabric_Yellow", "BO_TreeLeaf", "NEW_Door_Wood", "M_Plastic_Red", "NEW_Cloth_Yellow", "BO_TreeLeaf", "M_Fabric_Red"]
 pi = 0
 for tname, y0, y1, ztop in TIERS:
-    p.box(PX0, PX1, y0, y1, F0, ztop, "BO_Wood", unit=f"produce_{tname}_base")
+    p.box(PX0, PX1, y0, y1, PZ0, ztop, "BO_Wood", unit=f"produce_{tname}_base")
     x = PX0 + 0.03
-    for n in range(4):
-        cx0, cx1 = x, x + 0.45
+    for n in range(2):
+        cx0, cx1 = x, x + 0.44
         cy0, cy1 = y0 + 0.02, y1 - 0.02
-        zf, zb = ztop + 0.12, ztop + 0.20     # crate top slopes 0.08 m over its depth, front (room side, +Y) lower
-        # front of the crate is at cy1 (toward the room); the sloped helper takes zf at y0, so pass back/front accordingly
-        p.sloped(cx0, cx1, cy0, cy1, ztop, zb, zf, "NEW_Wood", unit="produce_crate")
+        zf, zb = ztop + 0.12, ztop + 0.20     # crate top: front (street side, y0) lower, back (wall side, y1) higher
+        p.sloped(cx0, cx1, cy0, cy1, ztop, zf, zb, "NEW_Wood", unit="produce_crate")
         # produce mound: 0.04 thick layer following the crate slope, inset 0.03
-        mz0b = zb - (zb - zf) * (0.03 / (cy1 - cy0)); mz0f = zf + (zb - zf) * (0.03 / (cy1 - cy0))
-        b = [(cx0 + 0.03, cy0 + 0.03, mz0b), (cx1 - 0.03, cy0 + 0.03, mz0b), (cx1 - 0.03, cy1 - 0.03, mz0f), (cx0 + 0.03, cy1 - 0.03, mz0f)]
+        d = cy1 - cy0
+        mzf = zf + (zb - zf) * (0.03 / d); mzb = zb - (zb - zf) * (0.03 / d)
+        b = [(cx0 + 0.03, cy0 + 0.03, mzf), (cx1 - 0.03, cy0 + 0.03, mzf), (cx1 - 0.03, cy1 - 0.03, mzb), (cx0 + 0.03, cy1 - 0.03, mzb)]
         t = [(q[0], q[1], q[2] + 0.04) for q in b]
         p.hexa(b, t, PRODUCE[pi % len(PRODUCE)], omit=("-Z",), unit="produce_mound"); pi += 1
-        x += 0.47
+        x += 0.46
 link_object(P + "Produce", p, coll)
 
 # 2g. stockroom: single rear-wall metal shelving run (north wall) + stacked supply boxes / crates clear of the doorway

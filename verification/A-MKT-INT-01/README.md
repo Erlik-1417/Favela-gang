@@ -199,3 +199,88 @@ Open `Assets/Favela/Scenes/FavelaCompositionV2IntegratedR3_MktV2.unity`, enter P
 6. [ ] Go through the stockroom doorway (0.90 m) without snagging, walk the stockroom aisle, and turn around.
 7. [ ] Leave to the street. Check that the camera recovers its distance.
 8. [ ] Watch for flicker or z-fighting anywhere in the interior, and for any stuck spots.
+
+---
+
+## Revision 1 (Owner Play Mode tweaks) — 2026-12-05
+
+Base: checkpoint commit `880b774`. Codex A approved the automated and visual review; the Owner approved the layout after Play Mode and asked for two tweaks. Everything else is unchanged. Not committed.
+
+### Changes in `scripts/make_r3_source.py`
+
+**1. Produce stand moved to the shop front (outside)**
+
+- **Position:** on the frontage against the solid east part of the front wall, right beside the 5.20 m opening, at x 45.72–46.68, y 11.70–12.33.
+- **Clearances to the shop:**
+  - 0.22 m east of the opening;
+  - 0.02 m from the foundation lip (y 12.35);
+  - 0.07 m from the ochre wall face (y 12.40).
+- **Build:** 2 tiers × 2 sloped crates, angled down toward Rua Principal; top 0.851 m above the paving.
+- **Grounding:** the bases are sunk 0.009–0.010 m into the paving (z 1.01), with no bottom faces and no floating edge.
+- **Rejected first position:** x 47.58–48.94, at the east end of the front.
+  - The Blender gate passed there, but the route self-test went **38/39**: `grounded_contact_tight` read a 0.300 m hover. The route's diagonal from the wall-collision stop (47.2, 12.1) to the stair approach (48.5, 11.0) crosses that spot.
+  - I moved the stand west of the wall-test capsule. That test arrives at x 47.2 ± 0.15 with r 0.30, so the stand must stay west of x 46.75; it now has 0.07 m margin.
+  - The precheck now measures the distance to every exterior route segment.
+
+**2. POS / cash register moved within reach of the shopkeeper**
+
+- **New position:** on the long counter leg, x 40.95–41.35, y 15.12–15.44. That is directly in front of the shopkeeper standing in the behind-counter aisle (x 40.12–40.87, y ≥ 15.03), about 0.45–0.85 m from the body centre.
+- **Orientation:** keys low on the shopkeeper side, display rising toward the customer and sales floor.
+- **Glass bread case:** shortened to y 15.64–16.29, leaving 0.20 m between it and the register.
+- **Scale:** stays on the short leg toward the street. It is in a separate part of the counter, about 0.6 m from the shopkeeper's position.
+- **Before:** the register sat on the outer corner at y 14.45–14.77, south of the shopkeeper's aisle.
+
+### Re-run validation
+
+- **Blend:** `favela_neighborhood_composition_v2_integrated_r3_mkt_v2.blend`, md5 `b452ed20fb2cf9a81355ce87c17cd3a2`.
+- **Precheck (`data/precheck_r3.json`): 23/23 PASS.** The 21 original checks were adapted for the exterior stand, plus 2 new ones:
+  - `produce_stand_grounded_on_paving`;
+  - `produce_stand_no_intersection_except_paving_contact` (BVH test against every scene object; only the sunk base side faces touch the terrain).
+  - 0 fixture interpenetration (min gap 0.070 m).
+  - Coplanar: 0 pairs on new geometry; 0 exposed same-facing pairs (1 raw, pre-existing, in the shell).
+  - The capsule flood fill reaches all 14 zones.
+- **Non-Mercadinho objects (`data/signature_r2_vs_r3_non_mercadinho.txt`):** 207/207 identical to R2. The new `scripts/signature_non_mercadinho.py` compares transforms, mesh data, materials and collections.
+- **Export:** FBX md5 `3fac39dfda161d761dc0806adbea7b7c`, JSON md5 `b46b04ffb80802407913d89523fd65f7`; 164 objects (116 static / 2 door / 46 visual), 90 materials, 447,992 tris. Copied into `Assets/Favela/Models/CompositionV2IntegratedR3MktV2/`.
+- **Unity rebuild (`run_unity_mkt.ps1 -Rebuild`, disposable copy):**
+  - Build 20/20; 0 materials created.
+  - The scene, FBX and JSON GUIDs are unchanged. The runner keeps the worktree `.meta` files and refuses any GUID change.
+- **Verify:** PASS (parity with R2_CameraR1).
+- **Route self-test: 39/39 PASS.**
+  - `worstGroundedHover` 0.052 m.
+  - The wall-collision check stopped at (47.14, 12.08).
+  - Camera inside the market 1.16 m, 3.40 m after leaving.
+- **MktProbe:**
+  - 13 sweep paths, each at r 0.30 and r 0.32; 0 samples blocked. New path: `street_frontage_past_produce_stand`.
+  - 0 clip and 0 occluded frames out of 3396.
+  - New walk `walk_street_past_produce_stand`: minimum camera clearance 0.215 m.
+  - The interior phase minimums are the same as before (0.201–0.346 m).
+  - The pre-revision result is kept as `data/mkt_probe_result_pre_rev1.json`.
+
+### Captures
+
+All probe shots were regenerated. Revision-relevant:
+
+- `B01_blender_topdown_plan.png`: plan reframed to include the frontage stand and a POS label.
+- `U01_street_view_looking_in.jpg`
+- `U03_checkout_counter.jpg`: the register in front of the bread case.
+- `U05_coolers_produce.jpg`: the SE corner is now open.
+- New `U08_frontage_produce_stand.jpg`: the stand beside the opening, with the counter and register visible through it.
+
+### Known limitations
+
+- **Produce stand position:** the Owner asked for the solid east section; the stand sits on its west part because of the route self-test path. Moving it further east would need a route self-test change, and the route scripts are protected.
+- **Unchanged:** all previous limitations (mannequin transparency, book-like goods blockouts, the coolers not visible from straight in front, JSON in the Models folder).
+
+### Owner Play Mode re-check
+
+- [ ] The produce stand reads from Rua Principal and does not block the shopfront entry.
+- [ ] Walking past it along the frontage and around the east corner does not snag.
+- [ ] From behind the counter, the register sits directly in front of the shopkeeper.
+
+---
+
+## Owner manual Play Mode — PASS (Objective 2 APPROVED) — 2026-12-05
+
+- Codex A independently verified Revision 1: Blender precheck 23/23, Unity verify 14/14, route self-test 39/39, MktProbe PASS, visuals checked.
+- The Owner played `Assets/Favela/Scenes/FavelaCompositionV2IntegratedR3_MktV2.unity` live with keyboard and mouse and **approved Objective 2 (Mercadinho Interior V2, Alternative A)**.
+- Stage B note: the produce stand is a bit small for final art. It is acceptable as a Stage A blockout and is logged for Stage B prop polish.

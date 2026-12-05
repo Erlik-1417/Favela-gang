@@ -8,7 +8,10 @@
 #  4. Route self-test (existing PlayableSelfTestCompV2R1, 39 checks) -> data/route_selftest_r3_mktv2.json
 #  5. Mercadinho probe (capsule sweeps, scripted walk + camera metrics, captures) -> data/mkt_probe_*.{json,csv}, captures/U0*.jpg
 #   powershell -File verification/A-MKT-INT-01/scripts/run_unity_mkt.ps1 [-SkipVerify] [-SkipRoute] [-SkipProbe]
-param([switch]$SkipVerify, [switch]$SkipRoute, [switch]$SkipProbe)
+param([switch]$SkipVerify, [switch]$SkipRoute, [switch]$SkipProbe, [switch]$Rebuild)
+# -Rebuild (Revision 1): rebuild the scene from the updated FBX in the copy while keeping every GUID: the worktree keeps its FBX/JSON/scene .meta
+#  files, the copy's scene (+ .meta) is deleted before the build, only the scene content (.unity) is copied back, and .fbx.meta / .json.meta are
+#  copied back only if their GUID is unchanged.
 $ErrorActionPreference = "Stop"
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $task = (Resolve-Path "$here\..").Path
@@ -46,8 +49,24 @@ if (-not (Test-Path "$proj\$modelRel")) {
     Write-Host "installed exported FBX + JSON into the copy"
 }
 
+# 2b. rebuild with stable GUIDs
+if ($Rebuild) {
+    Remove-Item "$copy\$sceneRel", "$copy\$sceneRel.meta" -Force
+    $rc = Invoke-Unity "FavelaR3MktV2Builder.Build" (Join-Path $logs "unity_build.log") @()
+    Copy-Item "$copy\FavelaR3MktV2Report.json" "$data\unity_build_report.json" -Force
+    if ($rc -ne 0) { throw "rebuild failed ($rc); see $data\unity_build_report.json" }
+    Copy-Item "$copy\$sceneRel" "$proj\$sceneRel" -Force
+    foreach ($m in "favela_composition_v2_integrated_r3_mkt_v2.fbx.meta", "favela_composition_v2_integrated_r3_mkt_v2.json.meta") {
+        $gw = (Select-String -Path "$proj\$modelRel\$m" -Pattern '^guid: (\w+)').Matches[0].Groups[1].Value
+        $gc = (Select-String -Path "$copy\$modelRel\$m" -Pattern '^guid: (\w+)').Matches[0].Groups[1].Value
+        if ($gw -ne $gc) { throw "GUID changed for $m ($gw -> $gc)" }
+        Copy-Item "$copy\$modelRel\$m" "$proj\$modelRel\$m" -Force
+    }
+    Write-Host "rebuilt scene content copied back (scene/FBX/JSON GUIDs unchanged)"
+}
+
 # 2. build
-if (-not (Test-Path "$proj\$sceneRel")) {
+if (-not $Rebuild -and -not (Test-Path "$proj\$sceneRel")) {
     $rc = Invoke-Unity "FavelaR3MktV2Builder.Build" (Join-Path $logs "unity_build.log") @()
     Copy-Item "$copy\FavelaR3MktV2Report.json" "$data\unity_build_report.json" -Force
     if ($rc -ne 0) { throw "build failed ($rc); see $data\unity_build_report.json" }

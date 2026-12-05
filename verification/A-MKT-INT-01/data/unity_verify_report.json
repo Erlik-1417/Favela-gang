@@ -4,7 +4,7 @@
         {
             "name": "parity vs IntegratedR2_CameraR1: no differences outside the 9 new Mercadinho fixture objects",
             "pass": true,
-            "detail": "15154 reference properties, 15986 new; 986 expected (9 new objects: BLD_M1_Mercadinho_Int_Coolers, BLD_M1_Mercadinho_Int_Counter, BLD_M1_Mercadinho_Int_CounterShelf, BLD_M1_Mercadinho_Int_EastShelf, BLD_M1_Mercadinho_Int_Gondola_A, BLD_M1_Mercadinho_Int_Gondola_B, BLD_M1_Mercadinho_Int_Produce, BLD_M1_Mercadinho_Int_StockCrates, BLD_M1_Mercadinho_Int_StockShelf), 0 unexpected"
+            "detail": "15154 reference properties, 15983 new; 983 expected (9 new objects: BLD_M1_Mercadinho_Int_Coolers, BLD_M1_Mercadinho_Int_Counter, BLD_M1_Mercadinho_Int_CounterShelf, BLD_M1_Mercadinho_Int_EastShelf, BLD_M1_Mercadinho_Int_Gondola_A, BLD_M1_Mercadinho_Int_Gondola_B, BLD_M1_Mercadinho_Int_Produce, BLD_M1_Mercadinho_Int_StockCrates, BLD_M1_Mercadinho_Int_StockShelf), 0 unexpected"
         },
         {
             "name": "Mercadinho shell renderer materials = R3 Blender slots (unused BO_Furniture slot dropped)",
@@ -685,10 +685,7 @@
         "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_Materials.Array.data[3] = asset:4be43522d29a88043b843e4db30dd0c5:2100000",
         "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_Materials.Array.data[4] = asset:77c0b48abb97ebd428d86ed7ebd8a68f:2100000",
         "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_Materials.Array.data[5] = asset:709ce25f805579e43b00a5d2e353783e:2100000",
-        "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_Materials.Array.data[6] = asset:8e455ce57d590634ab41014a92d3e648:2100000",
-        "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_Materials.Array.data[7] = asset:038158f5e86b0be4abc67edd5641f616:2100000",
-        "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_Materials.Array.data[8] = asset:4d179323581fefe40979588884875186:2100000",
-        "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_Materials.Array.size = 9",
+        "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_Materials.Array.size = 6",
         "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_MeshLodSelectionBias = 0",
         "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_MinimumChartSize = 4",
         "ADDED ROOT/BLD_M1_Mercadinho_Int_Produce|MeshRenderer|m_MotionVectors = 1",
