@@ -1,0 +1,490 @@
+{
+ "task": "A-CL08-PILOT-01B",
+ "source": {
+  "file": "favela_neighborhood_composition_v2_integrated_r3_mkt_v2.blend",
+  "md5": "b452ed20fb2cf9a81355ce87c17cd3a2"
+ },
+ "units": {
+  "D01": {
+   "family": "D_row",
+   "ffl_plan": 4.86,
+   "ffl_rule_r3": 4.86,
+   "storeys": 3,
+   "party": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.0,
+     6.8
+    ],
+    [
+     0.0,
+     0.0,
+     5.0,
+     6.8
+    ],
+    [
+     0.0,
+     2.6,
+     5.0,
+     6.8
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 3,
+     "riser_m": 0.127,
+     "depth_m": 0.9
+    }
+   ],
+   "openings": 18,
+   "recess": null,
+   "objects": [
+    "CL08_D01_Structure",
+    "CL08_D01_Walls",
+    "CL08_D01_Openings",
+    "CL08_D01_Roof",
+    "CL08_D01_Details"
+   ],
+   "gmin_local": -0.75
+  },
+  "D02": {
+   "family": "D_row",
+   "ffl_plan": 4.48,
+   "ffl_rule_r3": 4.48,
+   "storeys": 2,
+   "party": [
+    "left",
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     7.0
+    ],
+    [
+     0.0,
+     1.0,
+     6.6,
+     7.0
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.144,
+     "depth_m": 0.0,
+     "recess_m": 0.6
+    },
+    {
+     "door": "door80",
+     "risers": 3,
+     "riser_m": 0.126,
+     "depth_m": 0.0,
+     "recess_m": 0.6
+    }
+   ],
+   "openings": 13,
+   "recess": [
+    {
+     "u": 2.15,
+     "depth": 0.6
+    },
+    {
+     "u": 3.55,
+     "depth": 0.6
+    }
+   ],
+   "objects": [
+    "CL08_D02_Structure",
+    "CL08_D02_Walls",
+    "CL08_D02_Openings",
+    "CL08_D02_Roof",
+    "CL08_D02_Details"
+   ],
+   "gmin_local": -0.79
+  },
+  "D03": {
+   "family": "D_row",
+   "ffl_plan": 3.39,
+   "ffl_rule_r3": 3.39,
+   "storeys": 2,
+   "party": [],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.0
+    ],
+    [
+     0.0,
+     1.8,
+     6.6,
+     5.0
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.173,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 13,
+   "recess": null,
+   "objects": [
+    "CL08_D03_Structure",
+    "CL08_D03_Walls",
+    "CL08_D03_Openings",
+    "CL08_D03_Roof",
+    "CL08_D03_Details"
+   ],
+   "gmin_local": -0.19
+  },
+  "D04": {
+   "family": "D_sheet",
+   "ffl_plan": 3.77,
+   "ffl_rule_r3": 3.771,
+   "storeys": 2,
+   "party": [
+    "left"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     4.4
+    ],
+    [
+     0.0,
+     0.0,
+     6.6,
+     4.4
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.169,
+     "depth_m": 0.0,
+     "recess_m": 0.3
+    },
+    {
+     "door": "door80",
+     "side": "right",
+     "u": 3.2,
+     "risers": 3,
+     "riser_m": 0.149,
+     "depth_m": 0.9
+    }
+   ],
+   "openings": 10,
+   "recess": [
+    {
+     "u": 2.85,
+     "depth": 0.3
+    }
+   ],
+   "objects": [
+    "CL08_D04_Structure",
+    "CL08_D04_Walls",
+    "CL08_D04_Openings",
+    "CL08_D04_Roof",
+    "CL08_D04_Details"
+   ],
+   "gmin_local": -0.51
+  }
+ },
+ "annexes": {
+  "D01_Annex_sideleft": {
+   "host": "D01",
+   "kind": "side-left",
+   "floor_z": 4.79,
+   "host_ffl": 4.86,
+   "internal_risers": {
+    "rise": -0.07,
+    "n": 0
+   },
+   "drain": null,
+   "length": 2.2,
+   "depth": 1.6,
+   "ground": [
+    4.492,
+    4.687
+   ],
+   "objects": [
+    "CL08_D01_Annex_sideleft_Structure",
+    "CL08_D01_Annex_sideleft_Walls",
+    "CL08_D01_Annex_sideleft_Openings",
+    "CL08_D01_Annex_sideleft_Roof"
+   ]
+  },
+  "D03_Annex_sideright": {
+   "host": "D03",
+   "kind": "side-right",
+   "floor_z": 3.76,
+   "host_ffl": 3.39,
+   "internal_risers": {
+    "rise": 0.37,
+    "n": 3
+   },
+   "drain": null,
+   "length": 4.0,
+   "depth": 2.4,
+   "ground": [
+    3.36,
+    3.657
+   ],
+   "objects": [
+    "CL08_D03_Annex_sideright_Structure",
+    "CL08_D03_Annex_sideright_Walls",
+    "CL08_D03_Annex_sideright_Openings",
+    "CL08_D03_Annex_sideright_Roof"
+   ]
+  },
+  "D03_Annex_rear": {
+   "host": "D03",
+   "kind": "rear",
+   "floor_z": 3.88,
+   "host_ffl": 3.39,
+   "internal_risers": {
+    "rise": 0.49,
+    "n": 3
+   },
+   "drain": {
+    "width": 0.45
+   },
+   "length": 6.6,
+   "depth": 3.0,
+   "ground": [
+    3.481,
+    3.775
+   ],
+   "objects": [
+    "CL08_D03_Annex_rear_Structure",
+    "CL08_D03_Annex_rear_Walls",
+    "CL08_D03_Annex_rear_Openings",
+    "CL08_D03_Annex_rear_Roof"
+   ]
+  }
+ },
+ "wedges": {
+  "a_lean_to": {
+   "poly": [
+    [
+     25.314,
+     48.114
+    ],
+    [
+     25.434,
+     45.417
+    ],
+    [
+     28.923,
+     46.924
+    ],
+    [
+     28.93,
+     46.946
+    ]
+   ],
+   "floor_z": 3.983,
+   "ground": [
+    3.672,
+    3.863
+   ],
+   "wall_ext": [
+    0.09,
+    0.09
+   ],
+   "tower": {
+    "xy": [
+     26.426,
+     46.812
+    ],
+    "height": 3.0
+   },
+   "objects": [
+    "CL08_Wedge_D02_D04_LeanTo_Structure",
+    "CL08_Wedge_D02_D04_LeanTo_Walls",
+    "CL08_Wedge_D02_D04_LeanTo_Openings",
+    "CL08_Wedge_D02_D04_LeanTo_Roof",
+    "CL08_Wedge_D02_D04_LeanTo_Details"
+   ]
+  },
+  "b_quintal_wall": {
+   "a": [
+    28.051,
+    39.358
+   ],
+   "b": [
+    32.327,
+    38.474
+   ],
+   "length": 4.366,
+   "gate": {
+    "u": 1.68,
+    "w": 1.0
+   },
+   "height": 1.2,
+   "objects": [
+    "CL08_Quintal_D03_D04_Wall_Structure",
+    "CL08_Quintal_D03_D04_Wall_Walls",
+    "CL08_Quintal_D03_D04_Wall_Details"
+   ]
+  },
+  "c_infill": {
+   "poly": [
+    [
+     31.54,
+     40.864
+    ],
+    [
+     31.599,
+     40.882
+    ],
+    [
+     31.054,
+     42.686
+    ],
+    [
+     30.187,
+     45.558
+    ],
+    [
+     30.474,
+     46.447
+    ],
+    [
+     28.93,
+     46.946
+    ],
+    [
+     28.923,
+     46.924
+    ]
+   ],
+   "top_z": 5.9,
+   "ground": [
+    3.376,
+    3.744
+   ],
+   "objects": [
+    "CL08_Wedge_D02_D03_D04_Infill_Walls"
+   ]
+  }
+ },
+ "objects": [
+  "CL08_D01_Structure",
+  "CL08_D01_Walls",
+  "CL08_D01_Openings",
+  "CL08_D01_Roof",
+  "CL08_D01_Details",
+  "CL08_D02_Structure",
+  "CL08_D02_Walls",
+  "CL08_D02_Openings",
+  "CL08_D02_Roof",
+  "CL08_D02_Details",
+  "CL08_D03_Structure",
+  "CL08_D03_Walls",
+  "CL08_D03_Openings",
+  "CL08_D03_Roof",
+  "CL08_D03_Details",
+  "CL08_D04_Structure",
+  "CL08_D04_Walls",
+  "CL08_D04_Openings",
+  "CL08_D04_Roof",
+  "CL08_D04_Details",
+  "CL08_D01_Annex_sideleft_Structure",
+  "CL08_D01_Annex_sideleft_Walls",
+  "CL08_D01_Annex_sideleft_Openings",
+  "CL08_D01_Annex_sideleft_Roof",
+  "CL08_D03_Annex_sideright_Structure",
+  "CL08_D03_Annex_sideright_Walls",
+  "CL08_D03_Annex_sideright_Openings",
+  "CL08_D03_Annex_sideright_Roof",
+  "CL08_D03_Annex_rear_Structure",
+  "CL08_D03_Annex_rear_Walls",
+  "CL08_D03_Annex_rear_Openings",
+  "CL08_D03_Annex_rear_Roof",
+  "CL08_Wedge_D02_D04_LeanTo_Structure",
+  "CL08_Wedge_D02_D04_LeanTo_Walls",
+  "CL08_Wedge_D02_D04_LeanTo_Openings",
+  "CL08_Wedge_D02_D04_LeanTo_Roof",
+  "CL08_Wedge_D02_D04_LeanTo_Details",
+  "CL08_Quintal_D03_D04_Wall_Structure",
+  "CL08_Quintal_D03_D04_Wall_Walls",
+  "CL08_Quintal_D03_D04_Wall_Details",
+  "CL08_Wedge_D02_D03_D04_Infill_Walls"
+ ],
+ "internal_risers_note": "D03 annex floors sit +0.37 m (side) and +0.49 m (rear) above the D03 FFL: 3 + 3 internal risers (0.12 / 0.16 m) behind internal doorways; house interiors are not modeled in the V2 language, so the risers are recorded, not built.",
+ "zfix": {
+  "step_m": 0.002,
+  "iterations": [
+   {
+    "iteration": 0,
+    "pairs": 728,
+    "moved": 668
+   },
+   {
+    "iteration": 1,
+    "pairs": 12,
+    "moved": 12
+   },
+   {
+    "iteration": 2,
+    "pairs": 0,
+    "moved": 0
+   }
+  ]
+ },
+ "r3_objects_unchanged": 217,
+ "materials_used": [
+  "NEW_Brick",
+  "NEW_Cloth_Blue",
+  "NEW_Cloth_Red",
+  "NEW_Cloth_White",
+  "NEW_Cloth_Yellow",
+  "NEW_Concrete",
+  "NEW_Concrete_Sill",
+  "NEW_Corrugated",
+  "NEW_Door_Metal_Blue",
+  "NEW_Door_Metal_Green",
+  "NEW_Door_Metal_Grey",
+  "NEW_Door_Wood",
+  "NEW_Frame_Alu",
+  "NEW_Frame_White",
+  "NEW_Frame_Wood",
+  "NEW_Glass",
+  "NEW_Grille",
+  "NEW_Metal_Dark",
+  "NEW_Meter",
+  "NEW_PVC",
+  "NEW_PlasterInc_Grey",
+  "NEW_PlasterInc_Ochre",
+  "NEW_PlasterInc_Sage",
+  "NEW_PlasterInc_Turq",
+  "NEW_PlasterOld_White",
+  "NEW_Plinth",
+  "NEW_Rebar",
+  "NEW_Tank_Blue",
+  "NEW_Wood"
+ ],
+ "new_objects": 41,
+ "out": {
+  "file": "favela_neighborhood_composition_v2_integrated_r4_cl08.blend",
+  "bytes": 6420119,
+  "md5": "c916c48ba289f34cda3e5239be49b1bb"
+ }
+}

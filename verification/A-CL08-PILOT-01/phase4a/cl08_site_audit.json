@@ -1,0 +1,839 @@
+{
+ "task": "A-CL08-PILOT-01A",
+ "source_blend": "blend/active/favela_neighborhood_composition_v2_integrated_r3_mkt_v2.blend",
+ "blend_md5": "b452ed20fb2cf9a81355ce87c17cd3a2",
+ "plan": "plans/stageA_plot_plan_r2.json",
+ "method": {
+  "terrain": "ray cast on evaluated TERRAIN_District_Zones (world)",
+  "analytic": "neighborhood_layout_v3.ground_z",
+  "floor_to_floor_m": 2.95,
+  "parapet_m": 0.95,
+  "riser_max_m": 0.18,
+  "footprint_grid_m": 0.25,
+  "eye_m": 1.675
+ },
+ "plots": {
+  "D01": {
+   "street": "S3",
+   "family": "D_row",
+   "storeys": 3,
+   "storeys_uncapped": 3,
+   "units": 2,
+   "W": 5.0,
+   "D": 6.8,
+   "angle_deg": -107.9,
+   "party_plan": [
+    "right"
+   ],
+   "key_view": null,
+   "corners": {
+    "front_left": {
+     "xy": [
+      27.92,
+      59.46
+     ],
+     "z": 4.722,
+     "z_analytic": 4.722
+    },
+    "front_right": {
+     "xy": [
+      26.39,
+      54.7
+     ],
+     "z": 4.342,
+     "z_analytic": 4.342
+    },
+    "back_right": {
+     "xy": [
+      32.86,
+      52.61
+     ],
+     "z": 4.106,
+     "z_analytic": 4.106
+    },
+    "back_left": {
+     "xy": [
+      34.39,
+      57.37
+     ],
+     "z": 4.492,
+     "z_analytic": 4.492
+    }
+   },
+   "terrain_min": 4.106,
+   "terrain_max": 4.722,
+   "slope_under_building_m": 0.616,
+   "plan_ground_front": 4.36,
+   "plan_slope": 0.62,
+   "ffl_plan": 4.86,
+   "ffl_check_unit_rule": 4.86,
+   "plinth_depth_max_m": 0.754,
+   "plinth_depth_min_m": 0.138,
+   "wall_base_z": 4.056,
+   "floats": false,
+   "door_facade_xy": [
+    26.85,
+    56.13
+   ],
+   "door_facade_ground": 4.45,
+   "door_access_xy": [
+    26.56,
+    56.22
+   ],
+   "door_access_ground": 4.463,
+   "entrance_rise_m": 0.397,
+   "risers_plan": 2,
+   "risers_required": 3,
+   "riser_h_m": 0.132,
+   "door_to_street_m": 1.2,
+   "roof_slab_top_z": 13.71,
+   "parapet_top_z": 14.66,
+   "height_above_low_ground_m": 10.554,
+   "street_clear": {
+    "S3": 0.76,
+    "S4": 8.82,
+    "S10": 9.69
+   },
+   "neighbours": [
+    {
+     "object": "WALL_District_Retaining_Rails",
+     "clear_m": 11.83
+    },
+    {
+     "object": "STAIR_District_Platforms",
+     "clear_m": 12.1
+    },
+    {
+     "object": "PROP_Plaza_TreeBench",
+     "clear_m": 19.16
+    },
+    {
+     "object": "TERRAIN_Stage1_Dirt_Ground",
+     "clear_m": 23.61
+    },
+    {
+     "object": "BLD_Residential_003_Corrugated_Metal",
+     "clear_m": 23.63
+    }
+   ],
+   "annexes": [
+    {
+     "kind": "side-left",
+     "W": 1.6,
+     "D": 2.2,
+     "storeys": 1,
+     "corners": [
+      {
+       "xy": [
+        32.79,
+        59.57
+       ],
+       "z": 4.687
+      },
+      {
+       "xy": [
+        32.3,
+        58.05
+       ],
+       "z": 4.548
+      },
+      {
+       "xy": [
+        34.39,
+        57.37
+       ],
+       "z": 4.492
+      },
+      {
+       "xy": [
+        34.89,
+        58.89
+       ],
+       "z": 4.632
+      }
+     ],
+     "z_min": 4.492,
+     "z_max": 4.687,
+     "slope_m": 0.195,
+     "street_clear": {
+      "S3": 7.16,
+      "S4": 8.28,
+      "S10": 10.57
+     },
+     "suggested_floor_z": 4.787,
+     "neighbours": [
+      {
+       "object": "STAIR_District_Platforms",
+       "clear_m": 12.12
+      },
+      {
+       "object": "WALL_District_Retaining_Rails",
+       "clear_m": 14.22
+      },
+      {
+       "object": "PROP_Plaza_TreeBench",
+       "clear_m": 23.94
+      }
+     ]
+    }
+   ]
+  },
+  "D02": {
+   "street": "S3",
+   "family": "D_row",
+   "storeys": 2,
+   "storeys_uncapped": 2,
+   "units": 2,
+   "W": 6.6,
+   "D": 7.0,
+   "angle_deg": -107.9,
+   "party_plan": [
+    "left",
+    "right"
+   ],
+   "key_view": null,
+   "corners": {
+    "front_left": {
+     "xy": [
+      26.39,
+      54.7
+     ],
+     "z": 4.342,
+     "z_analytic": 4.342
+    },
+    "front_right": {
+     "xy": [
+      24.36,
+      48.42
+     ],
+     "z": 3.901,
+     "z_analytic": 3.901
+    },
+    "back_right": {
+     "xy": [
+      31.02,
+      46.27
+     ],
+     "z": 3.692,
+     "z_analytic": 3.692
+    },
+    "back_left": {
+     "xy": [
+      33.05,
+      52.55
+     ],
+     "z": 4.101,
+     "z_analytic": 4.101
+    }
+   },
+   "terrain_min": 3.692,
+   "terrain_max": 4.342,
+   "slope_under_building_m": 0.65,
+   "plan_ground_front": 3.92,
+   "plan_slope": 0.65,
+   "ffl_plan": 4.48,
+   "ffl_check_unit_rule": 4.48,
+   "plinth_depth_max_m": 0.788,
+   "plinth_depth_min_m": 0.138,
+   "wall_base_z": 3.642,
+   "floats": false,
+   "door_facade_xy": [
+    25.37,
+    51.56
+   ],
+   "door_facade_ground": 4.118,
+   "door_access_xy": [
+    25.09,
+    51.66
+   ],
+   "door_access_ground": 4.131,
+   "entrance_rise_m": 0.349,
+   "risers_plan": 2,
+   "risers_required": 2,
+   "riser_h_m": 0.175,
+   "door_to_street_m": 0.2,
+   "roof_slab_top_z": 10.38,
+   "parapet_top_z": 11.33,
+   "height_above_low_ground_m": 7.638,
+   "street_clear": {
+    "S3": 0.38,
+    "S4": 8.38,
+    "S1": 8.83
+   },
+   "neighbours": [
+    {
+     "object": "WALL_District_Retaining_Rails",
+     "clear_m": 7.2
+    },
+    {
+     "object": "STAIR_District_Platforms",
+     "clear_m": 12.63
+    },
+    {
+     "object": "PROP_Plaza_TreeBench",
+     "clear_m": 12.81
+    },
+    {
+     "object": "BLD_Residential_003_Corrugated_Metal",
+     "clear_m": 17.17
+    },
+    {
+     "object": "TERRAIN_Stage1_Dirt_Ground",
+     "clear_m": 17.27
+    }
+   ],
+   "annexes": []
+  },
+  "D03": {
+   "street": "S1",
+   "family": "D_row",
+   "storeys": 2,
+   "storeys_uncapped": 3,
+   "units": 1,
+   "W": 6.6,
+   "D": 5.0,
+   "angle_deg": 16.8,
+   "party_plan": [
+    "left",
+    "right"
+   ],
+   "key_view": "Plaza -> landmark",
+   "corners": {
+    "front_left": {
+     "xy": [
+      32.5,
+      37.9
+     ],
+     "z": 3.201,
+     "z_analytic": 3.201
+    },
+    "front_right": {
+     "xy": [
+      38.82,
+      39.81
+     ],
+     "z": 3.296,
+     "z_analytic": 3.296
+    },
+    "back_right": {
+     "xy": [
+      37.37,
+      44.59
+     ],
+     "z": 3.6,
+     "z_analytic": 3.6
+    },
+    "back_left": {
+     "xy": [
+      31.05,
+      42.69
+     ],
+     "z": 3.481,
+     "z_analytic": 3.481
+    }
+   },
+   "terrain_min": 3.201,
+   "terrain_max": 3.6,
+   "slope_under_building_m": 0.399,
+   "plan_ground_front": 3.18,
+   "plan_slope": 0.4,
+   "ffl_plan": 3.39,
+   "ffl_check_unit_rule": 3.39,
+   "plinth_depth_max_m": 0.189,
+   "plinth_depth_min_m": -0.21,
+   "wall_base_z": 3.151,
+   "floats": false,
+   "door_facade_xy": [
+    35.66,
+    38.85
+   ],
+   "door_facade_ground": 3.253,
+   "door_access_xy": [
+    35.75,
+    38.57
+   ],
+   "door_access_ground": 3.235,
+   "entrance_rise_m": 0.155,
+   "risers_plan": 1,
+   "risers_required": 1,
+   "riser_h_m": 0.155,
+   "door_to_street_m": 0.8,
+   "roof_slab_top_z": 9.29,
+   "parapet_top_z": 10.24,
+   "height_above_low_ground_m": 7.039,
+   "street_clear": {
+    "S1": 0.35,
+    "S4": 2.22,
+    "S3": 5.42
+   },
+   "neighbours": [
+    {
+     "object": "PROP_Plaza_TreeBench",
+     "clear_m": 4.45
+    },
+    {
+     "object": "WALL_District_Retaining_Rails",
+     "clear_m": 8.3
+    },
+    {
+     "object": "TERRAIN_Stage1_Dirt_Ground",
+     "clear_m": 8.9
+    },
+    {
+     "object": "BLD_Residential_003_Corrugated_Metal",
+     "clear_m": 9.04
+    },
+    {
+     "object": "BLD_Residential_004_Concrete_Gray",
+     "clear_m": 9.05
+    }
+   ],
+   "annexes": [
+    {
+     "kind": "side-right",
+     "W": 2.4,
+     "D": 4.0,
+     "storeys": 1,
+     "corners": [
+      {
+       "xy": [
+        38.53,
+        40.77
+       ],
+       "z": 3.36
+      },
+      {
+       "xy": [
+        40.83,
+        41.46
+       ],
+       "z": 3.399
+      },
+      {
+       "xy": [
+        39.67,
+        45.29
+       ],
+       "z": 3.657
+      },
+      {
+       "xy": [
+        37.37,
+        44.59
+       ],
+       "z": 3.6
+      }
+     ],
+     "z_min": 3.36,
+     "z_max": 3.657,
+     "slope_m": 0.297,
+     "street_clear": {
+      "S4": 0.69,
+      "S1": 3.53,
+      "S10": 5.01
+     },
+     "suggested_floor_z": 3.757,
+     "neighbours": [
+      {
+       "object": "WALL_District_Retaining_Rails",
+       "clear_m": 5.9
+      },
+      {
+       "object": "PROP_Plaza_TreeBench",
+       "clear_m": 8.93
+      },
+      {
+       "object": "STAIR_District_Platforms",
+       "clear_m": 9.34
+      }
+     ]
+    },
+    {
+     "kind": "rear",
+     "W": 6.6,
+     "D": 3.0,
+     "storeys": 1,
+     "corners": [
+      {
+       "xy": [
+        31.05,
+        42.69
+       ],
+       "z": 3.481
+      },
+      {
+       "xy": [
+        37.37,
+        44.59
+       ],
+       "z": 3.6
+      },
+      {
+       "xy": [
+        36.51,
+        47.47
+       ],
+       "z": 3.775
+      },
+      {
+       "xy": [
+        30.19,
+        45.56
+       ],
+       "z": 3.652
+      }
+     ],
+     "z_min": 3.481,
+     "z_max": 3.775,
+     "slope_m": 0.294,
+     "street_clear": {
+      "S4": 3.08,
+      "S3": 5.3,
+      "S1": 5.35
+     },
+     "suggested_floor_z": 3.875,
+     "neighbours": [
+      {
+       "object": "WALL_District_Retaining_Rails",
+       "clear_m": 8.79
+      },
+      {
+       "object": "PROP_Plaza_TreeBench",
+       "clear_m": 9.24
+      },
+      {
+       "object": "STAIR_District_Platforms",
+       "clear_m": 10.67
+      }
+     ]
+    }
+   ]
+  },
+  "D04": {
+   "street": "S3",
+   "family": "D_sheet",
+   "storeys": 2,
+   "storeys_uncapped": 2,
+   "units": 1,
+   "W": 6.6,
+   "D": 4.4,
+   "angle_deg": -66.6,
+   "party_plan": [
+    "left"
+   ],
+   "key_view": null,
+   "corners": {
+    "front_left": {
+     "xy": [
+      24.88,
+      45.18
+     ],
+     "z": 3.659,
+     "z_analytic": 3.659
+    },
+    "front_right": {
+     "xy": [
+      27.5,
+      39.12
+     ],
+     "z": 3.255,
+     "z_analytic": 3.255
+    },
+    "back_right": {
+     "xy": [
+      31.54,
+      40.86
+     ],
+     "z": 3.376,
+     "z_analytic": 3.376
+    },
+    "back_left": {
+     "xy": [
+      28.92,
+      46.92
+     ],
+     "z": 3.743,
+     "z_analytic": 3.743
+    }
+   },
+   "terrain_min": 3.255,
+   "terrain_max": 3.743,
+   "slope_under_building_m": 0.488,
+   "plan_ground_front": 3.24,
+   "plan_slope": 0.49,
+   "ffl_plan": 3.77,
+   "ffl_check_unit_rule": 3.771,
+   "plinth_depth_max_m": 0.515,
+   "plinth_depth_min_m": 0.027,
+   "wall_base_z": 3.205,
+   "floats": false,
+   "door_facade_xy": [
+    26.19,
+    42.15
+   ],
+   "door_facade_ground": 3.448,
+   "door_access_xy": [
+    25.92,
+    42.03
+   ],
+   "door_access_ground": 3.439,
+   "entrance_rise_m": 0.331,
+   "risers_plan": 2,
+   "risers_required": 2,
+   "riser_h_m": 0.165,
+   "door_to_street_m": 0.3,
+   "roof_slab_top_z": 9.67,
+   "parapet_top_z": 10.62,
+   "height_above_low_ground_m": 7.365,
+   "street_clear": {
+    "S3": 0.38,
+    "S1": 2.75,
+    "S4": 8.97
+   },
+   "neighbours": [
+    {
+     "object": "PROP_Plaza_TreeBench",
+     "clear_m": 5.42
+    },
+    {
+     "object": "WALL_District_Retaining_Rails",
+     "clear_m": 7.58
+    },
+    {
+     "object": "BLD_Residential_003_Corrugated_Metal",
+     "clear_m": 10.0
+    },
+    {
+     "object": "NEW_W2_Roof",
+     "clear_m": 10.1
+    },
+    {
+     "object": "TERRAIN_Stage1_Dirt_Ground",
+     "clear_m": 10.12
+    }
+   ],
+   "annexes": []
+  }
+ },
+ "seams": [
+  {
+   "a": "D01",
+   "b": "D02",
+   "min_gap_m": 0.0,
+   "shared_len_m": 6.8,
+   "edge_angle_deg": 0.0,
+   "kind": "shared_wall",
+   "seam_ends": [
+    [
+     26.39,
+     54.7,
+     4.342
+    ],
+    [
+     32.86,
+     52.61,
+     4.106
+    ]
+   ],
+   "ffl_step_m": 0.38
+  },
+  {
+   "a": "D01",
+   "b": "D01:side-left",
+   "min_gap_m": 0.0,
+   "shared_len_m": 2.22,
+   "edge_angle_deg": 90.0,
+   "kind": "shared_wall",
+   "seam_ends": [
+    [
+     34.39,
+     57.37,
+     4.492
+    ],
+    [
+     32.28,
+     58.05,
+     4.549
+    ]
+   ],
+   "ffl_step_m": null
+  },
+  {
+   "a": "D02",
+   "b": "D04",
+   "min_gap_m": 0.024,
+   "shared_len_m": 0.0,
+   "edge_angle_deg": 48.7,
+   "kind": "point_contact",
+   "seam_ends": [],
+   "ffl_step_m": 0.71,
+   "open_wedge_m2_within_2p5m": 9.4
+  },
+  {
+   "a": "D02",
+   "b": "D03:rear",
+   "min_gap_m": 0.442,
+   "shared_len_m": 0.0,
+   "edge_angle_deg": 34.7,
+   "kind": "gap",
+   "seam_ends": [],
+   "ffl_step_m": null,
+   "open_wedge_m2_within_2p5m": 8.1
+  },
+  {
+   "a": "D03",
+   "b": "D04",
+   "min_gap_m": 0.064,
+   "shared_len_m": 0.0,
+   "edge_angle_deg": 83.4,
+   "kind": "point_contact",
+   "seam_ends": [],
+   "ffl_step_m": 0.38,
+   "open_wedge_m2_within_2p5m": 7.1
+  },
+  {
+   "a": "D03",
+   "b": "D03:side-right",
+   "min_gap_m": 0.0,
+   "shared_len_m": 4.0,
+   "edge_angle_deg": 90.0,
+   "kind": "shared_wall",
+   "seam_ends": [
+    [
+     38.53,
+     40.77,
+     3.36
+    ],
+    [
+     37.37,
+     44.59,
+     3.6
+    ]
+   ],
+   "ffl_step_m": null
+  },
+  {
+   "a": "D03",
+   "b": "D03:rear",
+   "min_gap_m": 0.0,
+   "shared_len_m": 6.6,
+   "edge_angle_deg": 90.0,
+   "kind": "shared_wall",
+   "seam_ends": [
+    [
+     37.37,
+     44.59,
+     3.6
+    ],
+    [
+     31.05,
+     42.69,
+     3.481
+    ]
+   ],
+   "ffl_step_m": null
+  },
+  {
+   "a": "D04",
+   "b": "D03:rear",
+   "min_gap_m": 0.277,
+   "shared_len_m": 0.0,
+   "edge_angle_deg": 83.4,
+   "kind": "gap",
+   "seam_ends": [],
+   "ffl_step_m": null,
+   "open_wedge_m2_within_2p5m": 8.5
+  },
+  {
+   "a": "D03:side-right",
+   "b": "D03:rear",
+   "min_gap_m": 0.0,
+   "shared_len_m": 0.0,
+   "edge_angle_deg": 0.0,
+   "kind": "point_contact",
+   "seam_ends": [],
+   "ffl_step_m": null,
+   "open_wedge_m2_within_2p5m": 6.8
+  }
+ ],
+ "key_view": {
+  "line": [
+   [
+    30.5,
+    32.3
+   ],
+   [
+    58.0,
+    58.0
+   ]
+  ],
+  "eye_z": 4.381,
+  "landmark_ground_z_analytic": 6.437,
+  "buffer_m": 1.2,
+  "crossings": {
+   "D01": {
+    "min_dist_to_line_m": 13.23,
+    "within_buffer": false,
+    "storeys": 3,
+    "parapet_top_z": 14.66,
+    "dist_along_line_m": 16.13,
+    "landmark_hidden_below_m_above_its_ground": 21.93
+   },
+   "D02": {
+    "min_dist_to_line_m": 9.85,
+    "within_buffer": false,
+    "storeys": 2,
+    "parapet_top_z": 11.33,
+    "dist_along_line_m": 11.1,
+    "landmark_hidden_below_m_above_its_ground": 21.5
+   },
+   "D03": {
+    "min_dist_to_line_m": 0.0,
+    "within_buffer": true,
+    "storeys": 2,
+    "parapet_top_z": 10.24,
+    "dist_along_line_m": 9.35,
+    "landmark_hidden_below_m_above_its_ground": 21.52,
+    "if_3_storeys_hidden_below_m": 33.39
+   },
+   "D04": {
+    "min_dist_to_line_m": 5.55,
+    "within_buffer": false,
+    "storeys": 2,
+    "parapet_top_z": 10.62,
+    "dist_along_line_m": 5.65,
+    "landmark_hidden_below_m_above_its_ground": 39.53
+   }
+  }
+ },
+ "open_spaces": {
+  "OS01": {
+   "m2": 78.7,
+   "centre": [
+    38.1,
+    49.2
+   ],
+   "use": "strip too thin for a house: garden, laundry court, stair landing or play corner",
+   "touching": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06"
+   ]
+  },
+  "OS17": {
+   "m2": 21.5,
+   "centre": [
+    28.8,
+    38.6
+   ],
+   "use": "quintal / service strip of D03",
+   "touching": [
+    "D03",
+    "D04"
+   ]
+  }
+ }
+}

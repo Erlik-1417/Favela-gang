@@ -1,0 +1,93 @@
+{
+ "landmark": {
+  "target": [
+   58.0,
+   58.0
+  ],
+  "ground_z": 6.437,
+  "proxy_height_m": 18.0,
+  "eye": [
+   30.5,
+   32.3
+  ],
+  "eye_height_m": 1.675
+ },
+ "variants": {
+  "none": {
+   "key_eye_visible_frac": 0.919,
+   "key_eye_lowest_visible_m": 1.5,
+   "plaza_points": 31,
+   "plaza_points_with_ge_50pct": 29,
+   "plaza_points_with_any": 29,
+   "plaza_mean_visible": 0.86,
+   "best_plaza_point": [
+    26.5,
+    31.5
+   ],
+   "best_visible": 0.919
+  },
+  "full": {
+   "key_eye_visible_frac": 0.0,
+   "key_eye_lowest_visible_m": null,
+   "plaza_points": 31,
+   "plaza_points_with_ge_50pct": 15,
+   "plaza_points_with_any": 18,
+   "plaza_mean_visible": 0.447,
+   "best_plaza_point": [
+    29.5,
+    30.5
+   ],
+   "best_visible": 0.919
+  },
+  "rear_set": {
+   "key_eye_visible_frac": 0.703,
+   "key_eye_lowest_visible_m": 5.0,
+   "plaza_points": 31,
+   "plaza_points_with_ge_50pct": 26,
+   "plaza_points_with_any": 29,
+   "plaza_mean_visible": 0.711,
+   "best_plaza_point": [
+    29.5,
+    30.5
+   ],
+   "best_visible": 0.919
+  },
+  "one_storey": {
+   "key_eye_visible_frac": 0.541,
+   "key_eye_lowest_visible_m": 8.5,
+   "plaza_points": 31,
+   "plaza_points_with_ge_50pct": 21,
+   "plaza_points_with_any": 29,
+   "plaza_mean_visible": 0.658,
+   "best_plaza_point": [
+    29.5,
+    30.5
+   ],
+   "best_visible": 0.919
+  }
+ },
+ "junction_pockets": {
+  "passage_0.0m": {
+   "unreachable_m2": 0.0,
+   "junction_free_m2": 78.9,
+   "junction_reachable_standable_m2": 78.9
+  },
+  "passage_0.6m": {
+   "unreachable_m2": 0.4,
+   "junction_free_m2": 78.9,
+   "junction_reachable_standable_m2": 60.5
+  },
+  "pockets_unreachable_at_0.6m": [],
+  "passage_0.9m": {
+   "unreachable_m2": 0.1,
+   "junction_free_m2": 78.9,
+   "junction_reachable_standable_m2": 53.5
+  }
+ },
+ "renders": [
+  "verification/A-CL08-PILOT-01/phase4a/captures/cl08_01_topdown_site_elevation_plan.png",
+  "verification/A-CL08-PILOT-01/phase4a/captures/cl08_02_eye_RuaS3_bend_looking_southeast.png",
+  "verification/A-CL08-PILOT-01/phase4a/captures/cl08_03_eye_RuaS1_looking_west.png",
+  "verification/A-CL08-PILOT-01/phase4a/captures/cl08_04_eye_Plaza_to_landmark_keyview.png"
+ ]
+}
