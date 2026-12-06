@@ -1,0 +1,6362 @@
+{
+ "version": "composition_v2_integrated_r4_cl08",
+ "fbx": "favela_composition_v2_integrated_r4_cl08.fbx",
+ "source_blend": "favela_neighborhood_composition_v2_integrated_r4_cl08.blend",
+ "source_md5": "c916c48ba289f34cda3e5239be49b1bb",
+ "materials": [
+  {
+   "name": "BO_Column",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#B1AB9F",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Door",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#6A432D",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Floor",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#BFB7A6",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Foundation",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#7E786E",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Furniture",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#8C6B48",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Ground_dirt",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#8A7860",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Lane_largo",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#A9B58F",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Lane_path",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#CFC6B3",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Lane_road",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#55514D",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Lane_sidewalk",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#C2BAAA",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Pole",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#6B6258",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Roof_Slab",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#A89F92",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Shutter",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#7F8386",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_SignText",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#2A2420",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Stair",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#BDB5A6",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_TreeLeaf",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#5C7F45",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_TreeTrunk",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#5E4630",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Wall_Concrete",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#9B9488",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Wall_ochre",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#CBAC76",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "BO_Wood",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#7B5B3E",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Brick_Ceramic",
+   "surface": "opaque",
+   "baseMap": "T_BrickCeramic_BaseColor.png",
+   "normalMap": "T_BrickCeramic_Normal.png",
+   "maskMap": "T_BrickCeramic_Mask.png",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    0.81967,
+    0.81301
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Cable_Black",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#141312",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Concrete_Cast",
+   "surface": "opaque",
+   "baseMap": "T_ConcreteCast_BaseColor.png",
+   "normalMap": "T_ConcreteCast_Normal.png",
+   "maskMap": "T_ConcreteCast_Mask.png",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Concrete_Ground",
+   "surface": "opaque",
+   "baseMap": "T_ConcreteGround_BaseColor.png",
+   "normalMap": "T_ConcreteGround_Normal.png",
+   "maskMap": "T_ConcreteGround_Mask.png",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    0.33333,
+    0.33333
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Decal_Atlas",
+   "surface": "transparent",
+   "baseMap": "T_DecalAtlas_BaseColor.png",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture"
+  },
+  {
+   "name": "M_Dirt_Ground",
+   "surface": "opaque",
+   "baseMap": "T_DirtGround_BaseColor.png",
+   "normalMap": "T_DirtGround_Normal.png",
+   "maskMap": "T_DirtGround_Mask.png",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Fabric_Blue",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#45618A",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.05,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Fabric_Red",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#A2443A",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.05,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Fabric_Yellow",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#C9A447",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.05,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Glass_Window",
+   "surface": "transparent",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#26302F",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.94,
+   "metallic": 0.0,
+   "alpha": 0.35,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Interior_Atlas",
+   "surface": "cutout",
+   "baseMap": "T_InteriorAtlas_BaseColor.png",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture"
+  },
+  {
+   "name": "M_Metal_Galvanized",
+   "surface": "opaque",
+   "baseMap": "T_MetalGalvanized_BaseColor.png",
+   "normalMap": "T_MetalGalvanized_Normal.png",
+   "maskMap": "T_MetalGalvanized_Mask.png",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Metal_Painted_Blue",
+   "surface": "opaque",
+   "baseMap": "T_MetalPainted_BaseColor.png",
+   "normalMap": "T_MetalPainted_Normal.png",
+   "maskMap": "T_MetalPainted_Mask.png",
+   "colorHex": "#5D7F96",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Metal_Painted_Frame",
+   "surface": "opaque",
+   "baseMap": "T_MetalPainted_BaseColor.png",
+   "normalMap": "T_MetalPainted_Normal.png",
+   "maskMap": "T_MetalPainted_Mask.png",
+   "colorHex": "#E2DACA",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Metal_Painted_Red",
+   "surface": "opaque",
+   "baseMap": "T_MetalPainted_BaseColor.png",
+   "normalMap": "T_MetalPainted_Normal.png",
+   "maskMap": "T_MetalPainted_Mask.png",
+   "colorHex": "#B5574A",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Metal_Rust",
+   "surface": "opaque",
+   "baseMap": "T_MetalRust_BaseColor.png",
+   "normalMap": "T_MetalRust_Normal.png",
+   "maskMap": "T_MetalRust_Mask.png",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    2.0,
+    2.0
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Paint_BlueFaded",
+   "surface": "opaque",
+   "baseMap": "T_PlasterPaint_BaseColor.png",
+   "normalMap": "T_PlasterPaint_Normal.png",
+   "maskMap": "T_PlasterPaint_Mask.png",
+   "colorHex": "#A6B4BF",
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Paint_Coral",
+   "surface": "opaque",
+   "baseMap": "T_PlasterPaint_BaseColor.png",
+   "normalMap": "T_PlasterPaint_Normal.png",
+   "maskMap": "T_PlasterPaint_Mask.png",
+   "colorHex": "#C99A8C",
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Paint_Interior",
+   "surface": "opaque",
+   "baseMap": "T_PlasterPaint_BaseColor.png",
+   "normalMap": "T_PlasterPaint_Normal.png",
+   "maskMap": "T_PlasterPaint_Mask.png",
+   "colorHex": "#DCD3BE",
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Paint_Ochre",
+   "surface": "opaque",
+   "baseMap": "T_PlasterPaint_BaseColor.png",
+   "normalMap": "T_PlasterPaint_Normal.png",
+   "maskMap": "T_PlasterPaint_Mask.png",
+   "colorHex": "#CBAC76",
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Paint_OffWhite",
+   "surface": "opaque",
+   "baseMap": "T_PlasterPaint_BaseColor.png",
+   "normalMap": "T_PlasterPaint_Normal.png",
+   "maskMap": "T_PlasterPaint_Mask.png",
+   "colorHex": "#E6DFCF",
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Paint_Turquoise",
+   "surface": "opaque",
+   "baseMap": "T_PlasterPaint_BaseColor.png",
+   "normalMap": "T_PlasterPaint_Normal.png",
+   "maskMap": "T_PlasterPaint_Mask.png",
+   "colorHex": "#7DB3AA",
+   "tiling": [
+    0.5,
+    0.5
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "M_Plastic_Blue",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#3D6A97",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Plastic_OffWhite",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#D9D5CA",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Plastic_Red",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#A8392F",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Rubber_Black",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#1E1C1A",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Sign_Text_Cream",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#EFE7D3",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Sign_Text_Dark",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#1F1B17",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "M_Wood_Weathered",
+   "surface": "opaque",
+   "baseMap": "T_WoodWeathered_BaseColor.png",
+   "normalMap": "T_WoodWeathered_Normal.png",
+   "maskMap": "T_WoodWeathered_Mask.png",
+   "colorHex": "#FFFFFF",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "texture+tint"
+  },
+  {
+   "name": "NEW_Brick",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#B67E61",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Cable",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#303030",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Cloth_Blue",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#6986BC",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Cloth_Red",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#CE6159",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Cloth_White",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#E7E7E3",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Cloth_Yellow",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#E7D47C",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Concrete",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#BFBDBA",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Concrete_Sill",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#CBCAC5",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Corrugated",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#BFBCB6",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.6,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Door_Metal_Blue",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#7C95AD",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.3,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Door_Metal_Green",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#819B8E",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.3,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Door_Metal_Grey",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#AAACAD",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.3,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Door_Metal_Maroon",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#A26C65",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.3,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Door_Wood",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#9E8165",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Frame_Alu",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#CED0D0",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.6,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Frame_White",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#DFDEDA",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Frame_Wood",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#957C61",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Glass",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#454B50",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.85,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Grille",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#505050",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.5,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Metal_Dark",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#595959",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.5,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Meter",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#C4C5C4",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.3,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_PVC",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#DADAD7",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_PlasterInc_Blue",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#BFCBD4",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterInc_Coral",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#DAB6AA",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterInc_Grey",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#CECECB",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterInc_Ochre",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#DFCBA6",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterInc_Pink",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#DAC5C5",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterInc_Sage",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#C8CEBC",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterInc_Turq",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#B3CBC7",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterOld_Blue",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#BFCBD4",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterOld_Coral",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#DAB6AA",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterOld_Ochre",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#DFCBA6",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterOld_Turq",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#B3CBC7",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_PlasterOld_White",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#E2DFD7",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Plinth",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#95938E",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.05,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Rebar",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#90694B",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.2,
+   "metallic": 0.6,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Shutter_Steel",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#B5B5B3",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.5,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Sign_Board",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#EADA81",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "viewport_colour"
+  },
+  {
+   "name": "NEW_Sign_Text",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#615955",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Tank_Blue",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#6190BF",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  },
+  {
+   "name": "NEW_Wood",
+   "surface": "opaque",
+   "baseMap": "",
+   "normalMap": "",
+   "maskMap": "",
+   "colorHex": "#998169",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "smoothness": 0.15,
+   "metallic": 0.0,
+   "alpha": 1.0,
+   "source": "bsdf_base_colour"
+  }
+ ],
+ "objects": [
+  {
+   "name": "ALLEY_Decals_001",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    15.0,
+    2.0,
+    1.38
+   ],
+   "center": [
+    29.5,
+    16.6,
+    3.09
+   ],
+   "polygons": 25,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "ALLEY_Decals_002",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    12.8,
+    8.79539,
+    0.006
+   ],
+   "center": [
+    30.4,
+    21.64769,
+    2.431
+   ],
+   "polygons": 15,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_Coolers",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.7,
+    2.18,
+    1.9
+   ],
+   "center": [
+    48.31,
+    15.49,
+    2.0
+   ],
+   "polygons": 864,
+   "materials": [
+    "M_Plastic_Red",
+    "NEW_Metal_Dark",
+    "NEW_Frame_White",
+    "NEW_Sign_Board",
+    "M_Glass_Window",
+    "NEW_Frame_Alu",
+    "NEW_Tank_Blue",
+    "NEW_Cloth_Yellow",
+    "BO_TreeLeaf"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_Counter",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.75,
+    2.04,
+    1.35
+   ],
+   "center": [
+    40.695,
+    15.35,
+    1.725
+   ],
+   "polygons": 63,
+   "materials": [
+    "NEW_Wood",
+    "NEW_Frame_White",
+    "BO_Furniture",
+    "NEW_Metal_Dark",
+    "M_Rubber_Black",
+    "NEW_Frame_Alu",
+    "M_Plastic_OffWhite",
+    "M_Glass_Window",
+    "NEW_Door_Wood",
+    "M_Fabric_Yellow"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_CounterShelf",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.3,
+    2.1,
+    2.0
+   ],
+   "center": [
+    39.97,
+    16.15,
+    2.05
+   ],
+   "polygons": 221,
+   "materials": [
+    "BO_Wood",
+    "M_Plastic_Red",
+    "BO_TreeLeaf",
+    "NEW_Tank_Blue",
+    "NEW_Door_Wood",
+    "M_Plastic_Blue",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Yellow"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_EastShelf",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.36,
+    0.74,
+    1.8
+   ],
+   "center": [
+    48.48,
+    17.03,
+    1.95
+   ],
+   "polygons": 96,
+   "materials": [
+    "BO_Wood",
+    "M_Plastic_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Tank_Blue",
+    "M_Plastic_Red",
+    "NEW_Door_Wood",
+    "M_Fabric_Yellow",
+    "BO_TreeLeaf"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_Gondola_A",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.6,
+    2.0,
+    1.4
+   ],
+   "center": [
+    43.27,
+    15.1,
+    1.75
+   ],
+   "polygons": 331,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Frame_White",
+    "NEW_Cloth_Yellow",
+    "M_Fabric_Yellow",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Tank_Blue",
+    "M_Plastic_Red",
+    "BO_TreeLeaf",
+    "NEW_Door_Wood",
+    "M_Plastic_Blue"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_Gondola_B",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.6,
+    2.0,
+    1.4
+   ],
+   "center": [
+    45.42,
+    15.1,
+    1.75
+   ],
+   "polygons": 326,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Frame_White",
+    "NEW_Cloth_Yellow",
+    "BO_TreeLeaf",
+    "M_Plastic_Red",
+    "NEW_Door_Wood",
+    "NEW_Cloth_White",
+    "M_Plastic_Blue",
+    "M_Fabric_Yellow",
+    "NEW_Cloth_Red",
+    "NEW_Tank_Blue"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_Produce",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.96,
+    0.63,
+    0.86143
+   ],
+   "center": [
+    46.2,
+    12.015,
+    1.43071
+   ],
+   "polygons": 50,
+   "materials": [
+    "BO_Wood",
+    "NEW_Wood",
+    "NEW_Cloth_Red",
+    "M_Fabric_Yellow",
+    "BO_TreeLeaf",
+    "NEW_Door_Wood"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_StockCrates",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.8,
+    0.78,
+    1.45
+   ],
+   "center": [
+    44.24,
+    18.13,
+    1.775
+   ],
+   "polygons": 120,
+   "materials": [
+    "NEW_Door_Wood",
+    "BO_Furniture",
+    "M_Plastic_Red",
+    "M_Plastic_Blue"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Int_StockShelf",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.5,
+    0.43,
+    2.0
+   ],
+   "center": [
+    44.25,
+    19.445,
+    2.05
+   ],
+   "polygons": 735,
+   "materials": [
+    "NEW_Metal_Dark",
+    "BO_Shutter",
+    "NEW_Door_Wood",
+    "NEW_Cloth_White",
+    "M_Plastic_Blue",
+    "BO_Furniture"
+   ]
+  },
+  {
+   "name": "BLD_M1_Mercadinho_Shell",
+   "role": "static",
+   "door": null,
+   "dims": [
+    9.7,
+    7.77,
+    4.14
+   ],
+   "center": [
+    44.25,
+    16.165,
+    2.68
+   ],
+   "polygons": 97,
+   "materials": [
+    "BO_Foundation",
+    "BO_Floor",
+    "BO_Wall_ochre",
+    "BO_Shutter",
+    "BO_Roof_Slab",
+    "BO_Door"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Brick_Red",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.4,
+    7.4,
+    8.6
+   ],
+   "center": [
+    26.3,
+    21.3,
+    6.7
+   ],
+   "polygons": 1066,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Concrete_Gray",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.5,
+    8.45,
+    8.8
+   ],
+   "center": [
+    26.75,
+    20.925,
+    6.8
+   ],
+   "polygons": 1794,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Corrugated_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    3.3,
+    7.98033,
+    0.72775
+   ],
+   "center": [
+    28.5,
+    21.298,
+    11.67492
+   ],
+   "polygons": 364,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Decals",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    6.004,
+    5.724,
+    8.58
+   ],
+   "center": [
+    27.002,
+    20.458,
+    6.69
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Door_East",
+   "role": "door",
+   "door": {
+    "hinge": [
+     29.89,
+     19.12,
+     5.52
+    ],
+    "swing": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dims": [
+    0.05,
+    0.76,
+    2.06
+   ],
+   "center": [
+    29.89,
+    19.5,
+    6.55
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Door_Front",
+   "role": "door",
+   "door": {
+    "hinge": [
+     25.02,
+     17.71,
+     2.43
+    ],
+    "swing": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "dims": [
+    0.86,
+    0.05,
+    2.21
+   ],
+   "center": [
+    25.45,
+    17.71,
+    3.535
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Fabric_Blue",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.4,
+    0.01,
+    0.6
+   ],
+   "center": [
+    28.5,
+    16.9,
+    6.2
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Fabric_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Fabric_Red",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.45,
+    0.01,
+    0.55
+   ],
+   "center": [
+    27.9,
+    16.9,
+    6.2
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Fabric_Red"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Galvanized_Steel",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.37133,
+    7.965,
+    9.0
+   ],
+   "center": [
+    26.79811,
+    20.6775,
+    6.9
+   ],
+   "polygons": 1528,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Gate_Balcony",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.06,
+    0.04,
+    2.06
+   ],
+   "center": [
+    27.95,
+    17.71,
+    6.55
+   ],
+   "polygons": 338,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Glass_Dark",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    7.2,
+    7.2,
+    6.58
+   ],
+   "center": [
+    26.3,
+    21.3,
+    6.75
+   ],
+   "polygons": 520,
+   "materials": [
+    "M_Glass_Window"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Int_Floor",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.96,
+    6.96,
+    0.02
+   ],
+   "center": [
+    26.3,
+    21.3,
+    2.41
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Int_Liner",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    7.18,
+    7.18,
+    5.9
+   ],
+   "center": [
+    26.3,
+    21.3,
+    5.35
+   ],
+   "polygons": 140,
+   "materials": [
+    "M_Paint_Interior"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Int_Stair",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.65,
+    3.9,
+    2.91765
+   ],
+   "center": [
+    28.955,
+    22.83,
+    3.85882
+   ],
+   "polygons": 416,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Int_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.96,
+    6.96,
+    6.0
+   ],
+   "center": [
+    26.3,
+    21.3,
+    5.4
+   ],
+   "polygons": 144,
+   "materials": [
+    "M_Paint_Interior"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Paint_Turquoise",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.4,
+    7.4,
+    2.8
+   ],
+   "center": [
+    26.3,
+    21.3,
+    6.9
+   ],
+   "polygons": 546,
+   "materials": [
+    "M_Paint_Turquoise"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Plaster_Old_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.4,
+    7.4,
+    2.8
+   ],
+   "center": [
+    26.3,
+    21.3,
+    6.9
+   ],
+   "polygons": 546,
+   "materials": [
+    "M_Paint_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Plastic_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.2,
+    6.02285,
+    6.06753
+   ],
+   "center": [
+    25.6,
+    20.51143,
+    6.88377
+   ],
+   "polygons": 176,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Rust_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.525,
+    7.525,
+    6.68
+   ],
+   "center": [
+    26.3,
+    21.3,
+    6.75
+   ],
+   "polygons": 5148,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Sign_Board_Blue",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.9,
+    0.04,
+    0.22
+   ],
+   "center": [
+    25.45,
+    17.58,
+    4.87
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Window_Sash",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    7.244,
+    7.244,
+    6.56
+   ],
+   "center": [
+    26.3025,
+    21.2975,
+    6.75
+   ],
+   "polygons": 1994,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_001_Wood_Weathered",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.23,
+    7.23,
+    7.7
+   ],
+   "center": [
+    26.3,
+    21.3,
+    6.25
+   ],
+   "polygons": 2470,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Brick_Red",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.4,
+    5.6,
+    6.5
+   ],
+   "center": [
+    34.6,
+    20.4,
+    5.65
+   ],
+   "polygons": 832,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Concrete_Gray",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.6,
+    5.8,
+    5.9
+   ],
+   "center": [
+    34.6,
+    20.4,
+    5.35
+   ],
+   "polygons": 416,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Corrugated_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.96,
+    0.05,
+    2.28
+   ],
+   "center": [
+    34.0,
+    17.7,
+    3.55
+   ],
+   "polygons": 546,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Decals",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    4.408,
+    5.608,
+    6.2
+   ],
+   "center": [
+    34.6,
+    20.4,
+    5.5
+   ],
+   "polygons": 43,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Galvanized_Steel",
+   "role": "static",
+   "door": null,
+   "dims": [
+    3.78706,
+    5.31982,
+    6.8
+   ],
+   "center": [
+    34.57073,
+    19.45866,
+    5.8
+   ],
+   "polygons": 300,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Glass_Dark",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    3.64,
+    5.4,
+    3.68
+   ],
+   "center": [
+    34.32,
+    20.4,
+    5.4
+   ],
+   "polygons": 182,
+   "materials": [
+    "M_Glass_Window"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Interior_Cards",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    3.995,
+    5.245,
+    4.8
+   ],
+   "center": [
+    34.5525,
+    20.4225,
+    5.3
+   ],
+   "polygons": 37,
+   "materials": [
+    "M_Interior_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Paint_Yellow_Dirty",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.4,
+    5.6,
+    2.8
+   ],
+   "center": [
+    34.6,
+    20.4,
+    3.8
+   ],
+   "polygons": 260,
+   "materials": [
+    "M_Paint_Ochre"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Plastic_Blue",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.09066,
+    1.14318,
+    0.96
+   ],
+   "center": [
+    35.7,
+    22.1,
+    9.08
+   ],
+   "polygons": 186,
+   "materials": [
+    "M_Plastic_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Plastic_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.66,
+    4.35402,
+    4.86
+   ],
+   "center": [
+    34.03,
+    19.67701,
+    6.17
+   ],
+   "polygons": 130,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Rust_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.4517,
+    6.53261,
+    7.24999
+   ],
+   "center": [
+    34.56335,
+    19.99619,
+    6.04499
+   ],
+   "polygons": 2470,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Sign_Board_Red",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.0,
+    0.04,
+    0.32
+   ],
+   "center": [
+    34.0,
+    17.58,
+    4.96
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Metal_Painted_Red"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Window_Sash",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    3.6545,
+    5.449,
+    3.66
+   ],
+   "center": [
+    34.30275,
+    20.4,
+    5.4
+   ],
+   "polygons": 210,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_002_Wood_Weathered",
+   "role": "static",
+   "door": null,
+   "dims": [
+    3.795,
+    5.452,
+    4.89
+   ],
+   "center": [
+    34.3825,
+    20.4,
+    4.855
+   ],
+   "polygons": 936,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Brick_Red",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.0,
+    2.92241,
+    3.53935
+   ],
+   "center": [
+    27.0,
+    27.43301,
+    4.16968
+   ],
+   "polygons": 260,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Concrete_Gray",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.2,
+    3.17629,
+    2.7
+   ],
+   "center": [
+    27.0,
+    27.26387,
+    3.75
+   ],
+   "polygons": 338,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Corrugated_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.7,
+    3.55149,
+    0.83372
+   ],
+   "center": [
+    27.0,
+    27.3413,
+    5.56334
+   ],
+   "polygons": 832,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Decals",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    6.008,
+    2.81868,
+    2.68
+   ],
+   "center": [
+    27.0,
+    27.43301,
+    3.74
+   ],
+   "polygons": 27,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Galvanized_Steel",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.07609,
+    0.06595,
+    2.7
+   ],
+   "center": [
+    24.12,
+    25.97447,
+    3.75
+   ],
+   "polygons": 62,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Glass_Dark",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    5.8,
+    1.6167,
+    0.88
+   ],
+   "center": [
+    27.0,
+    26.9234,
+    3.9
+   ],
+   "polygons": 104,
+   "materials": [
+    "M_Glass_Window"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Interior_Cards",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    5.645,
+    1.92862,
+    2.0
+   ],
+   "center": [
+    27.0225,
+    27.12768,
+    3.8
+   ],
+   "polygons": 23,
+   "materials": [
+    "M_Interior_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Paint_Pink_Weathered",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.0,
+    0.1933,
+    2.7
+   ],
+   "center": [
+    27.0,
+    26.12383,
+    3.75
+   ],
+   "polygons": 234,
+   "materials": [
+    "M_Paint_Coral"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Plaster_Old_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.22,
+    2.92241,
+    3.28553
+   ],
+   "center": [
+    24.11,
+    27.43301,
+    4.04277
+   ],
+   "polygons": 130,
+   "materials": [
+    "M_Paint_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Plastic_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.2,
+    0.08786,
+    0.25
+   ],
+   "center": [
+    29.75,
+    25.98325,
+    4.85
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Rust_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.125,
+    2.42111,
+    2.5083
+   ],
+   "center": [
+    27.0,
+    27.18283,
+    4.58415
+   ],
+   "polygons": 1144,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Sign_Board_Blue",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.3,
+    0.03514,
+    0.28
+   ],
+   "center": [
+    25.1,
+    26.00961,
+    4.74
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Tire_Rubber",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.6277,
+    0.59549,
+    0.3151
+   ],
+   "center": [
+    27.8,
+    26.45565,
+    5.51297
+   ],
+   "polygons": 62,
+   "materials": [
+    "M_Rubber_Black"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Window_Sash",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    5.849,
+    1.62944,
+    0.86
+   ],
+   "center": [
+    27.0,
+    26.90824,
+    3.9
+   ],
+   "polygons": 120,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_003_Wood_Weathered",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.5,
+    3.15187,
+    3.42406
+   ],
+   "center": [
+    27.0,
+    27.28681,
+    4.12203
+   ],
+   "polygons": 650,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Brick_Red",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.8,
+    5.0,
+    7.1
+   ],
+   "center": [
+    34.4,
+    26.3,
+    5.95
+   ],
+   "polygons": 650,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Concrete_Gray",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.0,
+    5.07,
+    7.6
+   ],
+   "center": [
+    34.4,
+    26.315,
+    6.2
+   ],
+   "polygons": 572,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Corrugated_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.26463,
+    1.6,
+    1.17886
+   ],
+   "center": [
+    36.45,
+    26.4,
+    8.9
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Decals",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    4.808,
+    4.208,
+    6.2
+   ],
+   "center": [
+    34.4,
+    26.7,
+    5.5
+   ],
+   "polygons": 45,
+   "materials": [
+    "M_Decal_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Fabric_Blue",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.4,
+    0.012,
+    0.45
+   ],
+   "center": [
+    33.85,
+    23.79,
+    6.08
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Fabric_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Fabric_Yellow",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.5,
+    0.012,
+    0.55
+   ],
+   "center": [
+    33.2,
+    23.79,
+    6.02
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Fabric_Yellow"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Galvanized_Steel",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.1678,
+    0.52753,
+    6.9
+   ],
+   "center": [
+    34.4589,
+    24.76124,
+    5.85
+   ],
+   "polygons": 88,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Glass_Dark",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    4.6,
+    2.44,
+    3.78
+   ],
+   "center": [
+    34.4,
+    25.92,
+    5.35
+   ],
+   "polygons": 130,
+   "materials": [
+    "M_Glass_Window"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Interior_Cards",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    4.445,
+    2.795,
+    4.9
+   ],
+   "center": [
+    34.4225,
+    26.1525,
+    5.25
+   ],
+   "polygons": 27,
+   "materials": [
+    "M_Interior_Atlas"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Paint_Blue_Faded",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.8,
+    4.2,
+    2.7
+   ],
+   "center": [
+    34.4,
+    26.7,
+    6.75
+   ],
+   "polygons": 312,
+   "materials": [
+    "M_Paint_BlueFaded"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Plaster_Old_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.8,
+    4.2,
+    2.8
+   ],
+   "center": [
+    34.4,
+    26.7,
+    3.8
+   ],
+   "polygons": 312,
+   "materials": [
+    "M_Paint_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Plastic_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    3.71613,
+    1.17736,
+    5.94301
+   ],
+   "center": [
+    33.88527,
+    25.08868,
+    6.7115
+   ],
+   "polygons": 114,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Rust_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.925,
+    4.23332,
+    7.46998
+   ],
+   "center": [
+    34.4,
+    26.65416,
+    7.14499
+   ],
+   "polygons": 1820,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Steel_Door_Blue",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.86,
+    0.05,
+    2.18
+   ],
+   "center": [
+    33.05,
+    24.71,
+    3.5
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Metal_Painted_Blue"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Window_Sash",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    4.649,
+    2.4545,
+    3.76
+   ],
+   "center": [
+    34.4,
+    25.90275,
+    5.35
+   ],
+   "polygons": 150,
+   "materials": [
+    "M_Metal_Painted_Frame"
+   ]
+  },
+  {
+   "name": "BLD_Residential_004_Wood_Weathered",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.63,
+    2.526,
+    4.09
+   ],
+   "center": [
+    34.4,
+    25.937,
+    5.445
+   ],
+   "polygons": 624,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "CABLE_E2_Service",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    2.3708,
+    6.85201,
+    3.48304
+   ],
+   "center": [
+    51.835,
+    24.51191,
+    6.66831
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CABLE_Pole_P_0",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    11.14777,
+    0.59997,
+    0.67429
+   ],
+   "center": [
+    20.4638,
+    8.174,
+    6.96421
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CABLE_Pole_P_1",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    10.02098,
+    1.55974,
+    0.64066
+   ],
+   "center": [
+    52.47921,
+    7.773,
+    7.04001
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CABLE_S1_Service",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    6.03598,
+    0.8468,
+    3.28366
+   ],
+   "center": [
+    23.02454,
+    7.4725,
+    5.1617
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CABLE_S2_Service",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    1.43798,
+    0.82214,
+    3.37877
+   ],
+   "center": [
+    15.6005,
+    8.0615,
+    5.35591
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CABLE_S3_Service",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    8.63079,
+    0.147,
+    3.38057
+   ],
+   "center": [
+    30.34651,
+    7.8225,
+    5.11394
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CABLE_S4_Service",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    10.81663,
+    0.066,
+    3.46997
+   ],
+   "center": [
+    42.06692,
+    6.982,
+    5.14356
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CABLE_W1_Service",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    4.24497,
+    9.16034,
+    2.54825
+   ],
+   "center": [
+    14.7275,
+    18.63444,
+    6.16162
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CABLE_W2_Service",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    4.14635,
+    16.55633,
+    2.08475
+   ],
+   "center": [
+    14.6775,
+    22.3345,
+    6.39384
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Cable"
+   ]
+  },
+  {
+   "name": "CL08_D01_Annex_sideleft_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.24524,
+    1.54185,
+    2.2
+   ],
+   "center": [
+    33.81265,
+    58.74501,
+    5.89
+   ],
+   "polygons": 96,
+   "materials": [
+    "NEW_Frame_Alu",
+    "NEW_Door_Metal_Grey",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete",
+    "NEW_Concrete_Sill"
+   ]
+  },
+  {
+   "name": "CL08_D01_Annex_sideleft_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.8433,
+    2.4697,
+    0.39625
+   ],
+   "center": [
+    33.6356,
+    58.6036,
+    7.21125
+   ],
+   "polygons": 120,
+   "materials": [
+    "NEW_Corrugated",
+    "NEW_Wood"
+   ]
+  },
+  {
+   "name": "CL08_D01_Annex_sideleft_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.62956,
+    2.2302,
+    0.5481
+   ],
+   "center": [
+    33.59563,
+    58.47989,
+    4.51595
+   ],
+   "polygons": 6,
+   "materials": [
+    "NEW_Plinth"
+   ]
+  },
+  {
+   "name": "CL08_D01_Annex_sideleft_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.58535,
+    2.19887,
+    2.55
+   ],
+   "center": [
+    33.59256,
+    58.47038,
+    6.065
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_D01_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.10571,
+    6.57114,
+    10.7847
+   ],
+   "center": [
+    29.76567,
+    56.35045,
+    10.11765
+   ],
+   "polygons": 284,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC",
+    "NEW_Rebar"
+   ]
+  },
+  {
+   "name": "CL08_D01_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.99521,
+    6.54567,
+    8.1
+   ],
+   "center": [
+    30.45885,
+    56.25162,
+    8.91
+   ],
+   "polygons": 1098,
+   "materials": [
+    "NEW_Frame_White",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Grille",
+    "NEW_Door_Metal_Blue",
+    "NEW_Frame_Alu",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D01_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.81648,
+    7.10925,
+    7.245
+   ],
+   "center": [
+    29.98527,
+    56.16813,
+    11.0375
+   ],
+   "polygons": 90,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "CL08_D01_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.91442,
+    7.17498,
+    10.12433
+   ],
+   "center": [
+    29.96148,
+    56.17582,
+    8.86784
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D01_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.00763,
+    6.848,
+    8.7
+   ],
+   "center": [
+    30.3897,
+    56.03751,
+    9.21
+   ],
+   "polygons": 390,
+   "materials": [
+    "NEW_PlasterInc_Ochre",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_D02_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.04739,
+    8.22455,
+    7.83269
+   ],
+   "center": [
+    28.28071,
+    50.62366,
+    8.26366
+   ],
+   "polygons": 752,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_PVC",
+    "NEW_Rebar"
+   ]
+  },
+  {
+   "name": "CL08_D02_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.47752,
+    7.51116,
+    5.15
+   ],
+   "center": [
+    28.73253,
+    50.58281,
+    7.055
+   ],
+   "polygons": 702,
+   "materials": [
+    "NEW_Frame_Alu",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Grille",
+    "NEW_Door_Metal_Green",
+    "NEW_Door_Wood",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D02_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.68972,
+    8.43202,
+    0.95
+   ],
+   "center": [
+    28.70179,
+    50.48765,
+    10.855
+   ],
+   "polygons": 96,
+   "materials": [
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_D02_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.74007,
+    8.48238,
+    7.34102
+   ],
+   "center": [
+    28.70179,
+    50.48765,
+    7.05949
+   ],
+   "polygons": 96,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D02_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.68972,
+    8.43202,
+    5.75
+   ],
+   "center": [
+    28.70179,
+    50.48765,
+    7.355
+   ],
+   "polygons": 264,
+   "materials": [
+    "NEW_PlasterInc_Sage",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_D03_Annex_rear_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.40873,
+    3.93648,
+    2.2
+   ],
+   "center": [
+    33.99921,
+    45.56061,
+    4.98
+   ],
+   "polygons": 144,
+   "materials": [
+    "NEW_Frame_Alu",
+    "NEW_Door_Metal_Grey",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete",
+    "NEW_Concrete_Sill"
+   ]
+  },
+  {
+   "name": "CL08_D03_Annex_rear_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.44056,
+    5.04848,
+    0.42
+   ],
+   "center": [
+    33.73933,
+    45.21052,
+    6.292
+   ],
+   "polygons": 300,
+   "materials": [
+    "NEW_Corrugated",
+    "NEW_Wood"
+   ]
+  },
+  {
+   "name": "CL08_D03_Annex_rear_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.54464,
+    5.39311,
+    0.72491
+   ],
+   "center": [
+    33.69597,
+    45.35411,
+    3.59337
+   ],
+   "polygons": 90,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D03_Annex_rear_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.18549,
+    4.78006,
+    2.55
+   ],
+   "center": [
+    33.77981,
+    45.0765,
+    5.155
+   ],
+   "polygons": 78,
+   "materials": [
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_D03_Annex_sideright_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.86867,
+    3.7373,
+    0.99
+   ],
+   "center": [
+    39.45451,
+    42.71636,
+    5.465
+   ],
+   "polygons": 84,
+   "materials": [
+    "NEW_Frame_Alu",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D03_Annex_sideright_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    3.7224,
+    4.77812,
+    0.40625
+   ],
+   "center": [
+    39.23356,
+    43.06747,
+    6.17812
+   ],
+   "polygons": 192,
+   "materials": [
+    "NEW_Corrugated",
+    "NEW_Wood"
+   ]
+  },
+  {
+   "name": "CL08_D03_Annex_sideright_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    3.48468,
+    4.56713,
+    0.65027
+   ],
+   "center": [
+    39.10911,
+    43.02989,
+    3.43487
+   ],
+   "polygons": 6,
+   "materials": [
+    "NEW_Plinth"
+   ]
+  },
+  {
+   "name": "CL08_D03_Annex_sideright_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    3.45397,
+    4.52306,
+    2.55
+   ],
+   "center": [
+    39.09954,
+    43.027,
+    5.035
+   ],
+   "polygons": 66,
+   "materials": [
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_D03_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.89353,
+    7.125,
+    5.75
+   ],
+   "center": [
+    35.10277,
+    40.69665,
+    7.365
+   ],
+   "polygons": 758,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "CL08_D03_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.8881,
+    6.81884,
+    5.15
+   ],
+   "center": [
+    34.93657,
+    41.2471,
+    5.965
+   ],
+   "polygons": 900,
+   "materials": [
+    "NEW_Frame_White",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Grille",
+    "NEW_Door_Metal_Grey",
+    "NEW_Frame_Alu",
+    "NEW_Door_Wood",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D03_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    8.00915,
+    7.50793,
+    3.845
+   ],
+   "center": [
+    35.05941,
+    40.84024,
+    7.8675
+   ],
+   "polygons": 72,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "CL08_D03_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.90003,
+    7.03126,
+    6.60851
+   ],
+   "center": [
+    34.97993,
+    41.10351,
+    6.20574
+   ],
+   "polygons": 30,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D03_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.76347,
+    6.69421,
+    5.75
+   ],
+   "center": [
+    34.93658,
+    41.2471,
+    6.265
+   ],
+   "polygons": 270,
+   "materials": [
+    "NEW_PlasterInc_Turq",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_D04_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.60793,
+    2.33678,
+    1.65
+   ],
+   "center": [
+    25.6881,
+    42.31305,
+    5.695
+   ],
+   "polygons": 30,
+   "materials": [
+    "NEW_Meter",
+    "NEW_PVC",
+    "NEW_Metal_Dark"
+   ]
+  },
+  {
+   "name": "CL08_D04_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.59221,
+    7.47724,
+    5.15
+   ],
+   "center": [
+    28.31255,
+    42.79498,
+    6.345
+   ],
+   "polygons": 600,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Grille",
+    "NEW_Door_Metal_Green",
+    "NEW_Frame_Alu",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D04_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.76414,
+    8.46175,
+    3.69727
+   ],
+   "center": [
+    27.93793,
+    42.90528,
+    8.17364
+   ],
+   "polygons": 306,
+   "materials": [
+    "NEW_Wood",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "CL08_D04_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.06933,
+    8.6832,
+    3.76782
+   ],
+   "center": [
+    28.39198,
+    42.61143,
+    4.83609
+   ],
+   "polygons": 48,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_D04_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.6593,
+    7.80463,
+    6.15
+   ],
+   "center": [
+    28.21326,
+    43.02442,
+    6.845
+   ],
+   "polygons": 232,
+   "materials": [
+    "NEW_PlasterOld_White",
+    "NEW_Brick",
+    "NEW_PlasterInc_Grey"
+   ]
+  },
+  {
+   "name": "CL08_Quintal_D03_D04_Wall_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.95025,
+    0.24325,
+    1.16
+   ],
+   "center": [
+    30.20099,
+    38.9902,
+    3.88555
+   ],
+   "polygons": 60,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Grille"
+   ]
+  },
+  {
+   "name": "CL08_Quintal_D03_D04_Wall_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.20957,
+    0.40933,
+    1.75938
+   ],
+   "center": [
+    30.20099,
+    38.9902,
+    3.78626
+   ],
+   "polygons": 12,
+   "materials": [
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_Quintal_D03_D04_Wall_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.30596,
+    1.03046,
+    1.57973
+   ],
+   "center": [
+    30.2039,
+    38.9896,
+    3.68838
+   ],
+   "polygons": 24,
+   "materials": [
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_Wedge_D02_D03_D04_Infill_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    2.67618,
+    6.08121,
+    2.80438
+   ],
+   "center": [
+    30.26118,
+    43.90499,
+    4.49781
+   ],
+   "polygons": 9,
+   "materials": [
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "CL08_Wedge_D02_D04_LeanTo_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    1.25225,
+    1.25225,
+    3.8
+   ],
+   "center": [
+    26.42556,
+    46.81234,
+    8.483
+   ],
+   "polygons": 92,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue"
+   ]
+  },
+  {
+   "name": "CL08_Wedge_D02_D04_LeanTo_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.12054,
+    0.80299,
+    2.1
+   ],
+   "center": [
+    25.42397,
+    47.1678,
+    5.033
+   ],
+   "polygons": 48,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Metal_Green",
+    "NEW_Glass",
+    "NEW_Grille"
+   ]
+  },
+  {
+   "name": "CL08_Wedge_D02_D04_LeanTo_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.29005,
+    2.70428,
+    0.39
+   ],
+   "center": [
+    25.43428,
+    46.76817,
+    6.778
+   ],
+   "polygons": 12,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Concrete_Sill"
+   ]
+  },
+  {
+   "name": "CL08_Wedge_D02_D04_LeanTo_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    3.67703,
+    2.85527,
+    3.18133
+   ],
+   "center": [
+    27.15275,
+    46.84478,
+    4.99233
+   ],
+   "polygons": 12,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "CL08_Wedge_D02_D04_LeanTo_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.27808,
+    2.88321,
+    2.45
+   ],
+   "center": [
+    25.44927,
+    46.76884,
+    5.208
+   ],
+   "polygons": 18,
+   "materials": [
+    "NEW_PlasterOld_White"
+   ]
+  },
+  {
+   "name": "NEW_E1_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.35,
+    4.825,
+    9.38585
+   ],
+   "center": [
+    42.675,
+    23.3125,
+    6.89808
+   ],
+   "polygons": 86,
+   "materials": [
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Meter",
+    "NEW_PVC",
+    "NEW_Metal_Dark"
+   ]
+  },
+  {
+   "name": "NEW_E1_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.1,
+    4.7,
+    8.0
+   ],
+   "center": [
+    42.8,
+    23.5,
+    6.341
+   ],
+   "polygons": 618,
+   "materials": [
+    "NEW_Frame_White",
+    "NEW_Door_Metal_Green",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Concrete",
+    "NEW_Door_Metal_Grey"
+   ]
+  },
+  {
+   "name": "NEW_E1_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.75,
+    5.25,
+    5.99
+   ],
+   "center": [
+    42.825,
+    23.175,
+    7.891
+   ],
+   "polygons": 144,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_E1_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.12,
+    5.14,
+    9.92817
+   ],
+   "center": [
+    43.06,
+    23.25,
+    5.67692
+   ],
+   "polygons": 30,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_E1_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.8,
+    5.1,
+    8.2
+   ],
+   "center": [
+    43.2,
+    23.25,
+    6.441
+   ],
+   "polygons": 222,
+   "materials": [
+    "NEW_PlasterOld_Turq",
+    "NEW_Brick",
+    "NEW_PlasterInc_Turq",
+    "NEW_PlasterInc_Grey"
+   ]
+  },
+  {
+   "name": "NEW_E2_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.7,
+    6.25,
+    6.25422
+   ],
+   "center": [
+    48.05,
+    23.825,
+    5.75889
+   ],
+   "polygons": 950,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Rebar",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_E2_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.2,
+    4.8,
+    5.15
+   ],
+   "center": [
+    48.55,
+    23.65,
+    4.611
+   ],
+   "polygons": 414,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Metal_Maroon",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Door_Metal_Grey",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_E2_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.87,
+    1.4,
+    0.205
+   ],
+   "center": [
+    51.015,
+    21.75,
+    4.6935
+   ],
+   "polygons": 6,
+   "materials": [
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_E2_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.8,
+    6.27,
+    7.22348
+   ],
+   "center": [
+    48.1,
+    23.815,
+    4.32426
+   ],
+   "polygons": 204,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_E2_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.0,
+    5.3,
+    5.45
+   ],
+   "center": [
+    48.1,
+    23.35,
+    4.761
+   ],
+   "polygons": 156,
+   "materials": [
+    "NEW_PlasterInc_Pink",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "NEW_S1_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.325,
+    6.9,
+    8.39299
+   ],
+   "center": [
+    22.3625,
+    4.25,
+    4.58251
+   ],
+   "polygons": 428,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_S1_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.4,
+    6.5,
+    5.15
+   ],
+   "center": [
+    22.45,
+    3.8,
+    3.204
+   ],
+   "polygons": 864,
+   "materials": [
+    "NEW_Frame_White",
+    "NEW_Door_Metal_Blue",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S1_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.7,
+    6.4,
+    2.32
+   ],
+   "center": [
+    22.25,
+    3.8,
+    7.689
+   ],
+   "polygons": 78,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_S1_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.74,
+    7.12,
+    7.278
+   ],
+   "center": [
+    22.25,
+    4.14,
+    3.11
+   ],
+   "polygons": 42,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S1_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.7,
+    6.4,
+    5.75
+   ],
+   "center": [
+    22.25,
+    3.8,
+    3.504
+   ],
+   "polygons": 270,
+   "materials": [
+    "NEW_PlasterInc_Coral",
+    "NEW_Brick",
+    "NEW_PlasterOld_Coral"
+   ]
+  },
+  {
+   "name": "NEW_S2_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.263,
+    6.563,
+    4.88128
+   ],
+   "center": [
+    16.2315,
+    4.4185,
+    3.08136
+   ],
+   "polygons": 458,
+   "materials": [
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Rebar",
+    "NEW_Metal_Dark",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC",
+    "NEW_Sign_Board"
+   ]
+  },
+  {
+   "name": "NEW_S2_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.05,
+    6.67,
+    2.52
+   ],
+   "center": [
+    16.475,
+    4.385,
+    2.032
+   ],
+   "polygons": 468,
+   "materials": [
+    "NEW_Frame_White",
+    "NEW_Shutter_Steel",
+    "NEW_Door_Wood",
+    "NEW_Grille",
+    "NEW_Glass",
+    "NEW_Concrete_Sill"
+   ]
+  },
+  {
+   "name": "NEW_S2_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.4,
+    6.5,
+    0.55
+   ],
+   "center": [
+    16.7,
+    4.35,
+    3.997
+   ],
+   "polygons": 78,
+   "materials": [
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "NEW_S2_Sign_PTBR",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    1.36578,
+    0.02,
+    0.17836
+   ],
+   "center": [
+    17.11761,
+    7.69,
+    3.48118
+   ],
+   "polygons": 893,
+   "materials": [
+    "NEW_Sign_Text"
+   ]
+  },
+  {
+   "name": "NEW_S2_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.32,
+    6.82,
+    4.38963
+   ],
+   "center": [
+    16.26,
+    4.49,
+    1.87718
+   ],
+   "polygons": 168,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S2_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.4,
+    6.5,
+    2.8
+   ],
+   "center": [
+    16.7,
+    4.35,
+    2.172
+   ],
+   "polygons": 102,
+   "materials": [
+    "NEW_PlasterOld_White",
+    "NEW_Brick",
+    "NEW_PlasterInc_Grey"
+   ]
+  },
+  {
+   "name": "NEW_S3_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.113,
+    7.263,
+    9.93148
+   ],
+   "center": [
+    32.3935,
+    4.8685,
+    5.36726
+   ],
+   "polygons": 506,
+   "materials": [
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Rebar",
+    "NEW_Metal_Dark",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_S3_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.3,
+    6.6,
+    8.1
+   ],
+   "center": [
+    31.9,
+    4.45,
+    4.583
+   ],
+   "polygons": 1158,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Wood",
+    "NEW_Grille",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Concrete",
+    "NEW_Door_Metal_Maroon",
+    "NEW_Door_Metal_Grey"
+   ]
+  },
+  {
+   "name": "NEW_S3_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.2,
+    3.85,
+    4.245
+   ],
+   "center": [
+    31.9,
+    6.625,
+    5.2105
+   ],
+   "polygons": 48,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_S3_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.17,
+    6.82,
+    9.96878
+   ],
+   "center": [
+    32.365,
+    4.59,
+    4.39861
+   ],
+   "polygons": 216,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S3_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.2,
+    6.5,
+    8.4
+   ],
+   "center": [
+    31.9,
+    4.45,
+    4.733
+   ],
+   "polygons": 390,
+   "materials": [
+    "NEW_PlasterOld_Blue",
+    "NEW_PlasterInc_Blue",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "NEW_S4_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.65,
+    6.0,
+    5.15293
+   ],
+   "center": [
+    39.675,
+    4.7,
+    2.34153
+   ],
+   "polygons": 122,
+   "materials": [
+    "NEW_Meter",
+    "NEW_PVC",
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue"
+   ]
+  },
+  {
+   "name": "NEW_S4_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.5,
+    5.7,
+    5.15
+   ],
+   "center": [
+    39.25,
+    4.1,
+    3.093
+   ],
+   "polygons": 732,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Metal_Green",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Frame_Alu",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S4_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.64,
+    6.7,
+    3.69143
+   ],
+   "center": [
+    38.75,
+    4.4,
+    4.91871
+   ],
+   "polygons": 258,
+   "materials": [
+    "NEW_Wood",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_S4_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.44,
+    5.92,
+    4.02595
+   ],
+   "center": [
+    38.75,
+    4.24,
+    1.45502
+   ],
+   "polygons": 18,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_S4_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.4,
+    5.6,
+    6.15
+   ],
+   "center": [
+    38.75,
+    4.1,
+    3.593
+   ],
+   "polygons": 238,
+   "materials": [
+    "NEW_PlasterOld_White",
+    "NEW_Brick",
+    "NEW_PlasterInc_Grey"
+   ]
+  },
+  {
+   "name": "NEW_W1_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.32,
+    5.705,
+    8.27093
+   ],
+   "center": [
+    18.26,
+    21.9275,
+    5.56153
+   ],
+   "polygons": 206,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Cloth_Red",
+    "NEW_Cloth_White",
+    "NEW_Cloth_Blue",
+    "NEW_Cloth_Yellow",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_W1_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.4,
+    5.65,
+    5.15
+   ],
+   "center": [
+    19.05,
+    21.775,
+    4.572
+   ],
+   "polygons": 750,
+   "materials": [
+    "NEW_Frame_Alu",
+    "NEW_Door_Metal_Green",
+    "NEW_Glass",
+    "NEW_Grille",
+    "NEW_Concrete_Sill",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_W1_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.15,
+    6.0,
+    4.295
+   ],
+   "center": [
+    18.625,
+    22.0,
+    6.6995
+   ],
+   "polygons": 72,
+   "materials": [
+    "NEW_Brick",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_W1_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.92,
+    6.04,
+    6.9955
+   ],
+   "center": [
+    18.76,
+    22.0,
+    4.61925
+   ],
+   "polygons": 36,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_W1_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.3,
+    6.0,
+    5.75
+   ],
+   "center": [
+    19.05,
+    22.0,
+    4.872
+   ],
+   "polygons": 240,
+   "materials": [
+    "NEW_PlasterInc_Sage",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "NEW_W2_Details",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.806,
+    3.525,
+    9.37765
+   ],
+   "center": [
+    18.403,
+    29.1625,
+    7.06318
+   ],
+   "polygons": 326,
+   "materials": [
+    "NEW_Metal_Dark",
+    "NEW_Concrete",
+    "NEW_Tank_Blue",
+    "NEW_Meter",
+    "NEW_PVC"
+   ]
+  },
+  {
+   "name": "NEW_W2_Openings",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.5,
+    5.1,
+    8.0
+   ],
+   "center": [
+    19.0,
+    28.5,
+    6.502
+   ],
+   "polygons": 732,
+   "materials": [
+    "NEW_Frame_Wood",
+    "NEW_Door_Wood",
+    "NEW_Grille",
+    "NEW_Glass",
+    "NEW_Concrete_Sill",
+    "NEW_Door_Metal_Grey",
+    "NEW_Frame_Alu"
+   ]
+  },
+  {
+   "name": "NEW_W2_Roof",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.525,
+    6.175,
+    2.645
+   ],
+   "center": [
+    19.0375,
+    28.0625,
+    9.7245
+   ],
+   "polygons": 126,
+   "materials": [
+    "NEW_PlasterInc_Ochre",
+    "NEW_Concrete_Sill",
+    "NEW_Corrugated"
+   ]
+  },
+  {
+   "name": "NEW_W2_Structure",
+   "role": "static",
+   "door": null,
+   "dims": [
+    5.22,
+    6.04,
+    9.21685
+   ],
+   "center": [
+    18.61,
+    28.0,
+    6.19357
+   ],
+   "polygons": 42,
+   "materials": [
+    "NEW_Plinth",
+    "NEW_Concrete"
+   ]
+  },
+  {
+   "name": "NEW_W2_Walls",
+   "role": "static",
+   "door": null,
+   "dims": [
+    4.4,
+    6.0,
+    8.2
+   ],
+   "center": [
+    19.0,
+    28.0,
+    6.602
+   ],
+   "polygons": 264,
+   "materials": [
+    "NEW_PlasterOld_Ochre",
+    "NEW_PlasterInc_Ochre",
+    "NEW_Brick"
+   ]
+  },
+  {
+   "name": "PROP_Electrical_Cable_Black",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    13.91813,
+    10.80932,
+    3.74361
+   ],
+   "center": [
+    29.55217,
+    20.59381,
+    6.88841
+   ],
+   "polygons": 5828,
+   "materials": [
+    "M_Cable_Black"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Cable_Black",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    2.40085,
+    0.01085,
+    0.09113
+   ],
+   "center": [
+    31.2,
+    22.8,
+    7.6599
+   ],
+   "polygons": 372,
+   "materials": [
+    "M_Cable_Black"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Concrete_Gray",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.81,
+    0.19,
+    0.39
+   ],
+   "center": [
+    25.41,
+    25.14,
+    2.6
+   ],
+   "polygons": 104,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Fabric_Blue",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.4,
+    0.012,
+    0.65
+   ],
+   "center": [
+    31.9,
+    22.8,
+    7.315
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Fabric_Blue"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Fabric_Red",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.45,
+    0.012,
+    0.6
+   ],
+   "center": [
+    30.7,
+    22.8,
+    7.34
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Fabric_Red"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Galvanized_Steel",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.11261,
+    0.11346,
+    0.1
+   ],
+   "center": [
+    34.3,
+    23.4,
+    3.05
+   ],
+   "polygons": 62,
+   "materials": [
+    "M_Metal_Galvanized"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Plastic_Blue",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.35951,
+    0.37307,
+    0.32
+   ],
+   "center": [
+    24.5,
+    25.76359,
+    2.56
+   ],
+   "polygons": 62,
+   "materials": [
+    "M_Plastic_Blue"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Plastic_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    6.77999,
+    3.20092,
+    5.24
+   ],
+   "center": [
+    28.16,
+    24.39446,
+    5.02
+   ],
+   "polygons": 88,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Rust_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.30434,
+    0.31506,
+    0.6
+   ],
+   "center": [
+    34.3,
+    23.4,
+    2.7
+   ],
+   "polygons": 62,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "PROP_Passage_Wood_Weathered",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.64033,
+    0.50606,
+    0.4
+   ],
+   "center": [
+    36.3,
+    23.5,
+    2.6
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "PROP_Plaza_TreeBench",
+   "role": "static",
+   "door": null,
+   "dims": [
+    7.18885,
+    3.40256,
+    6.4
+   ],
+   "center": [
+    29.80558,
+    32.0,
+    5.85392
+   ],
+   "polygons": 48,
+   "materials": [
+    "BO_TreeTrunk",
+    "BO_TreeLeaf",
+    "BO_Wood",
+    "BO_Column"
+   ]
+  },
+  {
+   "name": "PROP_Street_Brick_Red",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.53875,
+    0.22041,
+    0.14
+   ],
+   "center": [
+    31.55438,
+    16.0448,
+    2.47
+   ],
+   "polygons": 78,
+   "materials": [
+    "M_Brick_Ceramic"
+   ]
+  },
+  {
+   "name": "PROP_Street_Chair_Plastic_Red",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.42,
+    0.425,
+    0.88
+   ],
+   "center": [
+    36.6,
+    17.2475,
+    2.84
+   ],
+   "polygons": 156,
+   "materials": [
+    "M_Plastic_Red"
+   ]
+  },
+  {
+   "name": "PROP_Street_Concrete_Gray",
+   "role": "static",
+   "door": null,
+   "dims": [
+    15.0,
+    2.21,
+    7.2
+   ],
+   "center": [
+    29.5,
+    16.245,
+    6.0
+   ],
+   "polygons": 130,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "PROP_Street_Plastic_White",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.35989,
+    0.37346,
+    0.3
+   ],
+   "center": [
+    32.7,
+    17.35,
+    2.55
+   ],
+   "polygons": 62,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "PROP_Street_Rust_Metal",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.53259,
+    0.55506,
+    0.9
+   ],
+   "center": [
+    24.5,
+    17.1,
+    2.85
+   ],
+   "polygons": 62,
+   "materials": [
+    "M_Metal_Rust"
+   ]
+  },
+  {
+   "name": "PROP_Street_Tire_Rubber",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.6277,
+    0.65506,
+    0.6
+   ],
+   "center": [
+    35.0,
+    16.0,
+    2.7
+   ],
+   "polygons": 186,
+   "materials": [
+    "M_Rubber_Black"
+   ]
+  },
+  {
+   "name": "PROP_Street_Wood_Weathered",
+   "role": "static",
+   "door": null,
+   "dims": [
+    0.64146,
+    0.51562,
+    0.79
+   ],
+   "center": [
+    24.27073,
+    17.20781,
+    2.795
+   ],
+   "polygons": 52,
+   "materials": [
+    "M_Wood_Weathered"
+   ]
+  },
+  {
+   "name": "SIGN_M1_AguaGelada",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    1.04984,
+    0.06,
+    0.24288
+   ],
+   "center": [
+    41.09824,
+    12.28,
+    2.40484
+   ],
+   "polygons": 3854,
+   "materials": [
+    "BO_SignText"
+   ]
+  },
+  {
+   "name": "SIGN_M1_Mercadinho",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    3.56125,
+    0.06,
+    0.385
+   ],
+   "center": [
+    42.9077,
+    12.27,
+    4.27255
+   ],
+   "polygons": 1194,
+   "materials": [
+    "BO_SignText"
+   ]
+  },
+  {
+   "name": "SIGN_PTBR_Armarinho",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.8784,
+    0.008,
+    0.139
+   ],
+   "center": [
+    34.0,
+    17.555,
+    4.9582
+   ],
+   "polygons": 1964,
+   "materials": [
+    "M_Sign_Text_Cream"
+   ]
+  },
+  {
+   "name": "SIGN_PTBR_Entrada",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.42028,
+    0.008,
+    0.09674
+   ],
+   "center": [
+    25.4605,
+    17.555,
+    4.86874
+   ],
+   "polygons": 1808,
+   "materials": [
+    "M_Sign_Text_Cream"
+   ]
+  },
+  {
+   "name": "SIGN_PTBR_Fechado",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.39156,
+    0.008,
+    0.08292
+   ],
+   "center": [
+    34.00912,
+    17.64,
+    3.89892
+   ],
+   "polygons": 1824,
+   "materials": [
+    "M_Sign_Text_Dark"
+   ]
+  },
+  {
+   "name": "SIGN_PTBR_Vende_se_gelo",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.73814,
+    0.008,
+    0.11856
+   ],
+   "center": [
+    25.1,
+    25.98765,
+    4.7101
+   ],
+   "polygons": 3080,
+   "materials": [
+    "M_Sign_Text_Cream"
+   ]
+  },
+  {
+   "name": "STAIR_District_Platforms",
+   "role": "static",
+   "door": null,
+   "dims": [
+    47.17411,
+    39.90335,
+    5.57417
+   ],
+   "center": [
+    29.31294,
+    37.35167,
+    3.4067
+   ],
+   "polygons": 246,
+   "materials": [
+    "BO_Stair"
+   ]
+  },
+  {
+   "name": "TERRAIN_District_Zones",
+   "role": "static",
+   "door": null,
+   "dims": [
+    60.0,
+    60.0,
+    9.19184
+   ],
+   "center": [
+    30.0,
+    30.0,
+    1.99592
+   ],
+   "polygons": 161601,
+   "materials": [
+    "BO_Ground_dirt",
+    "BO_Lane_sidewalk",
+    "BO_Lane_road",
+    "BO_Lane_path",
+    "BO_Lane_largo",
+    "BO_Wall_Concrete"
+   ]
+  },
+  {
+   "name": "TERRAIN_Stage1_Concrete_Gray",
+   "role": "static",
+   "door": null,
+   "dims": [
+    15.0,
+    9.82,
+    1.5
+   ],
+   "center": [
+    29.5,
+    19.69,
+    3.15
+   ],
+   "polygons": 78,
+   "materials": [
+    "M_Concrete_Cast"
+   ]
+  },
+  {
+   "name": "TERRAIN_Stage1_Dirt_Ground",
+   "role": "static",
+   "door": null,
+   "dims": [
+    15.0,
+    15.0,
+    0.2
+   ],
+   "center": [
+    29.5,
+    21.5,
+    2.3
+   ],
+   "polygons": 26,
+   "materials": [
+    "M_Dirt_Ground"
+   ]
+  },
+  {
+   "name": "TERRAIN_Stage1_Pavement_Worn",
+   "role": "static",
+   "door": null,
+   "dims": [
+    15.0,
+    10.42718,
+    0.03
+   ],
+   "center": [
+    29.5,
+    20.81359,
+    2.415
+   ],
+   "polygons": 104,
+   "materials": [
+    "M_Concrete_Ground"
+   ]
+  },
+  {
+   "name": "UTIL_District_Poles",
+   "role": "static",
+   "door": null,
+   "dims": [
+    45.87144,
+    21.12666,
+    8.60643
+   ],
+   "center": [
+    35.05095,
+    17.46773,
+    4.72873
+   ],
+   "polygons": 96,
+   "materials": [
+    "BO_Pole"
+   ]
+  },
+  {
+   "name": "WALL_District_Retaining_Rails",
+   "role": "static",
+   "door": null,
+   "dims": [
+    60.74119,
+    29.13309,
+    3.86197
+   ],
+   "center": [
+    29.87436,
+    45.66713,
+    5.45151
+   ],
+   "polygons": 246,
+   "materials": [
+    "BO_Wall_Concrete"
+   ]
+  },
+  {
+   "name": "TEST_Origin",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "center": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "polygons": 6,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "TEST_Axis_X",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "center": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "polygons": 6,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "TEST_Axis_Y",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "center": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "polygons": 6,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  },
+  {
+   "name": "TEST_Axis_Z",
+   "role": "visual",
+   "door": null,
+   "dims": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "center": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "polygons": 6,
+   "materials": [
+    "M_Plastic_OffWhite"
+   ]
+  }
+ ],
+ "converted_to_mesh": [
+  "CABLE_E2_Service",
+  "CABLE_Pole_P_0",
+  "CABLE_Pole_P_1",
+  "CABLE_S1_Service",
+  "CABLE_S2_Service",
+  "CABLE_S3_Service",
+  "CABLE_S4_Service",
+  "CABLE_W1_Service",
+  "CABLE_W2_Service",
+  "NEW_S2_Sign_PTBR"
+ ],
+ "skipped": [
+  "FIG_Beco_Mercado",
+  "FIG_Escada",
+  "FIG_FrontDoor",
+  "FIG_Ring_Road",
+  "FIG_RuaPrincipal",
+  "FIG_S_Cluster",
+  "FIG_Terrace_S3",
+  "FIG_West_Strip",
+  "FX_Haze_PreviewOnly"
+ ],
+ "markers": [
+  {
+   "name": "TEST_Origin",
+   "loc": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "TEST_Axis_X",
+   "loc": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "TEST_Axis_Y",
+   "loc": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "TEST_Axis_Z",
+   "loc": [
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "balconyGateHinge": [
+  27.42,
+  17.71,
+  5.52
+ ],
+ "sunDir": [
+  0.742404,
+  0.519837,
+  -0.422618
+ ],
+ "sunTempK": 4300.0,
+ "sunIntensity": 1.6,
+ "ambientSky": "#6F8FB8",
+ "ambientEquator": "#B8AEA8",
+ "ambientGround": "#8A7E70",
+ "ambientScale": 0.85,
+ "fogColor": "#E9D3B6",
+ "fogDensity": 0.006,
+ "textures": [
+  "T_BrickCeramic_BaseColor.png",
+  "T_BrickCeramic_Mask.png",
+  "T_BrickCeramic_Normal.png",
+  "T_ConcreteCast_BaseColor.png",
+  "T_ConcreteCast_Mask.png",
+  "T_ConcreteCast_Normal.png",
+  "T_ConcreteGround_BaseColor.png",
+  "T_ConcreteGround_Mask.png",
+  "T_ConcreteGround_Normal.png",
+  "T_DecalAtlas_BaseColor.png",
+  "T_DirtGround_BaseColor.png",
+  "T_DirtGround_Mask.png",
+  "T_DirtGround_Normal.png",
+  "T_InteriorAtlas_BaseColor.png",
+  "T_MetalGalvanized_BaseColor.png",
+  "T_MetalGalvanized_Mask.png",
+  "T_MetalGalvanized_Normal.png",
+  "T_MetalPainted_BaseColor.png",
+  "T_MetalPainted_Mask.png",
+  "T_MetalPainted_Normal.png",
+  "T_MetalRust_BaseColor.png",
+  "T_MetalRust_Mask.png",
+  "T_MetalRust_Normal.png",
+  "T_PlasterPaint_BaseColor.png",
+  "T_PlasterPaint_Mask.png",
+  "T_PlasterPaint_Normal.png",
+  "T_WoodWeathered_BaseColor.png",
+  "T_WoodWeathered_Mask.png",
+  "T_WoodWeathered_Normal.png"
+ ],
+ "c1_fix": {
+  "task": "A-R1-C1-FIX-01",
+  "object": "BLD_M1_Mercadinho_Shell",
+  "panel_front_blender_x": 49.005,
+  "wall_blender_x": 49.0,
+  "panel_rear_blender_x": 48.94,
+  "panel_y": [
+   14.2,
+   15.1
+  ],
+  "panel_z": [
+   1.05,
+   3.15
+  ]
+ },
+ "hf_fix": {
+  "task": "A-R1-HOME-FACADE-FIX-01",
+  "object": "BLD_Residential_001_Concrete_Gray",
+  "columns": {
+   "MID": {
+    "bbox_x": [
+     24.0,
+     24.22
+    ],
+    "plane": {
+     "-Y": [
+      17.6,
+      17.595
+     ]
+    }
+   },
+   "SW": {
+    "bbox_x": [
+     22.595,
+     22.82
+    ],
+    "plane": {
+     "-X": [
+      22.6,
+      22.595
+     ],
+     "-Y": [
+      17.6,
+      17.595
+     ]
+    }
+   }
+  },
+  "z": [
+   5.5,
+   8.3
+  ],
+  "moved_vertices": 30
+ },
+ "integration": {
+  "task": "A-R1-INTEGRATE-01",
+  "c1_source_md5": "3134f408831eb862237c3a2f13b51865",
+  "hf_source_md5": "353451ed03ba73a2a0d8f341caf17df8"
+ },
+ "rear_facade_fix": {
+  "task": "A-R1-INTEGRATE-02",
+  "base": "composition_v2_integrated_r1",
+  "base_source_md5": "7fd203177b768b722ae0deb12b85c304",
+  "upper_columns": {
+   "object": "BLD_Residential_001_Concrete_Gray",
+   "z": [
+    5.5,
+    8.3
+   ],
+   "moved_vertices": 36,
+   "NW": {
+    "bbox_x": [
+     22.595,
+     22.82
+    ],
+    "bbox_y": [
+     24.78,
+     25.005
+    ],
+    "plane": {
+     "-X": [
+      22.6,
+      22.595
+     ],
+     "+Y": [
+      25.0,
+      25.005
+     ]
+    }
+   },
+   "NE": {
+    "bbox_x": [
+     29.78,
+     30.005
+    ],
+    "bbox_y": [
+     24.78,
+     25.005
+    ],
+    "plane": {
+     "+X": [
+      30.0,
+      30.005
+     ],
+     "+Y": [
+      25.0,
+      25.005
+     ]
+    }
+   }
+  },
+  "ground_corners": {
+   "object": "BLD_Residential_001_Brick_Red",
+   "z": [
+    2.4,
+    5.3
+   ],
+   "moved_vertices": 72,
+   "plane": {
+    "+Y": [
+     25.0,
+     24.78
+    ]
+   },
+   "west_x": [
+    22.6,
+    22.82
+   ],
+   "east_x": [
+    29.78,
+    30.0
+   ],
+   "islands": 6
+  }
+ },
+ "mkt_interior_v2": {
+  "task": "A-MKT-INT-01",
+  "layout": "Alternative A (classic Brazilian neighborhood grocery)",
+  "base": "composition_v2_integrated_r2",
+  "base_source_md5": "ff6f234f62e29eb3bd38784a65a9919e",
+  "shell": {
+   "r2_faces": 126,
+   "r3_faces": 97,
+   "added_partition_faces": 13,
+   "material_slots_r3": [
+    "BO_Foundation",
+    "BO_Floor",
+    "BO_Wall_ochre",
+    "BO_Shutter",
+    "BO_Roof_Slab",
+    "BO_Door"
+   ],
+   "doorway": {
+    "x": [
+     44.2,
+     45.1
+    ],
+    "clear_width": 0.9,
+    "clear_height": 2.1,
+    "y": [
+     17.5,
+     17.7
+    ]
+   }
+  },
+  "fixtures": {
+   "BLD_M1_Mercadinho_Int_Counter": {
+    "faces": 63,
+    "materials": [
+     "NEW_Wood",
+     "NEW_Frame_White",
+     "BO_Furniture",
+     "NEW_Metal_Dark",
+     "M_Rubber_Black",
+     "NEW_Frame_Alu",
+     "M_Plastic_OffWhite",
+     "M_Glass_Window",
+     "NEW_Door_Wood",
+     "M_Fabric_Yellow"
+    ]
+   },
+   "BLD_M1_Mercadinho_Int_CounterShelf": {
+    "faces": 221,
+    "materials": [
+     "BO_Wood",
+     "M_Plastic_Red",
+     "BO_TreeLeaf",
+     "NEW_Tank_Blue",
+     "NEW_Door_Wood",
+     "M_Plastic_Blue",
+     "NEW_Cloth_Red",
+     "NEW_Cloth_White",
+     "NEW_Cloth_Yellow"
+    ]
+   },
+   "BLD_M1_Mercadinho_Int_Gondola_A": {
+    "faces": 331,
+    "materials": [
+     "NEW_Metal_Dark",
+     "NEW_Frame_White",
+     "NEW_Cloth_Yellow",
+     "M_Fabric_Yellow",
+     "NEW_Cloth_Red",
+     "NEW_Cloth_White",
+     "NEW_Tank_Blue",
+     "M_Plastic_Red",
+     "BO_TreeLeaf",
+     "NEW_Door_Wood",
+     "M_Plastic_Blue"
+    ]
+   },
+   "BLD_M1_Mercadinho_Int_Gondola_B": {
+    "faces": 326,
+    "materials": [
+     "NEW_Metal_Dark",
+     "NEW_Frame_White",
+     "NEW_Cloth_Yellow",
+     "BO_TreeLeaf",
+     "M_Plastic_Red",
+     "NEW_Door_Wood",
+     "NEW_Cloth_White",
+     "M_Plastic_Blue",
+     "M_Fabric_Yellow",
+     "NEW_Cloth_Red",
+     "NEW_Tank_Blue"
+    ]
+   },
+   "BLD_M1_Mercadinho_Int_Coolers": {
+    "faces": 864,
+    "materials": [
+     "M_Plastic_Red",
+     "NEW_Metal_Dark",
+     "NEW_Frame_White",
+     "NEW_Sign_Board",
+     "M_Glass_Window",
+     "NEW_Frame_Alu",
+     "NEW_Tank_Blue",
+     "NEW_Cloth_Yellow",
+     "BO_TreeLeaf"
+    ]
+   },
+   "BLD_M1_Mercadinho_Int_EastShelf": {
+    "faces": 96,
+    "materials": [
+     "BO_Wood",
+     "M_Plastic_Blue",
+     "NEW_Cloth_Yellow",
+     "NEW_Tank_Blue",
+     "M_Plastic_Red",
+     "NEW_Door_Wood",
+     "M_Fabric_Yellow",
+     "BO_TreeLeaf"
+    ]
+   },
+   "BLD_M1_Mercadinho_Int_Produce": {
+    "faces": 50,
+    "materials": [
+     "BO_Wood",
+     "NEW_Wood",
+     "NEW_Cloth_Red",
+     "M_Fabric_Yellow",
+     "BO_TreeLeaf",
+     "NEW_Door_Wood"
+    ]
+   },
+   "BLD_M1_Mercadinho_Int_StockShelf": {
+    "faces": 735,
+    "materials": [
+     "NEW_Metal_Dark",
+     "BO_Shutter",
+     "NEW_Door_Wood",
+     "NEW_Cloth_White",
+     "M_Plastic_Blue",
+     "BO_Furniture"
+    ]
+   },
+   "BLD_M1_Mercadinho_Int_StockCrates": {
+    "faces": 120,
+    "materials": [
+     "NEW_Door_Wood",
+     "BO_Furniture",
+     "M_Plastic_Red",
+     "M_Plastic_Blue"
+    ]
+   }
+  },
+  "checks": "verification/A-MKT-INT-01/data/precheck_r3.json"
+ },
+ "cl08_pilot": {
+  "task": "A-CL08-PILOT-01B",
+  "base": "composition_v2_integrated_r3_mkt_v2",
+  "base_source_md5": "b452ed20fb2cf9a81355ce87c17cd3a2",
+  "plots": [
+   "D01",
+   "D02",
+   "D03",
+   "D04"
+  ],
+  "collection": "NEW_CL08",
+  "prefix": "CL08_",
+  "units": {
+   "D01": {
+    "family": "D_row",
+    "ffl_plan": 4.86,
+    "storeys": 3,
+    "door_steps": [
+     {
+      "door": "door",
+      "risers": 3,
+      "riser_m": 0.127,
+      "depth_m": 0.9
+     }
+    ],
+    "recess": null
+   },
+   "D02": {
+    "family": "D_row",
+    "ffl_plan": 4.48,
+    "storeys": 2,
+    "door_steps": [
+     {
+      "door": "door",
+      "risers": 2,
+      "riser_m": 0.144,
+      "depth_m": 0.0,
+      "recess_m": 0.6
+     },
+     {
+      "door": "door80",
+      "risers": 3,
+      "riser_m": 0.126,
+      "depth_m": 0.0,
+      "recess_m": 0.6
+     }
+    ],
+    "recess": [
+     {
+      "u": 2.15,
+      "depth": 0.6
+     },
+     {
+      "u": 3.55,
+      "depth": 0.6
+     }
+    ]
+   },
+   "D03": {
+    "family": "D_row",
+    "ffl_plan": 3.39,
+    "storeys": 2,
+    "door_steps": [
+     {
+      "door": "door",
+      "risers": 1,
+      "riser_m": 0.173,
+      "depth_m": 0.3
+     }
+    ],
+    "recess": null
+   },
+   "D04": {
+    "family": "D_sheet",
+    "ffl_plan": 3.77,
+    "storeys": 2,
+    "door_steps": [
+     {
+      "door": "door",
+      "risers": 2,
+      "riser_m": 0.169,
+      "depth_m": 0.0,
+      "recess_m": 0.3
+     },
+     {
+      "door": "door80",
+      "side": "right",
+      "u": 3.2,
+      "risers": 3,
+      "riser_m": 0.149,
+      "depth_m": 0.9
+     }
+    ],
+    "recess": [
+     {
+      "u": 2.85,
+      "depth": 0.3
+     }
+    ]
+   }
+  },
+  "annexes": {
+   "D01_Annex_sideleft": {
+    "host": "D01",
+    "kind": "side-left",
+    "floor_z": 4.79,
+    "host_ffl": 4.86,
+    "internal_risers": {
+     "rise": -0.07,
+     "n": 0
+    },
+    "drain": null
+   },
+   "D03_Annex_sideright": {
+    "host": "D03",
+    "kind": "side-right",
+    "floor_z": 3.76,
+    "host_ffl": 3.39,
+    "internal_risers": {
+     "rise": 0.37,
+     "n": 3
+    },
+    "drain": null
+   },
+   "D03_Annex_rear": {
+    "host": "D03",
+    "kind": "rear",
+    "floor_z": 3.88,
+    "host_ffl": 3.39,
+    "internal_risers": {
+     "rise": 0.49,
+     "n": 3
+    },
+    "drain": {
+     "width": 0.45
+    }
+   }
+  },
+  "wedges": {
+   "a_lean_to": {
+    "poly": [
+     [
+      25.314,
+      48.114
+     ],
+     [
+      25.434,
+      45.417
+     ],
+     [
+      28.923,
+      46.924
+     ],
+     [
+      28.93,
+      46.946
+     ]
+    ],
+    "floor_z": 3.983,
+    "ground": [
+     3.672,
+     3.863
+    ],
+    "wall_ext": [
+     0.09,
+     0.09
+    ],
+    "tower": {
+     "xy": [
+      26.426,
+      46.812
+     ],
+     "height": 3.0
+    }
+   },
+   "b_quintal_wall": {
+    "a": [
+     28.051,
+     39.358
+    ],
+    "b": [
+     32.327,
+     38.474
+    ],
+    "length": 4.366,
+    "gate": {
+     "u": 1.68,
+     "w": 1.0
+    },
+    "height": 1.2
+   },
+   "c_infill": {
+    "poly": [
+     [
+      31.54,
+      40.864
+     ],
+     [
+      31.599,
+      40.882
+     ],
+     [
+      31.054,
+      42.686
+     ],
+     [
+      30.187,
+      45.558
+     ],
+     [
+      30.474,
+      46.447
+     ],
+     [
+      28.93,
+      46.946
+     ],
+     [
+      28.923,
+      46.924
+     ]
+    ],
+    "top_z": 5.9,
+    "ground": [
+     3.376,
+     3.744
+    ]
+   }
+  },
+  "internal_risers_note": "D03 annex floors sit +0.37 m (side) and +0.49 m (rear) above the D03 FFL: 3 + 3 internal risers (0.12 / 0.16 m) behind internal doorways; house interiors are not modeled in the V2 language, so the risers are recorded, not built.",
+  "zfix": {
+   "step_m": 0.002,
+   "iterations": [
+    {
+     "iteration": 0,
+     "pairs": 728,
+     "moved": 668
+    },
+    {
+     "iteration": 1,
+     "pairs": 12,
+     "moved": 12
+    },
+    {
+     "iteration": 2,
+     "pairs": 0,
+     "moved": 0
+    }
+   ]
+  },
+  "objects": [
+   "CL08_D01_Annex_sideleft_Openings",
+   "CL08_D01_Annex_sideleft_Roof",
+   "CL08_D01_Annex_sideleft_Structure",
+   "CL08_D01_Annex_sideleft_Walls",
+   "CL08_D01_Details",
+   "CL08_D01_Openings",
+   "CL08_D01_Roof",
+   "CL08_D01_Structure",
+   "CL08_D01_Walls",
+   "CL08_D02_Details",
+   "CL08_D02_Openings",
+   "CL08_D02_Roof",
+   "CL08_D02_Structure",
+   "CL08_D02_Walls",
+   "CL08_D03_Annex_rear_Openings",
+   "CL08_D03_Annex_rear_Roof",
+   "CL08_D03_Annex_rear_Structure",
+   "CL08_D03_Annex_rear_Walls",
+   "CL08_D03_Annex_sideright_Openings",
+   "CL08_D03_Annex_sideright_Roof",
+   "CL08_D03_Annex_sideright_Structure",
+   "CL08_D03_Annex_sideright_Walls",
+   "CL08_D03_Details",
+   "CL08_D03_Openings",
+   "CL08_D03_Roof",
+   "CL08_D03_Structure",
+   "CL08_D03_Walls",
+   "CL08_D04_Details",
+   "CL08_D04_Openings",
+   "CL08_D04_Roof",
+   "CL08_D04_Structure",
+   "CL08_D04_Walls",
+   "CL08_Quintal_D03_D04_Wall_Details",
+   "CL08_Quintal_D03_D04_Wall_Structure",
+   "CL08_Quintal_D03_D04_Wall_Walls",
+   "CL08_Wedge_D02_D03_D04_Infill_Walls",
+   "CL08_Wedge_D02_D04_LeanTo_Details",
+   "CL08_Wedge_D02_D04_LeanTo_Openings",
+   "CL08_Wedge_D02_D04_LeanTo_Roof",
+   "CL08_Wedge_D02_D04_LeanTo_Structure",
+   "CL08_Wedge_D02_D04_LeanTo_Walls"
+  ],
+  "roles": [
+   "static"
+  ],
+  "checks": "verification/A-CL08-PILOT-01/phase4b/data/precheck_r4.json"
+ }
+}

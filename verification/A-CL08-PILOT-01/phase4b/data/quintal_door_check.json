@@ -1,0 +1,13 @@
+{
+ "door": {
+  "side": "right",
+  "u": 3.2,
+  "key": "door80",
+  "w": 0.8
+ },
+ "step_faces": 18,
+ "cl08_overlaps_with_yard_steps": [],
+ "step_clear_to_quintal_wall_inner_m": 0.532,
+ "step_clear_to_d03_left_wall_m": 0.255,
+ "passed": true
+}

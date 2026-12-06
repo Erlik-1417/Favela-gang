@@ -1,0 +1,450 @@
+{
+    "passed": true,
+    "scene": "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR4_CL08.unity",
+    "nearPlaneCornerDistance": 0.07908978313207627,
+    "sweeps": [
+        {
+            "path": "S3_centre (24,00,36,00)->(23,40,59,35)",
+            "radius": 0.30000001192092898,
+            "samples": 250,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S3_0.40_toward_CL08 (24,39,35,91)->(23,78,59,48)",
+            "radius": 0.30000001192092898,
+            "samples": 252,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S1_centre (26,53,35,27)->(40,50,35,20)",
+            "radius": 0.30000001192092898,
+            "samples": 145,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S1_0.40_toward_CL08 (26,58,35,67)->(40,64,35,58)",
+            "radius": 0.30000001192092898,
+            "samples": 146,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S4_centre (40,00,35,50)->(44,00,60,00)",
+            "radius": 0.30000001192092898,
+            "samples": 272,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S4_0.40_toward_CL08 (39,66,35,71)->(43,61,59,91)",
+            "radius": 0.30000001192092898,
+            "samples": 269,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D01_entrance_up_risers (24,58,56,50)->(26,42,56,27)",
+            "radius": 0.30000001192092898,
+            "samples": 20,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D02_door_into_alcove (23,30,52,40)->(25,82,52,15)",
+            "radius": 0.30000001192092898,
+            "samples": 28,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D02_door80_into_alcove (22,90,51,20)->(25,41,50,87)",
+            "radius": 0.30000001192092898,
+            "samples": 27,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D03_entrance_from_S1 (36,30,36,50)->(35,79,38,42)",
+            "radius": 0.30000001192092898,
+            "samples": 20,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D04_door_into_alcove (24,60,41,40)->(26,15,42,13)",
+            "radius": 0.30000001192092898,
+            "samples": 18,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S1_to_quintal_gate (30,30,35,50)->(30,09,38,43)",
+            "radius": 0.30000001192092898,
+            "samples": 30,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "lean_to_mouth_S3_side (24,02,48,37)->(24,54,45,13)",
+            "radius": 0.30000001192092898,
+            "samples": 34,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "plaza_key_view_eye (30,00,32,30)->(31,00,32,30)",
+            "radius": 0.30000001192092898,
+            "samples": 11,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S3_centre (24,00,36,00)->(23,40,59,35)",
+            "radius": 0.3199999928474426,
+            "samples": 250,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S3_0.40_toward_CL08 (24,39,35,91)->(23,78,59,48)",
+            "radius": 0.3199999928474426,
+            "samples": 252,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S1_centre (26,53,35,27)->(40,50,35,20)",
+            "radius": 0.3199999928474426,
+            "samples": 145,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S1_0.40_toward_CL08 (26,58,35,67)->(40,64,35,58)",
+            "radius": 0.3199999928474426,
+            "samples": 146,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S4_centre (40,00,35,50)->(44,00,60,00)",
+            "radius": 0.3199999928474426,
+            "samples": 272,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S4_0.40_toward_CL08 (39,66,35,71)->(43,61,59,91)",
+            "radius": 0.3199999928474426,
+            "samples": 269,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D01_entrance_up_risers (24,58,56,50)->(26,42,56,27)",
+            "radius": 0.3199999928474426,
+            "samples": 20,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D02_door_into_alcove (23,30,52,40)->(25,82,52,15)",
+            "radius": 0.3199999928474426,
+            "samples": 28,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D02_door80_into_alcove (22,90,51,20)->(25,41,50,87)",
+            "radius": 0.3199999928474426,
+            "samples": 27,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D03_entrance_from_S1 (36,30,36,50)->(35,79,38,42)",
+            "radius": 0.3199999928474426,
+            "samples": 20,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "D04_door_into_alcove (24,60,41,40)->(26,15,42,13)",
+            "radius": 0.3199999928474426,
+            "samples": 18,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S1_to_quintal_gate (30,30,35,50)->(30,09,38,43)",
+            "radius": 0.3199999928474426,
+            "samples": 30,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "lean_to_mouth_S3_side (24,02,48,37)->(24,54,45,13)",
+            "radius": 0.3199999928474426,
+            "samples": 34,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "plaza_key_view_eye (30,00,32,30)->(31,00,32,30)",
+            "radius": 0.3199999928474426,
+            "samples": 11,
+            "blocked": 0,
+            "blockedByCL08": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        }
+    ],
+    "phases": [
+        {
+            "phase": "walk_S3_south_to_north",
+            "frames": 945,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.23199999332427979,
+            "sumDist": 3209.812255859375,
+            "minDist": 3.319044589996338,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S1_west_to_east",
+            "frames": 556,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.5,
+            "sumDist": 1890.4091796875,
+            "minDist": 3.399998903274536,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S4_south_to_north",
+            "frames": 641,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.21400000154972077,
+            "sumDist": 2122.998779296875,
+            "minDist": 2.405766725540161,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_D04_into_alcove_and_back",
+            "frames": 269,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2070000022649765,
+            "sumDist": 762.0379638671875,
+            "minDist": 1.165600061416626,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_D02_both_alcoves",
+            "frames": 431,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.20999999344348908,
+            "sumDist": 1096.457763671875,
+            "minDist": 0.6934456825256348,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_D01_up_risers_and_back",
+            "frames": 192,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2150000035762787,
+            "sumDist": 512.41162109375,
+            "minDist": 1.2831472158432007,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_D03_entrance_and_back",
+            "frames": 176,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2150000035762787,
+            "sumDist": 477.42340087890627,
+            "minDist": 1.411287784576416,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S1_to_quintal_gate",
+            "frames": 237,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.24199999868869782,
+            "sumDist": 731.4797973632813,
+            "minDist": 2.0496826171875,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_S3_bend",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2370000034570694,
+            "sumDist": 1145.331787109375,
+            "minDist": 2.2752370834350588,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_D04_alcove_front",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.3230000138282776,
+            "sumDist": 958.6777954101563,
+            "minDist": 1.3746788501739503,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_D02_alcove_front",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.3160000145435333,
+            "sumDist": 1000.5914916992188,
+            "minDist": 1.3471522331237794,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_quintal_gate",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.23600000143051148,
+            "sumDist": 883.5979614257813,
+            "minDist": 0.8786529302597046,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_plaza_key_view",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.20600000023841859,
+            "sumDist": 1167.31494140625,
+            "minDist": 2.1800241470336916,
+            "worstOccluder": ""
+        }
+    ],
+    "routeLog": [
+        "walk_S3_south_to_north: end at (23,42,59,30) feet 4,832",
+        "walk_S1_west_to_east: end at (40,45,35,22) feet 2,979",
+        "walk_S4_south_to_north: end at (43,29,50,29) feet 4,104",
+        "walk_D04_into_alcove_and_back: end at (24,22,43,54) feet 3,567",
+        "walk_D02_both_alcoves: end at (23,91,54,35) feet 4,396",
+        "walk_D01_up_risers_and_back: end at (24,44,57,56) feet 4,651",
+        "walk_D03_entrance_and_back: end at (36,48,36,45) feet 3,118",
+        "walk_S1_to_quintal_gate: end at (30,30,35,66) feet 3,073"
+    ],
+    "captures": [
+        "P01_S3_bend_toward_D04_D02_D01: player Blender (24,60,40,20,3,33) heading (-0,05,1) yaw 177,1 pitch 10,0; camera Blender (25,22,36,88,5,42) distance 3,40 m, body visible True",
+        "P02_D02_D04_entries_leanto_tank: player Blender (21,20,46,30,3,80) heading (1,0,1) yaw -95,7 pitch 0,0; camera Blender (17,91,45,52,5,30) distance 3,36 m, body visible True",
+        "P03_S1_D03_annexes_D01: player Blender (33,20,36,00,3,10) heading (0,15,1) yaw -171,5 pitch 6,0; camera Blender (33,14,32,59,4,96) distance 3,40 m, body visible True",
+        "P04_quintal_wall_gate: player Blender (30,30,36,60,3,13) heading (-0,05,1) yaw 177,1 pitch 10,0; camera Blender (30,92,33,28,5,22) distance 3,40 m, body visible True",
+        "P05_plaza_landmark_sightline: player Blender (30,50,32,30,2,73) heading (27,5,25,7) yaw -133,1 pitch 2,0; camera Blender (28,32,29,65,4,35) distance 3,40 m, body visible True",
+        "P06_skyline_CL08_with_R3: player Blender (23,60,58,60,4,76) heading (0,45,-1) yaw -24,2 pitch 2,0; camera Blender (21,80,61,51,6,38) distance 3,40 m, body visible True",
+        "P07_D01_entrance_risers: player Blender (24,40,57,40,4,64) heading (0,9,-0,45) yaw -63,4 pitch 10,0; camera Blender (21,20,58,49,6,73) distance 3,40 m, body visible True",
+        "P08_S4_D03_side_and_rear_annexes: player Blender (41,40,44,60,3,64) heading (-1,-0,05) yaw 87,1 pitch 8,0; camera Blender (44,74,45,22,5,61) distance 3,40 m, body visible True"
+    ],
+    "setup": [
+        "camera Favela.HybridCameraV2 fov 62 near 0,05 -> near-plane corner distance 0,079 m at 1280x720",
+        "CharacterController h 1,8 r 0,3 center (0.00, 0.90, 0.00) skin 0,02 step 0,3; walk 1,6 m/s",
+        "sweep capsule: radius r, from walking surface + 0.30 m (step allowance = CharacterController.stepOffset) to + 1.80 m; every collider except the player counts"
+    ],
+    "checks": [
+        "PASS capsule r0.30 h1.80 free along S3 / S1 / S4 (centre + 0.40 m toward CL08): 0 blocked samples",
+        "PASS capsule r0.30 h1.80 all paths: 1522/1522 samples free on 14 paths (0 blocked samples touch CL08)",
+        "PASS scripted walks reached every waypoint (8 segments)",
+        "PASS wall clipping: 0 of 5247 sampled frames with camera clearance < near-plane corner 0,079 m",
+        "PASS occluded frames (pivot -> camera blocked): 0 of 5247",
+        "PASS frames with mannequin visible but chest and head line of sight blocked: 0 of 5247"
+    ]
+}

@@ -23,8 +23,25 @@ def build_unit(u, gz):
     rec = []
     full = (0.0, 0.0, W, D)
     gmin = min(gz(x * W / 6, y * D / 6) for x in range(7) for y in range(7))
-    S.box(-0.02, -0.02, gmin - 0.30, W + 0.02, D + 0.02, 0.0, "Plinth")
-    rects, info = [], dict(floors=len(u["floors"]))
+    # ---- favela_res 1.1 opt-in extensions (A-CL08-PILOT-01B); a spec without these keys builds exactly as before ----
+    #   u["entrance_recess"] = [dict(u=<front door u on floor 0>, depth=<m>)]: door set back in an alcove, risers inside the alcove
+    #   u["steps_clear_plinth"] = True: outward door steps start at the plinth face (y = -0.02), no coplanar overlap with the plinth top
+    #   floor["slab_rect"]: slab above this floor (and the roof edge when it is the top floor) when larger than the walls (covered varanda);
+    #                       a concrete column is added under every slab corner that is not carried by the walls
+    recess = {round(r["u"], 3): r["depth"] for r in u.get("entrance_recess", [])}
+    door_w = {round(uu, 3): OPEN[k]["w"] for uu, k in u["floors"][0]["ops"].get("front", []) if OPEN[k]["kind"] == "door"}
+    assert all(k in door_w for k in recess), (u["id"], "entrance_recess must name a floor-0 front door", recess, door_w)
+    if recess:
+        cuts = sorted((uu, uu + door_w[uu], dp) for uu, dp in recess.items())
+        x = -0.02
+        for a, b, dp in cuts:                      # plinth split around each alcove (no overlapping boxes, no coplanar tops)
+            S.box(x, -0.02, gmin - 0.30, a, D + 0.02, 0.0, "Plinth")
+            S.box(a, dp, gmin - 0.303, b, D + 0.02, -0.003, "Plinth")   # 3 mm lower: no coplanar top/bottom with its neighbours
+            x = b
+        S.box(x, -0.02, gmin - 0.30, W + 0.02, D + 0.02, 0.0, "Plinth")
+    else:
+        S.box(-0.02, -0.02, gmin - 0.30, W + 0.02, D + 0.02, 0.0, "Plinth")
+    rects, slabs, info = [], [], dict(floors=len(u["floors"]))
     for i, f in enumerate(u["floors"]):
         z0 = i * H
         rect = f["rect"] or full
@@ -36,6 +53,26 @@ def build_unit(u, gz):
             mats[p] = "Brick"
         if f["frame"]:
             frame_floor(S, Wm, O, rect, z0, ops, f["style"], rec)
+        elif i == 0 and recess:
+            skip = {round(rect[0] + uu, 3) for uu in recess}
+            kfill = K.fill
+
+            def _fill(mo, axis, u0, u1, c0, c1, out, zs, zh, kind, st, _k=kfill):   # the recessed door is filled at the alcove back instead
+                if not (axis == "x" and out < 0 and abs(c0 - rect[1]) < 1e-6 and round(u0, 3) in skip):
+                    _k(mo, axis, u0, u1, c0, c1, out, zs, zh, kind, st)
+            K.fill = _fill
+            try:
+                rec += K.storey_walls(Wm, O, rect[0], rect[1], rect[2], rect[3], z0, z0 + CLEAR, mats, ops, z0, f["style"])
+            finally:
+                K.fill = kfill
+            T = 0.15
+            for uu, dp in recess.items():
+                w, hd = door_w[uu], OPEN["door"]["head"]
+                for xa, xb in ((uu - 0.12, uu), (uu + w, uu + w + 0.12)):       # alcove returns
+                    Wm.box(xa, T, 0.0, xb, dp + T, hd + 0.15, mats["front"])
+                Wm.box(uu, T, hd, uu + w, dp + T, hd + 0.15, mats["front"])         # soffit
+                K.fill(O, "x", uu, uu + w, dp, dp + T, -1, 0.0, hd, "door", f["style"])
+                rec.append(dict(side="front", key="recess", w=w, depth=dp))
         else:
             rec += K.storey_walls(Wm, O, rect[0], rect[1], rect[2], rect[3], z0, z0 + CLEAR, mats, ops, z0, f["style"])
         if f.get("sheet") and i == len(u["floors"]) - 1:
@@ -58,8 +95,14 @@ def build_unit(u, gz):
             rects.append(rect)
             info["sheet_roof"] = True
             continue
-        S.box(rect[0] - 0.02, rect[1] - 0.02, z0 + CLEAR, rect[2] + 0.02, rect[3] + 0.02, z0 + H, "Concrete")
+        sr = f.get("slab_rect") or rect
+        S.box(sr[0] - 0.02, sr[1] - 0.02, z0 + CLEAR, sr[2] + 0.02, sr[3] + 0.02, z0 + H, "Concrete")
+        if sr != rect:                             # columns under the slab corners that the walls do not carry
+            for cx, cy in ((sr[0], sr[1]), (sr[2] - 0.2, sr[1]), (sr[0], sr[3] - 0.2), (sr[2] - 0.2, sr[3] - 0.2)):
+                if not (rect[0] - 1e-6 <= cx and cx + 0.2 <= rect[2] + 1e-6 and rect[1] - 1e-6 <= cy and cy + 0.2 <= rect[3] + 1e-6):
+                    S.box(cx, cy, z0, cx + 0.2, cy + 0.2, z0 + CLEAR, "Concrete")
         rects.append(rect)
+        slabs.append(sr)
         if i > 0:
             lo = rects[i - 1]
             assert lo[0] <= rect[0] + 1e-6 and lo[1] <= rect[1] + 1e-6 and rect[2] <= lo[2] + 1e-6 and rect[3] <= lo[3] + 1e-6, (u["id"], "floor outside the floor below")
@@ -80,7 +123,7 @@ def build_unit(u, gz):
     # top roof
     top = len(rects) * H
     rf = u["roof"]
-    rt = rects[-1]
+    rt = slabs[-1] if len(slabs) == len(rects) else rects[-1]
     if rf.get("parapet"):
         mat, h, cap = rf["parapet"]
         for side, a0, a1 in exposed_edges(rt, None):
@@ -156,15 +199,48 @@ def build_unit(u, gz):
         if OPEN[k]["kind"] != "door":
             continue
         g = gz(uu + OPEN[k]["w"] / 2, -0.6)
-        if g < -0.04:
+        if round(uu, 3) in recess:                  # risers inside the alcove: riser i at y = 0.30 i, the top tread is the door sill
+            dp, w = recess[round(uu, 3)], OPEN[k]["w"]
+            n = max(1, int(math.ceil(-g / 0.18))) if g < -0.04 else 0
+            assert (n - 1) * 0.30 <= dp + 1e-6, (u["id"], "alcove too shallow for its risers", n, dp)
+            r = -g / n if n else 0.0
+            for i in range(n):
+                y0s, y1s = 0.30 * i, (0.30 * (i + 1) if i < n - 1 else dp)
+                S.box(uu + 0.003, y0s, g - 0.15, uu + w - 0.003, y1s, g + (i + 1) * r, "Concrete")
+            steps.append(dict(door=k, risers=n, riser_m=round(r, 3), depth_m=0.0, recess_m=dp))
+            continue
+        y_off = -0.02 if u.get("steps_clear_plinth") else 0.0
+        if g < -0.04 and y_off:
+            n = int(math.ceil(-g / 0.18))
+            r = -g / n
+            for i in range(n):
+                S.box(uu - 0.1, y_off - 0.30 * (i + 1), g - 0.15, uu + OPEN[k]["w"] + 0.1, y_off - 0.30 * i, -i * r, "Concrete")
+            steps.append(dict(door=k, risers=n, riser_m=round(r, 3), depth_m=round(0.30 * n, 2)))
+        elif g < -0.04:
             n = int(math.ceil(-g / 0.18))
             r = -g / n
             for i in range(n):
                 S.box(uu - 0.1, -0.30 * (i + 1), g - 0.15, uu + OPEN[k]["w"] + 0.1, -0.30 * i, -i * r, "Concrete")
             steps.append(dict(door=k, risers=n, riser_m=round(r, 3), depth_m=round(0.30 * n, 2)))
         else:
-            S.box(uu - 0.1, -0.30, min(g, 0) - 0.15, uu + OPEN[k]["w"] + 0.1, 0, 0.0, "Concrete")
+            S.box(uu - 0.1, y_off - 0.30, min(g, 0) - 0.15, uu + OPEN[k]["w"] + 0.1, y_off, 0.0, "Concrete")
             steps.append(dict(door=k, risers=0, depth_m=0.30))
+    # opt-in (A-CL08-PILOT-01 rev.): u["side_door_steps"] = True -> outward steps for floor-0 doors on the left/right walls,
+    # starting at the plinth face (x = -0.02 / W + 0.02) like steps_clear_plinth; a spec without the key builds exactly as before
+    if u.get("side_door_steps"):
+        for side in ("left", "right"):
+            for uu, k in u["floors"][0]["ops"].get(side, []):
+                if OPEN[k]["kind"] != "door":
+                    continue
+                w = OPEN[k]["w"]
+                sg, xf = (1, W + 0.02) if side == "right" else (-1, -0.02)
+                g = gz(xf + sg * 0.6, uu + w / 2)
+                n = int(math.ceil(-g / 0.18)) if g < -0.04 else 0
+                r = -g / n if n else 0.0
+                for i in range(max(n, 1)):
+                    xa, xb = xf + sg * 0.30 * i, xf + sg * 0.30 * (i + 1)
+                    S.box(min(xa, xb), uu - 0.1, (g if n else min(g, 0)) - 0.15, max(xa, xb), uu + w + 0.1, -i * r, "Concrete")
+                steps.append(dict(door=k, side=side, u=uu, risers=n, riser_m=round(r, 3), depth_m=round(0.30 * max(n, 1), 2)))
     info["door_steps"] = steps
     # services: meter box + PVC conduit, downpipe, sign
     ex = u.get("extras", {})
