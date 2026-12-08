@@ -1,0 +1,1011 @@
+{
+ "task": "A-STAGEA-PLAN-01",
+ "blend_md5": "c916c48ba289f34cda3e5239be49b1bb",
+ "landmark": {
+  "xy": [
+   58.0,
+   58.0
+  ],
+  "ground_z": 6.437,
+  "height_m": 18.0,
+  "size_m": 6.0
+ },
+ "method": [
+  "Key-view method = Phase 4A (cl08_preview.visible_frac): eye 1.675 m above the ground under the key-view start, rays to an 18 m",
+  "landmark proxy (6 x 6 m) at the key-view end; extended here to 5 eyes (start +/- 1 m along and across the line) x 3 target columns.",
+  "Existing R4 occlusion = scene.ray_cast with the temporary collection excluded; planned massing = BVH prisms (plinth .. parapet top)."
+ ],
+ "key_views": {
+  "Plaza -> landmark": {
+   "line": [
+    [
+     30.5,
+     32.3
+    ],
+    [
+     58.0,
+     58.0
+    ]
+   ],
+   "eye_ground_z": 2.706,
+   "buffer_m": 1.2,
+   "R4_only": {
+    "rays": 555,
+    "visible_frac": 0.629,
+    "upper_half_visible_frac": 0.884,
+    "eye0_centre_lowest_visible_h": 5.5,
+    "blocked_by": {
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9
+    }
+   },
+   "R4_plus_all20_plain": {
+    "rays": 555,
+    "visible_frac": 0.414,
+    "upper_half_visible_frac": 0.796,
+    "eye0_centre_lowest_visible_h": 8.5,
+    "blocked_by": {
+     "E03": 87,
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "E02": 32,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9
+    }
+   },
+   "per_plot": {
+    "D05": {
+     "dist_to_line_m": 5.23,
+     "within_buffer": false,
+     "storeys": 2,
+     "parapet_top_z": 11.28,
+     "visible_frac_R4_plus_this": 0.629,
+     "lost_vs_R4": 0.0,
+     "upper_half_lost": 0.0,
+     "safe_top_z_full": null,
+     "safe_top_z_upper_half": null
+    },
+    "E01": {
+     "dist_to_line_m": 3.98,
+     "within_buffer": false,
+     "storeys": 2,
+     "parapet_top_z": 10.05,
+     "visible_frac_R4_plus_this": 0.629,
+     "lost_vs_R4": 0.0,
+     "upper_half_lost": 0.0,
+     "safe_top_z_full": null,
+     "safe_top_z_upper_half": null
+    },
+    "E02": {
+     "dist_to_line_m": 0.0,
+     "within_buffer": true,
+     "storeys": 2,
+     "parapet_top_z": 13.09,
+     "visible_frac_R4_plus_this": 0.468,
+     "lost_vs_R4": 0.161,
+     "upper_half_lost": 0.0,
+     "safe_top_z_full": 7.32,
+     "safe_top_z_upper_half": 13.48
+    },
+    "E03": {
+     "dist_to_line_m": 0.3,
+     "within_buffer": true,
+     "storeys": 2,
+     "parapet_top_z": 12.81,
+     "visible_frac_R4_plus_this": 0.472,
+     "lost_vs_R4": 0.157,
+     "upper_half_lost": 0.088,
+     "safe_top_z_full": 6.59,
+     "safe_top_z_upper_half": 11.33
+    },
+    "A02": {
+     "dist_to_line_m": 4.25,
+     "within_buffer": false,
+     "storeys": 1,
+     "parapet_top_z": 6.91,
+     "visible_frac_R4_plus_this": 0.629,
+     "lost_vs_R4": 0.0,
+     "upper_half_lost": 0.0,
+     "safe_top_z_full": null,
+     "safe_top_z_upper_half": null
+    },
+    "A03": {
+     "dist_to_line_m": 2.09,
+     "within_buffer": false,
+     "storeys": 1,
+     "parapet_top_z": 6.99,
+     "visible_frac_R4_plus_this": 0.629,
+     "lost_vs_R4": 0.0,
+     "upper_half_lost": 0.0,
+     "safe_top_z_full": null,
+     "safe_top_z_upper_half": null
+    }
+   }
+  },
+  "Rua do Alto -> landmark": {
+   "line": [
+    [
+     47.0,
+     33.0
+    ],
+    [
+     58.0,
+     58.0
+    ]
+   ],
+   "eye_ground_z": 2.624,
+   "buffer_m": 1.2,
+   "R4_only": {
+    "rays": 555,
+    "visible_frac": 0.895,
+    "upper_half_visible_frac": 1.0,
+    "eye0_centre_lowest_visible_h": 2.0,
+    "blocked_by": {
+     "R4:WALL_District_Retaining_Rails": 58
+    }
+   },
+   "R4_plus_all20_plain": {
+    "rays": 555,
+    "visible_frac": 0.041,
+    "upper_half_visible_frac": 0.081,
+    "eye0_centre_lowest_visible_h": null,
+    "blocked_by": {
+     "E01": 333,
+     "E03": 177,
+     "R4:WALL_District_Retaining_Rails": 22
+    }
+   },
+   "per_plot": {
+    "E01": {
+     "dist_to_line_m": 0.0,
+     "within_buffer": true,
+     "storeys": 2,
+     "parapet_top_z": 10.05,
+     "visible_frac_R4_plus_this": 0.36,
+     "lost_vs_R4": 0.535,
+     "upper_half_lost": 0.6,
+     "safe_top_z_full": 4.62,
+     "safe_top_z_upper_half": 5.07
+    },
+    "E02": {
+     "dist_to_line_m": 0.0,
+     "within_buffer": true,
+     "storeys": 2,
+     "parapet_top_z": 13.09,
+     "visible_frac_R4_plus_this": 0.537,
+     "lost_vs_R4": 0.358,
+     "upper_half_lost": 0.042,
+     "safe_top_z_full": 7.42,
+     "safe_top_z_upper_half": 12.68
+    },
+    "E03": {
+     "dist_to_line_m": 0.0,
+     "within_buffer": true,
+     "storeys": 2,
+     "parapet_top_z": 12.81,
+     "visible_frac_R4_plus_this": 0.121,
+     "lost_vs_R4": 0.774,
+     "upper_half_lost": 0.765,
+     "safe_top_z_full": 5.96,
+     "safe_top_z_upper_half": 9.21
+    },
+    "F02": {
+     "dist_to_line_m": 1.74,
+     "within_buffer": false,
+     "storeys": 2,
+     "parapet_top_z": 9.33,
+     "visible_frac_R4_plus_this": 0.895,
+     "lost_vs_R4": 0.0,
+     "upper_half_lost": 0.0,
+     "safe_top_z_full": null,
+     "safe_top_z_upper_half": null
+    }
+   }
+  }
+ },
+ "variants": {
+  "E01": {
+   "plain": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.629,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.36,
+     "upper_half_visible_frac": 0.4,
+     "eye0_centre_lowest_visible_h": null,
+     "blocked_by": {
+      "E01": 333,
+      "R4:WALL_District_Retaining_Rails": 22
+     }
+    }
+   },
+   "1F": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.629,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.486,
+     "upper_half_visible_frac": 0.646,
+     "eye0_centre_lowest_visible_h": 10.5,
+     "blocked_by": {
+      "E01": 263,
+      "R4:WALL_District_Retaining_Rails": 22
+     }
+    }
+   },
+   "rear_set_top_floor_2m": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.629,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.486,
+     "upper_half_visible_frac": 0.646,
+     "eye0_centre_lowest_visible_h": 10.5,
+     "blocked_by": {
+      "E01": 263,
+      "R4:WALL_District_Retaining_Rails": 22
+     }
+    }
+   },
+   "rear_set_top_floor_3m": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.629,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.486,
+     "upper_half_visible_frac": 0.646,
+     "eye0_centre_lowest_visible_h": 10.5,
+     "blocked_by": {
+      "E01": 263,
+      "R4:WALL_District_Retaining_Rails": 22
+     }
+    }
+   },
+   "top_floor_off_corridor": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.629,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.486,
+     "upper_half_visible_frac": 0.646,
+     "eye0_centre_lowest_visible_h": 10.5,
+     "blocked_by": {
+      "E01": 263,
+      "R4:WALL_District_Retaining_Rails": 22
+     }
+    }
+   },
+   "house_off_corridor": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.629,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.836,
+     "upper_half_visible_frac": 0.933,
+     "eye0_centre_lowest_visible_h": 2.0,
+     "blocked_by": {
+      "R4:WALL_District_Retaining_Rails": 54,
+      "E01": 37
+     }
+    }
+   },
+   "_footprint": {
+    "views_within_buffer": [
+     "Rua do Alto -> landmark"
+    ],
+    "full_m2": 26.4,
+    "outside_corridor_m2": 23.1,
+    "outside_corridor_poly": [
+     [
+      45.91,
+      34.0
+     ],
+     [
+      46.43,
+      34.67
+     ],
+     [
+      48.56,
+      39.54
+     ],
+     [
+      46.11,
+      41.44
+     ],
+     [
+      42.43,
+      36.7
+     ]
+    ]
+   }
+  },
+  "E02": {
+   "plain": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.468,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 8.5,
+     "blocked_by": {
+      "E02": 89,
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.537,
+     "upper_half_visible_frac": 0.958,
+     "eye0_centre_lowest_visible_h": 9.5,
+     "blocked_by": {
+      "E02": 199,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "1F": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.566,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "E02": 35,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.721,
+     "upper_half_visible_frac": 1.0,
+     "eye0_centre_lowest_visible_h": 6.0,
+     "blocked_by": {
+      "E02": 97,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "rear_set_top_floor_2m": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.483,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 8.5,
+     "blocked_by": {
+      "E02": 81,
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.577,
+     "upper_half_visible_frac": 1.0,
+     "eye0_centre_lowest_visible_h": 8.5,
+     "blocked_by": {
+      "E02": 177,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "rear_set_top_floor_3m": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.49,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 8.5,
+     "blocked_by": {
+      "E02": 77,
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.595,
+     "upper_half_visible_frac": 1.0,
+     "eye0_centre_lowest_visible_h": 8.0,
+     "blocked_by": {
+      "E02": 167,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "top_floor_off_corridor": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.564,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "E02": 36,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.683,
+     "upper_half_visible_frac": 1.0,
+     "eye0_centre_lowest_visible_h": 6.0,
+     "blocked_by": {
+      "E02": 118,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "house_off_corridor": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.627,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9,
+      "E02": 1
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.795,
+     "upper_half_visible_frac": 1.0,
+     "eye0_centre_lowest_visible_h": 2.0,
+     "blocked_by": {
+      "R4:WALL_District_Retaining_Rails": 58,
+      "E02": 56
+     }
+    }
+   },
+   "_footprint": {
+    "views_within_buffer": [
+     "Plaza -> landmark",
+     "Rua do Alto -> landmark"
+    ],
+    "full_m2": 34.3,
+    "outside_corridor_m2": 11.3,
+    "outside_corridor_poly": [
+     [
+      50.99,
+      55.64
+     ],
+     [
+      52.42,
+      54.42
+     ],
+     [
+      56.24,
+      58.0
+     ],
+     [
+      54.36,
+      59.6
+     ]
+    ]
+   }
+  },
+  "E03": {
+   "plain": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.472,
+     "upper_half_visible_frac": 0.796,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "E03": 87,
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.121,
+     "upper_half_visible_frac": 0.235,
+     "eye0_centre_lowest_visible_h": 16.5,
+     "blocked_by": {
+      "E03": 430,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "1F": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.55,
+     "upper_half_visible_frac": 0.884,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "E03": 44,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.459,
+     "upper_half_visible_frac": 0.895,
+     "eye0_centre_lowest_visible_h": 10.0,
+     "blocked_by": {
+      "E03": 242,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "rear_set_top_floor_2m": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.472,
+     "upper_half_visible_frac": 0.796,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "E03": 87,
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.121,
+     "upper_half_visible_frac": 0.235,
+     "eye0_centre_lowest_visible_h": 16.5,
+     "blocked_by": {
+      "E03": 430,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "rear_set_top_floor_3m": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.472,
+     "upper_half_visible_frac": 0.796,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "E03": 87,
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.121,
+     "upper_half_visible_frac": 0.235,
+     "eye0_centre_lowest_visible_h": 16.5,
+     "blocked_by": {
+      "E03": 430,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "top_floor_off_corridor": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.472,
+     "upper_half_visible_frac": 0.796,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "E03": 87,
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.368,
+     "upper_half_visible_frac": 0.716,
+     "eye0_centre_lowest_visible_h": 10.0,
+     "blocked_by": {
+      "E03": 293,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "house_off_corridor": {
+    "Plaza -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.472,
+     "upper_half_visible_frac": 0.796,
+     "eye0_centre_lowest_visible_h": 5.5,
+     "blocked_by": {
+      "E03": 87,
+      "R4:CL08_D03_Walls": 77,
+      "R4:CL08_D03_Details": 75,
+      "R4:CL08_D03_Openings": 21,
+      "R4:WALL_District_Retaining_Rails": 15,
+      "R4:CL08_D03_Structure": 9,
+      "R4:CL08_D03_Roof": 9
+     }
+    },
+    "Rua do Alto -> landmark": {
+     "rays": 555,
+     "visible_frac": 0.665,
+     "upper_half_visible_frac": 0.796,
+     "eye0_centre_lowest_visible_h": 2.0,
+     "blocked_by": {
+      "E03": 128,
+      "R4:WALL_District_Retaining_Rails": 58
+     }
+    }
+   },
+   "_footprint": {
+    "views_within_buffer": [
+     "Plaza -> landmark",
+     "Rua do Alto -> landmark"
+    ],
+    "full_m2": 33.0,
+    "outside_corridor_m2": 11.3,
+    "outside_corridor_poly": [
+     [
+      53.3,
+      50.3
+     ],
+     [
+      52.38,
+      51.11
+     ],
+     [
+      48.71,
+      47.67
+     ],
+     [
+      51.19,
+      45.51
+     ]
+    ]
+   }
+  }
+ },
+ "scenarios": {
+  "plain_plan": {
+   "Plaza -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.414,
+    "upper_half_visible_frac": 0.796,
+    "eye0_centre_lowest_visible_h": 8.5,
+    "blocked_by": {
+     "E03": 87,
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "E02": 32,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9
+    }
+   },
+   "Rua do Alto -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.041,
+    "upper_half_visible_frac": 0.081,
+    "eye0_centre_lowest_visible_h": null,
+    "blocked_by": {
+     "E01": 333,
+     "E03": 177,
+     "R4:WALL_District_Retaining_Rails": 22
+    }
+   }
+  },
+  "E01_E02_E03_1F": {
+   "Plaza -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.537,
+    "upper_half_visible_frac": 0.884,
+    "eye0_centre_lowest_visible_h": 5.5,
+    "blocked_by": {
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "E03": 44,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9,
+     "E02": 7
+    }
+   },
+   "Rua do Alto -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.305,
+    "upper_half_visible_frac": 0.593,
+    "eye0_centre_lowest_visible_h": 10.5,
+    "blocked_by": {
+     "E01": 263,
+     "E03": 101,
+     "R4:WALL_District_Retaining_Rails": 22
+    }
+   }
+  },
+  "top_floors_off_corridor": {
+   "Plaza -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.458,
+    "upper_half_visible_frac": 0.796,
+    "eye0_centre_lowest_visible_h": 5.5,
+    "blocked_by": {
+     "E03": 87,
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9,
+     "E02": 8
+    }
+   },
+   "Rua do Alto -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.292,
+    "upper_half_visible_frac": 0.568,
+    "eye0_centre_lowest_visible_h": 10.5,
+    "blocked_by": {
+     "E01": 263,
+     "E03": 108,
+     "R4:WALL_District_Retaining_Rails": 22
+    }
+   }
+  },
+  "E01_E03_houses_off_corridor_E02_top_off": {
+   "Plaza -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.458,
+    "upper_half_visible_frac": 0.796,
+    "eye0_centre_lowest_visible_h": 5.5,
+    "blocked_by": {
+     "E03": 87,
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9,
+     "E02": 8
+    }
+   },
+   "Rua do Alto -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.542,
+    "upper_half_visible_frac": 0.775,
+    "eye0_centre_lowest_visible_h": 6.0,
+    "blocked_by": {
+     "E03": 101,
+     "E02": 62,
+     "R4:WALL_District_Retaining_Rails": 54,
+     "E01": 37
+    }
+   }
+  },
+  "E01_E03_houses_off_corridor_1F_E02_top_off": {
+   "Plaza -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.535,
+    "upper_half_visible_frac": 0.884,
+    "eye0_centre_lowest_visible_h": 5.5,
+    "blocked_by": {
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "E03": 44,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9,
+     "E02": 8
+    }
+   },
+   "Rua do Alto -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.623,
+    "upper_half_visible_frac": 0.923,
+    "eye0_centre_lowest_visible_h": 6.0,
+    "blocked_by": {
+     "E02": 63,
+     "E03": 55,
+     "R4:WALL_District_Retaining_Rails": 54,
+     "E01": 37
+    }
+   }
+  },
+  "RECOMMENDED_E01_off_corridor_2F_E02_1F_E03_1F": {
+   "Plaza -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.537,
+    "upper_half_visible_frac": 0.884,
+    "eye0_centre_lowest_visible_h": 5.5,
+    "blocked_by": {
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "E03": 44,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9,
+     "E02": 7
+    }
+   },
+   "Rua do Alto -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.427,
+    "upper_half_visible_frac": 0.832,
+    "eye0_centre_lowest_visible_h": 10.0,
+    "blocked_by": {
+     "E03": 227,
+     "R4:WALL_District_Retaining_Rails": 54,
+     "E01": 37
+    }
+   }
+  },
+  "ALT_E01_off_corridor_2F_E02_1F_E03_open_laje": {
+   "Plaza -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.566,
+    "upper_half_visible_frac": 0.884,
+    "eye0_centre_lowest_visible_h": 5.5,
+    "blocked_by": {
+     "R4:CL08_D03_Walls": 77,
+     "R4:CL08_D03_Details": 75,
+     "E02": 30,
+     "R4:CL08_D03_Openings": 21,
+     "R4:WALL_District_Retaining_Rails": 15,
+     "R4:CL08_D03_Structure": 9,
+     "R4:CL08_D03_Roof": 9,
+     "E03": 5
+    }
+   },
+   "Rua do Alto -> landmark": {
+    "rays": 555,
+    "visible_frac": 0.667,
+    "upper_half_visible_frac": 0.933,
+    "eye0_centre_lowest_visible_h": 6.0,
+    "blocked_by": {
+     "R4:WALL_District_Retaining_Rails": 54,
+     "E03": 49,
+     "E02": 45,
+     "E01": 37
+    }
+   }
+  }
+ },
+ "renders": [
+  {
+   "file": "verification/A-STAGEA-PLAN-01/captures/stagea_01_master_plan_60x60.png",
+   "bytes": 1835771
+  },
+  {
+   "file": "verification/A-STAGEA-PLAN-01/captures/stagea_02_eye_RuaPrincipal_east_CL03_kiosks.png",
+   "bytes": 680496
+  },
+  {
+   "file": "verification/A-STAGEA-PLAN-01/captures/stagea_03_eye_RuaS4_north_CL10_E02_E03.png",
+   "bytes": 665111
+  },
+  {
+   "file": "verification/A-STAGEA-PLAN-01/captures/stagea_04_eye_RuaDoAlto_to_landmark_keyview.png",
+   "bytes": 605075
+  },
+  {
+   "file": "verification/A-STAGEA-PLAN-01/captures/stagea_05_overview_southwest_elevated.png",
+   "bytes": 846108
+  }
+ ]
+}
