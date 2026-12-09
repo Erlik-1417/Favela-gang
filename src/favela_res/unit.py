@@ -242,6 +242,21 @@ def build_unit(u, gz):
                     S.box(min(xa, xb), uu - 0.1, (g if n else min(g, 0)) - 0.15, max(xa, xb), uu + w + 0.1, -i * r, "Concrete")
                 steps.append(dict(door=k, side=side, u=uu, risers=n, riser_m=round(r, 3), depth_m=round(0.30 * max(n, 1), 2)))
     info["door_steps"] = steps
+    # opt-in (A-STAGEA-B1-01): u["rear_drain"] = dict(width=<m>) -> rear terrain-cut retaining detail along the back wall: concrete
+    # channel bed + upstand stepped with the ground in <= 1.1 m panels (the build_annex drain, on a unit); it stops 0.03 m short of a
+    # party side so it never enters the neighbour's plinth. A spec without the key builds exactly as before.
+    if u.get("rear_drain"):
+        w = u["rear_drain"].get("width", 0.45)
+        xa = 0.03 if "left" in u["party"] else -0.10
+        xb = W - 0.03 if "right" in u["party"] else W + 0.10
+        x = xa
+        while x < xb - 1e-6:
+            x2 = min(xb, x + 1.1)
+            gl = max(gz(xx, yy) for xx in (x, x2) for yy in (D + 0.03, D + 0.03 + w))
+            S.box(x, D + 0.03, gl - 0.30, x2, D + 0.03 + w, gl - 0.12, "Concrete")          # channel bed
+            S.box(x, D + 0.03 + w, gl - 0.30, x2, D + 0.13 + w, gl + 0.15, "Concrete")      # upstand
+            x = x2
+        info["rear_drain"] = dict(width=w, x=(round(xa, 2), round(xb, 2)))
     # services: meter box + PVC conduit, downpipe, sign
     ex = u.get("extras", {})
     if ex.get("meter") is not None:
