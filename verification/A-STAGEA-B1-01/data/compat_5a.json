@@ -1,0 +1,315 @@
+{
+ "checked": 34,
+ "identical": 34,
+ "passed": true,
+ "head_unit_md5": "66a562a48adcd8a7e3de7932e9edf38d",
+ "head_annex_md5": "0efcf09b96eb929e3a87c8fc212f1368",
+ "rows": [
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "W1",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "d3e73ec763794cca1f46e505ea713554",
+   "new": "d3e73ec763794cca1f46e505ea713554"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "W2",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "fec490c74ff59e8e76bbbde89917c57b",
+   "new": "fec490c74ff59e8e76bbbde89917c57b"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "S1",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "a5251fed35db5630352ac770757fb482",
+   "new": "a5251fed35db5630352ac770757fb482"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "S2",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "47fdcf5ba5bb22a104ab92b76c66807c",
+   "new": "47fdcf5ba5bb22a104ab92b76c66807c"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "S3",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "56b774f0a88972a0145fd55b62decc65",
+   "new": "56b774f0a88972a0145fd55b62decc65"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "S4",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "5c24736172f33fb62c3a8daafad2eb1c",
+   "new": "5c24736172f33fb62c3a8daafad2eb1c"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "E1",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "62b5ae19c479cb7ce481220897216249",
+   "new": "62b5ae19c479cb7ce481220897216249"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "E2",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "bcedaaf120e98150c625ebaebc159746",
+   "new": "bcedaaf120e98150c625ebaebc159746"
+  },
+  {
+   "kind": "unit",
+   "source": "cl08_pilot",
+   "id": "D01",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "258f9c8c98d0940fcdb35bae4fe63559",
+   "new": "258f9c8c98d0940fcdb35bae4fe63559"
+  },
+  {
+   "kind": "unit",
+   "source": "cl08_pilot",
+   "id": "D02",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "a0d04feaafca6b0e4bdf75f250735c54",
+   "new": "a0d04feaafca6b0e4bdf75f250735c54"
+  },
+  {
+   "kind": "unit",
+   "source": "cl08_pilot",
+   "id": "D03",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "e44f9264e6344ddf9b9d2cb9eb959c3e",
+   "new": "e44f9264e6344ddf9b9d2cb9eb959c3e"
+  },
+  {
+   "kind": "unit",
+   "source": "cl08_pilot",
+   "id": "D04",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "a95d7f864486687aac37b83f87add32c",
+   "new": "a95d7f864486687aac37b83f87add32c"
+  },
+  {
+   "kind": "annex",
+   "source": "cl08_pilot",
+   "id": "D01_Annex_sideleft",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "66e504925d10d2e2f809dcbc93e4da98",
+   "new": "66e504925d10d2e2f809dcbc93e4da98"
+  },
+  {
+   "kind": "annex",
+   "source": "cl08_pilot",
+   "id": "D03_Annex_sideright",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "791e020e42045673517ff565580d81ef",
+   "new": "791e020e42045673517ff565580d81ef"
+  },
+  {
+   "kind": "annex",
+   "source": "cl08_pilot",
+   "id": "D03_Annex_rear",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "52cb66bedbe10ba84779856f3354c0a9",
+   "new": "52cb66bedbe10ba84779856f3354c0a9"
+  },
+  {
+   "kind": "build_boundary_wall",
+   "source": "cl08_pilot",
+   "id": "Quintal_D03_D04_Wall",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "0aa295050af3437dc84ee5e60b1902b0",
+   "new": "0aa295050af3437dc84ee5e60b1902b0"
+  },
+  {
+   "kind": "build_infill",
+   "source": "cl08_pilot",
+   "id": "Wedge_D02_D03_D04_Infill",
+   "ground": "synthetic",
+   "identical": true,
+   "head": "9bcc02fc1f7db5f34b47f43371e85687",
+   "new": "9bcc02fc1f7db5f34b47f43371e85687"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "W1",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "c9799eb80aa6b61bdfcad84aa9f36887",
+   "new": "c9799eb80aa6b61bdfcad84aa9f36887"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "W2",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "290c44ee42c5f91a3958632f94209813",
+   "new": "290c44ee42c5f91a3958632f94209813"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "S1",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "c70840988f3c3e39ce8e42597d317e8c",
+   "new": "c70840988f3c3e39ce8e42597d317e8c"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "S2",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "8f1685719ce119fccfaf9ac311ebba63",
+   "new": "8f1685719ce119fccfaf9ac311ebba63"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "S3",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "e93d2df52e463e4caefbb163c8c79b95",
+   "new": "e93d2df52e463e4caefbb163c8c79b95"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "S4",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "722d0753c9c0a0fd693638fb982afd65",
+   "new": "722d0753c9c0a0fd693638fb982afd65"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "E1",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "684310502b47cdcd85ea516423dba570",
+   "new": "684310502b47cdcd85ea516423dba570"
+  },
+  {
+   "kind": "unit",
+   "source": "composition_v2_units",
+   "id": "E2",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "9c89439435dd55d949a660571bad1c29",
+   "new": "9c89439435dd55d949a660571bad1c29"
+  },
+  {
+   "kind": "unit",
+   "source": "cl08_pilot",
+   "id": "D01",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "029c0bb533e0df1661d05d2e0746eef0",
+   "new": "029c0bb533e0df1661d05d2e0746eef0"
+  },
+  {
+   "kind": "unit",
+   "source": "cl08_pilot",
+   "id": "D02",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "0226a4d9a1898df59c3639e13ed2c092",
+   "new": "0226a4d9a1898df59c3639e13ed2c092"
+  },
+  {
+   "kind": "unit",
+   "source": "cl08_pilot",
+   "id": "D03",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "519772c0e9f5327595ea7591a45f3c9f",
+   "new": "519772c0e9f5327595ea7591a45f3c9f"
+  },
+  {
+   "kind": "unit",
+   "source": "cl08_pilot",
+   "id": "D04",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "8bea0b8fd7b99cfd4dc0e4c8e949efc7",
+   "new": "8bea0b8fd7b99cfd4dc0e4c8e949efc7"
+  },
+  {
+   "kind": "annex",
+   "source": "cl08_pilot",
+   "id": "D01_Annex_sideleft",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "c297070cb33aa238b710abfe9c71d3f1",
+   "new": "c297070cb33aa238b710abfe9c71d3f1"
+  },
+  {
+   "kind": "annex",
+   "source": "cl08_pilot",
+   "id": "D03_Annex_sideright",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "545cfc648dc66c9e170f65289de17880",
+   "new": "545cfc648dc66c9e170f65289de17880"
+  },
+  {
+   "kind": "annex",
+   "source": "cl08_pilot",
+   "id": "D03_Annex_rear",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "d5b761d99113dcc66b021871a46d5233",
+   "new": "d5b761d99113dcc66b021871a46d5233"
+  },
+  {
+   "kind": "build_boundary_wall",
+   "source": "cl08_pilot",
+   "id": "Quintal_D03_D04_Wall",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "ff7d0df8d15fded9df3481a55d284fe1",
+   "new": "ff7d0df8d15fded9df3481a55d284fe1"
+  },
+  {
+   "kind": "build_infill",
+   "source": "cl08_pilot",
+   "id": "Wedge_D02_D03_D04_Infill",
+   "ground": "layout_ground_z",
+   "identical": true,
+   "head": "4aa9e503fbf52ebb1e3ba8d04119c675",
+   "new": "4aa9e503fbf52ebb1e3ba8d04119c675"
+  }
+ ]
+}

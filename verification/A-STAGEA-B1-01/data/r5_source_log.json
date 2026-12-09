@@ -1,0 +1,834 @@
+{
+ "task": "A-STAGEA-B1-01",
+ "source": {
+  "file": "favela_neighborhood_composition_v2_integrated_r4_cl08.blend",
+  "md5": "c916c48ba289f34cda3e5239be49b1bb"
+ },
+ "units": {
+  "B01": {
+   "family": "Old_plastered",
+   "ffl_plan": 1.51,
+   "ffl_rule_r4": 1.51,
+   "storeys": 2,
+   "party": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.4,
+     5.0
+    ],
+    [
+     0.0,
+     0.0,
+     5.4,
+     5.0
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.124,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 12,
+   "rear_drain": {
+    "width": 0.32,
+    "x": [
+     -0.1,
+     5.37
+    ]
+   },
+   "stepped_base": null,
+   "objects": [
+    "S5A_B01_Structure",
+    "S5A_B01_Walls",
+    "S5A_B01_Openings",
+    "S5A_B01_Roof",
+    "S5A_B01_Details"
+   ],
+   "gmin_local": -0.25,
+   "front_ops": [
+    [
+     0.45,
+     "win"
+    ],
+    [
+     1.95,
+     "win_s"
+    ],
+    [
+     3.33,
+     "door"
+    ]
+   ],
+   "left_ops": [
+    [
+     0.9,
+     "win_s"
+    ]
+   ]
+  },
+  "B02": {
+   "family": "D_row",
+   "ffl_plan": 1.34,
+   "ffl_rule_r4": 1.338,
+   "storeys": 3,
+   "party": [
+    "left"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     4.6,
+     7.6
+    ],
+    [
+     0.0,
+     0.0,
+     4.6,
+     7.6
+    ],
+    [
+     0.0,
+     0.0,
+     4.6,
+     7.6
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.091,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 11,
+   "rear_drain": {
+    "width": 0.4,
+    "x": [
+     0.03,
+     4.7
+    ]
+   },
+   "stepped_base": null,
+   "objects": [
+    "S5A_B02_Structure",
+    "S5A_B02_Walls",
+    "S5A_B02_Openings",
+    "S5A_B02_Roof",
+    "S5A_B02_Details"
+   ],
+   "gmin_local": -0.19,
+   "front_ops": [
+    [
+     0.3,
+     "win_s"
+    ],
+    [
+     1.85,
+     "door"
+    ],
+    [
+     3.35,
+     "win_hi"
+    ]
+   ],
+   "left_ops": null
+  },
+  "B03": {
+   "family": "D_low",
+   "ffl_plan": 0.72,
+   "ffl_rule_r4": 0.72,
+   "storeys": 1,
+   "party": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.0,
+     5.8
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "roll",
+     "risers": 1,
+     "riser_m": 0.118,
+     "depth_m": 0.3
+    },
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.107,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 5,
+   "rear_drain": null,
+   "stepped_base": null,
+   "objects": [
+    "S5A_B03_Structure",
+    "S5A_B03_Walls",
+    "S5A_B03_Openings",
+    "S5A_B03_Roof",
+    "S5A_B03_Details"
+   ],
+   "gmin_local": -0.62,
+   "front_ops": [
+    [
+     0.4,
+     "roll"
+    ],
+    [
+     3.2,
+     "door"
+    ]
+   ],
+   "left_ops": [
+    [
+     0.9,
+     "win_s"
+    ]
+   ]
+  },
+  "B04": {
+   "family": "D_row",
+   "ffl_plan": 0.72,
+   "ffl_rule_r4": 0.72,
+   "storeys": 2,
+   "party": [
+    "left"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.8
+    ],
+    [
+     0.0,
+     1.8,
+     6.6,
+     5.8
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.128,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 13,
+   "rear_drain": null,
+   "stepped_base": {
+    "top_local": -0.384,
+    "top_world": 0.336,
+    "ground_back_local": -0.684
+   },
+   "objects": [
+    "S5A_B04_Structure",
+    "S5A_B04_Walls",
+    "S5A_B04_Openings",
+    "S5A_B04_Roof",
+    "S5A_B04_Details"
+   ],
+   "gmin_local": -0.68,
+   "front_ops": [
+    [
+     0.45,
+     "win"
+    ],
+    [
+     2.85,
+     "door"
+    ],
+    [
+     4.6,
+     "win"
+    ]
+   ],
+   "left_ops": null
+  },
+  "D05": {
+   "family": "Old_plastered",
+   "ffl_plan": 4.43,
+   "ffl_rule_r4": 4.429,
+   "storeys": 2,
+   "party": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     6.2
+    ],
+    [
+     0.0,
+     0.0,
+     6.6,
+     6.2
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door80",
+     "risers": 4,
+     "riser_m": 0.141,
+     "depth_m": 0.0,
+     "recess_m": 0.9
+    },
+    {
+     "door": "door",
+     "risers": 3,
+     "riser_m": 0.157,
+     "depth_m": 0.9
+    },
+    {
+     "door": "door80",
+     "side": "left",
+     "u": 0.75,
+     "risers": 4,
+     "riser_m": 0.166,
+     "depth_m": 1.2
+    }
+   ],
+   "openings": 15,
+   "rear_drain": null,
+   "stepped_base": null,
+   "objects": [
+    "S5A_D05_Structure",
+    "S5A_D05_Walls",
+    "S5A_D05_Openings",
+    "S5A_D05_Roof",
+    "S5A_D05_Details"
+   ],
+   "gmin_local": -0.63,
+   "front_ops": [
+    [
+     0.55,
+     "door80"
+    ],
+    [
+     1.75,
+     "door"
+    ],
+    [
+     3.3,
+     "win"
+    ],
+    [
+     5.0,
+     "win_s"
+    ]
+   ],
+   "left_ops": [
+    [
+     0.75,
+     "door80"
+    ],
+    [
+     4.2,
+     "win_hi"
+    ]
+   ]
+  },
+  "D06": {
+   "family": "D_row",
+   "ffl_plan": 4.84,
+   "ffl_rule_r4": 4.837,
+   "storeys": 2,
+   "party": [
+    "left"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     4.6,
+     5.6
+    ],
+    [
+     0.0,
+     0.0,
+     4.6,
+     5.6
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.099,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 13,
+   "rear_drain": null,
+   "stepped_base": null,
+   "objects": [
+    "S5A_D06_Structure",
+    "S5A_D06_Walls",
+    "S5A_D06_Openings",
+    "S5A_D06_Roof",
+    "S5A_D06_Details"
+   ],
+   "gmin_local": -0.54,
+   "front_ops": [
+    [
+     0.4,
+     "win"
+    ],
+    [
+     2.0,
+     "win_hi"
+    ],
+    [
+     3.3,
+     "door"
+    ]
+   ],
+   "left_ops": null
+  }
+ },
+ "annexes": {
+  "B02_Annex_sideright": {
+   "host": "B02",
+   "kind": "side-right",
+   "floor_z": 1.72,
+   "host_ffl": 1.34,
+   "internal_risers": {
+    "rise": 0.38,
+    "n": 3
+   },
+   "door_end": "left",
+   "ops": {
+    "back": [
+     [
+      1.0,
+      "win_s"
+     ],
+     [
+      4.0,
+      "win_xs"
+     ]
+    ],
+    "left": [
+     [
+      0.45,
+      "door80"
+     ]
+    ],
+    "right": [
+     [
+      0.5,
+      "win_xs"
+     ]
+    ]
+   },
+   "length": 6.6,
+   "depth": 1.6,
+   "ground": [
+    1.176,
+    1.622
+   ],
+   "objects": [
+    "S5A_B02_Annex_sideright_Structure",
+    "S5A_B02_Annex_sideright_Walls",
+    "S5A_B02_Annex_sideright_Openings",
+    "S5A_B02_Annex_sideright_Roof"
+   ]
+  }
+ },
+ "closures": {
+  "b03_s2_gate": {
+   "a": [
+    13.05,
+    6.117
+   ],
+   "b": [
+    12.325,
+    6.113
+   ],
+   "length": 0.725,
+   "gate": {
+    "u": 0.1,
+    "w": 0.52
+   },
+   "height": 1.6,
+   "objects": [
+    "S5A_Gap_B03_S2_Gate_Structure",
+    "S5A_Gap_B03_S2_Gate_Details"
+   ]
+  },
+  "b03_s2_rear_wall": {
+   "poly": [
+    [
+     13.083,
+     1.017
+    ],
+    [
+     12.363,
+     1.013
+    ],
+    [
+     12.364,
+     0.863
+    ],
+    [
+     13.084,
+     0.867
+    ]
+   ],
+   "top_z": 1.755,
+   "ground": [
+    0.13,
+    0.155
+   ],
+   "objects": [
+    "S5A_Gap_B03_S2_RearWall_Walls"
+   ]
+  },
+  "d05_infill": {
+   "poly": [
+    [
+     33.051,
+     48.949
+    ],
+    [
+     34.613,
+     55.382
+    ],
+    [
+     33.843,
+     55.569
+    ],
+    [
+     32.894,
+     52.632
+    ],
+    [
+     33.084,
+     52.571
+    ],
+    [
+     31.997,
+     49.205
+    ]
+   ],
+   "top_z": 5.8,
+   "ground": [
+    3.855,
+    4.337
+   ],
+   "local_d05": [
+    [
+     -0.02,
+     6.22
+    ],
+    [
+     6.6,
+     6.22
+    ],
+    [
+     6.6,
+     7.013
+    ],
+    [
+     3.523,
+     7.242
+    ],
+    [
+     3.508,
+     7.043
+    ],
+    [
+     -0.02,
+     7.305
+    ]
+   ],
+   "note": "corridor 0.85-1.13 m between D05's back wall and the CL08 D02 / D01 back walls (the D05/D01 0.84 m and D05/D02 0.875 m slivers): solid brick infill 0.03 m clear of every CL08 face, top 5.80 m (lowest CL08 rear-window frame 5.94 m)",
+   "objects": [
+    "S5A_Wedge_D05_CL08_Infill_Walls"
+   ]
+  },
+  "d05_quintal_wall": {
+   "a": [
+    38.43,
+    44.951
+   ],
+   "b": [
+    39.047,
+    47.492
+   ],
+   "length": 2.615,
+   "gate": {
+    "u": 0.81,
+    "w": 1.0
+   },
+   "height": 1.2,
+   "note": "yard between D05's left wall, the CL08 D03 side-annex north end and rear-annex east wall; D05 ground-floor door80 at u 0.75 m on the left wall with outward steps into the yard; the pinch at the CL08 D03 rear-annex drain upstand (0.09 m to D05) closes the yard toward the D03 back yard",
+   "objects": [
+    "S5A_Quintal_D05_Wall_Structure",
+    "S5A_Quintal_D05_Wall_Walls",
+    "S5A_Quintal_D05_Wall_Details"
+   ]
+  }
+ },
+ "objects": [
+  "S5A_B01_Structure",
+  "S5A_B01_Walls",
+  "S5A_B01_Openings",
+  "S5A_B01_Roof",
+  "S5A_B01_Details",
+  "S5A_B02_Structure",
+  "S5A_B02_Walls",
+  "S5A_B02_Openings",
+  "S5A_B02_Roof",
+  "S5A_B02_Details",
+  "S5A_B03_Structure",
+  "S5A_B03_Walls",
+  "S5A_B03_Openings",
+  "S5A_B03_Roof",
+  "S5A_B03_Details",
+  "S5A_B04_Structure",
+  "S5A_B04_Walls",
+  "S5A_B04_Openings",
+  "S5A_B04_Roof",
+  "S5A_B04_Details",
+  "S5A_D05_Structure",
+  "S5A_D05_Walls",
+  "S5A_D05_Openings",
+  "S5A_D05_Roof",
+  "S5A_D05_Details",
+  "S5A_D06_Structure",
+  "S5A_D06_Walls",
+  "S5A_D06_Openings",
+  "S5A_D06_Roof",
+  "S5A_D06_Details",
+  "S5A_B02_Annex_sideright_Structure",
+  "S5A_B02_Annex_sideright_Walls",
+  "S5A_B02_Annex_sideright_Openings",
+  "S5A_B02_Annex_sideright_Roof",
+  "S5A_Gap_B03_S2_Gate_Structure",
+  "S5A_Gap_B03_S2_Gate_Details",
+  "S5A_Gap_B03_S2_RearWall_Walls",
+  "S5A_Wedge_D05_CL08_Infill_Walls",
+  "S5A_Quintal_D05_Wall_Structure",
+  "S5A_Quintal_D05_Wall_Walls",
+  "S5A_Quintal_D05_Wall_Details"
+ ],
+ "groups": {
+  "B01": {
+   "kind": "unit",
+   "objects": [
+    "S5A_B01_Structure",
+    "S5A_B01_Walls",
+    "S5A_B01_Openings",
+    "S5A_B01_Roof",
+    "S5A_B01_Details"
+   ]
+  },
+  "B02": {
+   "kind": "unit",
+   "objects": [
+    "S5A_B02_Structure",
+    "S5A_B02_Walls",
+    "S5A_B02_Openings",
+    "S5A_B02_Roof",
+    "S5A_B02_Details"
+   ]
+  },
+  "B03": {
+   "kind": "unit",
+   "objects": [
+    "S5A_B03_Structure",
+    "S5A_B03_Walls",
+    "S5A_B03_Openings",
+    "S5A_B03_Roof",
+    "S5A_B03_Details"
+   ]
+  },
+  "B04": {
+   "kind": "unit",
+   "objects": [
+    "S5A_B04_Structure",
+    "S5A_B04_Walls",
+    "S5A_B04_Openings",
+    "S5A_B04_Roof",
+    "S5A_B04_Details"
+   ]
+  },
+  "D05": {
+   "kind": "unit",
+   "objects": [
+    "S5A_D05_Structure",
+    "S5A_D05_Walls",
+    "S5A_D05_Openings",
+    "S5A_D05_Roof",
+    "S5A_D05_Details"
+   ]
+  },
+  "D06": {
+   "kind": "unit",
+   "objects": [
+    "S5A_D06_Structure",
+    "S5A_D06_Walls",
+    "S5A_D06_Openings",
+    "S5A_D06_Roof",
+    "S5A_D06_Details"
+   ]
+  },
+  "B02_Annex_sideright": {
+   "kind": "annex",
+   "objects": [
+    "S5A_B02_Annex_sideright_Structure",
+    "S5A_B02_Annex_sideright_Walls",
+    "S5A_B02_Annex_sideright_Openings",
+    "S5A_B02_Annex_sideright_Roof"
+   ]
+  },
+  "Gap_B03_S2_Gate": {
+   "kind": "closure",
+   "objects": [
+    "S5A_Gap_B03_S2_Gate_Structure",
+    "S5A_Gap_B03_S2_Gate_Details"
+   ]
+  },
+  "Gap_B03_S2_RearWall": {
+   "kind": "closure",
+   "objects": [
+    "S5A_Gap_B03_S2_RearWall_Walls"
+   ]
+  },
+  "Wedge_D05_CL08_Infill": {
+   "kind": "closure",
+   "objects": [
+    "S5A_Wedge_D05_CL08_Infill_Walls"
+   ]
+  },
+  "Quintal_D05_Wall": {
+   "kind": "closure",
+   "objects": [
+    "S5A_Quintal_D05_Wall_Structure",
+    "S5A_Quintal_D05_Wall_Walls",
+    "S5A_Quintal_D05_Wall_Details"
+   ]
+  }
+ },
+ "internal_risers_note": "B02 side annex floor 1.72 m sits +0.38 m above the B02 FFL (3 internal risers of 0.127 m behind the internal doorway); house interiors are not modeled in the V2 language, so the risers are recorded, not built (CL08 D03 precedent).",
+ "zfix": {
+  "step_m": 0.002,
+  "context": [
+   "CL08_D01_Annex_sideleft_Roof",
+   "CL08_D01_Details",
+   "CL08_D01_Openings",
+   "CL08_D01_Roof",
+   "CL08_D01_Structure",
+   "CL08_D01_Walls",
+   "CL08_D02_Openings",
+   "CL08_D02_Roof",
+   "CL08_D02_Structure",
+   "CL08_D02_Walls",
+   "CL08_D03_Annex_rear_Openings",
+   "CL08_D03_Annex_rear_Roof",
+   "CL08_D03_Annex_rear_Structure",
+   "CL08_D03_Annex_rear_Walls",
+   "CL08_D03_Annex_sideright_Openings",
+   "CL08_D03_Annex_sideright_Structure",
+   "CL08_D03_Annex_sideright_Walls",
+   "CL08_D03_Structure",
+   "CL08_D03_Walls",
+   "NEW_S2_Details",
+   "NEW_S2_Structure",
+   "STAIR_District_Platforms",
+   "TERRAIN_District_Zones",
+   "UTIL_District_Poles",
+   "WALL_District_Retaining_Rails"
+  ],
+  "iterations": [
+   {
+    "iteration": 0,
+    "pairs": 1274,
+    "moved": 1078
+   },
+   {
+    "iteration": 1,
+    "pairs": 105,
+    "moved": 63
+   },
+   {
+    "iteration": 2,
+    "pairs": 11,
+    "moved": 9
+   },
+   {
+    "iteration": 3,
+    "pairs": 2,
+    "moved": 2
+   },
+   {
+    "iteration": 4,
+    "pairs": 0,
+    "moved": 0
+   }
+  ]
+ },
+ "r4_objects_unchanged": 268,
+ "r4_mesh_objects": 200,
+ "materials_used": [
+  "NEW_Brick",
+  "NEW_Cloth_Blue",
+  "NEW_Cloth_Red",
+  "NEW_Cloth_White",
+  "NEW_Cloth_Yellow",
+  "NEW_Concrete",
+  "NEW_Concrete_Sill",
+  "NEW_Corrugated",
+  "NEW_Door_Metal_Blue",
+  "NEW_Door_Metal_Green",
+  "NEW_Door_Metal_Grey",
+  "NEW_Door_Wood",
+  "NEW_Frame_Alu",
+  "NEW_Frame_White",
+  "NEW_Frame_Wood",
+  "NEW_Glass",
+  "NEW_Grille",
+  "NEW_Metal_Dark",
+  "NEW_Meter",
+  "NEW_PVC",
+  "NEW_PlasterInc_Blue",
+  "NEW_PlasterInc_Coral",
+  "NEW_PlasterInc_Ochre",
+  "NEW_PlasterInc_Pink",
+  "NEW_PlasterInc_Sage",
+  "NEW_PlasterInc_Turq",
+  "NEW_PlasterOld_Coral",
+  "NEW_PlasterOld_Turq",
+  "NEW_PlasterOld_White",
+  "NEW_Plinth",
+  "NEW_Rebar",
+  "NEW_Shutter_Steel",
+  "NEW_Tank_Blue",
+  "NEW_Wood"
+ ],
+ "new_objects": 41,
+ "out": {
+  "file": "favela_neighborhood_composition_v2_integrated_r5_stagea_5a.blend",
+  "bytes": 6468273,
+  "md5": "a5142560f735e47193892827a22c9baf"
+ }
+}

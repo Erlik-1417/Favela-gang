@@ -234,6 +234,8 @@ def build_boundary_wall(spec, gz):
     gu, gw = spec["gate"]["u"], spec["gate"]["w"]
     spans = [(0.0, gu - 0.10), (gu + gw + 0.10, L)]
     for s0, s1 in spans:
+        if s1 - s0 < 0.02:                         # (A-STAGEA-B1-01) narrow gap gate: no masonry sliver beside a post
+            continue
         n = max(1, int(round((s1 - s0) / 1.0)))
         for k in range(n):
             x0, x1 = s0 + (s1 - s0) * k / n, s0 + (s1 - s0) * (k + 1) / n
