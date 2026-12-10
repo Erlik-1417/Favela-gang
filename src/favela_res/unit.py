@@ -29,6 +29,9 @@ def build_unit(u, gz):
     #   floor["slab_rect"]: slab above this floor (and the roof edge when it is the top floor) when larger than the walls (covered varanda);
     #                       a concrete column is added under every slab corner that is not carried by the walls
     recess = {round(r["u"], 3): r["depth"] for r in u.get("entrance_recess", [])}
+    #   opt-in (A-STAGEA-B2-01): entrance_recess entry with steps="outward" -> shallow alcove (depth < (n - 1) x 0.30 m): the risers start at
+    #   the recessed door sill and continue outward past the facade (narrow treads between the returns, full width in front of the plinth)
+    recess_out = {round(r["u"], 3) for r in u.get("entrance_recess", []) if r.get("steps") == "outward"}
     door_w = {round(uu, 3): OPEN[k]["w"] for uu, k in u["floors"][0]["ops"].get("front", []) if OPEN[k]["kind"] == "door"}
     assert all(k in door_w for k in recess), (u["id"], "entrance_recess must name a floor-0 front door", recess, door_w)
     if recess:
@@ -199,6 +202,20 @@ def build_unit(u, gz):
         if OPEN[k]["kind"] != "door":
             continue
         g = gz(uu + OPEN[k]["w"] / 2, -0.6)
+        if round(uu, 3) in recess_out:              # opt-in (A-STAGEA-B2-01): risers start at the recessed door and run outward
+            dp, w = recess[round(uu, 3)], OPEN[k]["w"]
+            n = max(1, int(math.ceil(-g / 0.18))) if g < -0.04 else 1
+            r = -g / n if g < -0.04 else 0.0
+            for i in range(n):                      # tread i (0 = door sill) spans y dp - 0.30 (i + 1) .. dp - 0.30 i, top -i r
+                ya, yb = dp - 0.30 * (i + 1), dp - 0.30 * i
+                zt, zb = -i * r, (g if g < -0.04 else min(g, 0.0)) - 0.15
+                if yb > -0.02:                      # inside the alcove (plinth cut away there): between the returns
+                    S.box(uu + 0.003, max(ya, -0.02), zb, uu + w - 0.003, yb, zt, "Concrete")
+                if ya < -0.02:                      # in front of the plinth face: full step width
+                    S.box(uu - 0.1, ya, zb, uu + w + 0.1, min(yb, -0.02), zt, "Concrete")
+            steps.append(dict(door=k, risers=n if g < -0.04 else 0, riser_m=round(r, 3), depth_m=round(max(0.0, 0.30 * n - dp), 2),
+                              recess_m=dp, mode="outward"))
+            continue
         if round(uu, 3) in recess:                  # risers inside the alcove: riser i at y = 0.30 i, the top tread is the door sill
             dp, w = recess[round(uu, 3)], OPEN[k]["w"]
             n = max(1, int(math.ceil(-g / 0.18))) if g < -0.04 else 0

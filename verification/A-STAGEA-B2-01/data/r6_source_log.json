@@ -1,0 +1,1176 @@
+{
+ "task": "A-STAGEA-B2-01",
+ "source": {
+  "file": "favela_neighborhood_composition_v2_integrated_r5_stagea_5a.blend",
+  "md5": "a5142560f735e47193892827a22c9baf"
+ },
+ "units": {
+  "C01": {
+   "family": "D_sheet",
+   "ffl_plan": 5.58,
+   "ffl_rule_r5": 5.579,
+   "storeys": 2,
+   "W": 6.6,
+   "D": 5.0,
+   "shift_x": 0.0,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.0
+    ],
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.0
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.179,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 12,
+   "rear_drain": {
+    "width": 0.08,
+    "x": [
+     -0.1,
+     6.7
+    ]
+   },
+   "porao": null,
+   "objects": [
+    "S5B_C01_Structure",
+    "S5B_C01_Walls",
+    "S5B_C01_Openings",
+    "S5B_C01_Roof",
+    "S5B_C01_Details"
+   ],
+   "gmin_local": -0.56,
+   "front_ops": [
+    [
+     0.6,
+     "win"
+    ],
+    [
+     2.85,
+     "door"
+    ],
+    [
+     4.6,
+     "win_s"
+    ]
+   ]
+  },
+  "C02": {
+   "family": "D_row",
+   "ffl_plan": 4.94,
+   "ffl_rule_r5": 4.939,
+   "storeys": 3,
+   "W": 6.6,
+   "D": 5.2,
+   "shift_x": 0.0,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.2
+    ],
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.2
+    ],
+    [
+     0.0,
+     1.5,
+     6.6,
+     5.2
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.153,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 24,
+   "rear_drain": null,
+   "porao": {
+    "courses": {
+     "back": {
+      "top_local": -0.561,
+      "top_world": 4.379,
+      "exposed_above_m": 0.561
+     }
+    },
+    "vents": [
+     {
+      "side": "back",
+      "u": 1.3,
+      "z_local": [
+       -0.386,
+       -0.236
+      ]
+     },
+     {
+      "side": "back",
+      "u": 4.6,
+      "z_local": [
+       -0.386,
+       -0.236
+      ]
+     }
+    ]
+   },
+   "objects": [
+    "S5B_C02_Structure",
+    "S5B_C02_Walls",
+    "S5B_C02_Openings",
+    "S5B_C02_Roof",
+    "S5B_C02_Details"
+   ],
+   "gmin_local": -1.01,
+   "front_ops": [
+    [
+     0.45,
+     "win"
+    ],
+    [
+     2.85,
+     "door"
+    ],
+    [
+     4.7,
+     "win_s"
+    ]
+   ]
+  },
+  "C03": {
+   "family": "Old_plastered",
+   "ffl_plan": 5.7,
+   "ffl_rule_r5": 5.665,
+   "storeys": 2,
+   "W": 6.25,
+   "D": 4.34,
+   "shift_x": 0.35,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.25,
+     4.34
+    ],
+    [
+     0.0,
+     0.0,
+     6.25,
+     4.34
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 3,
+     "riser_m": 0.163,
+     "depth_m": 0.5,
+     "recess_m": 0.4,
+     "mode": "outward"
+    }
+   ],
+   "openings": 15,
+   "rear_drain": null,
+   "porao": {
+    "courses": {
+     "right": {
+      "top_local": -0.404,
+      "top_world": 5.296,
+      "exposed_above_m": 0.404
+     }
+    },
+    "vents": [
+     {
+      "side": "right",
+      "u": 1.2,
+      "z_local": [
+       -0.277,
+       -0.127
+      ]
+     },
+     {
+      "side": "right",
+      "u": 3.0,
+      "z_local": [
+       -0.277,
+       -0.127
+      ]
+     }
+    ]
+   },
+   "objects": [
+    "S5B_C03_Structure",
+    "S5B_C03_Walls",
+    "S5B_C03_Openings",
+    "S5B_C03_Roof",
+    "S5B_C03_Details"
+   ],
+   "gmin_local": -0.85,
+   "front_ops": [
+    [
+     0.45,
+     "win"
+    ],
+    [
+     2.67,
+     "door"
+    ],
+    [
+     4.3,
+     "win_s"
+    ]
+   ]
+  },
+  "C04": {
+   "family": "D_row",
+   "ffl_plan": 4.99,
+   "ffl_rule_r5": 4.992,
+   "storeys": 3,
+   "W": 6.6,
+   "D": 5.8,
+   "shift_x": 0.0,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.8
+    ],
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.8
+    ],
+    [
+     0.0,
+     2.3,
+     6.6,
+     5.8
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 3,
+     "riser_m": 0.139,
+     "depth_m": 0.9
+    }
+   ],
+   "openings": 25,
+   "rear_drain": null,
+   "porao": null,
+   "objects": [
+    "S5B_C04_Structure",
+    "S5B_C04_Walls",
+    "S5B_C04_Openings",
+    "S5B_C04_Roof",
+    "S5B_C04_Details"
+   ],
+   "gmin_local": -0.7,
+   "front_ops": [
+    [
+     0.45,
+     "win"
+    ],
+    [
+     2.85,
+     "door"
+    ],
+    [
+     4.7,
+     "win_s"
+    ]
+   ]
+  },
+  "E01": {
+   "family": "D_row",
+   "ffl_plan": 3.2,
+   "ffl_rule_r5": 3.197,
+   "storeys": 2,
+   "W": 6.0,
+   "D": 4.4,
+   "shift_x": 0.0,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.4
+    ],
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.4
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.136,
+     "depth_m": 0.4,
+     "recess_m": 0.2,
+     "mode": "outward",
+     "frame": "chamfer",
+     "u": 2.15
+    }
+   ],
+   "openings": 10,
+   "rear_drain": {
+    "width": 0.15,
+    "x": [
+     -0.1,
+     6.1
+    ]
+   },
+   "porao": null,
+   "objects": [
+    "S5B_E01_Structure",
+    "S5B_E01_Walls",
+    "S5B_E01_Openings",
+    "S5B_E01_Roof",
+    "S5B_E01_Details",
+    "S5B_E01_Facade_Structure",
+    "S5B_E01_Facade_Walls",
+    "S5B_E01_Facade_Openings",
+    "S5B_E01_Facade_Roof"
+   ],
+   "gmin_local": -0.46,
+   "front_ops": [],
+   "chamfer_structure": {
+    "clipped": [
+     {
+      "mat": "Concrete",
+      "z": [
+       2.8,
+       2.95
+      ],
+      "area": 26.818,
+      "kept": 23.144
+     },
+     {
+      "mat": "Concrete",
+      "z": [
+       5.75,
+       5.9
+      ],
+      "area": 26.818,
+      "kept": 23.144
+     }
+    ],
+    "plinth_pieces_m2": [
+     9.569,
+     10.042,
+     3.335
+    ],
+    "gmin_local": -0.461
+   },
+   "chamfer": {
+    "B_local": [
+     0.6,
+     0.0
+    ],
+    "C_local": [
+     6.0,
+     1.352
+    ],
+    "length": 5.567,
+    "theta_off": 14.054,
+    "footprint_m2": 22.75,
+    "plan_m2": 26.4,
+    "facade_openings": 6
+   }
+  },
+  "E02": {
+   "family": "D_row",
+   "ffl_plan": 6.24,
+   "ffl_rule_r5": 6.235,
+   "storeys": 1,
+   "W": 6.6,
+   "D": 5.2,
+   "shift_x": 0.0,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.2
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.141,
+     "depth_m": 0.4,
+     "recess_m": 0.2,
+     "mode": "outward"
+    }
+   ],
+   "openings": 10,
+   "rear_drain": {
+    "width": 0.3,
+    "x": [
+     -0.1,
+     6.7
+    ]
+   },
+   "porao": null,
+   "objects": [
+    "S5B_E02_Structure",
+    "S5B_E02_Walls",
+    "S5B_E02_Openings",
+    "S5B_E02_Roof",
+    "S5B_E02_Details"
+   ],
+   "gmin_local": -0.41,
+   "front_ops": [
+    [
+     0.45,
+     "win"
+    ],
+    [
+     2.85,
+     "door"
+    ],
+    [
+     4.7,
+     "win_s"
+    ]
+   ]
+  },
+  "E03": {
+   "family": "D_row",
+   "ffl_plan": 5.96,
+   "ffl_rule_r5": 5.943,
+   "storeys": 1,
+   "W": 6.28,
+   "D": 4.6,
+   "shift_x": 0.0,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.28,
+     4.6
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.146,
+     "depth_m": 0.4,
+     "recess_m": 0.2,
+     "mode": "outward"
+    }
+   ],
+   "openings": 10,
+   "rear_drain": null,
+   "porao": {
+    "courses": {
+     "left": {
+      "top_local": -0.488,
+      "top_world": 5.472,
+      "exposed_above_m": 0.488
+     }
+    },
+    "vents": [
+     {
+      "side": "back",
+      "u": 1.4,
+      "z_local": [
+       -0.764,
+       -0.614
+      ]
+     },
+     {
+      "side": "back",
+      "u": 3.6,
+      "z_local": [
+       -0.764,
+       -0.614
+      ]
+     },
+     {
+      "side": "left",
+      "u": 3.2,
+      "z_local": [
+       -0.319,
+       -0.169
+      ]
+     }
+    ]
+   },
+   "objects": [
+    "S5B_E03_Structure",
+    "S5B_E03_Walls",
+    "S5B_E03_Openings",
+    "S5B_E03_Roof",
+    "S5B_E03_Details"
+   ],
+   "gmin_local": -0.93,
+   "front_ops": [
+    [
+     0.45,
+     "win"
+    ],
+    [
+     2.69,
+     "door"
+    ],
+    [
+     4.45,
+     "win_s"
+    ]
+   ]
+  },
+  "F01": {
+   "family": "D_row",
+   "ffl_plan": 0.79,
+   "ffl_rule_r5": 0.786,
+   "storeys": 3,
+   "W": 6.6,
+   "D": 5.0,
+   "shift_x": 0.0,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.0
+    ],
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.0
+    ],
+    [
+     0.0,
+     0.0,
+     6.6,
+     5.0
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.097,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 27,
+   "rear_drain": null,
+   "porao": null,
+   "objects": [
+    "S5B_F01_Structure",
+    "S5B_F01_Walls",
+    "S5B_F01_Openings",
+    "S5B_F01_Roof",
+    "S5B_F01_Details"
+   ],
+   "gmin_local": -0.65,
+   "front_ops": [
+    [
+     0.54,
+     "door"
+    ],
+    [
+     2.0,
+     "win"
+    ],
+    [
+     4.0,
+     "win_s"
+    ]
+   ],
+   "cable_brackets_local": {
+    "A": [
+     0.4,
+     -0.07
+    ],
+    "B": [
+     -0.07,
+     4.3
+    ]
+   }
+  },
+  "F02": {
+   "family": "Old_plastered",
+   "ffl_plan": 2.48,
+   "ffl_rule_r5": 2.479,
+   "storeys": 2,
+   "W": 4.6,
+   "D": 8.0,
+   "shift_x": 0.0,
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     4.6,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.6,
+     8.0
+    ]
+   ],
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 3,
+     "riser_m": 0.124,
+     "depth_m": 0.7,
+     "recess_m": 0.2,
+     "mode": "outward"
+    }
+   ],
+   "openings": 11,
+   "rear_drain": {
+    "width": 0.2,
+    "x": [
+     -0.1,
+     4.7
+    ]
+   },
+   "porao": null,
+   "objects": [
+    "S5B_F02_Structure",
+    "S5B_F02_Walls",
+    "S5B_F02_Openings",
+    "S5B_F02_Roof",
+    "S5B_F02_Details"
+   ],
+   "gmin_local": -0.44,
+   "front_ops": [
+    [
+     0.4,
+     "win_s"
+    ],
+    [
+     1.85,
+     "door"
+    ],
+    [
+     3.25,
+     "win_xs"
+    ]
+   ]
+  }
+ },
+ "annexes": {
+  "C01_Annex_sideleft": {
+   "host": "C01",
+   "kind": "side-left",
+   "floor_z": 6.13,
+   "host_ffl": 5.58,
+   "internal_risers": {
+    "rise": 0.55,
+    "n": 4
+   },
+   "ops": {
+    "back": [
+     [
+      1.0,
+      "win_s"
+     ]
+    ],
+    "left": [
+     [
+      0.8,
+      "win_xs"
+     ]
+    ]
+   },
+   "length": 3.0,
+   "depth": 2.4,
+   "ground": [
+    5.653,
+    6.033
+   ],
+   "objects": [
+    "S5B_C01_Annex_sideleft_Structure",
+    "S5B_C01_Annex_sideleft_Walls",
+    "S5B_C01_Annex_sideleft_Openings",
+    "S5B_C01_Annex_sideleft_Roof"
+   ]
+  },
+  "C02_Annex_sideleft": {
+   "host": "C02",
+   "kind": "side-left",
+   "floor_z": 4.79,
+   "host_ffl": 4.94,
+   "internal_risers": {
+    "rise": -0.15,
+    "n": 1
+   },
+   "ops": {
+    "back": [
+     [
+      1.0,
+      "win_s"
+     ]
+    ],
+    "left": [
+     [
+      0.4,
+      "win_xs"
+     ]
+    ]
+   },
+   "length": 2.92,
+   "depth": 1.6,
+   "ground": [
+    3.947,
+    4.289
+   ],
+   "objects": [
+    "S5B_C02_Annex_sideleft_Structure",
+    "S5B_C02_Annex_sideleft_Walls",
+    "S5B_C02_Annex_sideleft_Openings",
+    "S5B_C02_Annex_sideleft_Roof"
+   ]
+  }
+ },
+ "objects": [
+  "S5B_C01_Structure",
+  "S5B_C01_Walls",
+  "S5B_C01_Openings",
+  "S5B_C01_Roof",
+  "S5B_C01_Details",
+  "S5B_C02_Structure",
+  "S5B_C02_Walls",
+  "S5B_C02_Openings",
+  "S5B_C02_Roof",
+  "S5B_C02_Details",
+  "S5B_C03_Structure",
+  "S5B_C03_Walls",
+  "S5B_C03_Openings",
+  "S5B_C03_Roof",
+  "S5B_C03_Details",
+  "S5B_C04_Structure",
+  "S5B_C04_Walls",
+  "S5B_C04_Openings",
+  "S5B_C04_Roof",
+  "S5B_C04_Details",
+  "S5B_E01_Structure",
+  "S5B_E01_Walls",
+  "S5B_E01_Openings",
+  "S5B_E01_Roof",
+  "S5B_E01_Details",
+  "S5B_E01_Facade_Structure",
+  "S5B_E01_Facade_Walls",
+  "S5B_E01_Facade_Openings",
+  "S5B_E01_Facade_Roof",
+  "S5B_E02_Structure",
+  "S5B_E02_Walls",
+  "S5B_E02_Openings",
+  "S5B_E02_Roof",
+  "S5B_E02_Details",
+  "S5B_E03_Structure",
+  "S5B_E03_Walls",
+  "S5B_E03_Openings",
+  "S5B_E03_Roof",
+  "S5B_E03_Details",
+  "S5B_F01_Structure",
+  "S5B_F01_Walls",
+  "S5B_F01_Openings",
+  "S5B_F01_Roof",
+  "S5B_F01_Details",
+  "S5B_F02_Structure",
+  "S5B_F02_Walls",
+  "S5B_F02_Openings",
+  "S5B_F02_Roof",
+  "S5B_F02_Details",
+  "S5B_C01_Annex_sideleft_Structure",
+  "S5B_C01_Annex_sideleft_Walls",
+  "S5B_C01_Annex_sideleft_Openings",
+  "S5B_C01_Annex_sideleft_Roof",
+  "S5B_C02_Annex_sideleft_Structure",
+  "S5B_C02_Annex_sideleft_Walls",
+  "S5B_C02_Annex_sideleft_Openings",
+  "S5B_C02_Annex_sideleft_Roof"
+ ],
+ "groups": {
+  "C01": {
+   "kind": "unit",
+   "objects": [
+    "S5B_C01_Structure",
+    "S5B_C01_Walls",
+    "S5B_C01_Openings",
+    "S5B_C01_Roof",
+    "S5B_C01_Details"
+   ]
+  },
+  "C02": {
+   "kind": "unit",
+   "objects": [
+    "S5B_C02_Structure",
+    "S5B_C02_Walls",
+    "S5B_C02_Openings",
+    "S5B_C02_Roof",
+    "S5B_C02_Details"
+   ]
+  },
+  "C03": {
+   "kind": "unit",
+   "objects": [
+    "S5B_C03_Structure",
+    "S5B_C03_Walls",
+    "S5B_C03_Openings",
+    "S5B_C03_Roof",
+    "S5B_C03_Details"
+   ]
+  },
+  "C04": {
+   "kind": "unit",
+   "objects": [
+    "S5B_C04_Structure",
+    "S5B_C04_Walls",
+    "S5B_C04_Openings",
+    "S5B_C04_Roof",
+    "S5B_C04_Details"
+   ]
+  },
+  "E01": {
+   "kind": "unit",
+   "objects": [
+    "S5B_E01_Structure",
+    "S5B_E01_Walls",
+    "S5B_E01_Openings",
+    "S5B_E01_Roof",
+    "S5B_E01_Details",
+    "S5B_E01_Facade_Structure",
+    "S5B_E01_Facade_Walls",
+    "S5B_E01_Facade_Openings",
+    "S5B_E01_Facade_Roof"
+   ]
+  },
+  "E02": {
+   "kind": "unit",
+   "objects": [
+    "S5B_E02_Structure",
+    "S5B_E02_Walls",
+    "S5B_E02_Openings",
+    "S5B_E02_Roof",
+    "S5B_E02_Details"
+   ]
+  },
+  "E03": {
+   "kind": "unit",
+   "objects": [
+    "S5B_E03_Structure",
+    "S5B_E03_Walls",
+    "S5B_E03_Openings",
+    "S5B_E03_Roof",
+    "S5B_E03_Details"
+   ]
+  },
+  "F01": {
+   "kind": "unit",
+   "objects": [
+    "S5B_F01_Structure",
+    "S5B_F01_Walls",
+    "S5B_F01_Openings",
+    "S5B_F01_Roof",
+    "S5B_F01_Details"
+   ]
+  },
+  "F02": {
+   "kind": "unit",
+   "objects": [
+    "S5B_F02_Structure",
+    "S5B_F02_Walls",
+    "S5B_F02_Openings",
+    "S5B_F02_Roof",
+    "S5B_F02_Details"
+   ]
+  },
+  "C01_Annex_sideleft": {
+   "kind": "annex",
+   "objects": [
+    "S5B_C01_Annex_sideleft_Structure",
+    "S5B_C01_Annex_sideleft_Walls",
+    "S5B_C01_Annex_sideleft_Openings",
+    "S5B_C01_Annex_sideleft_Roof"
+   ]
+  },
+  "C02_Annex_sideleft": {
+   "kind": "annex",
+   "objects": [
+    "S5B_C02_Annex_sideleft_Structure",
+    "S5B_C02_Annex_sideleft_Walls",
+    "S5B_C02_Annex_sideleft_Openings",
+    "S5B_C02_Annex_sideleft_Roof"
+   ]
+  }
+ },
+ "internal_risers_note": "C01 side annex floor 6.13 m sits +0.55 m above the C01 FFL (4 internal risers); C02 side annex floor 4.79 m sits 0.15 m below the C02 FFL (1 internal step down). House interiors are not modeled in the V2 language, so the risers are recorded, not built (CL08 D03 / Batch 5A B02 precedent); the annexes have no street door (windows only).",
+ "cable": {
+  "object": "CABLE_Pole_P_1",
+  "old_points": [
+   [
+    47.471,
+    7.004,
+    7.12
+   ],
+   [
+    48.4726,
+    7.1578,
+    6.9619
+   ],
+   [
+    49.4742,
+    7.3116,
+    6.8441
+   ],
+   [
+    50.4758,
+    7.4654,
+    6.7665
+   ],
+   [
+    51.4774,
+    7.6192,
+    6.7292
+   ],
+   [
+    52.479,
+    7.773,
+    6.7322
+   ],
+   [
+    53.4806,
+    7.9268,
+    6.7754
+   ],
+   [
+    54.4822,
+    8.0806,
+    6.8589
+   ],
+   [
+    55.4838,
+    8.2344,
+    6.9827
+   ],
+   [
+    56.4854,
+    8.3882,
+    7.1467
+   ],
+   [
+    57.487,
+    8.542,
+    7.351
+   ]
+  ],
+  "new_points": [
+   [
+    47.471,
+    7.004,
+    7.12
+   ],
+   [
+    48.0978,
+    7.0844,
+    7.0126
+   ],
+   [
+    48.7246,
+    7.1648,
+    6.9179
+   ],
+   [
+    49.3514,
+    7.2453,
+    6.8358
+   ],
+   [
+    49.9782,
+    7.3257,
+    6.7664
+   ],
+   [
+    50.605,
+    7.4061,
+    6.7096
+   ],
+   [
+    51.2319,
+    7.4865,
+    6.6654
+   ],
+   [
+    51.8587,
+    7.5669,
+    6.6339
+   ],
+   [
+    52.4855,
+    7.6474,
+    6.615
+   ],
+   [
+    52.5983,
+    8.1036,
+    6.615
+   ],
+   [
+    56.8405,
+    7.0545,
+    6.615
+   ],
+   [
+    57.0021,
+    7.4263,
+    6.7747
+   ],
+   [
+    57.1637,
+    7.7982,
+    6.9506
+   ],
+   [
+    57.3254,
+    8.1701,
+    7.1427
+   ],
+   [
+    57.487,
+    8.542,
+    7.351
+   ]
+  ],
+  "anchors_local": {
+   "A": [
+    0.4,
+    -0.07
+   ],
+   "corner": [
+    -0.07,
+    -0.07
+   ],
+   "B": [
+    -0.07,
+    4.3
+   ]
+  },
+  "z_world": 6.615,
+  "kept": {
+   "order": 4,
+   "res": 12,
+   "cyc": false,
+   "endp": false,
+   "smooth": true,
+   "radius": 1.0,
+   "tilt": 0.0,
+   "mat": 0
+  }
+ },
+ "zfix": {
+  "step_m": 0.002,
+  "context": [
+   "STAIR_District_Platforms",
+   "TERRAIN_District_Zones",
+   "UTIL_District_Poles",
+   "WALL_District_Retaining_Rails"
+  ],
+  "iterations": [
+   {
+    "iteration": 0,
+    "pairs": 1920,
+    "moved": 1777
+   },
+   {
+    "iteration": 1,
+    "pairs": 103,
+    "moved": 78
+   },
+   {
+    "iteration": 2,
+    "pairs": 10,
+    "moved": 8
+   },
+   {
+    "iteration": 3,
+    "pairs": 2,
+    "moved": 2
+   },
+   {
+    "iteration": 4,
+    "pairs": 0,
+    "moved": 0
+   }
+  ]
+ },
+ "r5_objects_unchanged": 319,
+ "r5_objects_changed": [
+  "CABLE_Pole_P_1"
+ ],
+ "r5_mesh_objects": 241,
+ "materials_used": [
+  "NEW_Brick",
+  "NEW_Cloth_Blue",
+  "NEW_Cloth_Red",
+  "NEW_Cloth_White",
+  "NEW_Cloth_Yellow",
+  "NEW_Concrete",
+  "NEW_Concrete_Sill",
+  "NEW_Corrugated",
+  "NEW_Door_Metal_Blue",
+  "NEW_Door_Metal_Green",
+  "NEW_Door_Metal_Grey",
+  "NEW_Door_Wood",
+  "NEW_Frame_Alu",
+  "NEW_Frame_White",
+  "NEW_Frame_Wood",
+  "NEW_Glass",
+  "NEW_Grille",
+  "NEW_Metal_Dark",
+  "NEW_Meter",
+  "NEW_PVC",
+  "NEW_PlasterInc_Blue",
+  "NEW_PlasterInc_Coral",
+  "NEW_PlasterInc_Grey",
+  "NEW_PlasterInc_Sage",
+  "NEW_PlasterInc_Turq",
+  "NEW_PlasterOld_Blue",
+  "NEW_PlasterOld_Coral",
+  "NEW_PlasterOld_Ochre",
+  "NEW_PlasterOld_Turq",
+  "NEW_Plinth",
+  "NEW_Tank_Blue",
+  "NEW_Wood"
+ ],
+ "new_objects": 57,
+ "out": {
+  "file": "favela_neighborhood_composition_v2_integrated_r6_stagea_5b.blend",
+  "bytes": 6664413,
+  "md5": "eb10bcca762b719454243fcf5356f40c"
+ }
+}
