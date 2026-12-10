@@ -1,0 +1,740 @@
+{
+    "passed": true,
+    "scene": "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR6_StageA5B.unity",
+    "nearPlaneCornerDistance": 0.07908978313207627,
+    "sweeps": [
+        {
+            "path": "A4_centre (48,00,8,00)->(48,00,0,00)",
+            "radius": 0.30000001192092898,
+            "samples": 79,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "A4_0.40_toward_5B_left (48,39,8,09)->(48,39,-0,09)",
+            "radius": 0.30000001192092898,
+            "samples": 80,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S2_centre (12,78,35,45)->(0,00,45,00)",
+            "radius": 0.30000001192092898,
+            "samples": 153,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S2_0.40_toward_5B_left (12,54,35,13)->(-0,22,44,66)",
+            "radius": 0.30000001192092898,
+            "samples": 149,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S2_0.40_toward_5B_right (13,02,35,77)->(0,22,45,34)",
+            "radius": 0.30000001192092898,
+            "samples": 155,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S3_centre (22,05,47,54)->(23,20,60,00)",
+            "radius": 0.30000001192092898,
+            "samples": 129,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S3_0.40_toward_5B_left (21,65,47,50)->(22,81,59,89)",
+            "radius": 0.30000001192092898,
+            "samples": 129,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S5_centre (46,50,32,00)->(54,54,39,79)",
+            "radius": 0.30000001192092898,
+            "samples": 112,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S5_0.40_toward_5B_left (46,16,32,22)->(54,37,40,15)",
+            "radius": 0.30000001192092898,
+            "samples": 120,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S6_centre (53,90,25,50)->(60,00,28,00)",
+            "radius": 0.30000001192092898,
+            "samples": 69,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S6_0.40_toward_5B_left (53,64,25,80)->(60,14,28,37)",
+            "radius": 0.30000001192092898,
+            "samples": 70,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S8_centre (9,50,38,00)->(8,03,50,88)",
+            "radius": 0.30000001192092898,
+            "samples": 137,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S8_0.40_toward_5B_left (9,10,38,04)->(7,69,50,66)",
+            "radius": 0.30000001192092898,
+            "samples": 135,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S10_centre (44,70,51,22)->(60,00,52,00)",
+            "radius": 0.30000001192092898,
+            "samples": 177,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S10_0.40_toward_5B_left (44,46,51,54)->(59,77,52,33)",
+            "radius": 0.30000001192092898,
+            "samples": 178,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S10_0.40_toward_5B_right (44,94,50,90)->(60,23,51,67)",
+            "radius": 0.30000001192092898,
+            "samples": 176,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "C01_door_entrance_up_steps (1,51,43,48)->(2,99,44,99)",
+            "radius": 0.30000001192092898,
+            "samples": 22,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "C02_door_entrance_up_steps (6,98,40,82)->(5,95,39,23)",
+            "radius": 0.30000001192092898,
+            "samples": 19,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "C03_door_entrance_up_steps (9,83,44,72)->(11,71,44,62)",
+            "radius": 0.30000001192092898,
+            "samples": 20,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "C04_door_entrance_up_steps (24,78,56,67)->(22,60,56,30)",
+            "radius": 0.30000001192092898,
+            "samples": 23,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "E01_door_entrance_up_steps (49,61,35,85)->(47,46,36,80)",
+            "radius": 0.30000001192092898,
+            "samples": 25,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "E02_door_entrance_up_steps (52,38,52,19)->(53,40,53,39)",
+            "radius": 0.30000001192092898,
+            "samples": 16,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "E03_door_entrance_up_steps (55,49,50,77)->(54,41,49,54)",
+            "radius": 0.30000001192092898,
+            "samples": 17,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "F01_door_entrance_up_steps (49,89,7,68)->(52,07,7,14)",
+            "radius": 0.30000001192092898,
+            "samples": 24,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "F02_door_entrance_up_steps (57,87,28,13)->(56,55,29,68)",
+            "radius": 0.30000001192092898,
+            "samples": 21,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "A4_centre (48,00,8,00)->(48,00,0,00)",
+            "radius": 0.3199999928474426,
+            "samples": 79,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "A4_0.40_toward_5B_left (48,39,8,09)->(48,39,-0,09)",
+            "radius": 0.3199999928474426,
+            "samples": 80,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S2_centre (12,78,35,45)->(0,00,45,00)",
+            "radius": 0.3199999928474426,
+            "samples": 153,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S2_0.40_toward_5B_left (12,54,35,13)->(-0,22,44,66)",
+            "radius": 0.3199999928474426,
+            "samples": 149,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S2_0.40_toward_5B_right (13,02,35,77)->(0,22,45,34)",
+            "radius": 0.3199999928474426,
+            "samples": 155,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S3_centre (22,05,47,54)->(23,20,60,00)",
+            "radius": 0.3199999928474426,
+            "samples": 129,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S3_0.40_toward_5B_left (21,65,47,50)->(22,81,59,89)",
+            "radius": 0.3199999928474426,
+            "samples": 129,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S5_centre (46,50,32,00)->(54,54,39,79)",
+            "radius": 0.3199999928474426,
+            "samples": 112,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S5_0.40_toward_5B_left (46,16,32,22)->(54,37,40,15)",
+            "radius": 0.3199999928474426,
+            "samples": 120,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S6_centre (53,90,25,50)->(60,00,28,00)",
+            "radius": 0.3199999928474426,
+            "samples": 69,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S6_0.40_toward_5B_left (53,64,25,80)->(60,14,28,37)",
+            "radius": 0.3199999928474426,
+            "samples": 70,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S8_centre (9,50,38,00)->(8,03,50,88)",
+            "radius": 0.3199999928474426,
+            "samples": 137,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S8_0.40_toward_5B_left (9,10,38,04)->(7,69,50,66)",
+            "radius": 0.3199999928474426,
+            "samples": 135,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S10_centre (44,70,51,22)->(60,00,52,00)",
+            "radius": 0.3199999928474426,
+            "samples": 177,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S10_0.40_toward_5B_left (44,46,51,54)->(59,77,52,33)",
+            "radius": 0.3199999928474426,
+            "samples": 178,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "S10_0.40_toward_5B_right (44,94,50,90)->(60,23,51,67)",
+            "radius": 0.3199999928474426,
+            "samples": 176,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "C01_door_entrance_up_steps (1,51,43,48)->(2,99,44,99)",
+            "radius": 0.3199999928474426,
+            "samples": 22,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "C02_door_entrance_up_steps (6,98,40,82)->(5,95,39,23)",
+            "radius": 0.3199999928474426,
+            "samples": 19,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "C03_door_entrance_up_steps (9,83,44,72)->(11,71,44,62)",
+            "radius": 0.3199999928474426,
+            "samples": 20,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "C04_door_entrance_up_steps (24,78,56,67)->(22,60,56,30)",
+            "radius": 0.3199999928474426,
+            "samples": 23,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "E01_door_entrance_up_steps (49,61,35,85)->(47,46,36,80)",
+            "radius": 0.3199999928474426,
+            "samples": 25,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "E02_door_entrance_up_steps (52,38,52,19)->(53,40,53,39)",
+            "radius": 0.3199999928474426,
+            "samples": 16,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "E03_door_entrance_up_steps (55,49,50,77)->(54,41,49,54)",
+            "radius": 0.3199999928474426,
+            "samples": 17,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "F01_door_entrance_up_steps (49,89,7,68)->(52,07,7,14)",
+            "radius": 0.3199999928474426,
+            "samples": 24,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        },
+        {
+            "path": "F02_door_entrance_up_steps (57,87,28,13)->(56,55,29,68)",
+            "radius": 0.3199999928474426,
+            "samples": 21,
+            "blocked": 0,
+            "blockedBy5B": 0,
+            "firstBlocked": "",
+            "blockers": ""
+        }
+    ],
+    "phases": [
+        {
+            "phase": "walk_A4",
+            "frames": 322,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.5,
+            "sumDist": 1094.59521484375,
+            "minDist": 3.386876344680786,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S2",
+            "frames": 616,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.5,
+            "sumDist": 2093.978759765625,
+            "minDist": 3.3726749420166017,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S3",
+            "frames": 513,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2529999911785126,
+            "sumDist": 1744.2081298828125,
+            "minDist": 3.399998903274536,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S5",
+            "frames": 446,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.5,
+            "sumDist": 1516.406494140625,
+            "minDist": 3.399998903274536,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S6",
+            "frames": 290,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.22100000083446504,
+            "sumDist": 935.7543334960938,
+            "minDist": 2.5841212272644045,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S8",
+            "frames": 521,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2199999988079071,
+            "sumDist": 1705.033935546875,
+            "minDist": 2.17195987701416,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_S10",
+            "frames": 690,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.21899999678134919,
+            "sumDist": 2242.376708984375,
+            "minDist": 2.2654941082000734,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_C01_door_up_steps_and_back",
+            "frames": 177,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.210999995470047,
+            "sumDist": 474.145263671875,
+            "minDist": 1.3118550777435303,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_C02_door_up_steps_and_back",
+            "frames": 161,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2150000035762787,
+            "sumDist": 437.5330505371094,
+            "minDist": 1.393798828125,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_C03_door_up_steps_and_back",
+            "frames": 159,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2029999941587448,
+            "sumDist": 312.0864562988281,
+            "minDist": 0.9229782223701477,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_C04_door_up_steps_and_back",
+            "frames": 185,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2150000035762787,
+            "sumDist": 424.4214782714844,
+            "minDist": 1.3738305568695069,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_E01_door_up_steps_and_back",
+            "frames": 195,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.20600000023841859,
+            "sumDist": 388.0821228027344,
+            "minDist": 1.0754555463790894,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_E02_door_up_steps_and_back",
+            "frames": 137,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.20999999344348908,
+            "sumDist": 182.2877655029297,
+            "minDist": 1.022387146949768,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_E03_door_up_steps_and_back",
+            "frames": 141,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.20800000429153443,
+            "sumDist": 174.4041290283203,
+            "minDist": 0.8451661467552185,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_F01_door_up_steps_and_back",
+            "frames": 187,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.21299999952316285,
+            "sumDist": 514.0347290039063,
+            "minDist": 1.3267486095428467,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "walk_F02_door_up_steps_and_back",
+            "frames": 171,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.21699999272823335,
+            "sumDist": 461.9508056640625,
+            "minDist": 1.2996742725372315,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_C03_recess",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.22599999606609345,
+            "sumDist": 691.2669067382813,
+            "minDist": 0.462275892496109,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_E01_chamfer_door",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 122,
+            "minClearance": 0.2160000056028366,
+            "sumDist": 638.131591796875,
+            "minDist": 0.41749635338783266,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_F01_door_A4",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.20800000429153443,
+            "sumDist": 1011.6885375976563,
+            "minDist": 1.328297734260559,
+            "worstOccluder": ""
+        },
+        {
+            "phase": "yawsweep_F02_door_S6",
+            "frames": 360,
+            "clip": 0,
+            "occluded": 0,
+            "losBlocked": 0,
+            "bodyHidden": 0,
+            "minClearance": 0.2409999966621399,
+            "sumDist": 981.8870239257813,
+            "minDist": 1.4247967004776,
+            "worstOccluder": ""
+        }
+    ],
+    "routeLog": [
+        "walk_A4: end at (48,02,0,07) feet -0,035",
+        "walk_S2: end at (0,04,44,97) feet 5,244",
+        "walk_S3: end at (23,22,59,94) feet 4,894",
+        "walk_S5: end at (54,49,39,77) feet 3,197",
+        "walk_S6: end at (59,95,28,02) feet 2,020",
+        "walk_S8: end at (8,06,50,82) feet 5,903",
+        "walk_S10: end at (59,96,51,97) feet 5,911",
+        "walk_C01_door_up_steps_and_back: end at (1,54,43,52) feet 5,102",
+        "walk_C02_door_up_steps_and_back: end at (6,95,40,78) feet 4,803",
+        "walk_C03_door_up_steps_and_back: end at (9,88,44,72) feet 5,244",
+        "walk_C04_door_up_steps_and_back: end at (24,73,56,66) feet 4,567",
+        "walk_E01_door_up_steps_and_back: end at (49,56,35,87) feet 2,849",
+        "walk_E02_door_up_steps_and_back: end at (52,41,52,23) feet 5,890",
+        "walk_E03_door_up_steps_and_back: end at (55,46,50,73) feet 5,783",
+        "walk_F01_door_up_steps_and_back: end at (49,94,7,67) feet 0,620",
+        "walk_F02_door_up_steps_and_back: end at (57,84,28,17) feet 2,025"
+    ],
+    "captures": [
+        "P01_S2_C01_C02: player Blender (3,27,42,93,5,04) heading (-1,01,1,32) yaw 142,6 pitch 8,0; camera Blender (5,67,40,53,7,01) distance 3,40 m, body visible True",
+        "P02_S8_C03: player Blender (10,27,46,01,5,38) heading (-0,01,-1,31) yaw 0,4 pitch 8,0; camera Blender (9,85,49,38,7,36) distance 3,40 m, body visible True",
+        "P03_S3_C04: player Blender (24,50,55,64,4,49) heading (-0,87,0,84) yaw 134,0 pitch 8,0; camera Blender (25,94,54,43,6,25) distance 1,90 m, body visible True",
+        "P04_RuaDoAlto_E01_landmark_sightline: player Blender (47,00,33,00,2,64) heading (11,25) yaw -156,3 pitch 0,0; camera Blender (46,04,29,71,4,14) distance 3,40 m, body visible True",
+        "P05_S10_E02_E03: player Blender (54,46,50,94,5,79) heading (-1,87,1,49) yaw 128,5 pitch 8,0; camera Blender (57,37,49,19,7,77) distance 3,40 m, body visible True",
+        "P06_A4_F01_rerouted_cable: player Blender (48,69,5,09,0,40) heading (2,36,2,3) yaw -134,3 pitch 8,0; camera Blender (46,59,2,42,2,37) distance 3,40 m, body visible True",
+        "P07_S6_F02: player Blender (56,70,28,01,2,01) heading (0,66,0,72) yaw -137,5 pitch 8,0; camera Blender (54,76,25,22,3,99) distance 3,40 m, body visible True",
+        "P08_skyline_S10_E02_E03_landmark: player Blender (49,12,53,86,5,97) heading (8,88,4,14) yaw -115,0 pitch 0,0; camera Blender (46,23,52,02,7,47) distance 3,40 m, body visible True"
+    ],
+    "setup": [
+        "camera Favela.HybridCameraV2 fov 62 near 0,05 -> near-plane corner distance 0,079 m at 1280x720",
+        "CharacterController h 1,8 r 0,3 center (0.00, 0.90, 0.00) skin 0,02 step 0,3; walk 1,6 m/s",
+        "sweep capsule: radius r, from walking surface + 0.30 m (step allowance = CharacterController.stepOffset) to + 1.80 m; every collider except the player counts"
+    ],
+    "checks": [
+        "PASS capsule r0.30 h1.80 free along S2 / S8 / S3 / S5 / S10 / A4 / S6 (centre and 0.40 m toward 5B): 0 blocked samples",
+        "PASS capsule r0.30 h1.80 all paths: 2235/2235 samples free on 25 paths (0 blocked samples touch S5B)",
+        "PASS scripted walks reached every waypoint (16 segments)",
+        "PASS wall clipping: 0 of 6351 sampled frames with camera clearance < near-plane corner 0,079 m",
+        "PASS occluded frames (pivot -> camera blocked): 0 of 6351",
+        "PASS frames with mannequin visible but chest and head line of sight blocked: 0 of 6351"
+    ]
+}

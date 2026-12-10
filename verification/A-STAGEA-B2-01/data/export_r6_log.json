@@ -1,0 +1,18 @@
+{
+ "fbx": "favela_composition_v2_integrated_r6_stagea_5b.fbx",
+ "fbx_bytes": 8203932,
+ "fbx_md5": "9263adcdbddd747e7647091595543582",
+ "json": "favela_composition_v2_integrated_r6_stagea_5b.json",
+ "json_md5": "da434bbad0af5e0490dff960657a06b6",
+ "objects": 303,
+ "s5b_objects": 57,
+ "roles": [
+  "static"
+ ],
+ "protected_export_md5_unchanged": {
+  "favela_composition_v2_integrated_r3_mkt_v2.fbx": "3fac39dfda161d761dc0806adbea7b7c",
+  "favela_composition_v2_integrated_r4_cl08.fbx": "767dfe96de9e5d196783f72f00da1098",
+  "favela_composition_v2_integrated_r5_stagea_5a.fbx": "5ce7ab5e6ac6e8f68cb65f26fd7a5edd",
+  "favela_composition_v2_integrated_r5_stagea_5a.json": "d58ed04ac2c0819e8977484c86c8f62a"
+ }
+}
