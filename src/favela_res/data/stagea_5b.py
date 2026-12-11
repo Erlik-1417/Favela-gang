@@ -207,6 +207,10 @@ def _f02():
     u["roof"]["parapet"] = ("PlasterOld_Blue", 1.0, True)
     u["roof"]["stairhouse"]["mat"] = "PlasterOld_Blue"
     u["rear_drain"] = dict(width=0.20)                                       # 0.45 m cut; Rua S5 0.42 m behind
+    # A-STAGEA-B3-01 Revision 1 (Owner Play Mode): the family's floor-1 door80 (u 0.8) opened onto nothing (W 4.6 < 5.0 -> no family
+    # balcony). Cantilevered balcony + steel railing in front of it, C03's 0.60 m depth: the front face is 0.74 m from Rua S6's edge, so the
+    # slab stays 0.14 m outside the S6 corridor with ~3.3 m headroom over the street ground.
+    u["balcony"] = dict(floor=1, x0=0.45, x1=2.07, depth=0.6)
     return _base("F02", _iso(u))
 
 
