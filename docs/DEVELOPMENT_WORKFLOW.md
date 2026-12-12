@@ -6,7 +6,7 @@ Effective user decision 2026-12-01. This supersedes the earlier Claude-to-Codex 
 
 - **Role ownership:**
   - **Developer A** owns architecture, environment, world and art direction, Blender production, and Unity environment integration. Codex A directs, plans, and reviews independently (read-only by default; edits only when explicitly assigned). Claude A implements approved environment tasks.
-  - **Developer B** owns gameplay, player and camera systems, NPCs, animation, interactions, dialogue, and quests. B's agents follow the assigned task scope. Both developers participate in creative decisions, with final approvals from the owner.
+  - **Developer B** owns character design and production (modeling, materials, rigging, animation), player movement and camera systems, NPCs, interactions, dialogue, and gameplay systems. Codex B directs, plans, and reviews independently; Claude Opus B implements approved tasks within B's assigned scope. Both developers participate in creative decisions, with final approvals from the human owners.
 - **Authorization and task briefs:** The issue or explicit user request defines authorization; a skill never expands it. Once the owner approves a task, Codex provides a standalone, copy-ready English implementation brief for Claude using the [issue fields](#issue-and-pr-fields) and stating the approved stop condition. **Before implementation begins, save the approved task brief in `verification/<TASK-ID>/README.md`** and list the task in [Current state](PROJECT_STATUS.md#current-state); delivery checkpoints append to the same file.
 - **Temporary cross-role exception:** When one developer is temporarily unavailable, the owner may explicitly authorize a scoped, one-time cross-role exception. The assigned agents must stay strictly within the authorized scope, load the relevant role skills (for example, `favela-gameplay-review` and `favela-gameplay-build` for temporary gameplay work), leave unrelated systems untouched, and document every change in a dedicated handback section of `verification/<TASK-ID>/README.md` so the original developer can review and continue the work.
 - **Branches, isolation, and protected assets:** Work on one task branch per task in a separate local clone or worktree, starting from the agreed `main` commit after fetching and pulling LFS objects. Confirm `git status --short --branch` before editing. One writer owns each shared file, Blender binary, Unity scene, import, and related `.meta` file during a task. Preserve approved assets, frozen historical Stage A generators, protected reference scenes/imports (`Current state` lists them), and Unity asset/folder `.meta` GUIDs. Use versioned outputs, track `.blend`/`.fbx` with Git LFS, and keep Unity `Library/`, local backups, and disposable Unity copies outside Git. **AI agents require explicit owner approval to push to or merge into `main`.**
@@ -82,7 +82,7 @@ Approval requirements:
 
 For Unity, separate automated build and scripted traversal from actual manual keyboard-and-mouse gameplay. Include the base commit in `Branch and workspace` when it affects reproduction.
 
-### Standard Claude session kickoff prompt (Developer A & B)
+### Standard Claude session kickoff prompt (Developer A and B)
 
 After saving the approved brief in `verification/<TASK-ID>/README.md`, Codex A or Codex B gives the user a standalone copy-ready English prompt following this template so every Claude session starts lean and obeys all guardrails:
 
