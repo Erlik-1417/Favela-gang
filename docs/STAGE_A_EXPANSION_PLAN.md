@@ -1,6 +1,6 @@
 # Stage A — 60 × 60 m residential expansion plan
 
-Status: **APPROVED by the user on 2026-11-19, with three refinements (R1–R3 below).** Work proceeds one milestone at a time, with the user gates in §7.
+Status: **COMPLETED in Stage A (`FavelaCompositionV2IntegratedR7_StageAFinal.unity`, `0e72eda`)** — kept as reference for unit families (§1) and the reserved uphill northeast hero landmark zone (§10). Original approval: 2026-11-19 with refinements R1–R3 below.
 
 **User refinements:**
 - **R1:** The minimum dimensions (4.3 m shortest side, 24 m² ground floor) are practical guidelines for independent family homes, not universal limits. Small shops, utility structures and extensions attached to a larger home may be smaller when architecturally justified.

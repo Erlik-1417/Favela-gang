@@ -1,6 +1,6 @@
 # Stage A — Residential Plot Plan R2 (Milestone 3 revision, planning only)
 
-Status: **FOR USER REVIEW** (2026-11-19). No Blender geometry was built or changed. The terrain, roads, stairs, retaining walls, connections, the V10.1 player home, the other Stage 1 buildings, the Mercadinho and the V2 units are unchanged. No Stage B work, no Unity export, no O4.
+Status: **COMPLETED in Stage A (`FavelaCompositionV2IntegratedR7_StageAFinal.unity`, `0e72eda`)** — executed across CL08 + Batches 5A–5C (with Owner Batch 5C Rev 1 removing kiosks `A01–A03` and adding `F02` 2F balcony). Kept as completed Stage A plot reference.
 
 ## Files
 | What | Path |

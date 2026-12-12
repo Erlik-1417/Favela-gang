@@ -23,7 +23,7 @@ Developer A, Developer B, Codex, and Claude follow these rules in every task and
 
 ## Sources of truth and handoff
 
-Start with `AGENTS.md` or `CLAUDE.md`, [Current state](PROJECT_STATUS.md#current-state), and the assigned task brief (`verification/<TASK-ID>/README.md`). Open only task-relevant sections of `DESIGN_DECISIONS.md` for durable decisions, `ART_DIRECTION.md` for visual criteria, and [blend/README.md](../blend/README.md) for Blender sources. Historical records live under `docs/archive/` ([PROJECT_STATUS_HISTORY](archive/PROJECT_STATUS_HISTORY.md), [CODEX_HANDOFF](archive/CODEX_HANDOFF.md), [PROJECT_REVIEW](archive/PROJECT_REVIEW.md), retired skills, and earlier home/Unity notes); do not load them during normal startup. Read `design.md` for relevant long-term requirements.
+Start with `AGENTS.md` or `CLAUDE.md`, [Current state](PROJECT_STATUS.md#current-state), your assigned role status ([STATUS_DEV_A.md](STATUS_DEV_A.md) or [STATUS_DEV_B.md](STATUS_DEV_B.md)), and the assigned task brief (`verification/<TASK-ID>/README.md`). Open only task-relevant sections of `DESIGN_DECISIONS.md` for durable decisions, `ART_DIRECTION.md` for visual criteria, and [blend/README.md](../blend/README.md) for Blender sources. Historical records live under `docs/archive/` ([PROJECT_STATUS_HISTORY](archive/PROJECT_STATUS_HISTORY.md), [CODEX_HANDOFF](archive/CODEX_HANDOFF.md), [PROJECT_REVIEW](archive/PROJECT_REVIEW.md), retired skills, and earlier home/Unity notes); do not load them during normal startup. Read `design.md` for relevant long-term requirements.
 
 ## Developer A review and implementation cycle
 
@@ -124,4 +124,4 @@ The R1 and V10 export/batch runners use Windows Git Bash and are Developer A too
 
 ### Historical initial issue drafts (reference)
 
-Early readiness drafts (`A-READY-01`, `B-READY-01`, `B-RND-01`) are superseded for active routing by [Active and queued tasks](PROJECT_STATUS.md#active-and-queued-tasks). New task briefs are recorded directly under `verification/<TASK-ID>/README.md`.
+Early readiness drafts (`A-READY-01`, `B-READY-01`, `B-RND-01`) are superseded for active routing by [Current state](PROJECT_STATUS.md#current-state) and the role status files ([STATUS_DEV_A.md](STATUS_DEV_A.md), [STATUS_DEV_B.md](STATUS_DEV_B.md)). New task briefs are recorded directly under `verification/<TASK-ID>/README.md`.

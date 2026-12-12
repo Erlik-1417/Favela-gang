@@ -59,11 +59,10 @@ B — Traversable: main alley, stairs, adjacent facades. Moderate detail.
 C — Background: inaccessible buildings and skyline. Modular facade shells and low-cost props.
 Do not give every building A-level treatment.
 
-## Milestones and gates
-1. **15×15 m:** One hero house + a short alley; make two renders (street eye level and elevated) and a style check. Add 2–3 more homes only after benchmark approval.
-2. **30×30 m playable slice:** Home + street + one meaningful interaction location; third-person movement, one NPC interaction, dialogue and a narrative choice in Unity.
-3. **60×60 m chapter slice:** Only after first playable slice is tested and approved.
-4. **150×150 m:** Long-term optional world scale, only after performance and production feasibility are demonstrated.
+## Milestones and gates (reconciled 2026-12-13)
+1. **Stage A — 60 × 60 m Neighborhood Architecture (COMPLETE & APPROVED):** Player home V10.1, Mercadinho V2, H2–H4, 8 Composition V2 units, 19 new residential homes, kiosks A04/A05, and Street Edge R2 curbs integrated and playable in `FavelaCompositionV2IntegratedR7_StageAFinal.unity`. (Earlier 15×15 m proof is historical; the old 30×30 m gate was superseded per `DESIGN_DECISIONS.md` §1.)
+2. **Stage B — Visual & Atmospheric Transformation (ACTIVE):** B1 warm Rio late-afternoon lighting, URP SSAO, skybox/haze and 360° distant hillside/favela backdrop; B2 shared PBR materials & weathering; B3 smooth road edges & tropical foliage; B4 overhead cables, rooftop life, `pt-BR` signage and street props.
+3. **150 × 150 m World Expansion (NOT YET AUTHORIZED):** Long-term optional world scale (football court, school, church, workshop, bus stop, uphill hero landmark) only after Stage B and performance feasibility are approved.
 
 ## Visual acceptance checklist
 - At street-level distance, the building reads immediately as believable Brazilian favela architecture.
