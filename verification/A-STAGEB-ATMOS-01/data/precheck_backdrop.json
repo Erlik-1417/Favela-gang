@@ -1,0 +1,63 @@
+{
+ "gates": {
+  "G1_triangles": {
+   "pass": true,
+   "total": 19586,
+   "per_object": {
+    "BKD_Hills_Ring": 6720,
+    "BKD_Favela_West": 3098,
+    "BKD_Favela_South_Lower": 1302,
+    "BKD_Favela_North": 3854,
+    "BKD_Favela_NE_Near": 1018,
+    "BKD_Favela_East": 2922,
+    "BKD_FarRidge": 576,
+    "BKD_Bay_Water": 96
+   }
+  },
+  "G2_keep_out": {
+   "pass": true,
+   "vertices_inside_r7_bounds": 0,
+   "vertices_inside_terrain_square": 0,
+   "min_gap_m": 0.75
+  },
+  "G3_overlap_r7": {
+   "pass": true,
+   "overlapping_object_pairs": [],
+   "coplanar_pairs": 0,
+   "r7_meshes_tested": 328
+  },
+  "G4_camera_safe_band": {
+   "pass": true,
+   "vertices_in_band": 639,
+   "violations": [],
+   "violation_count": 0
+  },
+  "G5_sky_cracks": {
+   "pass": true,
+   "rays": 2280,
+   "misses_with_backdrop": 0,
+   "first_misses": [],
+   "r7_alone_misses": 1489
+  },
+  "G6_hashes": {
+   "pass": true,
+   "r7_md5_before": "64b52aeb30456192d2152666658c2259",
+   "r7_md5_after": "64b52aeb30456192d2152666658c2259",
+   "backdrop_blend_md5": "ae243c414ff28d4b43f1dfd44964ca2f",
+   "fbx_md5": "cb366d87e59eb7c3b272e1207fbb5bc0"
+  }
+ },
+ "info": {
+  "backdrop_objects": [
+   "BKD_Bay_Water",
+   "BKD_FarRidge",
+   "BKD_Favela_East",
+   "BKD_Favela_NE_Near",
+   "BKD_Favela_North",
+   "BKD_Favela_South_Lower",
+   "BKD_Favela_West",
+   "BKD_Hills_Ring"
+  ]
+ },
+ "result": "PASS"
+}

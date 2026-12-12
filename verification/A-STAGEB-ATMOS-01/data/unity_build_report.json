@@ -1,0 +1,48 @@
+{
+    "passed": true,
+    "checks": [
+        {
+            "name": "materials",
+            "pass": true,
+            "detail": "14 M_BKD_* URP/Lit + M_Sky_RioLateAfternoon (Skybox/Procedural) in Assets/Favela/Materials/StageB1"
+        },
+        {
+            "name": "backdrop_import",
+            "pass": true,
+            "detail": "Assets/Favela/Models/StageB1Backdrop/favela_stageb1_backdrop_r1.fbx: addCollider=False, remaps 14"
+        },
+        {
+            "name": "pipeline",
+            "pass": true,
+            "detail": "renderers [FavelaURP_Renderer, FavelaURP_Renderer_StageB1], default 0, soft shadows, distance 110, depth texture True"
+        },
+        {
+            "name": "ssao_feature",
+            "pass": true,
+            "detail": "FavelaURP_Renderer_StageB1: ScreenSpaceAmbientOcclusion(active)"
+        },
+        {
+            "name": "postfx_profile",
+            "pass": true,
+            "detail": "Tonemapping, ColorAdjustments, SplitToning, WhiteBalance, Bloom, Vignette"
+        },
+        {
+            "name": "r8_scene",
+            "pass": true,
+            "detail": "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR8_AtmosB1.unity GUID f4b9446753ec0ed47980c6343477929b"
+        },
+        {
+            "name": "r7_scene_untouched",
+            "pass": true,
+            "detail": "37928f4059add0734f2150915b41a95d"
+        },
+        {
+            "name": "backdrop_instance",
+            "pass": true,
+            "detail": "8 objects, 19586 triangles, 0 colliders, shadows off"
+        }
+    ],
+    "notes": [
+        "sun: elevation 24 azimuth 243 temp 4500 K intensity 1,75 shadow strength 0,82; fog exp 0,0017"
+    ]
+}
