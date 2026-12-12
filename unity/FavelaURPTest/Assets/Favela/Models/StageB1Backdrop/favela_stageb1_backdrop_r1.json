@@ -1,0 +1,341 @@
+{
+ "version": "stageb1_backdrop_r1",
+ "task": "A-STAGEB-ATMOS-01",
+ "fbx": "favela_stageb1_backdrop_r1.fbx",
+ "source_blend": "favela_stageb1_backdrop_r1.blend",
+ "source_md5": "ae243c414ff28d4b43f1dfd44964ca2f",
+ "fbx_md5": "cb366d87e59eb7c3b272e1207fbb5bc0",
+ "generator": "verification/A-STAGEB-ATMOS-01/scripts/gen_stageb1_backdrop.py",
+ "seed": 1608,
+ "r7_rim_probe": {
+  "file": "verification/A-STAGEB-ATMOS-01/data/probe_r7_site.json",
+  "r7_md5": "64b52aeb30456192d2152666658c2259"
+ },
+ "axis": "Blender +X -> Unity -X, +Y -> -Z, +Z -> +Y (R7 exporter settings)",
+ "keep_out_xy": {
+  "bbox": [
+   -0.496,
+   0.0,
+   60.245,
+   60.234
+  ],
+  "inner_ring_margin_m": 0.75,
+  "vertices_inside": 0,
+  "min_gap_m": 0.75
+ },
+ "role": "visual",
+ "colliders": 0,
+ "cast_shadows": false,
+ "triangles": {
+  "total": 19586,
+  "per_object": {
+   "BKD_Hills_Ring": 6720,
+   "BKD_Favela_NE_Near": 1018,
+   "BKD_Favela_North": 3854,
+   "BKD_Favela_East": 2922,
+   "BKD_Favela_West": 3098,
+   "BKD_Favela_South_Lower": 1302,
+   "BKD_Bay_Water": 96,
+   "BKD_FarRidge": 576
+  }
+ },
+ "houses": 573,
+ "water_tanks": 188,
+ "houses_per_sector": {
+  "BKD_Favela_NE_Near": 46,
+  "BKD_Favela_North": 183,
+  "BKD_Favela_East": 139,
+  "BKD_Favela_West": 146,
+  "BKD_Favela_South_Lower": 59
+ },
+ "objects": [
+  {
+   "name": "BKD_Hills_Ring",
+   "materials": [
+    "M_BKD_Hill_Skirt",
+    "M_BKD_Hill_Earth",
+    "M_BKD_Hill_Green"
+   ],
+   "tris": 6720,
+   "bounds": [
+    [
+     -531.246,
+     -530.75,
+     -78.328
+    ],
+    [
+     590.995,
+     590.984,
+     151.19
+    ]
+   ]
+  },
+  {
+   "name": "BKD_Favela_NE_Near",
+   "materials": [
+    "M_BKD_Plinth",
+    "M_BKD_Wall_Concrete",
+    "M_BKD_Laje",
+    "M_BKD_Wall_Coral",
+    "M_BKD_Wall_OffWhite",
+    "M_BKD_Wall_Brick",
+    "M_BKD_Tank",
+    "M_BKD_Wall_Ochre",
+    "M_BKD_Wall_Turquoise"
+   ],
+   "tris": 1018,
+   "bounds": [
+    [
+     39.978,
+     45.605,
+     4.101
+    ],
+    [
+     151.674,
+     157.014,
+     51.254
+    ]
+   ]
+  },
+  {
+   "name": "BKD_Favela_North",
+   "materials": [
+    "M_BKD_Plinth",
+    "M_BKD_Wall_Brick",
+    "M_BKD_Laje",
+    "M_BKD_Wall_OffWhite",
+    "M_BKD_Wall_Coral",
+    "M_BKD_Tank",
+    "M_BKD_Wall_Turquoise",
+    "M_BKD_Wall_Concrete",
+    "M_BKD_Wall_Ochre"
+   ],
+   "tris": 3854,
+   "bounds": [
+    [
+     -167.631,
+     67.924,
+     4.318
+    ],
+    [
+     252.375,
+     343.116,
+     146.213
+    ]
+   ]
+  },
+  {
+   "name": "BKD_Favela_East",
+   "materials": [
+    "M_BKD_Plinth",
+    "M_BKD_Wall_Brick",
+    "M_BKD_Laje",
+    "M_BKD_Tank",
+    "M_BKD_Wall_Turquoise",
+    "M_BKD_Wall_Concrete",
+    "M_BKD_Wall_Ochre",
+    "M_BKD_Wall_Coral",
+    "M_BKD_Wall_OffWhite"
+   ],
+   "tris": 2922,
+   "bounds": [
+    [
+     68.14,
+     -126.876,
+     -45.258
+    ],
+    [
+     339.843,
+     266.091,
+     106.204
+    ]
+   ]
+  },
+  {
+   "name": "BKD_Favela_West",
+   "materials": [
+    "M_BKD_Plinth",
+    "M_BKD_Wall_OffWhite",
+    "M_BKD_Laje",
+    "M_BKD_Wall_Turquoise",
+    "M_BKD_Tank",
+    "M_BKD_Wall_Brick",
+    "M_BKD_Wall_Ochre",
+    "M_BKD_Wall_Concrete",
+    "M_BKD_Wall_Coral"
+   ],
+   "tris": 3098,
+   "bounds": [
+    [
+     -231.565,
+     -97.279,
+     -43.054
+    ],
+    [
+     -8.074,
+     229.667,
+     113.814
+    ]
+   ]
+  },
+  {
+   "name": "BKD_Favela_South_Lower",
+   "materials": [
+    "M_BKD_Plinth",
+    "M_BKD_Wall_Ochre",
+    "M_BKD_Laje",
+    "M_BKD_Tank",
+    "M_BKD_Wall_Turquoise",
+    "M_BKD_Wall_Brick",
+    "M_BKD_Wall_Concrete",
+    "M_BKD_Wall_OffWhite",
+    "M_BKD_Wall_Coral"
+   ],
+   "tris": 1302,
+   "bounds": [
+    [
+     -51.375,
+     -97.596,
+     -45.337
+    ],
+    [
+     109.121,
+     -7.439,
+     8.062
+    ]
+   ]
+  },
+  {
+   "name": "BKD_Bay_Water",
+   "materials": [
+    "M_BKD_Water"
+   ],
+   "tris": 96,
+   "bounds": [
+    [
+     -920.0,
+     -920.0,
+     -47.0
+    ],
+    [
+     980.0,
+     505.0,
+     -47.0
+    ]
+   ]
+  },
+  {
+   "name": "BKD_FarRidge",
+   "materials": [
+    "M_BKD_FarRidge"
+   ],
+   "tris": 576,
+   "bounds": [
+    [
+     -1070.0,
+     -1070.0,
+     -53.0
+    ],
+    [
+     1130.0,
+     1130.0,
+     460.588
+    ]
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "M_BKD_Wall_Brick",
+   "colorHex": "#8f6252",
+   "texture": "T_BKD_FacadeWindows.png",
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Wall_Ochre",
+   "colorHex": "#a99070",
+   "texture": "T_BKD_FacadeWindows.png",
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Wall_OffWhite",
+   "colorHex": "#b3ab9c",
+   "texture": "T_BKD_FacadeWindows.png",
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Wall_Concrete",
+   "colorHex": "#86837d",
+   "texture": "T_BKD_FacadeWindows.png",
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Wall_Coral",
+   "colorHex": "#a37a6a",
+   "texture": "T_BKD_FacadeWindows.png",
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Wall_Turquoise",
+   "colorHex": "#76918d",
+   "texture": "T_BKD_FacadeWindows.png",
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Laje",
+   "colorHex": "#7f7a72",
+   "texture": null,
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Tank",
+   "colorHex": "#566f80",
+   "texture": null,
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Plinth",
+   "colorHex": "#6b645a",
+   "texture": null,
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Hill_Earth",
+   "colorHex": "#6e5f4e",
+   "texture": null,
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Hill_Green",
+   "colorHex": "#4f5d43",
+   "texture": null,
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Hill_Skirt",
+   "colorHex": "#5f5244",
+   "texture": null,
+   "smoothness": 0.06
+  },
+  {
+   "name": "M_BKD_Water",
+   "colorHex": "#5a7682",
+   "texture": null,
+   "smoothness": 0.62
+  },
+  {
+   "name": "M_BKD_FarRidge",
+   "colorHex": "#71808c",
+   "texture": null,
+   "smoothness": 0.06
+  }
+ ],
+ "texture": {
+  "file": "T_BKD_FacadeWindows.png",
+  "size": 128,
+  "tile_m": [
+   3.0,
+   2.85
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+C01_rua_principal_wide R8: eye B(6,00,10,90,2,62) target B(44,00,13,00,6,95) fov 60 far 1200; mean luma 106,4, clipped 0,00%, crushed 0,00%, editor render 7,2 ms/frame (batchmode, CPU wall, incl. readback)
+C02_plaza_uphill_vista R8: eye B(35,50,27,00,10,05) target B(30,00,62,00,20,00) fov 60 far 1200; mean luma 99,2, clipped 0,00%, crushed 0,00%, editor render 4,1 ms/frame (batchmode, CPU wall, incl. readback)
+C03_alley_ssao_detail R8: eye B(31,30,17,90,4,07) target B(31,00,27,00,3,00) fov 60 far 1200; mean luma 76,4, clipped 0,00%, crushed 0,25%, editor render 5,9 ms/frame (batchmode, CPU wall, incl. readback)
+C04_f02_rua_s6_balcony R8: eye B(61,60,28,10,2,79) target B(49,00,29,60,6,64) fov 60 far 1200; mean luma 84,2, clipped 0,00%, crushed 0,02%, editor render 5,2 ms/frame (batchmode, CPU wall, incl. readback)
+C05_mercadinho_interior R8: eye B(47,50,17,10,2,60) target B(40,50,15,00,1,70) fov 68 far 1200; mean luma 74,1, clipped 0,00%, crushed 0,89%, editor render 4,7 ms/frame (batchmode, CPU wall, incl. readback)
+C06_home_v10_interior R8: eye B(23,25,18,25,4,05) target B(29,30,24,30,3,00) fov 68 far 1200; mean luma 82,8, clipped 0,00%, crushed 0,00%, editor render 5,8 ms/frame (batchmode, CPU wall, incl. readback)
+C07_south_downhill_vista R8: eye B(27,00,12,00,3,92) target B(27,00,-150,00,-32,00) fov 60 far 1200; mean luma 74,1, clipped 0,00%, crushed 0,16%, editor render 4,3 ms/frame (batchmode, CPU wall, incl. readback)
+C08_aerial_360_context R8: eye B(-45,00,-55,00,85,00) target B(32,00,35,00,6,00) fov 60 far 1200; mean luma 98,7, clipped 0,00%, crushed 0,00%, editor render 4,4 ms/frame (batchmode, CPU wall, incl. readback)
