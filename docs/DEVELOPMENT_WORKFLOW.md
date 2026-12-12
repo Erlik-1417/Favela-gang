@@ -82,6 +82,34 @@ Approval requirements:
 
 For Unity, separate automated build and scripted traversal from actual manual keyboard-and-mouse gameplay. Include the base commit in `Branch and workspace` when it affects reproduction.
 
+### Standard Claude session kickoff prompt (Developer A & B)
+
+After saving the approved brief in `verification/<TASK-ID>/README.md`, Codex A or Codex B gives the user a standalone copy-ready English prompt following this template so every Claude session starts lean and obeys all guardrails:
+
+```text
+You are Claude Opus acting as Developer <A|B>'s implementation agent for Favela (Codex <A|B> is the independent director and technical reviewer).
+
+Read ONLY these active entry files first (do NOT read docs/archive/ or design.md):
+- CLAUDE.md
+- docs/PROJECT_STATUS.md
+- docs/STATUS_DEV_<A|B>.md
+- docs/DEVELOPMENT_WORKFLOW.md#shared-working-rules
+- verification/<TASK-ID>/README.md
+[- <optional single task-relevant doc, e.g. docs/ART_DIRECTION.md>]
+
+Load ONLY the task-relevant skill(s): <skill names>.
+
+Your assigned task is <TASK-ID> (<short title>), fully specified in verification/<TASK-ID>/README.md.
+
+Execution rules:
+1. Create a new worktree <worktree-path> (Dev A Windows: C:\Users\erlik\Desktop\archer\<name>; Dev B macOS: sibling worktrees dir outside main clone) on new branch <branch-name> from main @ <commit-hash> (confirm git status --short --branch and git lfs pull first).
+2. Stay strictly within the writable paths and protected inputs in verification/<TASK-ID>/README.md. Never overwrite protected scenes, assets, materials, or ProjectSettings.
+3. Run Unity batchmode imports/builds/tests ONLY in a disposable Unity copy outside the repo (or interactive manual check only as specified in the brief).
+4. Keep tracked verification evidence lean (< ~6–15 MB in verification/<TASK-ID>/).
+5. Append your implementation report, validation results, visual evidence paths, PR/checkpoint fields, and an Owner/Developer manual Play Mode checklist to verification/<TASK-ID>/README.md (preserving the brief at the top).
+6. STOP after validation and captures. Do NOT commit, push, open a PR, merge into main, or delete any worktrees without explicit Owner approval.
+```
+
 ## Developer A and Developer B
 
 - Use separate Unity project directories and export folders per developer/worktree. Record planned binary assets and Unity scenes before writing.

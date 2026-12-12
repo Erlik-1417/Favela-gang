@@ -2,7 +2,7 @@
 
 ## Current state
 
-- **Repository baseline:** `Favela-gang` `main` @ `0e72eda` (Stage A 60 × 60 m complete via PR #16; docs split & Stage B1 brief follow). Use [Blender sources](../blend/README.md) for canonical paths and [shared working rules](DEVELOPMENT_WORKFLOW.md#shared-working-rules) for roles, exceptions, and authorization. **Worktree root:** create all new task worktrees inside `C:\Users\erlik\Desktop\archer\`.
+- **Repository baseline:** `Favela-gang` `main` @ `0e72eda` (Stage A 60 × 60 m complete via PR #16; docs split & Stage B1 brief follow). Use [Blender sources](../blend/README.md) for canonical paths and [shared working rules](DEVELOPMENT_WORKFLOW.md#shared-working-rules) for roles, exceptions, and authorization. **Worktree root:** Developer A (Windows) creates all new task worktrees inside `C:\Users\erlik\Desktop\archer\`; Developer B (macOS) creates worktrees in a sibling worktrees folder outside the main clone.
 - **Latest playable environment scene (Stage A 60 × 60 m final baseline):** [FavelaCompositionV2IntegratedR7_StageAFinal.unity](../unity/FavelaURPTest/Assets/Favela/Scenes/FavelaCompositionV2IntegratedR7_StageAFinal.unity) (GUID `39ecf31ad1e25ad4a878322270fdc951`), verified in [A-STAGEA-B3-01](../verification/A-STAGEA-B3-01/README.md).
 - **Role-specific status & roadmaps (read only your assigned role):**
   - **Developer A (World, Environment & Art):** [docs/STATUS_DEV_A.md](STATUS_DEV_A.md) — Stage A **APPROVED & CLOSED**; **Stage B (B1–B4)** authorized (`A-STAGEB-ATMOS-01` active).
