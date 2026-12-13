@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_B2_DoorMetal_Green
+  m_Shader: {fileID: 4800000, guid: a4b8bba7890afd942af8ac069594645c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _WALL_ALIGNED
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: dc1486664b60c9045ae3e639efe7f42f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 5573351a3c9560246b98d35d108a5060, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GroundHeightMap:
+        m_Texture: {fileID: 2800000, guid: 4d06523248495dd428c9583cba51faf9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 8a094cc4c52579a40be7974c7be76c4c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PeelBrickMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PeelBrickNormal:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BumpScale: 1
+    - _Cull: 2
+    - _DampHeight: 0.5
+    - _DampStrength: 0
+    - _MacroRoughnessVariation: 0.08
+    - _MacroScale: 0.18
+    - _MacroVariationStrength: 0.05
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _PeelMortarWidth: 0.03
+    - _PeelScale: 0.8
+    - _PeelStrength: 0
+    - _PeelThreshold: 0.75
+    - _Smoothness: 1
+    - _SmoothnessMax: 1
+    - _StreakStrength: 0
+    - _SunFade: 0
+    - _TopWearStrength: 0.05
+    - _TriplanarSharpness: 8
+    - _WallAligned: 1
+    - _WeatheringStrength: 0.3
+    m_Colors:
+    - _BaseColor: {r: 0.49019608, g: 0.5803922, b: 0.5254902, a: 1}
+    - _DampColor: {r: 0.42, g: 0.37, b: 0.3, a: 1}
+    - _GroundBounds: {r: -60, g: -60, b: 0.016666668, a: 0.016666668}
+    - _GroundHeightRange: {r: -0.5, g: 6.7, b: 0, a: 0}
+    - _MoldColor: {r: 0.33, g: 0.36, b: 0.27, a: 1}
+    - _PeelBrickTile: {r: 0.81967, g: 0.81301, b: 0, a: 0}
+    - _PeelMortarColor: {r: 0.63, g: 0.62, b: 0.59, a: 1}
+    - _StreakColor: {r: 0.5, g: 0.45, b: 0.4, a: 1}
+    - _StreakScale: {r: 1.6, g: 0.22, b: 0, a: 0}
+    - _TileOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _TileScale: {r: 1, g: 1, b: 0, a: 0}
+    - _TopTileScale: {r: 1, g: 1, b: 0, a: 0}
+    - _TopWearColor: {r: 0.8, g: 0.76, b: 0.68, a: 1}
+    - _WeatheringColor: {r: 0.7, g: 0.62, b: 0.52, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

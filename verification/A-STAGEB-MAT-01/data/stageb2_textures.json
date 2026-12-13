@@ -1,0 +1,227 @@
+{
+ "seed": 20261213,
+ "files": {
+  "T_B2_Asphalt_BaseColor.png": 314496,
+  "T_B2_Asphalt_Normal.png": 398685,
+  "T_B2_Asphalt_Mask.png": 432019,
+  "T_B2_Corrugated_BaseColor.png": 360287,
+  "T_B2_Corrugated_Normal.png": 129668,
+  "T_B2_Corrugated_Mask.png": 474477,
+  "T_B2_BKD_FacadeWindows.png": 63338
+ },
+ "total_bytes": 2172970,
+ "backdrop_luminance_min_mean": [
+  0.284,
+  0.775
+ ],
+ "existing_mask_channel_stats_min_mean_max": {
+  "BrickCeramic": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "G": [
+    0.502,
+    0.962,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.059,
+    0.144,
+    0.161
+   ]
+  },
+  "PlasterPaint": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "G": [
+    0.78,
+    0.979,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.016,
+    0.18,
+    0.345
+   ]
+  },
+  "ConcreteCast": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "G": [
+    0.776,
+    0.989,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.0,
+    0.12,
+    0.243
+   ]
+  },
+  "ConcreteGround": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "G": [
+    0.553,
+    0.974,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.098,
+    0.106,
+    0.149
+   ]
+  },
+  "DirtGround": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "G": [
+    0.522,
+    0.954,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.051,
+    0.051,
+    0.051
+   ]
+  },
+  "MetalGalvanized": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.813,
+    0.851
+   ],
+   "G": [
+    0.937,
+    0.997,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.0,
+    0.485,
+    0.502
+   ]
+  },
+  "MetalPainted": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "G": [
+    0.898,
+    0.989,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.149,
+    0.396,
+    0.4
+   ]
+  },
+  "MetalRust": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "G": [
+    0.835,
+    0.984,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.149,
+    0.149,
+    0.149
+   ]
+  },
+  "WoodWeathered": {
+   "channels": 4,
+   "R": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "G": [
+    0.573,
+    0.97,
+    1.0
+   ],
+   "B": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.149,
+    0.149,
+    0.149
+   ]
+  }
+ },
+ "mask_layout_conclusion": "R metallic (0 on non-metals, high on galvanized), G occlusion (<1 in crevices), B unused (0), A smoothness (1 - roughness)"
+}
