@@ -1,0 +1,30 @@
+{
+ "samples": 400000,
+ "peelScale": 0.8,
+ "mortarWidth": 0.03,
+ "thresholdForCoverage": {
+  "0.01": 0.7658,
+  "0.02": 0.7386,
+  "0.05": 0.6958,
+  "0.08": 0.6697,
+  "0.1": 0.6557,
+  "0.12": 0.6438
+ },
+ "themes": {
+  "Theme 1 - Lightly Worn": {
+   "threshold": 0.752,
+   "coveragePct": 1.43,
+   "brickCorePct": 0.63
+  },
+  "Theme 2 - Lived-In": {
+   "threshold": 0.697,
+   "coveragePct": 4.88,
+   "brickCorePct": 2.61
+  },
+  "Theme 3 - Aged / Neglected": {
+   "threshold": 0.657,
+   "coveragePct": 9.8,
+   "brickCorePct": 5.93
+  }
+ }
+}

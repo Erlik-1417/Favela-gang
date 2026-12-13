@@ -1,0 +1,14 @@
+C01_rua_principal_wide R9: eye B(6,00,10,90,2,62) target B(44,00,13,00,6,95) fov 60; mean luma 94,8, clipped 0,00%, crushed 0,02%, editor render 8,5 ms/frame (batchmode, CPU wall, incl. readback)
+C02_plaza_uphill_vista R9: eye B(35,50,27,00,10,05) target B(30,00,62,00,20,00) fov 60; mean luma 95,3, clipped 0,00%, crushed 0,00%, editor render 5,1 ms/frame (batchmode, CPU wall, incl. readback)
+C03_alley_ssao_detail R9: eye B(31,30,17,90,4,07) target B(31,00,27,00,3,00) fov 60; mean luma 75,9, clipped 0,00%, crushed 0,25%, editor render 6,3 ms/frame (batchmode, CPU wall, incl. readback)
+C04_f02_rua_s6_balcony R9: eye B(61,60,28,10,2,79) target B(49,00,29,60,6,64) fov 60; mean luma 68,7, clipped 0,00%, crushed 0,12%, editor render 7,2 ms/frame (batchmode, CPU wall, incl. readback)
+C05_mercadinho_interior R9: eye B(47,50,17,10,2,60) target B(40,50,15,00,1,70) fov 68; mean luma 63,8, clipped 0,00%, crushed 1,07%, editor render 7,7 ms/frame (batchmode, CPU wall, incl. readback)
+C06_home_v10_interior R9: eye B(23,25,18,25,4,05) target B(29,30,24,30,3,00) fov 68; mean luma 82,8, clipped 0,00%, crushed 0,00%, editor render 6,2 ms/frame (batchmode, CPU wall, incl. readback)
+C07_south_downhill_vista R9: eye B(27,00,12,00,3,92) target B(27,00,-150,00,-32,00) fov 60; mean luma 56,2, clipped 0,00%, crushed 2,32%, editor render 7,6 ms/frame (batchmode, CPU wall, incl. readback)
+C08_aerial_360_context R9: eye B(-45,00,-55,00,85,00) target B(32,00,35,00,6,00) fov 60; mean luma 98,9, clipped 0,00%, crushed 0,00%, editor render 5,0 ms/frame (batchmode, CPU wall, incl. readback)
+C09_home_v10_vs_neighbors R9: eye B(33,00,11,60,4,17) target B(22,00,22,50,6,99) fov 60; mean luma 93,5, clipped 0,00%, crushed 0,10%, editor render 5,6 ms/frame (batchmode, CPU wall, incl. readback)
+C10_rotated_house_brick_closeup R9: eye B(9,26,52,20,7,63) target B(8,17,47,40,6,60) fov 60; mean luma 51,1, clipped 0,00%, crushed 0,97%, editor render 6,4 ms/frame (batchmode, CPU wall, incl. readback)
+C11 Theme 1 - Lightly Worn: CompositionV2_IntegratedR7StageAFinal/NEW_W1_Walls [M_B2_PlasterInc_Sage] wall n=(0,00,1,00) area 2,2 m2, ground 2,20, lit True, peel in window 3/64; eye U(-20,53,3,51,-15,80) target U(-20,53,3,05,-19,00) fov 62
+C11 Theme 2 - Lived-In: CompositionV2_IntegratedR7StageAFinal/NEW_S2_Walls [M_B2_PlasterInc_Grey] wall n=(1,00,0,00) area 2,9 m2, ground 0,57, lit False, peel in window 10/64; eye U(-10,80,1,95,-6,77) target U(-14,00,1,42,-6,77) fov 62
+C11 Theme 3 - Aged / Neglected: CompositionV2_IntegratedR7StageAFinal/CL08_D04_Walls [M_B2_PlasterOld_White] wall n=(0,92,0,40) area 1,6 m2, ground 3,49, lit True, peel in window 30/64; eye U(-22,93,4,76,-41,64) target U(-25,86,4,34,-42,92) fov 62
+shader messages after rendering: 0 errors

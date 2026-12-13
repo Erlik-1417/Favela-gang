@@ -1,0 +1,157 @@
+{
+    "passed": true,
+    "checks": [
+        {
+            "name": "FavelaTriplanarLit imports with 0 errors",
+            "pass": true,
+            "detail": "errors 0, warnings 0, supported True"
+        },
+        {
+            "name": "passes UniversalForward + ShadowCaster + DepthOnly + DepthNormals",
+            "pass": true,
+            "detail": "UniversalForward, SHADOWCASTER, DepthOnly, DepthNormals"
+        },
+        {
+            "name": "keyword space includes SSAO / soft shadows / cascades / additional lights / fog",
+            "pass": true,
+            "detail": "_SCREEN_SPACE_OCCLUSION=True, _MAIN_LIGHT_SHADOWS_CASCADE=True, _SHADOWS_SOFT=True, _ADDITIONAL_LIGHTS=True, _WALL_ALIGNED=True, _CASTING_PUNCTUAL_LIGHT_SHADOW=True, FOG_*=True"
+        },
+        {
+            "name": "M_B2_* library: every material on Favela/TriplanarLit or URP/Lit, textures bound",
+            "pass": true,
+            "detail": "64 materials: 57 triplanar (43 wall-aligned), 7 URP/Lit"
+        },
+        {
+            "name": "SRP Batcher compatible (ShaderUtil.GetSRPBatcherCompatibilityCode == 0)",
+            "pass": true,
+            "detail": "code 0 OK (); control URP/Lit code 0"
+        },
+        {
+            "name": "parity vs R8_AtmosB1: no differences except Renderer.sharedMaterials slots",
+            "pass": true,
+            "detail": "31237 R8 properties, 31237 R9; 813 material-slot differences, 0 unexpected"
+        },
+        {
+            "name": "every changed slot follows the NEW_*/BO_*/M_BKD_Wall_* -> M_B2_* table",
+            "pass": true,
+            "detail": "0 slots off-table"
+        },
+        {
+            "name": "RenderSettings identical (sky, Trilight ambient, fog, sun)",
+            "pass": true,
+            "detail": "skybox=M_Sky_RioLateAfternoon ambient=Trilight sky=RGBA(0.500, 0.590, 0.720, 1.000) eq=RGBA(0.700, 0.600, 0.500, 1.000) ground=RGBA(0.460, 0.370, 0.300, 1.000) fog=True/Exponential/0,0017/RGBA(0.780, 0.740, 0.680, 1.000) sun=SUN_Warm"
+        },
+        {
+            "name": "0 pink / error / unsupported shaders and 0 null slots on all R9 renderers",
+            "pass": true,
+            "detail": "363 renderers; shaders in use: Favela/TriplanarLit, Universal Render Pipeline/Lit"
+        },
+        {
+            "name": "0 NEW_* / BO_* / M_BKD_Wall_* left unmapped (except signage kept by design)",
+            "pass": true,
+            "detail": "residual CompositionV2R1 slots: NEW_Sign_Board x2, NEW_Sign_Text x1, BO_SignText x2"
+        },
+        {
+            "name": "missing scripts in R9",
+            "pass": true,
+            "detail": "0"
+        },
+        {
+            "name": "CharacterController 1.80/0.30/(0,0.90,0)/0.02/step 0.30/slope 50",
+            "pass": true,
+            "detail": "h=1,8 r=0,3 c=(0.00, 0.90, 0.00)"
+        },
+        {
+            "name": "3 DoorLeaf references intact",
+            "pass": true,
+            "detail": "BLD_Residential_001_Door_East, BLD_Residential_001_Door_Front, BLD_Residential_001_Gate_Balcony"
+        },
+        {
+            "name": "HybridCameraV2 present and targeting the player",
+            "pass": true,
+            "detail": "Favela.HybridCameraV2"
+        },
+        {
+            "name": "PlayerMannequin_180cm prefab instance, no overrides, no colliders, 27 matte gray renderers",
+            "pass": true,
+            "detail": "Assets/Favela/Prefabs/PlayerMannequin_180cm.prefab"
+        },
+        {
+            "name": "Main Camera renderer index 1 -> FavelaURP_Renderer_StageB1 with active SSAO (Source DepthNormals)",
+            "pass": true,
+            "detail": "index 1, SSAO source DepthNormals, soft shadows True, shadow distance 110"
+        },
+        {
+            "name": "PostFX_Global -> FavelaPostFX_StageB1; sky M_Sky_RioLateAfternoon",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "StageB1_Backdrop has 0 colliders; walls on M_B2_BKD_Wall_*",
+            "pass": true,
+            "detail": "M_B2_BKD_Wall_Brick, M_B2_BKD_Wall_Concrete, M_B2_BKD_Wall_Coral, M_B2_BKD_Wall_Ochre, M_B2_BKD_Wall_OffWhite, M_B2_BKD_Wall_Turquoise, M_BKD_FarRidge, M_BKD_Hill_Earth, M_BKD_Hill_Green, M_BKD_Hill_Skirt, M_BKD_Laje, M_BKD_Plinth, M_BKD_Tank, M_BKD_Water"
+        },
+        {
+            "name": "M_B2_Brick tiles/m == Home V10.1 M_Brick_Ceramic UV scale (V10 UVs in meters)",
+            "pass": true,
+            "detail": "M_B2_Brick 0,81967 x 0,81301; M_Brick_Ceramic 0,81967 x 0,81301; same T_BrickCeramic_BaseColor"
+        }
+    ],
+    "notes": [],
+    "remaps": [],
+    "inventory": [],
+    "guids": [
+        "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR8_AtmosB1.unity f4b9446753ec0ed47980c6343477929b",
+        "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR9_MatB2.unity 27b1fbe22114e7c4f9fd2537d60b3e9e",
+        "Assets/Favela/Shaders/FavelaTriplanarLit.shader a4b8bba7890afd942af8ac069594645c",
+        "Assets/Favela/Materials/StageB2/M_B2_Brick.mat babe9308f632fde45a05d82815de29e9",
+        "Assets/Favela/Textures/StageB2/T_B2_BKD_FacadeWindows.png 625e41b5eb513e54b9561965b7c5f0e7"
+    ],
+    "expectedDifferences": [
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Coolers|MeshRenderer|m_Materials.Array.data[1]: asset:ec590aea83c2fdd46afc4c1733d46955:2100000 -> asset:d6c66c6a1453bc34182e957d24f469e5:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Coolers|MeshRenderer|m_Materials.Array.data[2]: asset:8d1096cfc9027ea42ba6b2ebb0547ef9:2100000 -> asset:b6c2c09f6cf522c498c5bd51b21977b5:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Coolers|MeshRenderer|m_Materials.Array.data[5]: asset:ad802c9898c2574469b86f5dde3d539c:2100000 -> asset:70887f603530dae43bffac290d99c753:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Coolers|MeshRenderer|m_Materials.Array.data[6]: asset:3eb2b703a210e2b43ad8e584472c5a18:2100000 -> asset:122e9112e4cda044ea98dbf796363fcf:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Coolers|MeshRenderer|m_Materials.Array.data[7]: asset:038158f5e86b0be4abc67edd5641f616:2100000 -> asset:0075bf51a3222534782dfd8f592dc57e:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Coolers|MeshRenderer|m_Materials.Array.data[8]: asset:77c0b48abb97ebd428d86ed7ebd8a68f:2100000 -> asset:65894072026f0d54eb47633811b880af:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Counter|MeshRenderer|m_Materials.Array.data[0]: asset:d692cbccef21d2246a2d731134bdda49:2100000 -> asset:91b8f132ea937854f892b7d8593cd66d:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Counter|MeshRenderer|m_Materials.Array.data[1]: asset:8d1096cfc9027ea42ba6b2ebb0547ef9:2100000 -> asset:b6c2c09f6cf522c498c5bd51b21977b5:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Counter|MeshRenderer|m_Materials.Array.data[2]: asset:c2416cba616d42943b2c810c856fa9b6:2100000 -> asset:e21eea682d9a7504a9a02072abe998dd:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Counter|MeshRenderer|m_Materials.Array.data[3]: asset:ec590aea83c2fdd46afc4c1733d46955:2100000 -> asset:d6c66c6a1453bc34182e957d24f469e5:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Counter|MeshRenderer|m_Materials.Array.data[5]: asset:ad802c9898c2574469b86f5dde3d539c:2100000 -> asset:70887f603530dae43bffac290d99c753:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Counter|MeshRenderer|m_Materials.Array.data[8]: asset:709ce25f805579e43b00a5d2e353783e:2100000 -> asset:d9a340aa3ea04b14facc120c67b310d4:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_CounterShelf|MeshRenderer|m_Materials.Array.data[0]: asset:0c3c09be69740e7458ce8f4a234ebc33:2100000 -> asset:5fdc58cc7095c714582259836bc31994:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_CounterShelf|MeshRenderer|m_Materials.Array.data[2]: asset:77c0b48abb97ebd428d86ed7ebd8a68f:2100000 -> asset:65894072026f0d54eb47633811b880af:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_CounterShelf|MeshRenderer|m_Materials.Array.data[3]: asset:3eb2b703a210e2b43ad8e584472c5a18:2100000 -> asset:122e9112e4cda044ea98dbf796363fcf:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_CounterShelf|MeshRenderer|m_Materials.Array.data[4]: asset:709ce25f805579e43b00a5d2e353783e:2100000 -> asset:d9a340aa3ea04b14facc120c67b310d4:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_CounterShelf|MeshRenderer|m_Materials.Array.data[6]: asset:cc23f89c0cdfe894da4bc2f4386ed5c1:2100000 -> asset:b9073603b449c974292ccbae4063cc3e:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_CounterShelf|MeshRenderer|m_Materials.Array.data[7]: asset:26d3e916585c9e247b71efb436c5b430:2100000 -> asset:db5744f74da3b784baf1cb25ace32152:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_CounterShelf|MeshRenderer|m_Materials.Array.data[8]: asset:038158f5e86b0be4abc67edd5641f616:2100000 -> asset:0075bf51a3222534782dfd8f592dc57e:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_EastShelf|MeshRenderer|m_Materials.Array.data[0]: asset:0c3c09be69740e7458ce8f4a234ebc33:2100000 -> asset:5fdc58cc7095c714582259836bc31994:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_EastShelf|MeshRenderer|m_Materials.Array.data[2]: asset:038158f5e86b0be4abc67edd5641f616:2100000 -> asset:0075bf51a3222534782dfd8f592dc57e:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_EastShelf|MeshRenderer|m_Materials.Array.data[3]: asset:3eb2b703a210e2b43ad8e584472c5a18:2100000 -> asset:122e9112e4cda044ea98dbf796363fcf:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_EastShelf|MeshRenderer|m_Materials.Array.data[5]: asset:709ce25f805579e43b00a5d2e353783e:2100000 -> asset:d9a340aa3ea04b14facc120c67b310d4:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_EastShelf|MeshRenderer|m_Materials.Array.data[7]: asset:77c0b48abb97ebd428d86ed7ebd8a68f:2100000 -> asset:65894072026f0d54eb47633811b880af:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_A|MeshRenderer|m_Materials.Array.data[0]: asset:ec590aea83c2fdd46afc4c1733d46955:2100000 -> asset:d6c66c6a1453bc34182e957d24f469e5:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_A|MeshRenderer|m_Materials.Array.data[1]: asset:8d1096cfc9027ea42ba6b2ebb0547ef9:2100000 -> asset:b6c2c09f6cf522c498c5bd51b21977b5:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_A|MeshRenderer|m_Materials.Array.data[2]: asset:038158f5e86b0be4abc67edd5641f616:2100000 -> asset:0075bf51a3222534782dfd8f592dc57e:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_A|MeshRenderer|m_Materials.Array.data[4]: asset:cc23f89c0cdfe894da4bc2f4386ed5c1:2100000 -> asset:b9073603b449c974292ccbae4063cc3e:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_A|MeshRenderer|m_Materials.Array.data[5]: asset:26d3e916585c9e247b71efb436c5b430:2100000 -> asset:db5744f74da3b784baf1cb25ace32152:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_A|MeshRenderer|m_Materials.Array.data[6]: asset:3eb2b703a210e2b43ad8e584472c5a18:2100000 -> asset:122e9112e4cda044ea98dbf796363fcf:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_A|MeshRenderer|m_Materials.Array.data[8]: asset:77c0b48abb97ebd428d86ed7ebd8a68f:2100000 -> asset:65894072026f0d54eb47633811b880af:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_A|MeshRenderer|m_Materials.Array.data[9]: asset:709ce25f805579e43b00a5d2e353783e:2100000 -> asset:d9a340aa3ea04b14facc120c67b310d4:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_B|MeshRenderer|m_Materials.Array.data[0]: asset:ec590aea83c2fdd46afc4c1733d46955:2100000 -> asset:d6c66c6a1453bc34182e957d24f469e5:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_B|MeshRenderer|m_Materials.Array.data[1]: asset:8d1096cfc9027ea42ba6b2ebb0547ef9:2100000 -> asset:b6c2c09f6cf522c498c5bd51b21977b5:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_B|MeshRenderer|m_Materials.Array.data[10]: asset:3eb2b703a210e2b43ad8e584472c5a18:2100000 -> asset:122e9112e4cda044ea98dbf796363fcf:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_B|MeshRenderer|m_Materials.Array.data[2]: asset:038158f5e86b0be4abc67edd5641f616:2100000 -> asset:0075bf51a3222534782dfd8f592dc57e:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_B|MeshRenderer|m_Materials.Array.data[3]: asset:77c0b48abb97ebd428d86ed7ebd8a68f:2100000 -> asset:65894072026f0d54eb47633811b880af:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_B|MeshRenderer|m_Materials.Array.data[5]: asset:709ce25f805579e43b00a5d2e353783e:2100000 -> asset:d9a340aa3ea04b14facc120c67b310d4:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_B|MeshRenderer|m_Materials.Array.data[6]: asset:26d3e916585c9e247b71efb436c5b430:2100000 -> asset:db5744f74da3b784baf1cb25ace32152:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Int_Gondola_B|MeshRenderer|m_Materials.Array.data[9]: asset:cc23f89c0cdfe894da4bc2f4386ed5c1:2100000 -> asset:b9073603b449c974292ccbae4063cc3e:2100000"
+    ],
+    "unexpectedDifferences": [],
+    "metrics": [
+        "shader keyword space: _ADDITIONAL_LIGHT_SHADOWS _ADDITIONAL_LIGHTS _ADDITIONAL_LIGHTS_VERTEX _CASTING_PUNCTUAL_LIGHT_SHADOW _CLUSTER_LIGHT_LOOP _LIGHT_COOKIES _LIGHT_LAYERS _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE _MAIN_LIGHT_SHADOWS_SCREEN _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION _SCREEN_SPACE_OCCLUSION _SHADOWS_SOFT _SHADOWS_SOFT_HIGH _SHADOWS_SOFT_LOW _SHADOWS_SOFT_MEDIUM _WALL_ALIGNED _WRITE_RENDERING_LAYERS DOTS_INSTANCING_ON EVALUATE_SH_MIXED EVALUATE_SH_VERTEX FOG_EXP FOG_EXP2 FOG_LINEAR INSTANCING_ON STEREO_CUBEMAP_RENDER_ON STEREO_INSTANCING_ON STEREO_MULTIVIEW_ON UNITY_SINGLE_PASS_STEREO",
+        "protected dir hashes: CompositionV2R1 122 files C582EF8C56F1B48D; StageB1 32 files 3C2BDA6EA51A6BD9; R8 549FCD81628C5310AFF21A87D2C4592B"
+    ]
+}
