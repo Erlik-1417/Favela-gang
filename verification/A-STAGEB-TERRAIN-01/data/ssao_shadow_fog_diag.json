@@ -1,0 +1,89 @@
+{
+    "passed": true,
+    "rows": [
+        {
+            "pose": "C01_rua_principal_wide",
+            "feature": "SSAO",
+            "splatPixels": 127852,
+            "meanLumaOn": 71.62657928466797,
+            "meanLumaOff": 71.85144805908203,
+            "meanAbsDelta": 0.22494599223136903,
+            "pctChanged": 3.2412476539611818
+        },
+        {
+            "pose": "C01_rua_principal_wide",
+            "feature": "SunShadows",
+            "splatPixels": 127852,
+            "meanLumaOn": 71.62657928466797,
+            "meanLumaOff": 81.67086029052735,
+            "meanAbsDelta": 10.044297218322754,
+            "pctChanged": 34.995933532714847
+        },
+        {
+            "pose": "C01_rua_principal_wide",
+            "feature": "Fog",
+            "splatPixels": 127852,
+            "meanLumaOn": 71.62657928466797,
+            "meanLumaOff": 69.8456802368164,
+            "meanAbsDelta": 1.781481385231018,
+            "pctChanged": 28.037105560302736
+        },
+        {
+            "pose": "C02_plaza_uphill_vista",
+            "feature": "SSAO",
+            "splatPixels": 13418,
+            "meanLumaOn": 56.851295471191409,
+            "meanLumaOff": 56.89788818359375,
+            "meanAbsDelta": 0.04659324139356613,
+            "pctChanged": 0.558950662612915
+        },
+        {
+            "pose": "C02_plaza_uphill_vista",
+            "feature": "SunShadows",
+            "splatPixels": 13418,
+            "meanLumaOn": 56.851295471191409,
+            "meanLumaOff": 86.06069946289063,
+            "meanAbsDelta": 29.20940399169922,
+            "pctChanged": 74.19883728027344
+        },
+        {
+            "pose": "C02_plaza_uphill_vista",
+            "feature": "Fog",
+            "splatPixels": 13418,
+            "meanLumaOn": 56.851295471191409,
+            "meanLumaOff": 50.403377532958987,
+            "meanAbsDelta": 6.447917461395264,
+            "pctChanged": 98.81502532958985
+        },
+        {
+            "pose": "C12_smooth_road_edge_closeup",
+            "feature": "SSAO",
+            "splatPixels": 210713,
+            "meanLumaOn": 54.54266357421875,
+            "meanLumaOff": 55.43305969238281,
+            "meanAbsDelta": 0.8906236886978149,
+            "pctChanged": 10.294096946716309
+        },
+        {
+            "pose": "C12_smooth_road_edge_closeup",
+            "feature": "SunShadows",
+            "splatPixels": 210713,
+            "meanLumaOn": 54.54266357421875,
+            "meanLumaOff": 60.85211944580078,
+            "meanAbsDelta": 6.309467315673828,
+            "pctChanged": 29.476112365722658
+        },
+        {
+            "pose": "C12_smooth_road_edge_closeup",
+            "feature": "Fog",
+            "splatPixels": 210713,
+            "meanLumaOn": 54.54266357421875,
+            "meanLumaOff": 53.0205192565918,
+            "meanAbsDelta": 1.522390365600586,
+            "pctChanged": 19.02682876586914
+        }
+    ],
+    "notes": [
+        "feature toggles were applied in memory only (SSAO SetActive, SUN_Warm shadows, RenderSettings.fog) and restored; R10 and renderer asset were never saved by Diag"
+    ]
+}

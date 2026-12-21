@@ -1,0 +1,149 @@
+{
+    "passed": true,
+    "checks": [
+        {
+            "name": "FavelaTerrainSplatLit compiles with 0 errors",
+            "pass": true,
+            "detail": "errors 0, warnings 0, supported True"
+        },
+        {
+            "name": "4 URP 17.3.0 passes (UniversalForward, ShadowCaster, DepthOnly, DepthNormals)",
+            "pass": true,
+            "detail": "UniversalForward, SHADOWCASTER, DepthOnly, DepthNormals"
+        },
+        {
+            "name": "keyword space includes SSAO / soft shadows / cascades / additional lights / fog",
+            "pass": true,
+            "detail": "_SCREEN_SPACE_OCCLUSION=True, _MAIN_LIGHT_SHADOWS_CASCADE=True, _SHADOWS_SOFT=True, _ADDITIONAL_LIGHTS=True, _CASTING_PUNCTUAL_LIGHT_SHADOW=True, FOG_*=True"
+        },
+        {
+            "name": "T_B3_TerrainSplatMap import settings (sRGB OFF, uncompressed RGBA32, Clamp, Bilinear, MaxSize>=1024, no alpha-from-grayscale)",
+            "pass": true,
+            "detail": "size=1024x1024, format=RGBA32, sRGB=False, comp=Uncompressed, wrap=Clamp, filter=Bilinear, maxSize=2048, alphaSource=FromInput, alphaIsTrans=False"
+        },
+        {
+            "name": "foliage and grass color textures remain sRGB",
+            "pass": true,
+            "detail": "GrassGround, Leaf_Banana, Foliage_Atlas sRGB=true"
+        },
+        {
+            "name": "foliage materials use URP/Lit (no custom foliage shader) with AlphaClip + RenderFace=Both on leaf/atlas mats",
+            "pass": true,
+            "detail": "6 materials verified"
+        },
+        {
+            "name": "Unity splat orientation proof (>=1,000 raycasts vs R9 submesh slots, mismatches <= 0.15 m boundary band, 4 landmarks exact)",
+            "pass": true,
+            "detail": "2000 raycasts, 23 mismatches (1,15%), max boundary dist 0,066 m (limit 0.150 m), landmarksOk=True; worst: B(35,56,11,71) R9=M_B2_Sidewalk(concrete) splat=road dPaved=-0,500 dRoad=-0,066"
+        },
+        {
+            "name": "SRP Batcher compatible (code 0 OK)",
+            "pass": true,
+            "detail": "Favela/TerrainSplatLit code 0 OK (); control URP/Lit code 0"
+        },
+        {
+            "name": "parity vs R9_MatB2: ONLY 5 ground slots on TERRAIN_District_Zones, 1 Plaza canopy slot, and StageB3_Foliage differ",
+            "pass": true,
+            "detail": "31237 R9 props, 46602 R10; terrainSlots=5, plazaCanopySlot=1, foliageProps=15365, unexpected=0"
+        },
+        {
+            "name": "RenderSettings identical to R9_MatB2",
+            "pass": true,
+            "detail": "skybox=M_Sky_RioLateAfternoon ambient=Trilight sky=RGBA(0.500, 0.590, 0.720, 1.000) eq=RGBA(0.700, 0.600, 0.500, 1.000) ground=RGBA(0.460, 0.370, 0.300, 1.000) fog=True/Exponential/0,0017/RGBA(0.780, 0.740, 0.680, 1.000) sun=SUN_Warm"
+        },
+        {
+            "name": "TERRAIN_District_Zones: 5 ground slots -> M_B3_Terrain_Splat, BO_Wall_Concrete stays M_B2_WallConcrete",
+            "pass": true,
+            "detail": "M_B3_Terrain_Splat, M_B3_Terrain_Splat, M_B3_Terrain_Splat, M_B3_Terrain_Splat, M_B3_Terrain_Splat, M_B2_WallConcrete"
+        },
+        {
+            "name": "0 pink / error / unsupported shaders and 0 null slots on all R10 renderers",
+            "pass": true,
+            "detail": "581 renderers; shaders: Favela/TerrainSplatLit, Favela/TriplanarLit, Universal Render Pipeline/Lit"
+        },
+        {
+            "name": "StageB3_Foliage: 0 colliders, <= 45,000 tris, shadow policy enforced, StageB3 materials",
+            "pass": true,
+            "detail": "218 meshes, 23170 tris, 0 colliders, capimShadowsOff=True, largeShadowsOn=True"
+        },
+        {
+            "name": "Plaza canopy FULL-PITCH HybridCameraV2 orbit probe (0 camera-inside-canopy samples)",
+            "pass": true,
+            "detail": "2592 samples across 6 Plaza/bench spots x 36 yaws x full pitch [-20..55 deg] (standing & running): canopyHits=0, otherFolHits=0, minCanopyClear=0,749 m (largo_north yaw=270 rawPitch=55 pitchNow=55 d=3,75 cam B(26,35,33,75,7,51) clear=0,749m)"
+        },
+        {
+            "name": "0 missing scripts in R10",
+            "pass": true,
+            "detail": "0"
+        },
+        {
+            "name": "CharacterController / 3 DoorLeafs / HybridCameraV2 / PlayerMannequin_180cm intact",
+            "pass": true,
+            "detail": "h=1,8 r=0,3 doors=3 cam=HybridCameraV2"
+        },
+        {
+            "name": "PlayerMannequin_180cm prefab instance, no overrides, 0 colliders, 27 matte gray renderers",
+            "pass": true,
+            "detail": "Assets/Favela/Prefabs/PlayerMannequin_180cm.prefab"
+        },
+        {
+            "name": "Stage B1/B2 atmosphere, SSAO (DepthNormals), PostFX, sky, and StageB1_Backdrop (0 colliders) unchanged",
+            "pass": true,
+            "detail": "index=1 SSAO=DepthNormals softShadows=True backdropCols=0"
+        }
+    ],
+    "notes": [],
+    "remaps": [],
+    "guids": [
+        "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR9_MatB2.unity 27b1fbe22114e7c4f9fd2537d60b3e9e",
+        "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR10_TerrainB3.unity f6473ee46f7bbce4faf6d3de5ef13d75",
+        "Assets/Favela/Shaders/FavelaTerrainSplatLit.shader 6a3540ecd7fc7ca47835a2633635d1a5",
+        "Assets/Favela/Textures/StageB3/T_B3_TerrainSplatMap.png 1b80a56ef57281f419a05488853dda46",
+        "Assets/Favela/Materials/StageB3/M_B3_Terrain_Splat.mat 700bad92cc384c24c982adeb93027671",
+        "Assets/Favela/Models/StageB3Foliage/favela_stageb3_foliage_r1.fbx e6d30c590fae8a442bf344638c10555e"
+    ],
+    "expectedDifferences": [
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/PROP_Plaza_TreeBench|MeshRenderer|m_Materials.Array.data[1]: asset:65894072026f0d54eb47633811b880af:2100000 -> asset:e0039e7bfd4228042af5732e624b89f3:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/TERRAIN_District_Zones|MeshRenderer|m_Materials.Array.data[0]: asset:23e3ba2cee908714592f4060c2e6c536:2100000 -> asset:700bad92cc384c24c982adeb93027671:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/TERRAIN_District_Zones|MeshRenderer|m_Materials.Array.data[1]: asset:43a4421cc64a01d45a995941ee2929b8:2100000 -> asset:700bad92cc384c24c982adeb93027671:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/TERRAIN_District_Zones|MeshRenderer|m_Materials.Array.data[2]: asset:c7b585048782e174a807f9a5c4f4149b:2100000 -> asset:700bad92cc384c24c982adeb93027671:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/TERRAIN_District_Zones|MeshRenderer|m_Materials.Array.data[3]: asset:76f5101f460c89740b358a7b3b167273:2100000 -> asset:700bad92cc384c24c982adeb93027671:2100000",
+        "CHANGED CompositionV2_IntegratedR7StageAFinal/TERRAIN_District_Zones|MeshRenderer|m_Materials.Array.data[4]: asset:efd6cd969d1a6e84dab9585b66a62f8e:2100000 -> asset:700bad92cc384c24c982adeb93027671:2100000",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshFilter|m_CorrespondingSourceObject = asset:e6d30c590fae8a442bf344638c10555e:5478522404747951897",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshFilter|m_GameObject = scene:StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshFilter|m_Mesh = asset:e6d30c590fae8a442bf344638c10555e:-2855627651724478516",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshFilter|m_ObjectHideFlags = 0",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshFilter|m_PrefabAsset = null",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshFilter|m_PrefabInstance = other:Object:",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_AdditionalVertexStreams = null",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_AutoUVMaxAngle = 89",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_AutoUVMaxDistance = 0.5",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_CastShadows = 1",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_CorrespondingSourceObject = asset:e6d30c590fae8a442bf344638c10555e:6755397690374107788",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_DynamicOccludee = True",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_Enabled = True",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_EnlightenVertexStream = null",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_ForceMeshLod = -1",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_GameObject = scene:StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_GlobalIlluminationMeshLod = 0",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_IgnoreNormalsForChartDetection = False",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_ImportantGI = False",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_LightmapIndex = 65535",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_LightmapIndexDynamic = 65535",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_LightmapParameters = null",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_LightmapTilingOffset = (1.000000, 1.000000, 0.000000, 0.000000)",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_LightmapTilingOffsetDynamic = (1.000000, 1.000000, 0.000000, 0.000000)",
+        "ADDED StageB3_Foliage/B3_Bananeiras/B3_Bananeira_001|MeshRenderer|m_LightProbeUsage = 1"
+    ],
+    "unexpectedDifferences": [],
+    "metrics": [
+        "Plaza orbit probe: 2592 poses (6 spots x 36 yaws x 6 pitches [-20..55] x 2 dists); worst=largo_north yaw=270 rawPitch=55 pitchNow=55 d=3,75 cam B(26,35,33,75,7,51) clear=0,749m",
+        "protected hashes: R9 75E1F81025AE8BE6F2624D122B25283E; TriplanarShader 224A74298E384C9E42B8EB46C4A2CF6A; StageB2Mats 128 files 8E96DC3F55128C3A"
+    ],
+    "landmarkSamples": [
+        "Rua Principal centerline: B(30,00,10,60) U(-30,00,-10,60) R9=M_B2_Road_Asphalt splatRGBA=(1,000,1,000,0,000,0,000) dRoad=-+0,500m dPaved=-+0,500m decoded=road ok=True",
+        "Rua Principal sidewalk: B(30,00,9,35) U(-30,00,-9,35) R9=M_B2_Sidewalk splatRGBA=(0,279,0,828,0,000,0,000) dRoad=+0,221m dPaved=-+0,328m decoded=concrete ok=True",
+        "Plaza largo: B(30,50,31,80) U(-30,50,-31,80) R9=M_B2_Largo splatRGBA=(0,000,1,000,0,000,0,000) dRoad=+0,500m dPaved=-+0,500m decoded=concrete ok=True",
+        "Hillside dirt embankment: B(18,00,42,00) U(-18,00,-42,00) R9=M_B2_Ground_Dirt splatRGBA=(0,000,0,000,1,000,0,000) dRoad=+0,500m dPaved=+0,500m decoded=dirt ok=True"
+    ]
+}

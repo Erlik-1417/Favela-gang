@@ -1,0 +1,109 @@
+{
+ "task": "A-STAGEB-TERRAIN-01",
+ "gates": {
+  "G1_triangles": {
+   "pass": true,
+   "total_triangles": 23170,
+   "budget": 45000,
+   "mesh_objects": 218,
+   "json_parity": true,
+   "counts_by_family": {
+    "Bananeira": 14,
+    "Capim": 150,
+    "Mangueira": 1,
+    "Mato": 26,
+    "Primavera": 5,
+    "Samambaia": 22
+   },
+   "triangles_by_family": {
+    "Bananeira": 6368,
+    "Capim": 8730,
+    "Mangueira": 1340,
+    "Mato": 2004,
+    "Primavera": 712,
+    "Samambaia": 4016
+   }
+  },
+  "G2_no_floating": {
+   "pass": true,
+   "floating_count": 0,
+   "max_ground_root_above_terrain_m": -0.0308,
+   "plaza_canopy_bottom_z": 5.869,
+   "plaza_canopy_clearance_above_largo_m": 3.245,
+   "violations": []
+  },
+  "G3_no_overlaps": {
+   "pass": true,
+   "r7_solid_overlaps": [],
+   "plaza_tree_bench_overlaps": [],
+   "stair_overlaps": [],
+   "terrain_digs_above_root": [],
+   "r7_solid_meshes_tested": 312
+  },
+  "G4_door_clearance": {
+   "pass": true,
+   "required_min_m": 0.85,
+   "observed_min_m": 1.239,
+   "doors_checked": 133,
+   "violations": []
+  },
+  "G5_walkable_corridors": {
+   "pass": true,
+   "min_street_edge_dist_below_2p1m": 0.127,
+   "min_walk_lattice_dist_below_2p1m": 0.455,
+   "min_route_waypoint_dist_below_2p1m": 1.132,
+   "route_waypoints_checked": 27,
+   "street_violations": [],
+   "lattice_violations": [],
+   "route_violations": []
+  },
+  "G6_camera_envelope": {
+   "pass": true,
+   "violations": [],
+   "note": "100% of vertices checked against unoccluded HybridCameraV2 FULL pitch range (0..55 deg, B.CAM_ZMAX=5.0m) including Plaza canopy"
+  },
+  "G7_sightlines": {
+   "pass": true,
+   "sightlines_checked": [
+    "Plaza -> NE landmark",
+    "Rua do Alto -> NE (C11)"
+   ],
+   "violations": []
+  },
+  "G8_families_and_shadows": {
+   "pass": true,
+   "primavera_count": 5,
+   "primavera_target": "5..8",
+   "shadow_policy_violations": [],
+   "colliders_in_blend": []
+  },
+  "G9_hashes_and_textures": {
+   "pass": true,
+   "r7_md5_before": "64b52aeb30456192d2152666658c2259",
+   "r7_md5_after": "64b52aeb30456192d2152666658c2259",
+   "layout_pkl_md5_before": "5d91a5b3f312043d14ba118eaffbad60",
+   "layout_pkl_md5_after": "5d91a5b3f312043d14ba118eaffbad60",
+   "foliage_blend_md5": "383302c9e2468328fb5100fec5b64440",
+   "foliage_fbx_md5": "4d2cc788ae927d4f9d60d85b023af2ce",
+   "textures": [
+    {
+     "name": "T_B3_Foliage_Atlas.png",
+     "filepath": "//..\\..\\unity\\FavelaURPTest\\Assets\\Favela\\Textures\\StageB3\\T_B3_Foliage_Atlas.png",
+     "resolved": "C:\\Users\\erlik\\Desktop\\archer\\Favela-gang-a-stageb-terrain-01\\unity\\FavelaURPTest\\Assets\\Favela\\Textures\\StageB3\\T_B3_Foliage_Atlas.png",
+     "exists": true
+    },
+    {
+     "name": "T_B3_Leaf_Banana.png",
+     "filepath": "//..\\..\\unity\\FavelaURPTest\\Assets\\Favela\\Textures\\StageB3\\T_B3_Leaf_Banana.png",
+     "resolved": "C:\\Users\\erlik\\Desktop\\archer\\Favela-gang-a-stageb-terrain-01\\unity\\FavelaURPTest\\Assets\\Favela\\Textures\\StageB3\\T_B3_Leaf_Banana.png",
+     "exists": true
+    }
+   ],
+   "missing_textures": []
+  }
+ },
+ "metrics": {
+  "elapsed_seconds": 4.9
+ },
+ "result": "PASS"
+}

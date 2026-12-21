@@ -1,0 +1,13 @@
+{
+    "passed": true,
+    "framesSampled": 4044,
+    "cameraInsideFoliageFrames": 0,
+    "cameraViewThroughFoliageFrames": 0,
+    "sceneRuntimeErrors": 0,
+    "ignoredSearchErrors": 1,
+    "minCameraToFoliageDistM": 999.0,
+    "firstFoliageViolation": "",
+    "firstRuntimeError": "",
+    "runtimeErrorLines": [],
+    "notes": []
+}

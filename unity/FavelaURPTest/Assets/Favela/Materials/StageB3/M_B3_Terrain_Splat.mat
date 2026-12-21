@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_B3_Terrain_Splat
+  m_Shader: {fileID: 4800000, guid: 6a3540ecd7fc7ca47835a2633635d1a5, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AsphaltMap:
+        m_Texture: {fileID: 2800000, guid: 4a6420339ceae674b94bd0493013dcf8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _AsphaltMask:
+        m_Texture: {fileID: 2800000, guid: bdf1909161106ea4eb2c99c1549d2515, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _AsphaltNormal:
+        m_Texture: {fileID: 2800000, guid: 6255dbed38d597a4d853f36a0652488f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ConcreteMap:
+        m_Texture: {fileID: 2800000, guid: 903c09565bb4c3d4896cc9cd4c4c2de8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ConcreteMask:
+        m_Texture: {fileID: 2800000, guid: 9c1727b655f364b45b98a171714a851b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ConcreteNormal:
+        m_Texture: {fileID: 2800000, guid: d5867fc114d83e34f94c2ae81aa8a525, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DirtMap:
+        m_Texture: {fileID: 2800000, guid: 04d1687c2edd87d4baed85336a69ca87, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DirtMask:
+        m_Texture: {fileID: 2800000, guid: 3a55a23d819c7a7498aa32c1f160491d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DirtNormal:
+        m_Texture: {fileID: 2800000, guid: eb0a96df9ec3cda4b8bfe2aae28c2458, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassMap:
+        m_Texture: {fileID: 2800000, guid: c8aab67d2efb917419158ec6b97d3fe1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SplatMap:
+        m_Texture: {fileID: 2800000, guid: 1b80a56ef57281f419a05488853dda46, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AsphaltBump: 1
+    - _AsphaltSmoothness: 1
+    - _AsphaltTile: 0.33333
+    - _ConcreteBump: 1
+    - _ConcreteSmoothness: 1
+    - _ConcreteTile: 0.33333
+    - _DirtBump: 1
+    - _DirtSmoothness: 1
+    - _DirtTile: 0.5
+    - _DustAmount: 0.42
+    - _EdgeNoiseAmp: 0.085
+    - _EdgeNoiseScale: 3.2
+    - _EdgeSoftness: 0.018
+    - _GrassBreakup: 0.55
+    - _GrassDryAmount: 0.25
+    - _GrassSmoothness: 0.12
+    - _GrassTile: 0.6
+    - _GutterDarken: 0.32
+    - _MacroScale: 0.16
+    - _MacroVariationStrength: 0.08
+    - _RoadEdgeNoiseAmp: 0.022
+    - _SoilCrumb: 0.16
+    - _SplatCodeSpan: 1
+    m_Colors:
+    - _AsphaltTint: {r: 1, g: 1, b: 1, a: 1}
+    - _ConcreteTint: {r: 1.0483, g: 1.0307, b: 0.9922, a: 1}
+    - _DirtTint: {r: 1.24, g: 1.24, b: 1.24, a: 1}
+    - _DustColor: {r: 0.72, g: 0.64, b: 0.52, a: 1}
+    - _GrassDryColor: {r: 0.62, g: 0.56, b: 0.4, a: 1}
+    - _GrassTint: {r: 0.95, g: 0.95, b: 0.91, a: 1}
+    - _SplatTransform: {r: -0.016666668, g: -0.016666668, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

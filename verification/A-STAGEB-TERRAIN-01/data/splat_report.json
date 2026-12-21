@@ -1,0 +1,46 @@
+{
+ "task": "A-STAGEB-TERRAIN-01",
+ "resolution": 1024,
+ "texel_m": 0.05859375,
+ "distance_code_span_m": 1.0,
+ "road_sidewalk_line_m": -0.55,
+ "layout_pkl_md5_before": "5d91a5b3f312043d14ba118eaffbad60",
+ "exactness_vs_material_at_v2": {
+  "points": 3000,
+  "category_mismatches": 0,
+  "max_field_abs_err_m": 1.7763568394002505e-15
+ },
+ "door_points_masked": 133,
+ "r7_face_id_agreement": {
+  "cells": 159999,
+  "mismatched": 0,
+  "mismatch_pct": 0.0,
+  "mismatch_max_dist_to_analytic_boundary_m": 0.0,
+  "mismatch_p99_dist_m": 0.0,
+  "note": "R7 assigns per-face IDs from the field at the 0.15 m face centre; mismatches must sit on the analytic boundary band"
+ },
+ "paved_edge_reconstruction": {
+  "samples_within_0.4m_of_edge": 2945,
+  "decoded_vs_exact_distance_mean_abs_mm": 0.71,
+  "p99_mm": 2.16,
+  "classification_flips_pct": 0.102
+ },
+ "output": {
+  "path": "unity/FavelaURPTest/Assets/Favela/Textures/StageB3/T_B3_TerrainSplatMap.png",
+  "bytes": 813635,
+  "md5": "3c7ecc908bbb21efe2212eb0f6d6e4f8"
+ },
+ "coverage": {
+  "road_texels_pct": 4.5712,
+  "paved_texels_pct": 22.0342,
+  "grass_mean_on_soil": 0.2058,
+  "grass_gt_0p5_pct_of_soil": 19.3063,
+  "grass_on_paving_max": 0.0,
+  "grass_under_cover_max": 0.0,
+  "grass_at_doors_max": 0.0,
+  "grass_on_stairs_max": 0.0,
+  "wear_mean": 0.0431
+ },
+ "layout_pkl_md5_after": "5d91a5b3f312043d14ba118eaffbad60",
+ "passed": true
+}
