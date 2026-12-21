@@ -1,0 +1,2494 @@
+{
+ "task": "A-STAGEB-TERRAIN-01",
+ "version": "favela_stageb3_foliage_r1",
+ "seed": 1630,
+ "fbx": "export/favela_stageb3_foliage_r1.fbx",
+ "blend": "blend/active/favela_stageb3_foliage_r1.blend",
+ "r7_md5": "64b52aeb30456192d2152666658c2259",
+ "counts": {
+  "Mangueira": 1,
+  "Primavera": 5,
+  "Bananeira": 14,
+  "Mato": 26,
+  "Samambaia": 22,
+  "Capim": 150
+ },
+ "triangles": {
+  "Bananeira": 6368,
+  "Mato": 2004,
+  "Samambaia": 4016,
+  "Capim": 8730,
+  "Primavera": 712,
+  "Mangueira": 1340
+ },
+ "triangles_total": 23170,
+ "triangle_budget": 45000,
+ "rejections": {
+  "Bananeira:camera_envelope": 718,
+  "Bananeira:door_clearance": 26,
+  "Bananeira:route_waypoint_intrusion": 16,
+  "Bananeira:solid_overlap": 794,
+  "Bananeira:stairs_overlap": 2,
+  "Bananeira:terrain_dig": 72,
+  "Bananeira:walkable_point_intrusion": 60,
+  "Bananeira:walkable_street_intrusion": 97,
+  "Capim:camera_envelope": 88,
+  "Capim:door_clearance": 3,
+  "Capim:route_waypoint_intrusion": 4,
+  "Capim:solid_overlap": 16,
+  "Capim:walkable_point_intrusion": 11,
+  "Capim:walkable_street_intrusion": 2,
+  "Mato:camera_envelope": 49,
+  "Mato:route_waypoint_intrusion": 1,
+  "Mato:solid_overlap": 81,
+  "Mato:terrain_dig": 104,
+  "Mato:walkable_point_intrusion": 1,
+  "Mato:walkable_street_intrusion": 4,
+  "Primavera:camera_envelope": 19,
+  "Primavera:pre_covered_root": 4,
+  "Primavera:pre_door": 2,
+  "Primavera:pre_not_drop_side": 50,
+  "Primavera:solid_overlap": 16,
+  "Primavera:wall_segments": 44,
+  "Samambaia:camera_envelope": 34,
+  "Samambaia:route_waypoint_intrusion": 2,
+  "Samambaia:solid_overlap": 118,
+  "Samambaia:stairs_overlap": 1,
+  "Samambaia:terrain_dig": 89,
+  "Samambaia:walkable_point_intrusion": 3,
+  "Samambaia:walkable_street_intrusion": 8
+ },
+ "materials": {
+  "M_B3_Foliage_Banana": {
+   "color": "#5f7a3a",
+   "texture": "T_B3_Leaf_Banana.png"
+  },
+  "M_B3_Foliage_BananaStem": {
+   "color": "#7d8150",
+   "texture": null
+  },
+  "M_B3_Foliage_Atlas": {
+   "color": "#5b7340",
+   "texture": "T_B3_Foliage_Atlas.png"
+  },
+  "M_B3_Foliage_Grass": {
+   "color": "#66773e",
+   "texture": null
+  },
+  "M_B3_Foliage_GrassDry": {
+   "color": "#8c8452",
+   "texture": null
+  },
+  "M_B3_Foliage_Wood": {
+   "color": "#6b5644",
+   "texture": null
+  }
+ },
+ "shadow_casting_off_families": [
+  "Capim"
+ ],
+ "colliders": 0,
+ "objects": [
+  {
+   "name": "B3_Mangueira_Plaza_Canopy",
+   "family": "Mangueira",
+   "cast_shadows": true,
+   "tris": 1340,
+   "root_blender": [
+    28.0,
+    32.0,
+    6.054
+   ]
+  },
+  {
+   "name": "B3_Primavera_001",
+   "family": "Primavera",
+   "cast_shadows": true,
+   "tris": 164,
+   "root_blender": [
+    2.253,
+    32.524,
+    3.913
+   ]
+  },
+  {
+   "name": "B3_Primavera_002",
+   "family": "Primavera",
+   "cast_shadows": true,
+   "tris": 96,
+   "root_blender": [
+    31.089,
+    38.363,
+    3.187
+   ]
+  },
+  {
+   "name": "B3_Primavera_003",
+   "family": "Primavera",
+   "cast_shadows": true,
+   "tris": 164,
+   "root_blender": [
+    14.834,
+    49.461,
+    5.636
+   ]
+  },
+  {
+   "name": "B3_Primavera_004",
+   "family": "Primavera",
+   "cast_shadows": true,
+   "tris": 144,
+   "root_blender": [
+    50.229,
+    44.336,
+    5.018
+   ]
+  },
+  {
+   "name": "B3_Primavera_005",
+   "family": "Primavera",
+   "cast_shadows": true,
+   "tris": 144,
+   "root_blender": [
+    7.073,
+    32.679,
+    3.878
+   ]
+  },
+  {
+   "name": "B3_Bananeira_001",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 304,
+   "root_blender": [
+    16.036,
+    52.142,
+    4.801
+   ]
+  },
+  {
+   "name": "B3_Bananeira_002",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 608,
+   "root_blender": [
+    17.823,
+    41.314,
+    3.871
+   ]
+  },
+  {
+   "name": "B3_Bananeira_003",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 512,
+   "root_blender": [
+    12.414,
+    55.732,
+    4.759
+   ]
+  },
+  {
+   "name": "B3_Bananeira_004",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 1008,
+   "root_blender": [
+    1.054,
+    33.362,
+    4.007
+   ]
+  },
+  {
+   "name": "B3_Bananeira_005",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 544,
+   "root_blender": [
+    48.274,
+    45.218,
+    5.083
+   ]
+  },
+  {
+   "name": "B3_Bananeira_006",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 272,
+   "root_blender": [
+    0.685,
+    56.804,
+    4.854
+   ]
+  },
+  {
+   "name": "B3_Bananeira_007",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 240,
+   "root_blender": [
+    59.161,
+    46.906,
+    5.316
+   ]
+  },
+  {
+   "name": "B3_Bananeira_008",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 608,
+   "root_blender": [
+    57.533,
+    58.261,
+    6.413
+   ]
+  },
+  {
+   "name": "B3_Bananeira_009",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 240,
+   "root_blender": [
+    15.748,
+    59.341,
+    4.988
+   ]
+  },
+  {
+   "name": "B3_Bananeira_010",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 272,
+   "root_blender": [
+    57.929,
+    3.304,
+    0.331
+   ]
+  },
+  {
+   "name": "B3_Bananeira_011",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 640,
+   "root_blender": [
+    58.082,
+    35.263,
+    2.63
+   ]
+  },
+  {
+   "name": "B3_Bananeira_012",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 544,
+   "root_blender": [
+    33.298,
+    47.939,
+    3.75
+   ]
+  },
+  {
+   "name": "B3_Bananeira_013",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 240,
+   "root_blender": [
+    35.518,
+    0.709,
+    -0.362
+   ]
+  },
+  {
+   "name": "B3_Bananeira_014",
+   "family": "Bananeira",
+   "cast_shadows": true,
+   "tris": 336,
+   "root_blender": [
+    0.799,
+    39.458,
+    4.614
+   ]
+  },
+  {
+   "name": "B3_Mato_001",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 64,
+   "root_blender": [
+    46.421,
+    48.409,
+    4.088
+   ]
+  },
+  {
+   "name": "B3_Mato_002",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 84,
+   "root_blender": [
+    3.151,
+    56.518,
+    4.974
+   ]
+  },
+  {
+   "name": "B3_Mato_003",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 84,
+   "root_blender": [
+    19.39,
+    45.515,
+    3.664
+   ]
+  },
+  {
+   "name": "B3_Mato_004",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 80,
+   "root_blender": [
+    17.831,
+    50.095,
+    4.179
+   ]
+  },
+  {
+   "name": "B3_Mato_005",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 64,
+   "root_blender": [
+    8.196,
+    31.746,
+    3.266
+   ]
+  },
+  {
+   "name": "B3_Mato_006",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 72,
+   "root_blender": [
+    14.841,
+    48.506,
+    5.534
+   ]
+  },
+  {
+   "name": "B3_Mato_007",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 76,
+   "root_blender": [
+    11.608,
+    50.817,
+    5.81
+   ]
+  },
+  {
+   "name": "B3_Mato_008",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 76,
+   "root_blender": [
+    4.962,
+    29.01,
+    2.008
+   ]
+  },
+  {
+   "name": "B3_Mato_009",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 72,
+   "root_blender": [
+    0.928,
+    52.882,
+    5.959
+   ]
+  },
+  {
+   "name": "B3_Mato_010",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 64,
+   "root_blender": [
+    51.81,
+    44.565,
+    5.041
+   ]
+  },
+  {
+   "name": "B3_Mato_011",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 88,
+   "root_blender": [
+    3.801,
+    33.174,
+    3.944
+   ]
+  },
+  {
+   "name": "B3_Mato_012",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 84,
+   "root_blender": [
+    44.641,
+    43.517,
+    3.511
+   ]
+  },
+  {
+   "name": "B3_Mato_013",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 72,
+   "root_blender": [
+    50.764,
+    59.235,
+    6.397
+   ]
+  },
+  {
+   "name": "B3_Mato_014",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 80,
+   "root_blender": [
+    3.531,
+    29.334,
+    2.095
+   ]
+  },
+  {
+   "name": "B3_Mato_015",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 88,
+   "root_blender": [
+    29.701,
+    37.696,
+    3.138
+   ]
+  },
+  {
+   "name": "B3_Mato_016",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 84,
+   "root_blender": [
+    14.207,
+    53.947,
+    4.696
+   ]
+  },
+  {
+   "name": "B3_Mato_017",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 88,
+   "root_blender": [
+    56.167,
+    45.391,
+    5.147
+   ]
+  },
+  {
+   "name": "B3_Mato_018",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 76,
+   "root_blender": [
+    17.026,
+    37.387,
+    2.918
+   ]
+  },
+  {
+   "name": "B3_Mato_019",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 80,
+   "root_blender": [
+    9.887,
+    56.116,
+    4.865
+   ]
+  },
+  {
+   "name": "B3_Mato_020",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 76,
+   "root_blender": [
+    58.129,
+    44.45,
+    5.044
+   ]
+  },
+  {
+   "name": "B3_Mato_021",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 72,
+   "root_blender": [
+    4.429,
+    56.025,
+    5.247
+   ]
+  },
+  {
+   "name": "B3_Mato_022",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 72,
+   "root_blender": [
+    13.445,
+    50.65,
+    5.768
+   ]
+  },
+  {
+   "name": "B3_Mato_023",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 64,
+   "root_blender": [
+    10.721,
+    31.426,
+    2.258
+   ]
+  },
+  {
+   "name": "B3_Mato_024",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 88,
+   "root_blender": [
+    51.435,
+    41.132,
+    3.246
+   ]
+  },
+  {
+   "name": "B3_Mato_025",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 88,
+   "root_blender": [
+    12.538,
+    53.334,
+    5.528
+   ]
+  },
+  {
+   "name": "B3_Mato_026",
+   "family": "Mato",
+   "cast_shadows": true,
+   "tris": 68,
+   "root_blender": [
+    27.964,
+    37.395,
+    3.105
+   ]
+  },
+  {
+   "name": "B3_Samambaia_001",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 160,
+   "root_blender": [
+    48.409,
+    41.871,
+    3.441
+   ]
+  },
+  {
+   "name": "B3_Samambaia_002",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 208,
+   "root_blender": [
+    17.558,
+    38.879,
+    3.235
+   ]
+  },
+  {
+   "name": "B3_Samambaia_003",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 176,
+   "root_blender": [
+    8.747,
+    55.736,
+    5.305
+   ]
+  },
+  {
+   "name": "B3_Samambaia_004",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 208,
+   "root_blender": [
+    18.65,
+    48.208,
+    4.106
+   ]
+  },
+  {
+   "name": "B3_Samambaia_005",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 192,
+   "root_blender": [
+    50.916,
+    44.584,
+    5.039
+   ]
+  },
+  {
+   "name": "B3_Samambaia_006",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 176,
+   "root_blender": [
+    4.38,
+    52.552,
+    5.985
+   ]
+  },
+  {
+   "name": "B3_Samambaia_007",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 160,
+   "root_blender": [
+    8.484,
+    30.72,
+    2.461
+   ]
+  },
+  {
+   "name": "B3_Samambaia_008",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 176,
+   "root_blender": [
+    10.716,
+    51.995,
+    5.936
+   ]
+  },
+  {
+   "name": "B3_Samambaia_009",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 176,
+   "root_blender": [
+    56.622,
+    44.471,
+    5.046
+   ]
+  },
+  {
+   "name": "B3_Samambaia_010",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 160,
+   "root_blender": [
+    28.53,
+    38.072,
+    3.154
+   ]
+  },
+  {
+   "name": "B3_Samambaia_011",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 160,
+   "root_blender": [
+    3.171,
+    55.504,
+    5.577
+   ]
+  },
+  {
+   "name": "B3_Samambaia_012",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 192,
+   "root_blender": [
+    13.859,
+    49.25,
+    5.623
+   ]
+  },
+  {
+   "name": "B3_Samambaia_013",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 160,
+   "root_blender": [
+    46.936,
+    47.515,
+    4.459
+   ]
+  },
+  {
+   "name": "B3_Samambaia_014",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 160,
+   "root_blender": [
+    18.131,
+    44.013,
+    4.174
+   ]
+  },
+  {
+   "name": "B3_Samambaia_015",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 176,
+   "root_blender": [
+    50.942,
+    57.5,
+    6.259
+   ]
+  },
+  {
+   "name": "B3_Samambaia_016",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 208,
+   "root_blender": [
+    19.057,
+    14.659,
+    1.374
+   ]
+  },
+  {
+   "name": "B3_Samambaia_017",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 208,
+   "root_blender": [
+    45.277,
+    42.205,
+    3.364
+   ]
+  },
+  {
+   "name": "B3_Samambaia_018",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 176,
+   "root_blender": [
+    9.879,
+    31.934,
+    2.86
+   ]
+  },
+  {
+   "name": "B3_Samambaia_019",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 160,
+   "root_blender": [
+    22.125,
+    32.835,
+    2.61
+   ]
+  },
+  {
+   "name": "B3_Samambaia_020",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 224,
+   "root_blender": [
+    56.653,
+    37.327,
+    2.851
+   ]
+  },
+  {
+   "name": "B3_Samambaia_021",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 224,
+   "root_blender": [
+    19.287,
+    38.593,
+    3.081
+   ]
+  },
+  {
+   "name": "B3_Samambaia_022",
+   "family": "Samambaia",
+   "cast_shadows": true,
+   "tris": 176,
+   "root_blender": [
+    41.242,
+    30.404,
+    2.521
+   ]
+  },
+  {
+   "name": "B3_Capim_001",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    32.03,
+    38.019,
+    3.167
+   ]
+  },
+  {
+   "name": "B3_Capim_002",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    31.31,
+    37.9,
+    3.158
+   ]
+  },
+  {
+   "name": "B3_Capim_003",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    39.261,
+    45.486,
+    3.626
+   ]
+  },
+  {
+   "name": "B3_Capim_004",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    39.334,
+    46.868,
+    3.719
+   ]
+  },
+  {
+   "name": "B3_Capim_005",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    52.696,
+    13.542,
+    0.983
+   ]
+  },
+  {
+   "name": "B3_Capim_006",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    1.374,
+    17.01,
+    1.209
+   ]
+  },
+  {
+   "name": "B3_Capim_007",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    8.676,
+    41.467,
+    4.808
+   ]
+  },
+  {
+   "name": "B3_Capim_008",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    19.063,
+    37.35,
+    2.967
+   ]
+  },
+  {
+   "name": "B3_Capim_009",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    57.799,
+    20.54,
+    1.401
+   ]
+  },
+  {
+   "name": "B3_Capim_010",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    8.824,
+    58.378,
+    5.021
+   ]
+  },
+  {
+   "name": "B3_Capim_011",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    51.143,
+    23.635,
+    1.683
+   ]
+  },
+  {
+   "name": "B3_Capim_012",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    25.601,
+    5.913,
+    0.194
+   ]
+  },
+  {
+   "name": "B3_Capim_013",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    8.161,
+    55.446,
+    5.497
+   ]
+  },
+  {
+   "name": "B3_Capim_014",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    46.517,
+    2.119,
+    0.026
+   ]
+  },
+  {
+   "name": "B3_Capim_015",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    6.356,
+    43.268,
+    5.011
+   ]
+  },
+  {
+   "name": "B3_Capim_016",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    58.123,
+    14.109,
+    1.02
+   ]
+  },
+  {
+   "name": "B3_Capim_017",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    8.529,
+    28.441,
+    1.983
+   ]
+  },
+  {
+   "name": "B3_Capim_018",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    7.082,
+    27.872,
+    1.935
+   ]
+  },
+  {
+   "name": "B3_Capim_019",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    52.642,
+    29.008,
+    2.085
+   ]
+  },
+  {
+   "name": "B3_Capim_020",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    3.519,
+    12.481,
+    0.919
+   ]
+  },
+  {
+   "name": "B3_Capim_021",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    8.604,
+    57.671,
+    4.964
+   ]
+  },
+  {
+   "name": "B3_Capim_022",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    35.322,
+    33.993,
+    2.899
+   ]
+  },
+  {
+   "name": "B3_Capim_023",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    12.251,
+    48.138,
+    5.529
+   ]
+  },
+  {
+   "name": "B3_Capim_024",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    5.691,
+    27.78,
+    1.935
+   ]
+  },
+  {
+   "name": "B3_Capim_025",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    11.287,
+    48.749,
+    5.601
+   ]
+  },
+  {
+   "name": "B3_Capim_026",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    39.694,
+    33.13,
+    2.774
+   ]
+  },
+  {
+   "name": "B3_Capim_027",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    57.097,
+    8.211,
+    0.669
+   ]
+  },
+  {
+   "name": "B3_Capim_028",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    25.591,
+    33.865,
+    2.819
+   ]
+  },
+  {
+   "name": "B3_Capim_029",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    16.611,
+    15.458,
+    1.114
+   ]
+  },
+  {
+   "name": "B3_Capim_030",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    9.321,
+    36.443,
+    4.257
+   ]
+  },
+  {
+   "name": "B3_Capim_031",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    51.101,
+    40.739,
+    3.244
+   ]
+  },
+  {
+   "name": "B3_Capim_032",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    7.977,
+    25.482,
+    1.744
+   ]
+  },
+  {
+   "name": "B3_Capim_033",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    21.211,
+    45.779,
+    3.696
+   ]
+  },
+  {
+   "name": "B3_Capim_034",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    40.342,
+    39.441,
+    3.218
+   ]
+  },
+  {
+   "name": "B3_Capim_035",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    5.233,
+    13.562,
+    0.987
+   ]
+  },
+  {
+   "name": "B3_Capim_036",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    33.55,
+    34.379,
+    2.934
+   ]
+  },
+  {
+   "name": "B3_Capim_037",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    4.328,
+    23.869,
+    1.645
+   ]
+  },
+  {
+   "name": "B3_Capim_038",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    46.644,
+    56.061,
+    4.57
+   ]
+  },
+  {
+   "name": "B3_Capim_039",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    50.194,
+    2.841,
+    0.189
+   ]
+  },
+  {
+   "name": "B3_Capim_040",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    20.003,
+    50.195,
+    4.088
+   ]
+  },
+  {
+   "name": "B3_Capim_041",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    50.757,
+    24.512,
+    1.759
+   ]
+  },
+  {
+   "name": "B3_Capim_042",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    40.444,
+    22.066,
+    1.449
+   ]
+  },
+  {
+   "name": "B3_Capim_043",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    41.2,
+    50.774,
+    4.03
+   ]
+  },
+  {
+   "name": "B3_Capim_044",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    36.374,
+    34.582,
+    2.93
+   ]
+  },
+  {
+   "name": "B3_Capim_045",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    24.289,
+    48.114,
+    3.836
+   ]
+  },
+  {
+   "name": "B3_Capim_046",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    53.041,
+    21.656,
+    1.508
+   ]
+  },
+  {
+   "name": "B3_Capim_047",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    27.857,
+    29.547,
+    2.329
+   ]
+  },
+  {
+   "name": "B3_Capim_048",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    48.73,
+    32.265,
+    2.466
+   ]
+  },
+  {
+   "name": "B3_Capim_049",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    35.849,
+    8.334,
+    0.379
+   ]
+  },
+  {
+   "name": "B3_Capim_050",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    42.908,
+    56.346,
+    4.525
+   ]
+  },
+  {
+   "name": "B3_Capim_051",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    16.032,
+    13.382,
+    0.965
+   ]
+  },
+  {
+   "name": "B3_Capim_052",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    43.534,
+    53.341,
+    4.292
+   ]
+  },
+  {
+   "name": "B3_Capim_053",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    8.051,
+    56.044,
+    5.145
+   ]
+  },
+  {
+   "name": "B3_Capim_054",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    9.419,
+    52.682,
+    6.013
+   ]
+  },
+  {
+   "name": "B3_Capim_055",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    19.251,
+    33.683,
+    2.649
+   ]
+  },
+  {
+   "name": "B3_Capim_056",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    0.731,
+    12.978,
+    0.941
+   ]
+  },
+  {
+   "name": "B3_Capim_057",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    21.653,
+    44.501,
+    3.589
+   ]
+  },
+  {
+   "name": "B3_Capim_058",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    25.3,
+    3.413,
+    -0.032
+   ]
+  },
+  {
+   "name": "B3_Capim_059",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    16.36,
+    14.72,
+    1.061
+   ]
+  },
+  {
+   "name": "B3_Capim_060",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    50.807,
+    6.373,
+    0.476
+   ]
+  },
+  {
+   "name": "B3_Capim_061",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    58.467,
+    29.718,
+    2.094
+   ]
+  },
+  {
+   "name": "B3_Capim_062",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    44.256,
+    34.949,
+    2.813
+   ]
+  },
+  {
+   "name": "B3_Capim_063",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    26.1,
+    3.749,
+    -0.019
+   ]
+  },
+  {
+   "name": "B3_Capim_064",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    43.345,
+    55.987,
+    4.507
+   ]
+  },
+  {
+   "name": "B3_Capim_065",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    41.496,
+    42.063,
+    3.397
+   ]
+  },
+  {
+   "name": "B3_Capim_066",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    37.403,
+    34.646,
+    2.923
+   ]
+  },
+  {
+   "name": "B3_Capim_067",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    39.849,
+    37.941,
+    3.119
+   ]
+  },
+  {
+   "name": "B3_Capim_068",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    6.908,
+    13.117,
+    0.963
+   ]
+  },
+  {
+   "name": "B3_Capim_069",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    4.28,
+    56.688,
+    4.89
+   ]
+  },
+  {
+   "name": "B3_Capim_070",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    42.43,
+    26.103,
+    2.122
+   ]
+  },
+  {
+   "name": "B3_Capim_071",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    30.387,
+    37.921,
+    3.156
+   ]
+  },
+  {
+   "name": "B3_Capim_072",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    54.446,
+    36.92,
+    2.82
+   ]
+  },
+  {
+   "name": "B3_Capim_073",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    23.188,
+    40.378,
+    3.268
+   ]
+  },
+  {
+   "name": "B3_Capim_074",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    22.317,
+    39.322,
+    3.179
+   ]
+  },
+  {
+   "name": "B3_Capim_075",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    40.475,
+    29.283,
+    2.433
+   ]
+  },
+  {
+   "name": "B3_Capim_076",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    51.977,
+    23.762,
+    1.676
+   ]
+  },
+  {
+   "name": "B3_Capim_077",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    42.692,
+    58.918,
+    4.739
+   ]
+  },
+  {
+   "name": "B3_Capim_078",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    58.611,
+    13.141,
+    0.964
+   ]
+  },
+  {
+   "name": "B3_Capim_079",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    58.6,
+    14.088,
+    1.019
+   ]
+  },
+  {
+   "name": "B3_Capim_080",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    7.002,
+    24.859,
+    1.698
+   ]
+  },
+  {
+   "name": "B3_Capim_081",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    58.041,
+    53.148,
+    5.963
+   ]
+  },
+  {
+   "name": "B3_Capim_082",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    44.668,
+    48.374,
+    3.911
+   ]
+  },
+  {
+   "name": "B3_Capim_083",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    17.263,
+    36.244,
+    2.834
+   ]
+  },
+  {
+   "name": "B3_Capim_084",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    57.187,
+    26.691,
+    1.84
+   ]
+  },
+  {
+   "name": "B3_Capim_085",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    2.048,
+    16.702,
+    1.185
+   ]
+  },
+  {
+   "name": "B3_Capim_086",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    18.21,
+    12.76,
+    0.942
+   ]
+  },
+  {
+   "name": "B3_Capim_087",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    34.116,
+    29.708,
+    2.328
+   ]
+  },
+  {
+   "name": "B3_Capim_088",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    39.171,
+    33.194,
+    2.787
+   ]
+  },
+  {
+   "name": "B3_Capim_089",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    22.415,
+    40.385,
+    3.263
+   ]
+  },
+  {
+   "name": "B3_Capim_090",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    54.37,
+    37.665,
+    2.899
+   ]
+  },
+  {
+   "name": "B3_Capim_091",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    42.491,
+    31.887,
+    2.609
+   ]
+  },
+  {
+   "name": "B3_Capim_092",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    4.741,
+    51.978,
+    5.933
+   ]
+  },
+  {
+   "name": "B3_Capim_093",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    39.294,
+    37.339,
+    3.084
+   ]
+  },
+  {
+   "name": "B3_Capim_094",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    5.156,
+    51.267,
+    5.867
+   ]
+  },
+  {
+   "name": "B3_Capim_095",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    50.589,
+    11.776,
+    0.93
+   ]
+  },
+  {
+   "name": "B3_Capim_096",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    58.008,
+    30.688,
+    2.181
+   ]
+  },
+  {
+   "name": "B3_Capim_097",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    45.45,
+    27.955,
+    2.19
+   ]
+  },
+  {
+   "name": "B3_Capim_098",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    7.089,
+    43.115,
+    4.994
+   ]
+  },
+  {
+   "name": "B3_Capim_099",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    11.783,
+    27.43,
+    1.928
+   ]
+  },
+  {
+   "name": "B3_Capim_100",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    54.109,
+    38.047,
+    2.942
+   ]
+  },
+  {
+   "name": "B3_Capim_101",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    43.485,
+    54.067,
+    4.351
+   ]
+  },
+  {
+   "name": "B3_Capim_102",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    26.947,
+    37.139,
+    3.076
+   ]
+  },
+  {
+   "name": "B3_Capim_103",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    58.092,
+    16.01,
+    1.129
+   ]
+  },
+  {
+   "name": "B3_Capim_104",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    8.297,
+    43.936,
+    5.086
+   ]
+  },
+  {
+   "name": "B3_Capim_105",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    0.684,
+    28.713,
+    2.096
+   ]
+  },
+  {
+   "name": "B3_Capim_106",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    44.036,
+    48.151,
+    3.881
+   ]
+  },
+  {
+   "name": "B3_Capim_107",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    37.084,
+    34.295,
+    2.902
+   ]
+  },
+  {
+   "name": "B3_Capim_108",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    48.747,
+    38.051,
+    3.001
+   ]
+  },
+  {
+   "name": "B3_Capim_109",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    52.658,
+    20.775,
+    1.452
+   ]
+  },
+  {
+   "name": "B3_Capim_110",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    44.466,
+    40.356,
+    3.253
+   ]
+  },
+  {
+   "name": "B3_Capim_111",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    4.618,
+    57.267,
+    4.913
+   ]
+  },
+  {
+   "name": "B3_Capim_112",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    0.924,
+    16.513,
+    1.179
+   ]
+  },
+  {
+   "name": "B3_Capim_113",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    50.805,
+    25.951,
+    1.871
+   ]
+  },
+  {
+   "name": "B3_Capim_114",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    25.705,
+    2.052,
+    -0.164
+   ]
+  },
+  {
+   "name": "B3_Capim_115",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    39.503,
+    38.555,
+    3.165
+   ]
+  },
+  {
+   "name": "B3_Capim_116",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    17.287,
+    15.237,
+    1.1
+   ]
+  },
+  {
+   "name": "B3_Capim_117",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    40.482,
+    40.95,
+    3.322
+   ]
+  },
+  {
+   "name": "B3_Capim_118",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    40.586,
+    30.094,
+    2.493
+   ]
+  },
+  {
+   "name": "B3_Capim_119",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    9.825,
+    15.731,
+    1.114
+   ]
+  },
+  {
+   "name": "B3_Capim_120",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    8.932,
+    24.854,
+    1.699
+   ]
+  },
+  {
+   "name": "B3_Capim_121",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    11.947,
+    41.157,
+    4.779
+   ]
+  },
+  {
+   "name": "B3_Capim_122",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    40.525,
+    21.465,
+    1.129
+   ]
+  },
+  {
+   "name": "B3_Capim_123",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    8.549,
+    42.322,
+    4.905
+   ]
+  },
+  {
+   "name": "B3_Capim_124",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    0.947,
+    23.159,
+    1.646
+   ]
+  },
+  {
+   "name": "B3_Capim_125",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    56.204,
+    23.617,
+    1.613
+   ]
+  },
+  {
+   "name": "B3_Capim_126",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    7.731,
+    28.072,
+    1.951
+   ]
+  },
+  {
+   "name": "B3_Capim_127",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    41.877,
+    31.913,
+    2.627
+   ]
+  },
+  {
+   "name": "B3_Capim_128",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    15.778,
+    26.762,
+    1.956
+   ]
+  },
+  {
+   "name": "B3_Capim_129",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    29.059,
+    37.261,
+    3.106
+   ]
+  },
+  {
+   "name": "B3_Capim_130",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    28.486,
+    6.811,
+    0.236
+   ]
+  },
+  {
+   "name": "B3_Capim_131",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    4.471,
+    27.141,
+    1.895
+   ]
+  },
+  {
+   "name": "B3_Capim_132",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    4.882,
+    58.254,
+    4.997
+   ]
+  },
+  {
+   "name": "B3_Capim_133",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    36.241,
+    7.365,
+    0.281
+   ]
+  },
+  {
+   "name": "B3_Capim_134",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    10.925,
+    11.899,
+    0.887
+   ]
+  },
+  {
+   "name": "B3_Capim_135",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    8.84,
+    45.085,
+    5.215
+   ]
+  },
+  {
+   "name": "B3_Capim_136",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    1.724,
+    27.926,
+    2.006
+   ]
+  },
+  {
+   "name": "B3_Capim_137",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    5.836,
+    24.314,
+    1.664
+   ]
+  },
+  {
+   "name": "B3_Capim_138",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    8.907,
+    12.137,
+    0.906
+   ]
+  },
+  {
+   "name": "B3_Capim_139",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 50,
+   "root_blender": [
+    39.388,
+    28.387,
+    2.364
+   ]
+  },
+  {
+   "name": "B3_Capim_140",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    35.655,
+    30.984,
+    2.404
+   ]
+  },
+  {
+   "name": "B3_Capim_141",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    46.49,
+    55.363,
+    4.527
+   ]
+  },
+  {
+   "name": "B3_Capim_142",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    42.131,
+    26.69,
+    2.182
+   ]
+  },
+  {
+   "name": "B3_Capim_143",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    2.664,
+    27.328,
+    1.938
+   ]
+  },
+  {
+   "name": "B3_Capim_144",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 55,
+   "root_blender": [
+    49.086,
+    32.695,
+    2.496
+   ]
+  },
+  {
+   "name": "B3_Capim_145",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 45,
+   "root_blender": [
+    45.382,
+    48.752,
+    3.957
+   ]
+  },
+  {
+   "name": "B3_Capim_146",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    42.685,
+    46.389,
+    3.723
+   ]
+  },
+  {
+   "name": "B3_Capim_147",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 65,
+   "root_blender": [
+    42.381,
+    31.386,
+    2.571
+   ]
+  },
+  {
+   "name": "B3_Capim_148",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 60,
+   "root_blender": [
+    52.313,
+    41.614,
+    3.554
+   ]
+  },
+  {
+   "name": "B3_Capim_149",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    29.807,
+    8.619,
+    0.41
+   ]
+  },
+  {
+   "name": "B3_Capim_150",
+   "family": "Capim",
+   "cast_shadows": false,
+   "tris": 70,
+   "root_blender": [
+    8.227,
+    45.263,
+    5.235
+   ]
+  }
+ ],
+ "blend_md5": "383302c9e2468328fb5100fec5b64440",
+ "fbx_md5": "4d2cc788ae927d4f9d60d85b023af2ce",
+ "generator_seconds": 29.1
+}

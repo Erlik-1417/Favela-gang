@@ -1,0 +1,11 @@
+C01_rua_principal_wide R10: eye B(6,00,10,90,2,62) target B(44,00,13,00,6,95) fov 60; mean luma 92,6, clipped 0,00%, crushed 0,02%, editor render 12,5 ms/frame (batchmode CPU wall)
+C02_plaza_uphill_vista R10: eye B(35,50,27,00,10,05) target B(30,00,62,00,20,00) fov 60; mean luma 93,1, clipped 0,00%, crushed 0,17%, editor render 8,0 ms/frame (batchmode CPU wall)
+C04_f02_rua_s6_balcony R10: eye B(61,60,28,10,2,79) target B(49,00,29,60,6,64) fov 60; mean luma 68,0, clipped 0,00%, crushed 0,12%, editor render 10,9 ms/frame (batchmode CPU wall)
+C07_south_downhill_vista R10: eye B(27,00,12,00,3,92) target B(27,00,-150,00,-32,00) fov 60; mean luma 55,1, clipped 0,00%, crushed 2,32%, editor render 8,2 ms/frame (batchmode CPU wall)
+C08_aerial_360_context R10: eye B(-45,00,-55,00,85,00) target B(32,00,35,00,6,00) fov 60; mean luma 98,8, clipped 0,00%, crushed 0,00%, editor render 7,7 ms/frame (batchmode CPU wall)
+C09_home_v10_vs_neighbors R10: eye B(33,00,11,60,4,17) target B(22,00,22,50,6,99) fov 60; mean luma 92,8, clipped 0,00%, crushed 0,10%, editor render 8,2 ms/frame (batchmode CPU wall)
+C10_rotated_house_brick_closeup R10: eye B(9,26,52,20,7,63) target B(8,17,47,40,6,60) fov 60; mean luma 49,9, clipped 0,00%, crushed 0,97%, editor render 9,4 ms/frame (batchmode CPU wall)
+C12_smooth_road_edge_closeup R10: eye B(17,40,31,80,4,33) target B(12,60,35,20,4,16) fov 52; mean luma 53,8, clipped 0,00%, crushed 0,01%, editor render 7,9 ms/frame (batchmode CPU wall)
+C12_ortho_road_edge_roi R10: eye B(13,60,34,40,25,27) target B(13,60,34,40,3,27) orthoSize 3,2; mean luma 78,6, clipped 0,00%, crushed 0,00%, editor render 7,1 ms/frame (batchmode CPU wall)
+C13_foliage_and_plaza_tree R10: eye B(37,50,32,50,4,40) target B(28,50,33,80,6,20) fov 62; mean luma 65,4, clipped 0,00%, crushed 0,02%, editor render 9,5 ms/frame (batchmode CPU wall)
+shader messages after rendering: 0 errors

@@ -1,0 +1,69 @@
+{
+    "passed": true,
+    "checks": [
+        {
+            "name": "splat_texture_import",
+            "pass": true,
+            "detail": "Assets/Favela/Textures/StageB3/T_B3_TerrainSplatMap.png: 1024x1024 RGBA32, sRGB=False, wrap=Clamp, filter=Bilinear, maxSize=2048, alpha=FromInput, alphaIsTrans=False, comp=Uncompressed"
+        },
+        {
+            "name": "foliage_grass_textures_import",
+            "pass": true,
+            "detail": "T_B3_GrassGround_BaseColor (sRGB repeat), T_B3_Leaf_Banana & T_B3_Foliage_Atlas (sRGB clamp, alpha cutout, mipMapsPreserveCoverage)"
+        },
+        {
+            "name": "shader_import",
+            "pass": true,
+            "detail": "Assets/Favela/Shaders/FavelaTerrainSplatLit.shader: Favela/TerrainSplatLit, passes 1, errors 0, warnings 0"
+        },
+        {
+            "name": "stageb3_materials",
+            "pass": true,
+            "detail": "8 materials in Assets/Favela/Materials/StageB3: M_B3_Terrain_Splat (Favela/TerrainSplatLit), 6 URP/Lit foliage mats, M_B3_PlazaTree_OldCanopyMask (URP/Lit cutout)"
+        },
+        {
+            "name": "foliage_fbx_import",
+            "pass": true,
+            "detail": "Assets/Favela/Models/StageB3Foliage/favela_stageb3_foliage_r1.fbx: addCollider=False, isReadable=True, remaps=6"
+        },
+        {
+            "name": "terrain_slot_remap",
+            "pass": true,
+            "detail": "5/5 ground slots remapped to M_B3_Terrain_Splat; M_B2_WallConcrete preserved=True; slots=[M_B3_Terrain_Splat, M_B3_Terrain_Splat, M_B3_Terrain_Splat, M_B3_Terrain_Splat, M_B3_Terrain_Splat, M_B2_WallConcrete]"
+        },
+        {
+            "name": "plaza_old_sphere_replaced",
+            "pass": true,
+            "detail": "1 slot (M_B2_TreeLeaf) -> M_B3_PlazaTree_OldCanopyMask; bench/trunk slots & collider untouched: [M_B2_TreeTrunk, M_B3_PlazaTree_OldCanopyMask, M_B2_Wood_Mercadinho, M_B2_Column]"
+        },
+        {
+            "name": "foliage_instance",
+            "pass": true,
+            "detail": "218 meshes, 23170 tris (JSON 23170), 0 colliders, shadowsOn=68, capimShadowsOff=150"
+        },
+        {
+            "name": "r10_scene",
+            "pass": true,
+            "detail": "Assets/Favela/Scenes/FavelaCompositionV2IntegratedR10_TerrainB3.unity GUID f6473ee46f7bbce4faf6d3de5ef13d75"
+        },
+        {
+            "name": "r9_scene_untouched",
+            "pass": true,
+            "detail": "75E1F81025AE8BE6F2624D122B25283E"
+        }
+    ],
+    "notes": [],
+    "remaps": [
+        "TERRAIN_District_Zones[0]: M_B2_Ground_Dirt -> M_B3_Terrain_Splat",
+        "TERRAIN_District_Zones[1]: M_B2_Sidewalk -> M_B3_Terrain_Splat",
+        "TERRAIN_District_Zones[2]: M_B2_Road_Asphalt -> M_B3_Terrain_Splat",
+        "TERRAIN_District_Zones[3]: M_B2_Path -> M_B3_Terrain_Splat",
+        "TERRAIN_District_Zones[4]: M_B2_Largo -> M_B3_Terrain_Splat",
+        "PROP_Plaza_TreeBench[1]: M_B2_TreeLeaf -> M_B3_PlazaTree_OldCanopyMask"
+    ],
+    "guids": [],
+    "expectedDifferences": [],
+    "unexpectedDifferences": [],
+    "metrics": [],
+    "landmarkSamples": []
+}
