@@ -4,6 +4,31 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Option A, revision 3 (approved by the Owner 2026-12-23)
+
+[S1_option_A_r3.png](maps/S1_option_A_r3.png). Drawn after the Owner walked the grey mockup of revision 2 (2026-12-23). The Owner liked the overall mood, but the favela feeling was weak, the ground across from the lot was empty, and the red closures left gaps.
+
+| | Revision 2 | Revision 3 |
+| --- | --- | --- |
+| Length, door to lot edge | 76 m | 74 m |
+| Lanes at most 3.5 m wide, without the home terrace | 20% | 66% |
+| Lanes more than 5 m wide, without the home terrace | 56% | 16% |
+| Bare ground north of the lot (x 32–47, y 37.5–48) | 153 m² | 108 m², of which about 50 m² become low planted terraces |
+| Open view with at least 8° of hillside, on reaching the lot | 40° | 25° |
+| Same, at the south side of the lot | 50° | 40° |
+| New buildings, without the market | 9 | 23 |
+
+- The route is the same. Its line moves by up to about 1.4 m in the lanes to stay between the new walls.
+- One-storey houses, a climbing alley (seen, not walked), and low terraces fill the ground where `S5B_E01`, `S5B_E03`, and `CL08_D03` stood. Those three houses stay removed.
+- Six closures replace the red markers, and each one touches a wall at both ends: sheet-metal gate, half brick wall with an iron gate, barred gates, brick wall. Their positions are in `CLOSE3` in [layout_r3.py](scripts/layout_r3.py).
+- Upper floors project 0.5 m over the lane in four places. This is drawn, not included in the measurements.
+- Plan widths in revision 2 were wrong at two stations. The survey raster is seen from above and counts roof and floor edges as walls. Revision 3 is measured on the real R7 mesh instead: [check_r3.py](scripts/check_r3.py), results in [check_r3_output.txt](check_r3_output.txt).
+- `WALL_District_Retaining_Rails` still crosses the route just before the 10 steps and must be opened.
+- The climbing alley has 8 steps and ends on a landing at z 5.3. The house behind it (`F6`) moved up to that level after the Owner's approval, which costs 10° of the view from the south side of the lot.
+- Nothing has been built or walked. [A-SCENE1-MOCKUP-02](../A-SCENE1-MOCKUP-02/README.md) is the mockup brief for this revision; `A-SCENE1-MOCKUP-01` describes revision 2.
+
+Rebuild with `sh scripts/render_r3.sh`. The older maps are not rewritten.
+
 ## Option A, revision 2
 
 [S1_option_A_long_r2.png](maps/S1_option_A_long_r2.png)

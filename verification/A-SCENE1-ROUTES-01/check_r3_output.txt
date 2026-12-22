@@ -1,0 +1,102 @@
+===== r2 length 75.7 (district rails ignored: they are opened where they cross) new houses 9
+  lanes after the home terrace: width 0.0-1.5 m: 0%
+  lanes after the home terrace: width 1.5-2.5 m: 5%
+  lanes after the home terrace: width 2.5-3.5 m: 15%
+  lanes after the home terrace: width 3.5-5.0 m: 24%
+  lanes after the home terrace: width 5.0-99.0 m: 56%
+  narrowest [(72.8, 1.81), (71.8, 2.08), (71.3, 2.11)] closest wall to line 0.69
+  ON THE LINE at +0.25 (10.9, 49.4) (16.2, 49.5) (4.549503518277572, 'WALL_District_Retaining_Rails')
+  ON THE LINE at +0.60 (10.9, 49.4) (16.2, 49.5) (4.549503504766803, 'WALL_District_Retaining_Rails')
+  ON THE LINE at +1.10 (10.9, 49.4) (16.2, 49.5) (4.549504566385572, 'WALL_District_Retaining_Rails')
+  overlaps with existing roofs/walls (plan view, m2):
+   door glimpse open az [270, 272, 274, 276, 278, 280, 282]
+   arrive (33.2,35.8) degrees with >=8 deg of hill: 40 | >=4 deg: 55
+   lot middle (37.5,32.3) degrees with >=8 deg of hill: 50 | >=4 deg: 60
+   lot south (38.3,30.0) degrees with >=8 deg of hill: 50 | >=4 deg: 55
+   stacked view: az, top angle, what [(95, 44.0, 'S5B_C03_Roof'), (101, 43.5, 'S5B_C03_Roof'), (107, 42.5, 'S5B_C03_Roof'), (113, 27.5, 'S5B_C01_Roof'), (119, 28.5, 'S5B_C01_Roof'), (125, 29.5, 'S5B_C01_Roof'), (131, 30.0, 'S5B_C01_Roof'), (137, -8.0, None), (143, 52.5, 'S5B_C02_Roof'), (149, 52.5, 'S5B_C02_Roof'), (155, 52.5, 'S5B_C02_Roof')]
+   bare ground north of the lot (x 32-47, y 37.5-48): 153 m2 | after low terraces 
+===== r3 length 74.1 (district rails ignored: they are opened where they cross) new houses 23
+  lanes after the home terrace: width 0.0-1.5 m: 0%
+  lanes after the home terrace: width 1.5-2.5 m: 16%
+  lanes after the home terrace: width 2.5-3.5 m: 50%
+  lanes after the home terrace: width 3.5-5.0 m: 18%
+  lanes after the home terrace: width 5.0-99.0 m: 16%
+  narrowest [(71.2, 1.81), (69.7, 2.11), (69.2, 2.22)] closest wall to line 0.69
+   s0 (25.2,16.4) w10.6 L(9.25, 'NEW_S1_Details') R(1.33, 'BLD_Residential_001_Door_Front')
+   s2 (23.8,16.4) w10.0 L(8.7, 'NEW_S1_Structure') R(1.31, 'BLD_Residential_001_Glass_Dark')
+   s3 (22.3,16.4) w22.1 L(9.41, 'NEW_S1_Structure') R(12.73, 'S1_mkt')
+   s5 (20.9,16.8) w5.0 L(1.42, 'S1_A1') R(3.54, 'BLD_Residential_001_Brick_Red')
+   s6 (19.5,17.5) w2.6 L(1.13, 'S1_A1') R(1.49, 'NEW_W1_Walls')
+   s8 (18.1,17.6) w2.6 L(1.25, 'S1_A1') R(1.36, 'NEW_W1_Walls')
+   s9 (16.7,17.9) w4.9 L(3.47, 'S1_D0') R(1.47, 'NEW_W1_Walls')
+   s11 (15.7,19.2) w2.4 L(1.2, 'S1_D1') R(1.2, 'NEW_W1_Walls')
+   s12 (15.7,20.7) w2.4 L(1.18, 'S1_D1') R(1.23, 'NEW_W1_Walls')
+   s14 (15.7,22.2) w2.4 L(1.15, 'S1_D1') R(1.25, 'NEW_W1_Walls')
+   s15 (15.6,23.8) w3.9 L(2.58, 'close_half') R(1.37, 'NEW_W1_Openings')
+   s17 (15.5,25.3) w31.3 LNone R(1.32, 'NEW_W2_Walls')
+   s18 (15.4,26.8) w2.6 L(1.2, 'S1_A2') R(1.4, 'NEW_W2_Walls')
+   s20 (15.4,28.2) w2.6 L(1.2, 'S1_A2') R(1.4, 'NEW_W2_Walls')
+   s21 (15.4,29.8) w2.6 L(1.2, 'S1_A2') R(1.44, 'NEW_W2_Openings')
+   s23 (15.2,31.2) w4.0 L(2.55, 'S1_E1') R(1.48, 'S1_C4')
+   s24 (15.0,32.6) w3.7 L(1.93, 'S1_E1') R(1.79, 'S1_C4')
+   s26 (14.3,33.9) w3.1 L(1.84, 'S1_E1') R(1.27, 'S1_E2')
+   s27 (13.2,35.0) w3.0 L(1.74, 'S1_E1') R(1.28, 'S1_E2')
+   s29 (12.2,36.2) w31.4 LNone R(1.39, 'S1_E2')
+   s30 (11.3,37.3) w4.1 L(2.78, 'S5B_C02_Annex_sideleft_Walls') R(1.34, 'S1_C3')
+   s32 (10.6,38.4) w4.8 L(3.65, 'S5B_C02_Walls') R(1.12, 'S1_C3')
+   s33 (10.5,39.8) w2.5 L(1.29, 'S1_E3') R(1.22, 'S1_C3')
+   s34 (10.4,41.2) w2.5 L(1.2, 'S1_E3') R(1.3, 'S1_C3')
+   s36 (10.4,42.8) w2.4 L(1.2, 'S1_E3') R(1.16, 'S5B_C03_Walls')
+   s37 (10.4,44.2) w2.9 L(1.2, 'S1_E3') R(1.68, 'S5B_C03_Openings')
+   s39 (10.3,45.8) w2.5 L(1.1, 'S1_E3') R(1.43, 'S5B_C03_Walls')
+   s41 (10.2,47.3) w3.4 L(1.8, 'S5B_C01_Walls') R(1.64, 'S5B_C03_Walls')
+   s42 (10.6,48.7) w4.5 L(2.21, 'S1_C2') R(2.27, 'S5B_C03_Openings')
+   s43 (11.6,49.3) w3.8 L(1.07, 'S1_C2') R(2.75, 'S5B_C03_Openings')
+   s45 (13.1,49.4) w2.7 L(1.02, 'S1_C2') R(1.71, 'S5B_C03_Walls')
+   s46 (14.5,49.4) w2.8 L(0.96, 'S1_C2') R(1.84, 'S5B_C03_Walls')
+   s48 (16.0,49.5) w2.9 L(0.91, 'S1_C2') R(1.96, 'S5B_C03_Walls')
+   s49 (17.4,49.3) w3.0 L(1.57, 'S1_E5') R(1.46, 'S1_E4')
+   s51 (18.8,49.2) w3.0 L(1.76, 'S1_E5') R(1.27, 'S1_E4')
+   s52 (20.2,48.9) w5.4 L(4.19, 'S5B_C04_Walls') R(1.22, 'S1_C1')
+   s54 (21.6,48.4) w6.0 L(4.95, 'close_bars') R(1.04, 'S1_C1')
+   s55 (22.8,47.8) w3.6 L(2.18, 'CL08_D02_Walls') R(1.4, 'S1_C1')
+   s56 (23.8,46.6) w3.3 L(2.0, 'CL08_Wedge_D02_D04_LeanTo_Walls') R(1.33, 'S1_C1')
+   s58 (23.9,45.2) w2.3 L(1.03, 'CL08_D04_Walls') R(1.22, 'S1_C1')
+   s59 (23.9,43.7) w2.8 L(1.55, 'CL08_D04_Walls') R(1.25, 'S1_C1')
+   s61 (24.2,42.2) w2.9 L(1.86, 'CL08_D04_Walls') R(1.06, 'S1_C1')
+   s62 (24.5,40.8) w3.3 L(2.21, 'CL08_D04_Walls') R(1.09, 'S1_C1')
+   s64 (24.6,39.3) w8.4 L(2.69, 'CL08_D04_Walls') R(5.76, 'S1_E2')
+   s65 (25.1,38.1) w4.5 L(2.7, 'CL08_D04_Walls') R(1.77, 'S1_mkt')
+   s67 (26.6,37.8) w4.1 L(3.13, 'CL08_D04_Walls') R(0.92, 'S1_mkt')
+   s68 (28.1,37.8) w2.4 L(1.58, 'CL08_Quintal_D03_D04_Wall_Walls') R(0.84, 'S1_mkt')
+   s70 (29.6,37.7) w2.1 L(1.34, 'CL08_Quintal_D03_D04_Wall_Structure') R(0.77, 'S1_mkt')
+   s71 (31.1,37.6) w1.8 L(1.12, 'CL08_Quintal_D03_D04_Wall_Walls') R(0.69, 'S1_mkt')
+   s73 (32.2,36.7) w5.3 L(3.72, 'S1_F1') R(1.6, 'S1_mkt')
+  passage (15.4,31.6) (2.499054907436269, 'S1_E1') (1.2514174182052995, 'S1_C4')
+  passage (15.9,33.2) (11.352852020215886, 'S1_E3') (0.9393458077088287, 'S1_C4')
+  passage (17.6,35.6) (0.6625023972269988, 'close_gate') (0.7260208161551361, 'S1_C4')
+  passage (19.5,37.7) (1.453443338533763, 'S1_E2') (0.9000177169751385, 'S1_C4')
+  passage (22.0,38.0) (1.150001550756321, 'S1_C1') (1.1300010784110266, 'S1_mkt')
+  passage (24.6,38.0) (6.335930084619287, 'CL08_D04_Walls') (1.0610384640420472, 'S1_mkt')
+  ON THE LINE at +0.25 (10.9, 49.3) (16.2, 49.5) (4.559533128650103, 'WALL_District_Retaining_Rails')
+  ON THE LINE at +0.60 (10.9, 49.3) (16.2, 49.5) (4.559533128650103, 'WALL_District_Retaining_Rails')
+  ON THE LINE at +1.10 (10.9, 49.3) (16.2, 49.5) (4.559533128650103, 'WALL_District_Retaining_Rails')
+  closure sac (14.3, 15.4) (15.9, 15.4) gap to wall: (-0.0, 'S1_A1') (0.0, 'S1_D0')
+  closure half (13.0, 23.6) (13.0, 25.4) gap to wall: (-0.0, 'S1_A2') (-0.0, 'S1_D1')
+  closure bars (22.7, 53.0) (26.1, 53.0) gap to wall: (-0.26, 'CL08_D02_Walls') (-0.1, 'S5B_C04_Walls')
+  closure gate (17.0, 36.12) (18.0, 35.0) gap to wall: (0.01, 'S1_C4') (0.0, 'S1_E2')
+  closure brick (47.0, 31.6) (47.0, 34.6) gap to wall: (0.0, 'S1_F7') (-0.0, 'S1_A4')
+  closure bars (48.2, 38.6) (48.2, 42.4) gap to wall: (0.0, 'S1_F5') (0.0, 'S1_F7')
+  overlaps with existing roofs/walls (plan view, m2):
+     C3 {'S5B_C03': 1.2}
+     D1 {'S5A_B02': 1.1}
+     E3 {'S5B_C02': 0.7}
+   door glimpse open az [270, 272, 274, 276, 278, 280, 282]
+   arrive (33.2,35.8) degrees with >=8 deg of hill: 25 | >=4 deg: 55
+       [(10, 8.0, 'S1_F7', 23), (15, 4.0, 'close_bars', 23), (20, 3.5, 'close_bars', 23), (25, 10.0, 'S1_F5', 21), (30, 10.0, 'S1_F5', 20), (35, 12.0, 'S5B_E02_Roof', 19), (40, 13.0, 'S5B_E02_Details', 20), (45, 12.5, 'S5B_E02_Roof', 20), (50, 13.5, 'S1_F6', 20), (55, 15.5, 'S1_F2', 21), (60, 16.5, 'S1_F2', 21), (65, 28.5, 'S1_F1', 21), (70, 29.5, 'S1_F1', 20), (75, 30.5, 'S1_F1', 18), (80, 31.0, 'S1_F1', 18), (85, 31.0, 'S1_F1', 20), (90, 31.0, 'S1_F1', 22), (95, 31.0, 'S1_F1', 24), (100, 31.5, 'CL08_D02_Roof', 24), (105, 33.5, 'CL08_D02_Details', 23), (110, 46.0, 'CL08_D04_Roof', 23)]
+   lot middle (37.5,32.3) degrees with >=8 deg of hill: 40 | >=4 deg: 60
+       [(10, 28.5, 'S5B_F02_Roof', 23), (15, 23.5, 'S5B_F02_Roof', 24), (20, 11.0, 'S1_F7', 23), (25, 10.5, 'S1_F7', 22), (30, 10.0, 'S1_F7', 20), (35, 9.5, 'S1_F7', 20), (40, 10.0, 'S1_F5', 20), (45, 11.0, 'S1_F5', 20), (50, 12.5, 'S5B_E02_Roof', 20), (55, 13.5, 'S5B_E02_Details', 21), (60, 11.0, 'S1_F4', 21), (65, 10.5, 'S1_F4', 21), (70, 13.0, 'S1_F6', 20), (75, 13.5, 'S1_F6', 18), (80, 14.0, 'S5A_D06_Details', 18), (85, 25.0, 'S5A_D05_Roof', 19), (90, 24.5, 'S5A_D05_Roof', 22), (95, 24.0, 'S5A_D05_Roof', 24), (100, 24.5, 'CL08_D01_Roof', 24), (105, 26.0, 'CL08_D01_Roof', 23), (110, 24.0, 'CL08_D01_Roof', 22)]
+   lot south (38.3,30.0) degrees with >=8 deg of hill: 40 | >=4 deg: 55
+       [(10, 30.0, 'S1_A4', 22), (15, 28.0, 'S5B_F02_Roof', 24), (20, 30.0, 'S5B_F02_Details', 24), (25, 23.0, 'S5B_F02_Roof', 22), (30, 11.0, 'S1_F7', 21), (35, 10.5, 'S1_F7', 20), (40, 10.0, 'S1_F7', 20), (45, 9.0, 'S1_F7', 20), (50, 9.5, 'S1_F5', 20), (55, 13.0, 'S5B_E02_Details', 21), (60, 12.0, 'S5B_E02_Details', 21), (65, 9.5, 'S1_F4', 21), (70, 10.0, 'S1_F4', 20), (75, 12.0, 'S1_F6', 18), (80, 12.0, 'S1_F6', 18), (85, 18.0, 'S5A_D05_Roof', 19), (90, 22.0, 'S5A_D05_Roof', 21), (95, 21.5, 'S5A_D05_Roof', 23), (100, 21.0, 'CL08_D01_Roof', 24), (105, 23.5, 'CL08_D01_Roof', 23), (110, 22.0, 'CL08_D01_Roof', 22)]
+   stacked view: az, top angle, what [(95, 57.5, 'S1_E2'), (101, 53.5, 'S1_E2'), (107, 48.0, 'S1_E2'), (113, 44.0, 'S1_C3'), (119, 30.0, 'S1_E3'), (125, 34.5, 'S1_E3'), (131, 35.0, 'S1_E3'), (137, 32.0, 'S1_E3'), (143, 51.0, 'S1_E1'), (149, 60.0, 'S1_E1'), (155, 60.0, 'S1_E1')]
+   bare ground north of the lot (x 32-47, y 37.5-48): 108 m2 | after low terraces 56

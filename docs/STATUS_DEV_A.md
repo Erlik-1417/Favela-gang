@@ -5,9 +5,9 @@ Shared repo baseline and protected assets live in [PROJECT_STATUS.md](PROJECT_ST
 ## Now
 
 - **Agent roles (Owner decision 2026-12-22):** Claude in the desktop app directs, designs with the Owner, writes briefs, and reviews. Claude Code in the terminal implements. Codex gives a second review when the Owner asks. See the [Developer A cycle](DEVELOPMENT_WORKFLOW.md#developer-a-review-and-implementation-cycle).
-- **Active work:** [Stage A2 neighborhood redesign](#active-roadmap-stage-a2-neighborhood-redesign), scene by scene, starting with [Scene 1](SCENE_PLAN.md#scene-1--walk-with-father). The route is approved. Open implementation task, brief approved (2026-12-23): [`A-SCENE1-MOCKUP-01`](../verification/A-SCENE1-MOCKUP-01/README.md), the grey walkable mockup.
+- **Active work:** [Stage A2 neighborhood redesign](#active-roadmap-stage-a2-neighborhood-redesign), scene by scene, starting with [Scene 1](SCENE_PLAN.md#scene-1--walk-with-father). The route is approved, and layout revision 3 was approved after the Owner walked the first grey mockup (2026-12-23). Open implementation task, brief approved (2026-12-23): [`A-SCENE1-MOCKUP-02`](../verification/A-SCENE1-MOCKUP-02/README.md), the grey mockup of revision 3.
 - **Baseline and fallback scene:** `FavelaCompositionV2IntegratedR10_TerrainB3.unity`.
-- **Next Owner decision:** walk the grey mockup in Play Mode once it is delivered, and judge length, tightness, view order, and the reveal. The dialogue and the first player choice are deferred (Owner, 2026-12-23).
+- **Next Owner decision:** walk the revision 3 mockup in Play Mode once it is delivered, and judge whether the lanes, the attached houses, and the filled ground across from the lot feel like a favela. The dialogue and the first player choice are deferred (Owner, 2026-12-23).
 
 ## Completed: Stage A (60 × 60 m Neighborhood Architecture)
 
@@ -62,8 +62,9 @@ Reopened by Owner (2026-12-21) after Stage B3 Play Mode, then widened to a layou
 | --- | --- | --- | --- |
 | **Infill plan and site survey** | `A-STAGEA2-PLAN-01` | **DELIVERED & REVIEWED; infill approach superseded** | Survey rasters, width measurements, Mercadinho interior plan, and campinho sizing stay useful as inputs. Delivery is **uncommitted** in worktree `Favela-gang-a-stagea2-plan-01`. [Brief](../verification/A-STAGEA2-PLAN-01/README.md). |
 | **1. Scene 1 design** | — | **VIEW PLAN APPROVED** (2026-12-23) | Scope is the route, the market, and the lot. Dialogue and the first choice are deferred. |
-| **2. Scene 1 route options** | [`A-SCENE1-ROUTES-01`](../verification/A-SCENE1-ROUTES-01/README.md) | **APPROVED** (2026-12-23; option A, revision 2) | Light master map and flat route plans, seen from above. No eye-level renders. |
-| **3. Grey walkable mockup** | [`A-SCENE1-MOCKUP-01`](../verification/A-SCENE1-MOCKUP-01/README.md) | **BRIEF APPROVED (2026-12-23); NOT STARTED** | Unity blockout of the chosen route in a disposable copy. Owner walks it in Play Mode. |
+| **2. Scene 1 route options** | [`A-SCENE1-ROUTES-01`](../verification/A-SCENE1-ROUTES-01/README.md) | **APPROVED** (2026-12-23; option A, now revision 3) | Light master map and flat route plans, seen from above. No eye-level renders. |
+| **3a. Grey mockup, revision 2** | [`A-SCENE1-MOCKUP-01`](../verification/A-SCENE1-MOCKUP-01/README.md) | **DELIVERED, REVIEWED & WALKED** (2026-12-23); layout replaced by revision 3 | Owner: good general mood, weak favela feeling, empty ground across from the lot, gaps beside the closures. Report and scripts are **uncommitted** in worktree `Favela-gang-a-scene1-mockup-01`; keep it, `A-SCENE1-MOCKUP-02` reuses the scripts. |
+| **3b. Grey mockup, revision 3** | [`A-SCENE1-MOCKUP-02`](../verification/A-SCENE1-MOCKUP-02/README.md) | **BRIEF APPROVED (2026-12-23); NOT STARTED** | Same route with tighter lanes, 14 added houses, and real closures. Owner walks it in Play Mode. |
 | **4. Scene 1 production** | TBD | **PENDING mockup approval** | New versioned layout, sources, and scene for the route and its visible backdrop; regenerate splat and foliage there; then the Stage B4 layer for the route. |
 | **5. Next scene** | TBD | **PENDING** | Repeat from step 1 with the next scene sheet. |
 

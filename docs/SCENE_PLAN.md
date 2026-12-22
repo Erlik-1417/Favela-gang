@@ -29,8 +29,9 @@ The look to reach is a dense hillside favela: continuous small irregular roofs, 
 - The son is about 3 years old, and the player controls him. He follows wherever the father goes.
 - The player may look around without straying far from the father, and finds small discoverables along the way.
 - The walk winds a little; the short Home→Plaza alley is closed.
-- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 76 m. See option A, revision 2, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
+- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, revision 3, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
 - The open ground west of the market is closed with a house, leaving a narrow gated passage as a possible short way back (Owner, 2026-12-23).
+- After walking the first grey mockup, the Owner approved tighter lanes with attached houses, houses and low terraces on the lot's uphill side, and gates or walls that close every side opening from wall to wall (2026-12-23).
 - The route is finished first. Then 2–3 discoverables are added (Owner, 2026-12-23).
 - This route is the first and only part of the neighborhood made playable now. Everything else is unreachable but must look convincing from the route.
 
