@@ -1,6 +1,6 @@
 # A-SCENE1-MOCKUP-01 — Scene 1 grey walkable mockup
 
-## Implementation Brief (route approved by the Owner 2026-12-23; brief awaiting Owner approval)
+## Implementation Brief (Approved by Owner 2026-12-23)
 
 - **Task ID:** `A-SCENE1-MOCKUP-01`
 - **Developer role:** Developer A. Terminal Claude Code implements, the Claude desktop session directs and reviews, and the Owner judges the result in Play Mode.

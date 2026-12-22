@@ -5,7 +5,7 @@ Shared repo baseline and protected assets live in [PROJECT_STATUS.md](PROJECT_ST
 ## Now
 
 - **Agent roles (Owner decision 2026-12-22):** Claude in the desktop app directs, designs with the Owner, writes briefs, and reviews. Claude Code in the terminal implements. Codex gives a second review when the Owner asks. See the [Developer A cycle](DEVELOPMENT_WORKFLOW.md#developer-a-review-and-implementation-cycle).
-- **Active work:** [Stage A2 neighborhood redesign](#active-roadmap-stage-a2-neighborhood-redesign), scene by scene, starting with [Scene 1](SCENE_PLAN.md#scene-1--walk-with-father). The route is approved. Next implementation task, brief awaiting Owner approval: [`A-SCENE1-MOCKUP-01`](../verification/A-SCENE1-MOCKUP-01/README.md), the grey walkable mockup.
+- **Active work:** [Stage A2 neighborhood redesign](#active-roadmap-stage-a2-neighborhood-redesign), scene by scene, starting with [Scene 1](SCENE_PLAN.md#scene-1--walk-with-father). The route is approved. Open implementation task, brief approved (2026-12-23): [`A-SCENE1-MOCKUP-01`](../verification/A-SCENE1-MOCKUP-01/README.md), the grey walkable mockup.
 - **Baseline and fallback scene:** `FavelaCompositionV2IntegratedR10_TerrainB3.unity`.
 - **Next Owner decision:** walk the grey mockup in Play Mode once it is delivered, and judge length, tightness, view order, and the reveal. The dialogue and the first player choice are deferred (Owner, 2026-12-23).
 
@@ -63,7 +63,7 @@ Reopened by Owner (2026-12-21) after Stage B3 Play Mode, then widened to a layou
 | **Infill plan and site survey** | `A-STAGEA2-PLAN-01` | **DELIVERED & REVIEWED; infill approach superseded** | Survey rasters, width measurements, Mercadinho interior plan, and campinho sizing stay useful as inputs. Delivery is **uncommitted** in worktree `Favela-gang-a-stagea2-plan-01`. [Brief](../verification/A-STAGEA2-PLAN-01/README.md). |
 | **1. Scene 1 design** | — | **VIEW PLAN APPROVED** (2026-12-23) | Scope is the route, the market, and the lot. Dialogue and the first choice are deferred. |
 | **2. Scene 1 route options** | [`A-SCENE1-ROUTES-01`](../verification/A-SCENE1-ROUTES-01/README.md) | **APPROVED** (2026-12-23; option A, revision 2) | Light master map and flat route plans, seen from above. No eye-level renders. |
-| **3. Grey walkable mockup** | [`A-SCENE1-MOCKUP-01`](../verification/A-SCENE1-MOCKUP-01/README.md) | **BRIEF WRITTEN; AWAITING OWNER APPROVAL** | Unity blockout of the chosen route in a disposable copy. Owner walks it in Play Mode. |
+| **3. Grey walkable mockup** | [`A-SCENE1-MOCKUP-01`](../verification/A-SCENE1-MOCKUP-01/README.md) | **BRIEF APPROVED (2026-12-23); NOT STARTED** | Unity blockout of the chosen route in a disposable copy. Owner walks it in Play Mode. |
 | **4. Scene 1 production** | TBD | **PENDING mockup approval** | New versioned layout, sources, and scene for the route and its visible backdrop; regenerate splat and foliage there; then the Stage B4 layer for the route. |
 | **5. Next scene** | TBD | **PENDING** | Repeat from step 1 with the next scene sheet. |
 
