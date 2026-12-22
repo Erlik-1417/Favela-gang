@@ -2,6 +2,13 @@
 
 Shared repo baseline and protected assets live in [PROJECT_STATUS.md](PROJECT_STATUS.md#current-state).
 
+## Now
+
+- **Agent roles (Owner decision 2026-12-22):** Claude in the desktop app directs, designs with the Owner, writes briefs, and reviews. Claude Code in the terminal implements. Codex gives a second review when the Owner asks. See the [Developer A cycle](DEVELOPMENT_WORKFLOW.md#developer-a-review-and-implementation-cycle).
+- **Active work:** [Stage A2 neighborhood redesign](#active-roadmap-stage-a2-neighborhood-redesign), in design with the Owner. No implementation task is open.
+- **Baseline and fallback scene:** `FavelaCompositionV2IntegratedR10_TerrainB3.unity`.
+- **Next Owner decisions:** what stays fixed in the redesign, and which story scenes the 60 × 60 m area must hold.
+
 ## Completed: Stage A (60 × 60 m Neighborhood Architecture)
 
 All five Stage A objectives are **APPROVED & CLOSED** on `main` (`0e72eda`), producing [FavelaCompositionV2IntegratedR7_StageAFinal.unity](../unity/FavelaURPTest/Assets/Favela/Scenes/FavelaCompositionV2IntegratedR7_StageAFinal.unity) (GUID `39ecf31ad1e25ad4a878322270fdc951`):
@@ -15,25 +22,45 @@ All five Stage A objectives are **APPROVED & CLOSED** on `main` (`0e72eda`), pro
 | **4. CL08 Residential Architecture Pilot** | **APPROVED & CLOSED** | [verification/A-CL08-PILOT-01/README.md](../verification/A-CL08-PILOT-01/README.md) (`026b265`; D01–D04 + annexes + wedge closures + D04 yard door) |
 | **5. Complete Stage A (60 × 60 m Neighborhood)** | **APPROVED & CLOSED** | `A-STAGEA-PLAN-01` (`2846088`), `A-STAGEA-B1-01` (`1161b57`), `A-STAGEA-B2-01` (`f914ea7`), [A-STAGEA-B3-01](../verification/A-STAGEA-B3-01/README.md) (`0e72eda`; 19 homes + kiosks `A04`/`A05`, 84 Street Edge R2 curbs, `F02` 2F balcony, `A01–A03` removed) |
 
-## Active Roadmap: Stage B (Favela Atmosphere & Visual Transformation)
+## Roadmap: Stage B (Favela Atmosphere & Visual Transformation)
 
-Authorized by Owner (2026-12-13). All 21 Stage A buildings currently reuse existing untextured `NEW_*` / `BO_*` materials (`0` new materials added during Stage A) and `R7_StageAFinal` has no skybox, no URP SSAO, and hard shadows — making Stage B high-leverage.
+Authorized by Owner (2026-12-13). B1–B3 are closed. B1 lighting and B2 materials carry over to the redesign; the B3 splat map and foliage are regenerated for the new layout.
 
 | Package | Task ID | Status | Scope & Acceptance Gate |
 | --- | --- | --- | --- |
 | **Stage B1 — Atmosphere, Lighting, SSAO & Distant Backdrop** | `A-STAGEB-ATMOS-01` | **APPROVED & CLOSED** (`2a8a697`) | Warm Rio 16:00–16:30 golden hour, procedural skybox + haze, `FavelaURP_Renderer_StageB1` (index 1, SSAO active), soft shadows, `FavelaPostFX_StageB1` (ACES), 360° hillside backdrop (19,586 tris, 0 colliders) → [FavelaCompositionV2IntegratedR8_AtmosB1.unity](../unity/FavelaURPTest/Assets/Favela/Scenes/FavelaCompositionV2IntegratedR8_AtmosB1.unity). Record: [verification/A-STAGEB-ATMOS-01/README.md](../verification/A-STAGEB-ATMOS-01/README.md). |
 | **Stage B2 — Shared PBR Materials & Weathering** | `A-STAGEB-MAT-01` | **APPROVED & CLOSED** (`7f2e85e`) | `FavelaTriplanarLit.shader` (4 URP 17.3.0 passes, SRP Batcher OK, wall-aligned brick, matte 3-theme weathered plaster, `T_B2_GroundHeightMap.png` rising damp, localized mortar+brick peeling), 64 `M_B2_*` materials, softened backdrop windows → [FavelaCompositionV2IntegratedR9_MatB2.unity](../unity/FavelaURPTest/Assets/Favela/Scenes/FavelaCompositionV2IntegratedR9_MatB2.unity). Record: [verification/A-STAGEB-MAT-01/README.md](../verification/A-STAGEB-MAT-01/README.md). |
 | **Stage B3 — Smooth Paved Roads & Tropical Foliage** | `A-STAGEB-TERRAIN-01` | **APPROVED & CLOSED** (`f1711ac`) | 1024×1024 signed-distance splat map (`T_B3_TerrainSplatMap.png`, linear uncompressed) + `FavelaTerrainSplatLit.shader` (4 URP 17.3.0 passes, SRP Batcher OK) on the 5 ground slots of `TERRAIN_District_Zones` (stair-step edges eliminated, terrain mesh/collider untouched), stylized Rio foliage kit (`23,170` tris, 218 meshes, 0 colliders; bananeiras, mato, samambaias, capim, 5 primaveras, Plaza mangueira) → [FavelaCompositionV2IntegratedR10_TerrainB3.unity](../unity/FavelaURPTest/Assets/Favela/Scenes/FavelaCompositionV2IntegratedR10_TerrainB3.unity) (GUID `f6473ee46f7bbce4faf6d3de5ef13d75`). Owner Play Mode: 0 Console errors, ground foliage accepted; Plaza tree/bench superseded by Stage A2. Record: [verification/A-STAGEB-TERRAIN-01/README.md](../verification/A-STAGEB-TERRAIN-01/README.md). |
-| **Stage B4 — Favela Storytelling & Life Layer** | `A-STAGEB-PROPS-01` | **DEFERRED** (until the Stage A2 layout is decided) | Dense overhead *gato* cables with real attachments, rooftop life (dishes, awnings, AC, chairs), hand-painted `pt-BR` signage/murals, street lamps, potted plants, street clutter, and larger Mercadinho exterior produce stand. |
+| **Stage B4 — Favela Storytelling & Life Layer** | `A-STAGEB-PROPS-01` | **DEFERRED** (until the Stage A2 layout is final) | Dense overhead *gato* cables with real attachments, rooftop life (dishes, awnings, AC, chairs), hand-painted `pt-BR` signage/murals, street lamps, potted plants, street clutter, and larger Mercadinho exterior produce stand. |
 
-## Active Roadmap: Stage A2 (Story-Driven Layout Revision)
+## Active Roadmap: Stage A2 (Neighborhood Redesign)
 
-Reopened by Owner (2026-12-21) after Stage B3 Play Mode. Story driver: the protagonist and his father walk from the Player Home to a playable *campinho* for a football scene; the player may look around near the father, with small discoverables along the route. Owner decisions: close the short Home→Plaza alley so the walk winds through the neighborhood; remove the Plaza tree/bench; campinho on the dirt ground beside the Plaza (Owner area 1); relocate the Mercadinho (Owner candidate: Plaza site, area 2; footprint ≥ 9.7 × 7.77 m; interior redesign allowed); new residential building on the old Mercadinho site; densify the core with only `Rua Principal` kept wide. Ball physics, father NPC, and scene gameplay belong to Developer B.
+Reopened by Owner (2026-12-21) after Stage B3 Play Mode, then widened to a layout redesign (2026-12-22).
 
-| Package | Task ID | Status | Scope & Acceptance Gate |
+**Why:** the streets are narrow but the houses stand far back from them. Along the planned walk the median wall-to-wall distance is about 13 m, and the full infill plan would still leave about 5.7 m. Infill alone does not reach the cramped favela feel the Owner wants.
+
+**Owner decisions that still apply**
+
+- Story driver: the protagonist and his father walk from the Player Home to a playable *campinho* for a football scene. The player may look around near the father, with small discoverables along the way.
+- The walk winds through the neighborhood; the short Home→Plaza alley is closed. The Plaza tree and bench are removed.
+- Only `Rua Principal` stays wide for vehicles. Everywhere else gets narrower.
+- The Mercadinho moves and keeps a footprint of at least 9.7 × 7.77 m. Its interior may be redesigned.
+- Reuse the existing building themes and modular parts.
+- Ball physics, the father NPC, and scene gameplay belong to Developer B.
+
+**Open (director proposals, not yet confirmed by the Owner)**
+
+- Keep `Rua Principal` and the home block (H1–H4) fixed and redraw the rest.
+- Aim for about 2.5–3.5 m wall-to-wall on the walk, 50–55% built cover, and terraces and stairs inside the 60 × 60 m area.
+- Place houses by hand at real human scale. See [why earlier versions failed](DESIGN_DECISIONS.md#3-why-the-old-neighborhood-versions-failed).
+
+| Step | Task ID | Status | Scope & Acceptance Gate |
 | --- | --- | --- | --- |
-| **Stage A2 — Layout plan** | `A-STAGEA2-PLAN-01` | **ACTIVE (Brief approved)** | Read-only measured plan: site survey with wall-to-wall widths and cover ratios, 2 walk-route options with discovery pockets, campinho sizing/grade/enclosure, 2–3 Mercadinho placement options + efficient interior, replacement massing, densification candidates, impact/sequencing, Developer B interface, Owner decision table. Brief: [verification/A-STAGEA2-PLAN-01/README.md](../verification/A-STAGEA2-PLAN-01/README.md). |
-| **Stage A2 — Production batches** | TBD | **PENDING Owner decision on the plan** | Versioned `layout_v4` and new scene versions; regenerate B3 splat/foliage for the new layout; then resume Stage B4. |
+| **Infill plan and site survey** | `A-STAGEA2-PLAN-01` | **DELIVERED & REVIEWED; infill approach superseded** | Survey rasters, width measurements, Mercadinho interior plan, and campinho sizing stay useful as inputs. Delivery is **uncommitted** in worktree `Favela-gang-a-stagea2-plan-01`. [Brief](../verification/A-STAGEA2-PLAN-01/README.md). |
+| **1. Design brief** | TBD | **NEXT (with the Owner)** | Story and scene needs, fixed elements, density and height targets. |
+| **2. Two layout options** | TBD | **PENDING** | Top-down plans plus rough eye-level views. Owner picks one. |
+| **3. Grey walkable mockup** | TBD | **PENDING** | Unity blockout of the chosen layout in a disposable copy. Owner walks the route in Play Mode. |
+| **4. Production by area** | TBD | **PENDING mockup approval** | New versioned layout, sources, and scenes; regenerate splat and foliage; then resume Stage B4. |
 
 ## Maintenance Notes (Developer A)
 

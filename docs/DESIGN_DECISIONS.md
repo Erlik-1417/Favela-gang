@@ -31,7 +31,7 @@ Transfer from the user/ChatGPT design reviews through 2026-12-01. This is a deci
 | Composition test V1 | Approved overall integrated visual direction around the actual protected buildings. |
 | Composition test V2 | **Approved architectural benchmark**: 8 new buildings, attached cluster logic, varied roof use and realistic scale; not final materials or game-ready exterior. |
 
-Do not restart the failed v3–v6 residential patch chain. The frozen v3 street layout + approved V10.1 + Composition V2 language + R2 working plan are the combined foundation.
+Do not restart the failed v3–v6 residential patch chain. For Stage A, the frozen v3 street layout + approved V10.1 + Composition V2 language + R2 working plan were the combined foundation. **Superseded for new layout work (Owner, 2026-12-22):** the 60 × 60 m layout is being redesigned, see [§8](#8-neighborhood-redesign-2026-12-22). The rejections in this table still apply.
 
 ## 4. What the user wants to see
 - **Dam, not conventional çatı:** concrete lajes, flat roof terraces, parapets, water tanks, occasional incomplete floors, hatch or stair access. Corrugated sheet is suitable for modest utility additions. Avoid suburban tiled gables as the new residential language; do not alter protected existing assets just to enforce this preference.
@@ -50,7 +50,13 @@ The first supplied Leartes reference is especially important to the user. Later 
 - Composition V2 reproducible modular package (`src/favela_res/`, extended with `annex.py`, `zfix.py`, and opt-in `unit.py` helpers) was executed across all of Stage A (`R3` Mercadinho V2 → `R4` CL08 → `R5` Batch 5A → `R6` Batch 5B → `R7_StageAFinal` Batch 5C Rev 1) and **APPROVED & CLOSED** (`0e72eda`).
 - Street Edge R2 curbs (84 panels across 19 groups) are delivered in `R7_StageAFinal`; smooth paved road/terrain transition polish is queued in Stage B3.
 - Plot Plan R2 served as the Stage A layout baseline: all 19 residential homes, approved annexes/wedge closures, `F02` 2F balcony, and kiosks `A04`/`A05` are built; kiosks `A01–A03` were removed per Owner Play Mode review to open the Plaza and west Rua Principal slope.
-- **Active phase:** Stage B (B1 atmosphere/lighting/SSAO/backdrop → B2 shared PBR materials → B3 smooth roads & foliage → B4 favela storytelling props). See [docs/STATUS_DEV_A.md](STATUS_DEV_A.md) for current task gates. Do not reopen approved Stage A geometry without concrete regression evidence.
+- **Active phase:** Stage B (B1 atmosphere/lighting/SSAO/backdrop → B2 shared PBR materials → B3 smooth roads & foliage → B4 favela storytelling props). See [docs/STATUS_DEV_A.md](STATUS_DEV_A.md) for current task gates. The Owner reopened the Stage A layout on 2026-12-21 (§8); Stage B4 waits for the new layout.
 
 ## 7. Visual review discipline
 Ask: Does it look like a home a real family could use? Does this street feel Brazilian and lived-in, not just a generator demonstration? Is a human-scale character believable beside it? Is the composition good from the player's camera, not only overhead? Does it preserve approved assets? Compare actual screenshots at identical angles when useful. Show bad areas, not only flattering cameras. User alone grants final artistic approval. Make focused correction prompts rather than approving every new version or redesigning everything.
+
+## 8. Neighborhood redesign (2026-12-22)
+- After Stage B3 Play Mode the Owner found the neighborhood too open for a favela and changed the story to include a father–son walk to a *campinho*. The Owner then chose to redesign the 60×60 m layout rather than only fill gaps, reusing existing building themes and modular parts.
+- Desired feel: cramped and enclosed, with `Rua Principal` as the only wide vehicle street.
+- Lesson from Stage A: narrow paving did not create enclosure, because facades stood well back from it. Judge a street by wall-to-wall distance against wall height at eye level.
+- Current task state, open proposals, and next steps live in [STATUS_DEV_A.md](STATUS_DEV_A.md).

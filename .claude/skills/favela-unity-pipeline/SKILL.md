@@ -7,6 +7,18 @@ description: Inspect, export, import, or validate a Favela environment slice. Us
 
 Use the exact scene and inputs in the issue. The project is `unity/FavelaURPTest/`. Consult `blend/README.md` and only the relevant pipeline.
 
+**Current scenes (R3 onward)** use per-task scripts under `verification/<TASK-ID>/scripts/`. Start from the closest one:
+
+| Work | Latest example |
+| --- | --- |
+| Geometry export, scene build, verification | `verification/A-STAGEA-B3-01/scripts/` (`export_r7_stagea_final.py`, `run_unity_s5c.ps1`, `unity/Editor/`) |
+| Materials | `verification/A-STAGEB-MAT-01/scripts/` (`run_unity_b2.ps1`) |
+| Terrain splat and foliage | `verification/A-STAGEB-TERRAIN-01/scripts/` (`run_unity_b3.ps1`) |
+
+Task Editor helpers run only in the disposable Unity copy, never in the tracked project.
+
+**Reference baselines:**
+
 | Reference | Exporter | Runner |
 | --- | --- | --- |
 | Composition V2 R1 | `src/export_unity_composition_v2_r1.py` | `tools/run_unity_comp_v2_r1.sh` |

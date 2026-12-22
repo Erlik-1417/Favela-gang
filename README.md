@@ -27,6 +27,8 @@ git lfs pull
 - **Windows:** `powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File tools/check_setup.ps1 -Role A`. Use `-UnityExe` or `-BlenderExe` for custom installs.
 - **macOS:** `/bin/sh tools/check_setup_macos.sh`. For a custom Hub location, run `UNITY_APP="/path/to/Unity.app" /bin/sh tools/check_setup_macos.sh`.
 
+Developer A also needs [Claude Code](https://code.claude.com/docs/en/setup) in the terminal for implementation tasks. Start `claude` in the clone root with the kickoff prompt for the task.
+
 In Unity Hub, add the clone's `unity/FavelaURPTest/` folder and open it with the pinned Editor. The project uses URP 17.3.0. Developer B opens [Sandbox_Gameplay](unity/FavelaURPTest/Assets/Favela/Scenes/Sandbox_Gameplay.unity). Developer A uses [Sandbox_Environment](unity/FavelaURPTest/Assets/Favela/Scenes/Sandbox_Environment.unity).
 
 Continue with [Developer B onboarding](docs/DEVELOPMENT_WORKFLOW.md#developer-b-onboarding), [current project state](docs/PROJECT_STATUS.md#current-state), or [Blender source locations](blend/README.md).
