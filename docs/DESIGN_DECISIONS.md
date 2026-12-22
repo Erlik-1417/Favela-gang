@@ -59,4 +59,7 @@ Ask: Does it look like a home a real family could use? Does this street feel Bra
 - After Stage B3 Play Mode the Owner found the neighborhood too open for a favela and changed the story to include a father–son walk to a *campinho*. The Owner then chose to redesign the 60×60 m layout rather than only fill gaps, reusing existing building themes and modular parts.
 - Desired feel: cramped and enclosed, with `Rua Principal` as the only wide vehicle street.
 - Lesson from Stage A: narrow paving did not create enclosure, because facades stood well back from it. Judge a street by wall-to-wall distance against wall height at eye level.
-- Current task state, open proposals, and next steps live in [STATUS_DEV_A.md](STATUS_DEV_A.md).
+- **Scene-first growth (Owner, 2026-12-23):** story and game design are settled before the neighborhood is modeled. The neighborhood is no longer redesigned all at once. The first production target is only the route the son walks with his father from home to the market area; the rest is unreachable and serves as a convincing backdrop. Later areas follow the story.
+- Lesson from the first neighborhood: modeling started before the scenario and gameplay were clear, so the finished layout did not fit the story.
+- **One shared neighborhood, produced scene by scene (Owner, 2026-12-23):** a light master map keeps streets, heights, landmarks, and reserved spots consistent, while detail is built only where a scene needs it. Reason: the protagonist grows up in the same place, so returning to a known street at a later age must be the same street. Distant places can be separate sets.
+- Scene content lives in [SCENE_PLAN.md](SCENE_PLAN.md); task state in [STATUS_DEV_A.md](STATUS_DEV_A.md).

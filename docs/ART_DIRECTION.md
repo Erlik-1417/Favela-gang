@@ -62,7 +62,7 @@ Do not give every building A-level treatment.
 ## Milestones and gates (reconciled 2026-12-22)
 1. **Stage A — 60 × 60 m Neighborhood Architecture (COMPLETE & APPROVED):** Player home V10.1, Mercadinho V2, H2–H4, 8 Composition V2 units, 19 new residential homes, kiosks A04/A05, and Street Edge R2 curbs integrated and playable in `FavelaCompositionV2IntegratedR7_StageAFinal.unity`. The layout was reopened as Stage A2 (item 3). (Earlier 15×15 m proof is historical; the old 30×30 m gate was superseded per `DESIGN_DECISIONS.md` §1.)
 2. **Stage B — Visual & Atmospheric Transformation (B1–B3 CLOSED, B4 DEFERRED until the new layout is final):** B1 warm Rio late-afternoon lighting, URP SSAO, skybox/haze and 360° distant hillside/favela backdrop; B2 shared PBR materials & weathering; B3 smooth road edges & tropical foliage; B4 overhead cables, rooftop life, `pt-BR` signage and street props.
-3. **Stage A2 — Neighborhood Redesign (ACTIVE, design phase):** a denser, more enclosed 60 × 60 m layout that reuses the approved building language and Stage B look. See `DESIGN_DECISIONS.md` §8 and `STATUS_DEV_A.md`.
+3. **Stage A2 — Neighborhood Redesign (ACTIVE, design phase):** a denser, more enclosed neighborhood that reuses the approved building language and Stage B look, built scene by scene from the first playable route. See `DESIGN_DECISIONS.md` §8 and `STATUS_DEV_A.md`.
 4. **150 × 150 m World Expansion (NOT YET AUTHORIZED):** Long-term optional world scale (football court, school, church, workshop, bus stop, uphill hero landmark) only after Stage B and performance feasibility are approved.
 
 ## Visual acceptance checklist

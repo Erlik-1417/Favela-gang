@@ -5,9 +5,9 @@ Shared repo baseline and protected assets live in [PROJECT_STATUS.md](PROJECT_ST
 ## Now
 
 - **Agent roles (Owner decision 2026-12-22):** Claude in the desktop app directs, designs with the Owner, writes briefs, and reviews. Claude Code in the terminal implements. Codex gives a second review when the Owner asks. See the [Developer A cycle](DEVELOPMENT_WORKFLOW.md#developer-a-review-and-implementation-cycle).
-- **Active work:** [Stage A2 neighborhood redesign](#active-roadmap-stage-a2-neighborhood-redesign), in design with the Owner. No implementation task is open.
+- **Active work:** [Stage A2 neighborhood redesign](#active-roadmap-stage-a2-neighborhood-redesign), scene by scene, starting with [Scene 1](SCENE_PLAN.md#scene-1--walk-with-father). In design with the Owner. No implementation task is open.
 - **Baseline and fallback scene:** `FavelaCompositionV2IntegratedR10_TerrainB3.unity`.
-- **Next Owner decisions:** what stays fixed in the redesign, which story scenes the 60 × 60 m area must hold, and which of them are played as a child.
+- **Next Owner decisions:** the open rows of the [Scene 1 sheet](SCENE_PLAN.md#scene-1--walk-with-father), starting with the first player choice.
 
 ## Completed: Stage A (60 × 60 m Neighborhood Architecture)
 
@@ -35,13 +35,15 @@ Authorized by Owner (2026-12-13). B1–B3 are closed. B1 lighting and B2 materia
 
 ## Active Roadmap: Stage A2 (Neighborhood Redesign)
 
-Reopened by Owner (2026-12-21) after Stage B3 Play Mode, then widened to a layout redesign (2026-12-22).
+Reopened by Owner (2026-12-21) after Stage B3 Play Mode, then widened to a layout redesign (2026-12-22) and narrowed to scene-by-scene production (2026-12-23).
 
 **Why:** the streets are narrow but the houses stand far back from them. Along the planned walk the median wall-to-wall distance is about 13 m, and the full infill plan would still leave about 5.7 m. Infill alone does not reach the cramped favela feel the Owner wants.
 
 **Owner decisions that still apply**
 
-- Story driver: the protagonist and his father walk from the Player Home to a playable *campinho* for a football scene. The player may look around near the father, with small discoverables along the way.
+- Story and game design come first. Only the Scene 1 route is made playable now; the rest is unreachable backdrop. Scene facts and open questions live in [SCENE_PLAN.md](SCENE_PLAN.md).
+- One shared neighborhood with a light master map; detail is produced only per scene, at [three build levels](SCENE_PLAN.md#how-scenes-share-the-neighborhood).
+- The football lot sits directly beside the relocated market, and the ball must be able to hit the market.
 - The walk winds through the neighborhood; the short Home→Plaza alley is closed. The Plaza tree and bench are removed.
 - Only `Rua Principal` stays wide for vehicles. Everywhere else gets narrower.
 - The Mercadinho moves and keeps a footprint of at least 9.7 × 7.77 m. Its interior may be redesigned.
@@ -50,18 +52,19 @@ Reopened by Owner (2026-12-21) after Stage B3 Play Mode, then widened to a layou
 
 **Open (director proposals, not yet confirmed by the Owner)**
 
-- Keep `Rua Principal` and the home block (H1–H4) fixed and redraw the rest.
-- Aim for about 2.5–3.5 m wall-to-wall on the walk, 50–55% built cover, and terraces and stairs inside the 60 × 60 m area.
+- Keep `Rua Principal` and the home block (H1–H4) fixed, and reuse existing houses as backdrop where the route sees them.
+- Aim for about 2.5–3.5 m wall-to-wall on the walk, and terraces and stairs where the route allows.
 - Player scale: the walk is played as the son, about 3 years old, while the shared contract covers only a 1.80 m adult. The same streets must also work for the later age stages up to 18. Agree on height, speed, and camera per playable stage with Developer B before fixing street widths.
 - Place houses by hand at real human scale. See [why earlier versions failed](DESIGN_DECISIONS.md#3-why-the-old-neighborhood-versions-failed).
 
 | Step | Task ID | Status | Scope & Acceptance Gate |
 | --- | --- | --- | --- |
 | **Infill plan and site survey** | `A-STAGEA2-PLAN-01` | **DELIVERED & REVIEWED; infill approach superseded** | Survey rasters, width measurements, Mercadinho interior plan, and campinho sizing stay useful as inputs. Delivery is **uncommitted** in worktree `Favela-gang-a-stagea2-plan-01`. [Brief](../verification/A-STAGEA2-PLAN-01/README.md). |
-| **1. Design brief** | TBD | **NEXT (with the Owner)** | Story and scene needs, fixed elements, density and height targets. |
-| **2. Two layout options** | TBD | **PENDING** | Top-down plans plus rough eye-level views. Owner picks one. |
-| **3. Grey walkable mockup** | TBD | **PENDING** | Unity blockout of the chosen layout in a disposable copy. Owner walks the route in Play Mode. |
-| **4. Production by area** | TBD | **PENDING mockup approval** | New versioned layout, sources, and scenes; regenerate splat and foliage; then resume Stage B4. |
+| **1. Scene 1 design** | TBD | **NEXT (with the Owner)** | Close the open rows of the [Scene 1 sheet](SCENE_PLAN.md). |
+| **2. Scene 1 route options** | TBD | **PENDING** | Light master map, plus two hand-drawn routes from home to the market and lot, with rough eye-level views at child height. Owner picks one. |
+| **3. Grey walkable mockup** | TBD | **PENDING** | Unity blockout of the chosen route in a disposable copy. Owner walks it in Play Mode. |
+| **4. Scene 1 production** | TBD | **PENDING mockup approval** | New versioned layout, sources, and scene for the route and its visible backdrop; regenerate splat and foliage there; then the Stage B4 layer for the route. |
+| **5. Next scene** | TBD | **PENDING** | Repeat from step 1 with the next scene sheet. |
 
 ## Maintenance Notes (Developer A)
 
