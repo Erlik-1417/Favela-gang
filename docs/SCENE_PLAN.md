@@ -10,13 +10,28 @@ Story scenes come first; the neighborhood is designed to serve them (Owner, 2026
 - Production covers only what a scene needs: walkable places get full detail and collision, places visible from the route get facades and rooftops, and places nobody sees are not built.
 - Distant places, such as a school, can be separate sets.
 
+**Approved (Owner, 2026-12-23): the hillside is built in three layers.** Only the directions visible from the route get detail.
+
+| Distance from the route | What it is |
+| --- | --- |
+| 0–40 m | Real houses. |
+| 40–120 m | Simplified houses that touch each other, with no bare ground visible. |
+| 120 m and beyond | A simple house texture with forest, rock and haze. |
+
+The look to reach is a dense hillside favela: continuous small irregular roofs, blue water tanks, forest above. The current Stage B1 backdrop is high enough but reads as scattered boxes on bare ground.
+
 ## Scene 1 — Walk with father
+
+**Scope now (Owner, 2026-12-23):** only the route from home to the market, the market, and the empty lot. The dialogue and the first choice are deferred.
 
 **Decided**
 
 - The son is about 3 years old, and the player controls him. He follows wherever the father goes.
 - The player may look around without straying far from the father, and finds small discoverables along the way.
 - The walk winds a little; the short Home→Plaza alley is closed.
+- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 76 m. See option A, revision 2, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
+- The open ground west of the market is closed with a house, leaving a narrow gated passage as a possible short way back (Owner, 2026-12-23).
+- The route is finished first. Then 2–3 discoverables are added (Owner, 2026-12-23).
 - This route is the first and only part of the neighborhood made playable now. Everything else is unreachable but must look convincing from the route.
 
 | Beat | What happens (Owner, 2026-12-23) |
@@ -27,17 +42,35 @@ Story scenes come first; the neighborhood is designed to serve them (Owner, 2026
 | 4. The shopkeeper | The shopkeeper comes out to the street and talks with the father. The theme is the father's debts to the market and that he has to pay them. The player makes the first choice of the game. |
 | 5. Return | When the dialogue and interactions end, father and son go back home. The dinner table scene begins there (Scene 2). |
 
+**View plan (approved by the Owner, 2026-12-23): squeeze, then open**
+
+1. **Downhill glimpse:** a gap between two houses, seen from the front door.
+2. **Leaving home:** narrow walls.
+3. **Climb:** a short stair or bend with stacked houses above.
+4. **The lot:** the big hillside reveal.
+
+Moments 1 and 2 swapped places when the wall in front of the home was removed.
+
 **What the layout must provide**
 
-- The empty lot directly beside the market, with the market window or open shopfront in reach of the ball.
+- The empty lot directly beside the market. The market has a window or an open corner that faces the lot, in reach of the ball. (The earlier plan faced its shopfront to the street.)
+- The lot's uphill (north) side stays one storey or open. From a child camera at about 1.0 m, a 6 m building hides the hillside until the viewer is about 10 m away.
+- Short stairs along the route. The earlier route climbed only about 2 m.
 - Space in front of the market where three people can stand and talk, clearly visible from the lot.
 - A route from home to the lot that also works in the other direction.
 
-**Open**
+**Open now**
 
 | Question | Why it matters | Proposed |
 | --- | --- | --- |
-| What is the first choice, and what does it change? | Sets the dialogue, the animation, and a later consequence. | Something a 3-year-old can do, with its effect visible in Scene 2. |
+| Do `Rua Principal` and the home block (H1–H4) stay fixed? | Decides what the redesign may touch. | Yes. |
+| Child height, speed, and camera | Needed before street widths are fixed. Agree with Developer B. | None yet. Planning uses a 1.0 m camera as an assumption. |
+
+**Open later**
+
+| Question | Why it matters | Proposed |
+| --- | --- | --- |
+| What is the first choice, and what does it change? (Deferred by the Owner) | Sets the dialogue, the animation, and a later consequence. | Something a 3-year-old can do, with its effect visible in Scene 2. |
 | Whose kick sends the ball into the market? | Decides how responsible the player feels. | The player's own kick; the result is always the same. |
 | What are the mini-games? | Sets lot size and Developer B work. | Two or three short ones that teach movement and kicking. |
 | Is the return walked, and does it take the same route? | Doubles the use of the route or adds a second one. | Same route, shorter, playable, with a changed mood. |
@@ -45,7 +78,6 @@ Story scenes come first; the neighborhood is designed to serve them (Owner, 2026
 | What are the discoverables, and does any return at a later age? | They need places on the route. | — |
 | What happens if the child stops or wanders off? | Sets the father's behavior and the route limits. | — |
 | How long should the walk last? | Sets route length together with the child's speed. | — |
-| Child height, speed, and camera | Needed before street widths are fixed. Agree with Developer B. | — |
 
 **Developer B dependencies:** father NPC that leads and waits, ball and mini-games, shopkeeper NPC, dialogue and choice system, child-sized player. NPC and dialogue work is not authorized in the Developer B roadmap yet; see [PROJECT_STATUS.md](PROJECT_STATUS.md#current-state).
 

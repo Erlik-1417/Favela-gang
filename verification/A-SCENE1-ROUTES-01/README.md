@@ -1,0 +1,69 @@
+# A-SCENE1-ROUTES-01 — Scene 1 master map and two route options
+
+Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scene was opened or changed. Map labels are in Turkish because the Owner picks from them. Requirements are in [SCENE_PLAN.md](../../docs/SCENE_PLAN.md#scene-1--walk-with-father).
+
+**Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
+
+## Option A, revision 2
+
+[S1_option_A_long_r2.png](maps/S1_option_A_long_r2.png)
+
+| | First A | Revision 2 |
+| --- | --- | --- |
+| Length, door to lot edge | 45 m | 76 m |
+| Stairs | 7 down, 7 up | 7 down, 11 up, 10 down |
+| Lowest to highest point | 1.9 m | 4.4 m |
+| Narrowest wall-to-wall | 2.0 m | 2.0 m |
+| Downhill glimpse, open angle | 3.5° | 13°, from the front door |
+| Open view with at least 8° of hillside, on reaching the lot | 15° | 40° |
+| New buildings, without the market | 6 | 9 |
+
+- The route goes over the northwest upper terrace, around `S5B_C03`, and comes down the lane beside the market.
+- Without the wall, the downhill glimpse comes first and the narrow walls second. This swaps moments 1 and 2 of the approved view plan.
+- The terrace edge still drops toward `Rua Principal`, so it needs a low curb with plants and an invisible barrier.
+- `CL08_D03` is removed instead of lowered. That opens the view at the lot's northwest corner.
+- A two-storey house closes the open ground west of the market. North of it stays a 1.5 m passage with a solid gate (Owner, 2026-12-23). The gate is shut on the way out. If it opens for the return, the walk back is about 46 m instead of 76 m. How the return works is still open.
+- The plan check missed one obstacle: `WALL_District_Retaining_Rails` crosses the route at Blender (15.6, 49.45), just before the 10 steps. It must be opened there.
+- Three spots are kept empty for discoverables: the lane bend, the top of the 11 steps, and the foot of the 10 steps. Their content is not decided.
+
+## First round: A and B
+
+| Plan | File |
+| --- | --- |
+| Master map | [S1_master_map.png](maps/S1_master_map.png) |
+| Option A, west bend | [S1_option_A_west.png](maps/S1_option_A_west.png) |
+| Option B, east stair | [S1_option_B_east.png](maps/S1_option_B_east.png) |
+
+## Comparison
+
+"Measured" means computed on the plan with the R7 survey rasters. Nothing has been walked in Play Mode.
+
+| | A, west bend | B, east stair |
+| --- | --- | --- |
+| Length, door to lot edge | 45 m | 47 m |
+| Stairs | 7 down, 7 up | 9 down, 6 + 6 up |
+| Lowest point to lot | 1.9 m | 2.2 m |
+| Narrowest wall-to-wall | 2.0 m | 2.2 m, on the home terrace, after moving the parapet 1 m south (1.2 m today). First reported as 1.8 m; the check had left part of the old parapet in place |
+| Downhill glimpse, open angle | 3.5° | 13.5° |
+| Open view with at least 8° of hillside, on reaching the lot | 15° | 60° |
+| Same, at the south side of the lot | 50° | 50° |
+| New buildings, without the market | 6 | 6 |
+
+## Findings that apply to both options
+
+- **One storey on the lot's north side is not enough for the reveal.** The B1 hillside tops out only about 18–24° above a child's eye. The view opens to the northeast. With `S5B_E01` removed, `S5B_E03` still splits it in two, so both are drawn as removed. `CL08_D03` also drops from two storeys to one.
+- **A child cannot see over the home parapet.** It is solid and 1.5 m high, against a 1.0 m camera.
+- Any solid wall on the lot's north or northeast edge must stay under about 0.9 m. Ball containment there needs a see-through net.
+- The lot, its apron, and the market floor are drawn level at z 3.2, 0.8 m above the home door. The ground there is z 2.36–3.04 today, so the pad needs fill.
+
+## Assumptions, not decisions
+
+- Child camera height is 1.0 m. Height, speed, and camera are still open with Developer B.
+- `Rua Principal` and the buildings H1–H4 stay fixed. Option B still moves the home terrace parapet and opens the terrace's east end.
+- The lot is 10 × 6 m, rotated -5°, centred at Blender (38.35, 32.0). It sits 1.85 m east of the earlier candidate to leave room for three people in front of the market.
+- Hillside angles use the B1 terrain formula plus 6 m houses, not the final three-layer hillside.
+- Building tops use wall height. Roof tanks, laundry, cables, and plants are ignored.
+
+## Rebuild
+
+`sh scripts/render.sh` in Git Bash. It uses Blender's Python only as an interpreter and headless Chrome for the PNGs. Geometry is in [layout.py](scripts/layout.py), and results are in [check_output.txt](check_output.txt). It reads the uncommitted survey in the `Favela-gang-a-stagea2-plan-01` worktree, so that worktree must stay.

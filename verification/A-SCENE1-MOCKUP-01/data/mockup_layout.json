@@ -1,0 +1,843 @@
+{
+ "task": "A-SCENE1-MOCKUP-01",
+ "source": "verification/A-SCENE1-ROUTES-01/scripts/layout.py, option C (option A, revision 2)",
+ "frame": "Blender metres, +X east, +Y north/uphill, +Z up. Unity = (-X, Z, -Y). Azimuth is counter-clockwise from +X in the Blender XY plane.",
+ "spawn": {
+  "position": [
+   25.45,
+   16.2,
+   2.43
+  ],
+  "facing_azimuth_deg": 270
+ },
+ "route_out": [
+  [
+   25.45,
+   16.35,
+   2.43
+  ],
+  [
+   21.6,
+   16.45,
+   2.43
+  ],
+  [
+   19.7,
+   17.5,
+   1.35
+  ],
+  [
+   16.6,
+   17.7,
+   1.33
+  ],
+  [
+   15.2,
+   18.7,
+   1.38
+  ],
+  [
+   15.0,
+   22.5,
+   1.65
+  ],
+  [
+   14.6,
+   26.6,
+   1.95
+  ],
+  [
+   14.7,
+   28.0,
+   2.05
+  ],
+  [
+   15.2,
+   30.5,
+   2.15
+  ],
+  [
+   14.8,
+   33.3,
+   2.5
+  ],
+  [
+   12.3,
+   36.0,
+   4.3
+  ],
+  [
+   10.6,
+   38.2,
+   4.5
+  ],
+  [
+   10.3,
+   41.0,
+   4.8
+  ],
+  [
+   10.35,
+   44.5,
+   5.2
+  ],
+  [
+   9.9,
+   48.0,
+   5.6
+  ],
+  [
+   10.9,
+   49.4,
+   5.7
+  ],
+  [
+   16.2,
+   49.5,
+   5.55
+  ],
+  [
+   20.0,
+   49.0,
+   4.0
+  ],
+  [
+   22.4,
+   47.9,
+   3.9
+  ],
+  [
+   23.0,
+   44.0,
+   3.6
+  ],
+  [
+   23.1,
+   40.0,
+   3.3
+  ],
+  [
+   23.3,
+   38.4,
+   3.2
+  ],
+  [
+   24.3,
+   37.9,
+   3.2
+  ],
+  [
+   31.3,
+   37.6,
+   3.2
+  ],
+  [
+   33.2,
+   35.8,
+   3.2
+  ]
+ ],
+ "route_into_lot": [
+  [
+   33.2,
+   35.8,
+   3.2
+  ],
+  [
+   35.0,
+   34.0,
+   3.2
+  ],
+  [
+   37.0,
+   31.5,
+   3.2
+  ],
+  [
+   38.3,
+   30.0,
+   3.2
+  ]
+ ],
+ "passage": [
+  [
+   15.2,
+   30.5,
+   2.15
+  ],
+  [
+   15.5,
+   32.6,
+   2.4
+  ],
+  [
+   16.3,
+   33.9,
+   2.5
+  ],
+  [
+   18.9,
+   37.4,
+   3.1
+  ],
+  [
+   20.2,
+   38.05,
+   3.2
+  ],
+  [
+   23.3,
+   38.05,
+   3.2
+  ],
+  [
+   24.3,
+   37.9,
+   3.2
+  ]
+ ],
+ "passage_gate": {
+  "center": [
+   17.8,
+   35.95
+  ],
+  "line_azimuth_deg": -38,
+  "width_m": 1.5,
+  "height_m": 2.2,
+  "solid": true
+ },
+ "stairs": [
+  {
+   "id": "S1_STAIR_1",
+   "end": [
+    19.7,
+    17.5,
+    1.35
+   ],
+   "risers": 7,
+   "rise_m": 0.154,
+   "width_m": 1.9,
+   "start": [
+    21.6,
+    16.45,
+    2.43
+   ]
+  },
+  {
+   "id": "S1_STAIR_2",
+   "end": [
+    12.3,
+    36.0,
+    4.3
+   ],
+   "risers": 11,
+   "rise_m": 0.164,
+   "width_m": 1.9,
+   "start": [
+    14.8,
+    33.3,
+    2.5
+   ]
+  },
+  {
+   "id": "S1_STAIR_3",
+   "end": [
+    20.0,
+    49.0,
+    4.0
+   ],
+   "risers": 10,
+   "rise_m": 0.155,
+   "width_m": 1.9,
+   "start": [
+    16.2,
+    49.5,
+    5.55
+   ]
+  }
+ ],
+ "new_buildings": [
+  {
+   "id": "S1_mkt",
+   "polygon_xy": [
+    [
+     21.45,
+     29.16
+    ],
+    [
+     31.15,
+     29.16
+    ],
+    [
+     31.15,
+     36.92
+    ],
+    [
+     21.45,
+     36.92
+    ]
+   ],
+   "storeys": 1,
+   "height_m": 3.7,
+   "base_z": 3.2
+  },
+  {
+   "id": "S1_N1",
+   "polygon_xy": [
+    [
+     30.3,
+     26.2
+    ],
+    [
+     31.95,
+     26.2
+    ],
+    [
+     31.95,
+     29.1
+    ],
+    [
+     30.3,
+     29.1
+    ]
+   ],
+   "storeys": 1,
+   "height_m": 3.2,
+   "base_z": 2.4
+  },
+  {
+   "id": "S1_N2",
+   "polygon_xy": [
+    [
+     36.95,
+     25.95
+    ],
+    [
+     40.6,
+     25.95
+    ],
+    [
+     40.6,
+     28.45
+    ],
+    [
+     36.95,
+     28.45
+    ]
+   ],
+   "storeys": 1,
+   "height_m": 3.2,
+   "base_z": 2.4
+  },
+  {
+   "id": "S1_A1",
+   "polygon_xy": [
+    [
+     15.9,
+     12.6
+    ],
+    [
+     20.2,
+     12.6
+    ],
+    [
+     20.2,
+     16.5
+    ],
+    [
+     15.9,
+     16.5
+    ]
+   ],
+   "storeys": 1,
+   "height_m": 3.2,
+   "base_z": 1.2
+  },
+  {
+   "id": "S1_A2",
+   "polygon_xy": [
+    [
+     8.8,
+     25.4
+    ],
+    [
+     12.7,
+     25.4
+    ],
+    [
+     12.7,
+     30.4
+    ],
+    [
+     8.8,
+     30.4
+    ]
+   ],
+   "storeys": 2,
+   "height_m": 5.9,
+   "base_z": 2.0
+  },
+  {
+   "id": "S1_A4",
+   "polygon_xy": [
+    [
+     45.2,
+     26.95
+    ],
+    [
+     49.4,
+     26.95
+    ],
+    [
+     49.4,
+     31.6
+    ],
+    [
+     45.2,
+     31.6
+    ]
+   ],
+   "storeys": 2,
+   "height_m": 5.9,
+   "base_z": 2.4
+  },
+  {
+   "id": "S1_C1",
+   "polygon_xy": [
+    [
+     18.9,
+     39.2
+    ],
+    [
+     21.7,
+     39.2
+    ],
+    [
+     21.7,
+     46.6
+    ],
+    [
+     18.9,
+     46.6
+    ]
+   ],
+   "storeys": 2,
+   "height_m": 5.9,
+   "base_z": 3.4
+  },
+  {
+   "id": "S1_C2",
+   "polygon_xy": [
+    [
+     6.8,
+     51.0
+    ],
+    [
+     15.7,
+     51.0
+    ],
+    [
+     15.7,
+     55.4
+    ],
+    [
+     6.8,
+     55.4
+    ]
+   ],
+   "storeys": 2,
+   "height_m": 5.9,
+   "base_z": 5.9
+  },
+  {
+   "id": "S1_C3",
+   "polygon_xy": [
+    [
+     12.7,
+     38.1
+    ],
+    [
+     15.6,
+     38.1
+    ],
+    [
+     15.6,
+     41.1
+    ],
+    [
+     12.7,
+     41.1
+    ]
+   ],
+   "storeys": 1,
+   "height_m": 3.2,
+   "base_z": 4.7
+  },
+  {
+   "id": "S1_C4",
+   "polygon_xy": [
+    [
+     16.7,
+     31.1
+    ],
+    [
+     21.45,
+     31.1
+    ],
+    [
+     21.45,
+     36.92
+    ],
+    [
+     19.5,
+     36.92
+    ],
+    [
+     16.7,
+     33.3
+    ]
+   ],
+   "storeys": 2,
+   "height_m": 5.9,
+   "base_z": 2.5
+  }
+ ],
+ "new_walls": [
+  {
+   "line": [
+    [
+     15.5,
+     34.2
+    ],
+    [
+     18.9,
+     38.6
+    ]
+   ],
+   "height_m": 2.0,
+   "thickness_m": 0.2
+  },
+  {
+   "line": [
+    [
+     18.9,
+     38.6
+    ],
+    [
+     18.9,
+     39.2
+    ]
+   ],
+   "height_m": 2.0,
+   "thickness_m": 0.2
+  }
+ ],
+ "lot": {
+  "corners": [
+   [
+    33.11,
+    29.45
+   ],
+   [
+    43.07,
+    28.58
+   ],
+   [
+    43.59,
+    34.55
+   ],
+   [
+    33.63,
+    35.42
+   ]
+  ],
+  "z": 3.2
+ },
+ "apron": {
+  "rect": [
+   31.15,
+   29.6,
+   33.1,
+   34.9
+  ],
+  "z": 3.2
+ },
+ "market_openings": {
+  "shopfront": [
+   [
+    22.4,
+    36.92
+   ],
+   [
+    31.15,
+    36.92
+   ]
+  ],
+  "window_to_lot": [
+   [
+    31.15,
+    30.2
+   ],
+   [
+    31.15,
+    36.92
+   ]
+  ]
+ },
+ "parapet_to_remove": {
+  "object": "TERRAIN_Stage1_Concrete_Gray",
+  "x": [
+   22.0,
+   37.0
+  ],
+  "y": [
+   14.8,
+   15.6
+  ],
+  "z_above": 2.45
+ },
+ "rail_to_open": {
+  "object": "WALL_District_Retaining_Rails",
+  "near": [
+   [
+    15.45,
+    49.49
+   ],
+   [
+    15.77,
+    49.4
+   ]
+  ],
+  "clear_width_m": 1.9
+ },
+ "hidden_objects": {
+  "S5B_E01": [
+   "S5B_E01_Details",
+   "S5B_E01_Facade_Openings",
+   "S5B_E01_Facade_Roof",
+   "S5B_E01_Facade_Structure",
+   "S5B_E01_Facade_Walls",
+   "S5B_E01_Openings",
+   "S5B_E01_Roof",
+   "S5B_E01_Structure",
+   "S5B_E01_Walls"
+  ],
+  "S5B_E03": [
+   "S5B_E03_Details",
+   "S5B_E03_Openings",
+   "S5B_E03_Roof",
+   "S5B_E03_Structure",
+   "S5B_E03_Walls"
+  ],
+  "CL08_D03": [
+   "CL08_D03_Annex_rear_Openings",
+   "CL08_D03_Annex_rear_Roof",
+   "CL08_D03_Annex_rear_Structure",
+   "CL08_D03_Annex_rear_Walls",
+   "CL08_D03_Annex_sideright_Openings",
+   "CL08_D03_Annex_sideright_Roof",
+   "CL08_D03_Annex_sideright_Structure",
+   "CL08_D03_Annex_sideright_Walls",
+   "CL08_D03_Details",
+   "CL08_D03_Openings",
+   "CL08_D03_Roof",
+   "CL08_D03_Structure",
+   "CL08_D03_Walls"
+  ],
+  "PROP_Plaza_TreeBench": [
+   "PROP_Plaza_TreeBench"
+  ]
+ },
+ "hidden_roots": [
+  "StageB3_Foliage"
+ ],
+ "closures": [
+  {
+   "center": [
+    15.0,
+    13.3
+   ],
+   "line_azimuth_deg": 0,
+   "width_m": 2.8
+  },
+  {
+   "center": [
+    11.9,
+    16.0
+   ],
+   "line_azimuth_deg": 90,
+   "width_m": 2.2
+  },
+  {
+   "center": [
+    13.0,
+    24.2
+   ],
+   "line_azimuth_deg": 90,
+   "width_m": 1.0
+  },
+  {
+   "center": [
+    8.0,
+    41.6
+   ],
+   "line_azimuth_deg": 90,
+   "width_m": 1.8
+  },
+  {
+   "center": [
+    23.6,
+    50.6
+   ],
+   "line_azimuth_deg": 0,
+   "width_m": 2.6
+  },
+  {
+   "center": [
+    43.4,
+    37.6
+   ],
+   "line_azimuth_deg": 55,
+   "width_m": 3.0
+  },
+  {
+   "center": [
+    46.8,
+    32.2
+   ],
+   "line_azimuth_deg": 0,
+   "width_m": 3.4
+  }
+ ],
+ "discovery_spots": [
+  [
+   13.35,
+   25.05
+  ],
+  [
+   9.0,
+   38.3
+  ],
+  [
+   21.3,
+   49.6
+  ]
+ ],
+ "view_moments": [
+  {
+   "n": 1,
+   "name": "downhill glimpse",
+   "position": [
+    25.45,
+    16.2,
+    2.43
+   ],
+   "look_azimuth_deg": 276
+  },
+  {
+   "n": 2,
+   "name": "narrow walls",
+   "position": [
+    19.6,
+    17.5,
+    1.35
+   ],
+   "look_azimuth_deg": 180
+  },
+  {
+   "n": 3,
+   "name": "stacked houses",
+   "position": [
+    15.0,
+    31.8,
+    2.3
+   ],
+   "look_azimuth_deg": 122
+  },
+  {
+   "n": 4,
+   "name": "hillside reveal",
+   "position": [
+    33.2,
+    35.8,
+    3.2
+   ],
+   "look_azimuth_deg": 45
+  },
+  {
+   "n": 5,
+   "name": "south side of the lot",
+   "position": [
+    38.3,
+    30.0,
+    3.2
+   ],
+   "look_azimuth_deg": 55
+  }
+ ],
+ "width_stations": [
+  {
+   "point": [
+    18.0,
+    17.6,
+    1.35
+   ],
+   "travel_azimuth_deg": 180,
+   "wall_to_wall_m": 2.55
+  },
+  {
+   "point": [
+    15.05,
+    21.9,
+    1.6
+   ],
+   "travel_azimuth_deg": 92,
+   "wall_to_wall_m": 3.2
+  },
+  {
+   "point": [
+    10.05,
+    46.8,
+    5.5
+   ],
+   "travel_azimuth_deg": 100,
+   "wall_to_wall_m": 2.0
+  },
+  {
+   "point": [
+    13.6,
+    49.45,
+    5.6
+   ],
+   "travel_azimuth_deg": 0,
+   "wall_to_wall_m": 3.25
+  },
+  {
+   "point": [
+    22.95,
+    44.2,
+    3.6
+   ],
+   "travel_azimuth_deg": -88,
+   "wall_to_wall_m": 3.4
+  },
+  {
+   "point": [
+    27.8,
+    37.8,
+    3.2
+   ],
+   "travel_azimuth_deg": 0,
+   "wall_to_wall_m": 2.3
+  },
+  {
+   "point": [
+    17.6,
+    35.65,
+    2.8
+   ],
+   "travel_azimuth_deg": 53,
+   "wall_to_wall_m": 1.4
+  }
+ ]
+}
