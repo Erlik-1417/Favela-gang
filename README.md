@@ -29,6 +29,6 @@ git lfs pull
 
 Developer A also needs [Claude Code](https://code.claude.com/docs/en/setup) in the terminal for implementation tasks. Start `claude` in the clone root with the kickoff prompt for the task.
 
-In Unity Hub, add the clone's `unity/FavelaURPTest/` folder and open it with the pinned Editor. The project uses URP 17.3.0. Developer B opens [Sandbox_Gameplay](unity/FavelaURPTest/Assets/Favela/Scenes/Sandbox_Gameplay.unity). Developer A uses [Sandbox_Environment](unity/FavelaURPTest/Assets/Favela/Scenes/Sandbox_Environment.unity).
+In Unity Hub, add the clone's `unity/FavelaURPTest/` folder and open it with the pinned Editor. The project uses URP 17.3.0. Developer B opens [Sandbox_Gameplay](unity/FavelaURPTest/Assets/Favela/Scenes/Sandbox_Gameplay.unity). Developer A uses [Sandbox_Environment](unity/FavelaURPTest/Assets/Favela/Scenes/Sandbox_Environment.unity); the latest full neighborhood scene is listed in [current project state](docs/PROJECT_STATUS.md#current-state).
 
 Continue with [Developer B onboarding](docs/DEVELOPMENT_WORKFLOW.md#developer-b-onboarding), [current project state](docs/PROJECT_STATUS.md#current-state), or [Blender source locations](blend/README.md).

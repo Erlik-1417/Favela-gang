@@ -1,3 +1,5 @@
+> **Long-term vision, not a task (note added 2026-12-22).** Do not execute this document. The 150 × 150 m world is not authorized, and stage or status statements below are historical. Current scope lives in [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md#current-state); durable decisions in [docs/DESIGN_DECISIONS.md](docs/DESIGN_DECISIONS.md) take precedence.
+
 # MASTER TASK: CREATE A COMPLETE STYLIZED-REALISM BRAZILIAN FAVELA ENVIRONMENT IN BLENDER FOR UNITY URP
 
 You are a senior AAA environment artist, professional Blender Python developer, procedural environment designer, architectural environment modeler, and Unity URP technical artist.

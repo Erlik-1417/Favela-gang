@@ -7,7 +7,7 @@ Shared repo baseline and protected assets live in [PROJECT_STATUS.md](PROJECT_ST
 - **Agent roles (Owner decision 2026-12-22):** Claude in the desktop app directs, designs with the Owner, writes briefs, and reviews. Claude Code in the terminal implements. Codex gives a second review when the Owner asks. See the [Developer A cycle](DEVELOPMENT_WORKFLOW.md#developer-a-review-and-implementation-cycle).
 - **Active work:** [Stage A2 neighborhood redesign](#active-roadmap-stage-a2-neighborhood-redesign), in design with the Owner. No implementation task is open.
 - **Baseline and fallback scene:** `FavelaCompositionV2IntegratedR10_TerrainB3.unity`.
-- **Next Owner decisions:** what stays fixed in the redesign, and which story scenes the 60 × 60 m area must hold.
+- **Next Owner decisions:** what stays fixed in the redesign, which story scenes the 60 × 60 m area must hold, and which of them are played as a child.
 
 ## Completed: Stage A (60 × 60 m Neighborhood Architecture)
 
@@ -52,6 +52,7 @@ Reopened by Owner (2026-12-21) after Stage B3 Play Mode, then widened to a layou
 
 - Keep `Rua Principal` and the home block (H1–H4) fixed and redraw the rest.
 - Aim for about 2.5–3.5 m wall-to-wall on the walk, 50–55% built cover, and terraces and stairs inside the 60 × 60 m area.
+- Player scale: the walk is played as the son, about 3 years old, while the shared contract covers only a 1.80 m adult. The same streets must also work for the later age stages up to 18. Agree on height, speed, and camera per playable stage with Developer B before fixing street widths.
 - Place houses by hand at real human scale. See [why earlier versions failed](DESIGN_DECISIONS.md#3-why-the-old-neighborhood-versions-failed).
 
 | Step | Task ID | Status | Scope & Acceptance Gate |
@@ -65,4 +66,4 @@ Reopened by Owner (2026-12-21) after Stage B3 Play Mode, then widened to a layou
 ## Maintenance Notes (Developer A)
 
 - **Deterministic coplanar z-fighting gate:** Live in `src/favela_res/zfix.py` + task prechecks (0 pairs verified through `R7_StageAFinal`).
-- **Worktree cleanup:** Stage A retired worktrees cleaned (2026-12-12); `C:\Users\erlik\Desktop\archer\Favela-gang-a-stagea-b3-01` and `Temp\favela-stagea-b3-01` kept by Owner request. Untracked local captures under `verification/A-R1-SURFACE-01/` remain preserved.
+- **Worktree cleanup:** Stage A retired worktrees cleaned (2026-12-12); `C:\Users\erlik\Desktop\archer\Favela-gang-a-stagea-b3-01` and `Temp\favela-stagea-b3-01` kept by Owner request. The Stage B worktrees (`a-stageb-atmos-01`, `a-stageb-mat-01`, `a-stageb-terrain-01`) are fully merged but still on disk with a few local changes; removing them needs Owner approval. Keep `a-stagea2-plan-01`: its delivery is uncommitted. Untracked local captures under `verification/A-R1-SURFACE-01/` remain preserved.

@@ -2,6 +2,8 @@
 
 Status: **COMPLETED in Stage A (`FavelaCompositionV2IntegratedR7_StageAFinal.unity`, `0e72eda`)** — kept as reference for unit families (§1) and the reserved uphill northeast hero landmark zone (§10). Original approval: 2026-11-19 with refinements R1–R3 below.
 
+> **Superseded for new layout work (Owner, 2026-12-22).** The 60 × 60 m layout is being redesigned; see [STATUS_DEV_A.md](STATUS_DEV_A.md#active-roadmap-stage-a2-neighborhood-redesign). The unit families (§1), the R1–R3 principles, and the landmark zone (§10) remain useful; plot distribution, protected streets, and coverage (§2–§5) describe the old layout.
+
 **User refinements:**
 - **R1:** The minimum dimensions (4.3 m shortest side, 24 m² ground floor) are practical guidelines for independent family homes, not universal limits. Small shops, utility structures and extensions attached to a larger home may be smaller when architecturally justified.
 - **R2:** The 40–55 % coverage figure is a planning guideline, not a target. Organic density, credible spatial relationships and visual quality come first.

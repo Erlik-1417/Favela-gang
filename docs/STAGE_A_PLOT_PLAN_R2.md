@@ -2,6 +2,8 @@
 
 Status: **COMPLETED in Stage A (`FavelaCompositionV2IntegratedR7_StageAFinal.unity`, `0e72eda`)** — executed across CL08 + Batches 5A–5C (with Owner Batch 5C Rev 1 removing kiosks `A01–A03` and adding `F02` 2F balcony). Kept as completed Stage A plot reference.
 
+> **Superseded for new layout work (Owner, 2026-12-22).** The 60 × 60 m layout is being redesigned; see [STATUS_DEV_A.md](STATUS_DEV_A.md#active-roadmap-stage-a2-neighborhood-redesign). Do not use these plots or this generator as the starting point for the new layout.
+
 ## Files
 | What | Path |
 |---|---|
