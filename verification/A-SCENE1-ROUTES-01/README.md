@@ -4,6 +4,26 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Option A, revision 4 (lot surroundings approved by the Owner 2026-12-24)
+
+[S1_option_A_r4.png](maps/S1_option_A_r4.png), and a preview of the lot in [S1_lot_r4b_preview.png](maps/S1_lot_r4b_preview.png). Drawn after the Owner walked the second grey mockup. The route and the lanes do not change.
+
+| | Revision 3 | Revision 4 |
+| --- | --- | --- |
+| `S1_F1` | 1 storey | 3 storeys, touches `CL08_D04` |
+| `S1_F2`, `S1_F3` | two houses, 1 storey | one block `S1_F23`, 2 storeys, 2.5 m closer to the lot |
+| `S1_A4` | x 45.2 to 49.4 | x 41.8 to 46.0, still 2 storeys |
+| Lot | 60 m², rectangle, green | 38 m², irregular, bare earth |
+| Ground north and east of the lot | green terraces, not walkable | plain ground, walkable |
+| Edge of the playable area | partly an invisible limit | houses, walls, gates, curb |
+| Visible hillside houses on reaching the lot | 548 deg² | 300 deg² |
+| Same, at the south side of the lot | 542 deg² | 430 deg² |
+
+- A flood fill along the whole route, without the invisible limit, found openings beyond the lot. New closures: `g` and `h` at the lot, `i` at the top of stair 2, `j` at the corner of the upper street, `k` and `l` at the home, and a longer terrace curb. The Owner approved all of them with the brief (2026-12-24).
+- With them, the child can reach about 430 m² and finds no way out: [check_r4.py](scripts/check_r4.py), results in [check_r4_output.txt](check_r4_output.txt). It uses the geometry dump of the second mockup, outside the repository. Nothing has been built or walked.
+- The first proposal ([S1_lot_r4_preview.png](maps/S1_lot_r4_preview.png)) had a half-built house on the old lot edge. The Owner did not want a wall there.
+- Layout data comes from [layout_r4.py](scripts/layout_r4.py) and the plan image from [draw_r4.py](scripts/draw_r4.py).
+
 ## Option A, revision 3 (approved by the Owner 2026-12-23)
 
 [S1_option_A_r3.png](maps/S1_option_A_r3.png). Drawn after the Owner walked the grey mockup of revision 2 (2026-12-23). The Owner liked the overall mood, but the favela feeling was weak, the ground across from the lot was empty, and the red closures left gaps.

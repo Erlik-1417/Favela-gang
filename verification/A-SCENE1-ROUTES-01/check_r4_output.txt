@@ -1,0 +1,40 @@
+1. closure ends: gap to the nearest wall along the closure line (m), 0.3 m and 1.0 m above ground
+   a length 1.60 ['0.00 S1_D0', '-0.00 S1_A1', '0.00 S1_D0', '-0.00 S1_A1']
+   b length 1.80 ['-0.00 S1_D1', '-0.00 S1_A2', '-0.00 S1_D1', '-0.00 S1_A2']
+   c length 3.40 ['-0.12 S5B_C04_Structure', '-0.26 CL08_D02_Walls', '-0.10 S5B_C04_Walls', '-0.26 CL08_D02_Walls']
+   d length 1.50 ['-0.01 S1_GateLeaf', '0.00 S1_GateLeaf', '-0.01 S1_GateLeaf', '0.00 S1_GateLeaf']
+   e length 3.03 ['-0.00 S1_A4', '0.00 S1_F7', '-0.00 S1_A4', '0.00 S1_F7']
+   f length 3.80 ['0.00 S1_F7', '-0.52 TERRAIN_District_Zones', '0.00 S1_F7', '0.00 S1_F5']
+   g length 1.60 ['0.00 S1_F23', '-0.00 S1_F4', '0.00 S1_F23', '-0.00 S1_F4']
+   h length 1.20 ['0.00 S1_N2', '-0.00 S1_A4', '0.00 S1_N2', '-0.00 S1_A4']
+   i length 1.15 ['-0.00 S1_E1', '-0.02 S5B_C02_Annex_sideleft_Structure', '-0.00 S1_E1', '0.00 S5B_C02_Annex_sideleft_Walls']
+   j length 0.52 ['-0.00 S5B_C01_Walls', '0.00 S1_C2', '-0.00 S5B_C01_Walls', '0.00 S1_C2']
+   k length 2.90 ['0.00 BLD_Residential_001_Brick_Red', '7.00 NEW_S3_Walls', '0.00 BLD_Residential_001_Brick_Red', '6.98 NEW_S3_Structure']
+   l length 1.40 ['-0.00 NEW_W1_Walls', '0.00 BLD_Residential_001_Brick_Red', '-0.00 NEW_W1_Walls', '-0.10 BLD_Residential_001_Concrete_Gray']
+2. child-size flood fill, all gates shut, NO invisible limit: area 430 m2, cells that reach the edge of the map: 0, farthest from the route outside the lot area: 5.6 m
+   reach point [45.4, 33.5] OK
+   reach point [47.6, 40.5] OK
+   reach point [45.0, 42.8] OK
+   reach point [42.4, 43.0] OK
+   reach point [38.0, 39.8] OK
+   reach point [33.5, 38.6] OK
+   reach point [34.0, 30.0] OK
+   reach point [41.2, 29.0] OK
+   reach point [10.2, 35.0] OK
+   reach point [28.8, 16.2] OK
+   reach point [21.9, 18.3] OK
+   reach point [15.1, 16.2] OK
+   reach point [9.4, 47.6] OK
+3. hillside rays
+   moment 4 azimuth 7 to 27 blocked: none
+   moment 5 azimuth 29 to 70 blocked: none
+4. widths, wall to wall 1.1 m above ground
+    [18.1, 17.63] plan 2.6 now 2.60
+    [15.68, 20.7] plan 2.4 now 2.40
+    [15.4, 28.4] plan 2.6 now 2.60
+    [10.4, 42.8] plan 2.37 now 2.37
+    [14.5, 49.44] plan 2.79 now 2.79
+    [23.9, 45.2] plan 2.23 now 2.23
+    [24.5, 40.8] plan 3.32 now 3.32
+    [29.3, 37.68] plan 2.18 now 2.18
+    [17.6, 35.65] plan 1.49 now 1.26

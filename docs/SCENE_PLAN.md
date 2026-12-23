@@ -29,9 +29,11 @@ The look to reach is a dense hillside favela: continuous small irregular roofs, 
 - The son is about 3 years old, and the player controls him. He follows wherever the father goes.
 - The player may look around without straying far from the father, and finds small discoverables along the way.
 - The walk winds a little; the short Home→Plaza alley is closed.
-- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, revision 3, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
+- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, now revision 4, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
 - The open ground west of the market is closed with a house, leaving a narrow gated passage as a possible short way back (Owner, 2026-12-23).
 - After walking the first grey mockup, the Owner approved tighter lanes with attached houses, houses and low terraces on the lot's uphill side, and gates or walls that close every side opening from wall to wall (2026-12-23).
+- After walking the second grey mockup (2026-12-23), the Owner accepted the tight lanes and the real closures. Around the lot, the Owner wants the first house (`S1_F1`) up to three storeys, `S1_F2` and `S1_F3` as one two-storey block, and a smaller lot. **The lot is bare earth, not grass. The Owner marked this as an important detail.**
+- Layout revision 4 is approved (Owner, 2026-12-24): the green terraces are removed, and the player may walk on all the open ground between the lot and the houses. No invisible wall stands on open ground; houses, walls, gates, or curbs stop the player.
 - The route is finished first. Then 2–3 discoverables are added (Owner, 2026-12-23).
 - This route is the first and only part of the neighborhood made playable now. Everything else is unreachable but must look convincing from the route.
 
@@ -55,7 +57,7 @@ Moments 1 and 2 swapped places when the wall in front of the home was removed.
 **What the layout must provide**
 
 - The empty lot directly beside the market. The market has a window or an open corner that faces the lot, in reach of the ball. (The earlier plan faced its shopfront to the street.)
-- The lot's uphill (north) side stays one storey or open. From a child camera at about 1.0 m, a 6 m building hides the hillside until the viewer is about 10 m away.
+- Hillside visible from the lot, mainly to the northeast. The earlier rule of one storey on the uphill side gave way to taller houses in the northwest corner (Owner, 2026-12-24). They hide about 45% of the visible hillside houses on reaching the lot and 21% from its south side. `S1_F4` to `S1_F7` in the northeast stay one storey.
 - Short stairs along the route. The earlier route climbed only about 2 m.
 - Space in front of the market where three people can stand and talk, clearly visible from the lot.
 - A route from home to the lot that also works in the other direction.
