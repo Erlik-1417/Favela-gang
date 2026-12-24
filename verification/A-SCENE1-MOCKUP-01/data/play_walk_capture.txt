@@ -1,0 +1,49 @@
+start pose (25,45,16,20,2,45) yaw 0 preset 1 gate open False
+PASS child walk, gate closed, door to lot: arrived at (33,14,35,85,3,22), 75,5 m, 75,6 s, longest without progress 0,05 s, largest frame move above speed 0,000 m, largest frame height change 0,061 m, limiter corrections 0
+PASS   length 75,5 m within 76 +- 3
+PASS child walk, gate closed, lot to door: arrived at (25,38,16,35,2,45), 75,4 m, 75,5 s, longest without progress 0,13 s, largest frame move above speed 0,000 m, largest frame height change 0,053 m, limiter corrections 0
+PASS   length 75,4 m within 76 +- 3
+  on-screen counter after both: 150,8 m, 151,0 s
+PASS child run, gate closed, door to lot: arrived at (33,14,35,85,3,22), 75,6 m, 47,4 s, longest without progress 0,05 s, largest frame move above speed 0,000 m, largest frame height change 0,076 m, limiter corrections 0
+PASS child walk, gate open, lot to door through the passage: arrived at (25,38,16,35,2,45), 45,8 m, 45,9 s, longest without progress 0,23 s, largest frame move above speed 0,006 m, largest frame height change 0,052 m, limiter corrections 0
+PASS child walk, gate open, door to lot through the passage: arrived at (33,15,35,85,3,22), 45,8 m, 45,8 s, longest without progress 0,13 s, largest frame move above speed 0,000 m, largest frame height change 0,037 m, limiter corrections 0
+PASS child: reset closes the gate and returns to the start
+PASS child: closed gate stops the player from the lane side (0,23 m before the gate line)
+PASS child: closed gate stops the player from the market side (0,23 m before the gate line)
+PASS adult walk, gate closed, door to lot: arrived at (33,14,35,85,3,22), 75,6 m, 47,4 s, longest without progress 0,05 s, largest frame move above speed 0,000 m, largest frame height change 0,043 m, limiter corrections 0
+PASS   length 75,6 m within 76 +- 3
+PASS adult walk, gate closed, lot to door: arrived at (25,37,16,35,2,45), 75,6 m, 47,4 s, longest without progress 0,22 s, largest frame move above speed 0,000 m, largest frame height change 0,040 m, limiter corrections 0
+PASS   length 75,6 m within 76 +- 3
+  on-screen counter after both: 151,1 m, 94,8 s
+PASS adult run, gate closed, door to lot: arrived at (33,16,35,84,3,22), 76,2 m, 22,7 s, longest without progress 0,03 s, largest frame move above speed 0,000 m, largest frame height change 0,085 m, limiter corrections 0
+PASS adult walk, gate open, lot to door through the passage: arrived at (25,37,16,35,2,45), 46,5 m, 29,1 s, longest without progress 0,53 s, largest frame move above speed 0,026 m, largest frame height change 0,039 m, limiter corrections 0
+PASS adult walk, gate open, door to lot through the passage: arrived at (33,15,35,85,3,22), 45,9 m, 28,8 s, longest without progress 0,22 s, largest frame move above speed 0,000 m, largest frame height change 0,033 m, limiter corrections 0
+PASS adult: reset closes the gate and returns to the start
+PASS adult: closed gate stops the player from the lane side (0,35 m before the gate line)
+PASS adult: closed gate stops the player from the market side (0,35 m before the gate line)
+moment 1 preset 1: player (25,45,16,20,2,45), camera (24.90, 17.16, 4.75), distance 1,73
+capture moment1_childcam
+moment 1 preset 3: player (25,45,16,20,2,45), camera (25.45, 16.20, 3.45), distance 1,73
+capture moment1_eye1m
+moment 2 preset 1: player (19,53,17,54,1,41), camera (21.85, 17.98, 2.90), distance 2,39
+capture moment2_childcam
+moment 2 preset 3: player (19,53,17,54,1,41), camera (19.53, 17.54, 2.41), distance 2,39
+capture moment2_eye1m
+moment 3 preset 1: player (15,00,31,80,2,33), camera (16.46, 29.97, 3.81), distance 2,40
+capture moment3_childcam
+moment 3 preset 3: player (15,00,31,80,2,33), camera (15.00, 31.80, 3.33), distance 2,40
+capture moment3_eye1m
+moment 4 preset 1: player (33,20,35,80,3,22), camera (31.87, 33.84, 4.70), distance 2,40
+capture moment4_childcam
+moment 4 preset 3: player (33,20,35,80,3,22), camera (33.20, 35.80, 4.22), distance 2,40
+capture moment4_eye1m
+moment 5 preset 1: player (38,30,30,00,3,22), camera (37.57, 28.73, 5.10), distance 1,76
+capture moment5_childcam
+moment 5 preset 3: player (38,30,30,00,3,22), camera (38.30, 30.00, 4.22), distance 1,76
+capture moment5_eye1m
+capture down_S1_STAIR_1
+capture down_S1_STAIR_2
+capture down_S1_STAIR_3
+capture gate_closed_lane_side
+capture topdown_route
+PASS Console errors during Play Mode: 0  (not counted: 1 known Editor exception from UnityEditor.Search startup indexing)

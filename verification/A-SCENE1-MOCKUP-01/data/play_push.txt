@@ -1,0 +1,6 @@
+start pose (25,45,16,20,2,45) yaw 0 preset 1 gate open False
+PASS preset 1: 242 outward pushes at run speed, escapes 0, falls 0, furthest outside the allowed area 0,000 m, furthest below the plan height 0,05 m
+PASS preset 1: random running, 120 s: furthest outside 0,000 m, furthest below plan 0,06 m
+PASS preset 2: 242 outward pushes at run speed, escapes 0, falls 0, furthest outside the allowed area 0,000 m, furthest below the plan height 0,05 m
+PASS preset 2: random running, 120 s: furthest outside 0,001 m, furthest below plan 0,03 m
+PASS Console errors during Play Mode: 0  (not counted: 1 known Editor exception from UnityEditor.Search startup indexing)

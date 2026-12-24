@@ -1,0 +1,78 @@
+4 plan length 75.66 m
+5 widths, 1.1 m above ground
+  1 (18.00,17.60) plan 2.55 measured 2.50 PASS | L 1.10 S1_A1 | R 1.40 NEW_W1_Walls
+  2 (15.05,21.90) plan 3.20 measured 3.49 FAIL | L 1.64 S5A_B02_Annex_sideright_Walls | R 1.85 NEW_W1_Walls
+     width by height above ground: [(0.5, 3.49), (1.1, 3.49), (1.5, 3.49), (2, 3.49), (2.5, 3.99), (3, 5.21), (3.5, 5.21), (4, 5.21), (5, 5.21), (6, 5.21)]
+  3 (10.05,46.80) plan 2.00 measured 2.86 FAIL | L 1.09 S5B_C01_Walls | R 1.76 S5B_C03_Walls
+     width by height above ground: [(0.5, 2.86), (1.1, 2.86), (1.5, 2.91), (2, 2.91), (2.5, 2.86), (3, 2.83), (3.5, 2.86), (4, 2.86), (5, 2.86), (6, 3.72)]
+  4 (13.60,49.45) plan 3.25 measured 3.35 PASS | L 1.55 S1_C2 | R 1.80 S5B_C03_Walls
+  5 (22.95,44.20) plan 3.40 measured 3.57 PASS | L 2.32 CL08_D04_Walls | R 1.25 S1_C1
+  6 (27.80,37.80) plan 2.30 measured 2.31 PASS | L 1.45 CL08_D04_Walls | R 0.87 S1_mkt_shopfront
+  7 (17.60,35.65) plan 1.40 measured 1.40 PASS | L 0.68 S1_Wall_1 | R 0.73 S1_C4
+6 risers
+   S1_STAIR_1 risers 7 min 0.1540 max 0.1580 PASS
+   S1_STAIR_2 risers 11 min 0.1630 max 0.1680 PASS
+   S1_STAIR_3 risers 10 min 0.1550 max 0.1590 PASS
+7 level: lot, apron, market floor (terrain under the block)
+  27 points, z 3.200-3.200 PASS
+8 downhill glimpse
+  21 rays, blocked [(273.5, 8.3, 'UTIL_District_Poles'), (274.0, 8.3, 'UTIL_District_Poles'), (274.5, 8.3, 'UTIL_District_Poles')] FAIL
+9 hillside reveal
+  36 rays, blocked [(28.0, 55.1, 'BKD_Favela_NE_Near'), (29.0, 51.5, 'BKD_Favela_NE_Near'), (30.0, 51.6, 'BKD_Favela_NE_Near'), (31.0, 51.7, 'BKD_Favela_NE_Near'), (32.0, 51.8, 'BKD_Favela_NE_Near'), (33.0, 52.0, 'BKD_Favela_NE_Near'), (34.0, 47.4, 'BKD_Favela_NE_Near'), (35.0, 47.3, 'BKD_Favela_NE_Near'), (36.0, 47.3, 'BKD_Favela_NE_Near'), (37.0, 47.2, 'BKD_Favela_NE_Near'), (38.0, 47.2, 'BKD_Favela_NE_Near'), (39.0, 47.2, 'BKD_Favela_NE_Near'), (40.0, 47.2, 'BKD_Favela_NE_Near'), (41.0, 57.0, 'BKD_Favela_NE_Near'), (42.0, 56.9, 'BKD_Favela_NE_Near'), (43.0, 56.8, 'BKD_Favela_NE_Near'), (44.0, 56.7, 'BKD_Favela_NE_Near')] FAIL
+lips 0.05-0.25 m on the walking surface (5 cm steps, stairs excluded), lanes to 0.9 m off the line; taller objects are obstacles
+   lip route_out PROP_Street_Rust_Metal (s, side offset, height): [(1.2, -0.9, 0.11)]
+   lip route_out S5B_C03_Structure (s, side offset, height): [(38.0, -0.9, 0.22), (38.8, -0.9, 0.12)]
+   lip route_out S5B_C01_Structure (s, side offset, height): [(40.6, 0.9, 0.14), (40.7, 0.9, 0.09), (40.7, 0.9, 0.2)]
+   obstacle route_out PROP_Street_Rust_Metal (s, side offset, height): [(0.8, -0.9, 0.87), (0.8, -0.6, 0.87), (1.3, -0.6, 0.5)]
+   obstacle route_out PROP_Street_Wood_Weathered (s, side offset, height): [(1.5, -0.9, 0.39), (1.6, -0.9, 0.37), (1.3, -0.6, 0.38), (1.5, -0.6, 0.39), (1.6, -0.6, 0.37)]
+   obstacle route_out S1_mkt_window_to_lot (s, side offset, height): [(72.9, -0.9, 0.8), (73.0, -0.9, 0.8), (73.7, -0.9, 0.8), (73.7, -0.9, 0.8)]
+   lips within 0.6 m of the line on ground surfaces: 0
+ground against plan, max |d| off the stairs: 0.015
+clear width between stair 2 and the passage wall / passage
+   s=0.0 (15.20,30.50) L 5.89 TERRAIN_District_Zones R 1.66 NEW_W2_Openings
+   s=0.7 (15.30,31.20) L 4.98 TERRAIN_District_Zones R 1.52 NEW_W2_Walls
+   s=1.4 (15.40,31.90) L 4.06 TERRAIN_District_Zones R 1.31 S1_C4
+   s=2.1 (15.50,32.60) L 2.17 S1_STAIR_2 R 1.41 S1_C4
+   s=2.9 (15.90,33.25) L 1.96 S1_STAIR_2 R 0.94 S1_C4
+   s=3.6 (16.30,33.90) L 0.72 S1_Wall_1 R 0.68 S1_C4
+   s=4.4 (16.73,34.48) L 0.70 S1_Wall_1 R 0.70 S1_C4
+   s=5.1 (17.17,35.07) L 0.69 S1_Wall_1 R 0.71 S1_C4
+   s=5.8 (17.60,35.65) L 0.68 S1_Wall_1 R 0.73 S1_C4
+   s=6.6 (18.03,36.23) L 0.66 S1_Wall_1 R 0.74 S1_C4
+   s=7.3 (18.47,36.82) L 0.65 S1_Wall_1 R 0.75 S1_C4
+   s=8.0 (18.90,37.40) L 0.70 S1_Wall_1 R 0.85 S1_C4
+   s=8.7 (19.55,37.72) L 1.23 S1_Wall_2 R 0.90 S1_C4
+   s=9.5 (20.20,38.05) L 1.15 S1_C1 R 1.13 S1_C4
+   s=10.2 (20.98,38.05) L 1.15 S1_C1 R 1.13 S1_C4
+   s=11.0 (21.75,38.05) L 8.42 TERRAIN_District_Zones R 1.13 S1_mkt
+   s=11.8 (22.52,38.05) L 8.54 TERRAIN_District_Zones R 1.12 S1_mkt_shopfront
+   s=12.6 (23.30,38.05) L - R 1.13 S1_mkt_shopfront
+   s=13.6 (24.30,37.90) L 6.48 CL08_D04_Walls R 0.98 S1_mkt_shopfront
+   stair 2 t=0.00 ['4.27 S1_A2', '3.96 S1_GateLeaf']
+   stair 2 t=0.25 ['5.26 S1_A2', '4.91 S1_Wall_1']
+   stair 2 t=0.50 ['6.26 S1_A2', '7.29 S1_C1']
+   stair 2 t=0.75 ['-', '8.14 S1_C1']
+   stair 2 t=1.00 ['-', '3.09 S1_C3']
+things in new buildings / over the route
+   S1_mkt {}
+   S1_N1 {'BLD_Residential_003_Corrugated_Metal': 20, 'BLD_Residential_004_Concrete_Gray': 30}
+   S1_N2 {}
+   S1_A1 {}
+   S1_A2 {}
+   S1_A4 {}
+   S1_C1 {}
+   S1_C2 {'S5B_C01_Roof': 4, 'S5B_C01_Structure': 4, 'STAIR_District_Platforms': 16}
+   S1_C3 {}
+   S1_C4 {}
+neighbours within 0.3 m of the hidden CL08_D03
+   D03 box [29.6 37.5  2.6] [41.4 48.4 10.5] ['CL08_D02_Details', 'CL08_D02_Roof', 'CL08_D02_Structure', 'CL08_D02_Walls', 'CL08_D04_Openings', 'CL08_D04_Roof', 'CL08_D04_Structure', 'CL08_D04_Walls', 'CL08_Quintal_D03_D04_Wall_Details', 'CL08_Quintal_D03_D04_Wall_Structure', 'CL08_Quintal_D03_D04_Wall_Walls', 'CL08_Wedge_D02_D03_D04_Infill_Walls', 'S5A_D05_Details', 'S5A_D05_Openings', 'S5A_D05_Roof', 'S5A_D05_Structure', 'S5A_D05_Walls', 'S5A_Quintal_D05_Wall_Details', 'S5A_Quintal_D05_Wall_Structure', 'S5A_Quintal_D05_Wall_Walls', 'S5C_Edge_D03_Structure']
+stair 1 clear half width at 0.5 m above the treads, left side (S1_A1) and right side
+   t=0.00 ['2.89 S1_A1', '2.07 BLD_Residential_001_Brick_Red']
+   t=0.12 ['2.40 S1_A1', '2.56 BLD_Residential_001_Brick_Red']
+   t=0.25 ['1.91 S1_A1', '3.05 BLD_Residential_001_Brick_Red']
+   t=0.38 ['1.42 S1_A1', '3.54 BLD_Residential_001_Brick_Red']
+   t=0.50 ['0.93 S1_A1', '2.79 TERRAIN_Stage1_Dirt_Ground']
+   t=0.62 ['0.69 S1_A1', '1.67 TERRAIN_District_Zones']
+   t=0.75 ['0.84 S1_A1', '1.59 TERRAIN_District_Zones']
+   t=0.88 ['0.99 S1_A1', '1.54 TERRAIN_District_Zones']
+   t=1.00 ['1.14 S1_A1', '1.51 TERRAIN_District_Zones']

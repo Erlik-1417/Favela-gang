@@ -1,0 +1,60 @@
+hidden (brief): S5B_E01_Details
+hidden (brief): S5B_E01_Facade_Openings
+hidden (brief): S5B_E01_Facade_Roof
+hidden (brief): S5B_E01_Facade_Structure
+hidden (brief): S5B_E01_Facade_Walls
+hidden (brief): S5B_E01_Openings
+hidden (brief): S5B_E01_Roof
+hidden (brief): S5B_E01_Structure
+hidden (brief): S5B_E01_Walls
+hidden (brief): S5B_E03_Details
+hidden (brief): S5B_E03_Openings
+hidden (brief): S5B_E03_Roof
+hidden (brief): S5B_E03_Structure
+hidden (brief): S5B_E03_Walls
+hidden (brief): CL08_D03_Annex_rear_Openings
+hidden (brief): CL08_D03_Annex_rear_Roof
+hidden (brief): CL08_D03_Annex_rear_Structure
+hidden (brief): CL08_D03_Annex_rear_Walls
+hidden (brief): CL08_D03_Annex_sideright_Openings
+hidden (brief): CL08_D03_Annex_sideright_Roof
+hidden (brief): CL08_D03_Annex_sideright_Structure
+hidden (brief): CL08_D03_Annex_sideright_Walls
+hidden (brief): CL08_D03_Details
+hidden (brief): CL08_D03_Openings
+hidden (brief): CL08_D03_Roof
+hidden (brief): CL08_D03_Structure
+hidden (brief): CL08_D03_Walls
+hidden (brief): PROP_Plaza_TreeBench
+hidden (brief): StageB3_Foliage
+hidden (extra, flat decal cards, no collider): ALLEY_Decals_001
+hidden (extra, flat decal cards, no collider): ALLEY_Decals_002
+hidden (extra, flat decal cards, no collider): BLD_Residential_001_Decals
+hidden (extra, flat decal cards, no collider): BLD_Residential_002_Decals
+hidden (extra, flat decal cards, no collider): BLD_Residential_003_Decals
+hidden (extra, flat decal cards, no collider): BLD_Residential_004_Decals
+parapet cut x 22-37, y 14.7-15.62 above z 2.45; curb top z 2.71 (0.28 m)
+rail pieces inside S1_C2 removed
+rail pieces inside S1_C3 removed
+rail gap y 48,53-50,43
+old flight under stair 2 removed (x 11-16, y 32.5-37.5)
+S1_STAIR_1: 7 risers of 0,1543 m, 6 treads of 0,362 m, width 1,90
+S1_STAIR_2: 11 risers of 0,1636 m, 10 treads of 0,368 m, width 1,90
+S1_STAIR_3: 10 risers of 0,1550 m, 9 treads of 0,426 m, width 1,90
+terrain copy: 23054 of 173855 vertices moved, max raise 0,860 m, max cut -0,806 m
+S1_Wall_1: ground z 2,54-3,13, height 2,0
+S1_Wall_2: ground z 3,13-3,18, height 2,0
+S1_Closure_1: ground z 1,00-1,01, height 2,0
+S1_Closure_2: ground z 1,11-1,24, height 2,0
+S1_Closure_3: ground z 1,70-1,78, height 2,0
+S1_Closure_4: ground z 4,77-4,97, height 2,0
+S1_Closure_5: ground z 4,05-4,11, height 2,0
+S1_Closure_6: ground z 3,01-3,17, height 2,0
+S1_Closure_7: ground z 2,51-2,61, height 2,0
+gate: centre ground z 2,85, 1,5 x 2,2 m, hinged on the wall side
+S1_Figure180_1: (27,16,7) height 1,800 m, feet z 2,43
+S1_Figure180_2: (11,36,55) height 1,800 m, feet z 4,39
+S1_Figure180_3: (32,2,32) height 1,800 m, feet z 3,20
+hidden (brief): ControlsHud
+R10 adult values kept: capsule 1,8/0,3, step 0,3, slope 50, walk 1,6, run 3,4, pivot 1,5, outdoor distance 3,4
+door list of the player emptied: E does nothing, house doors stay shut
