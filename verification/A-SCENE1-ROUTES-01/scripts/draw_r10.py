@@ -1,0 +1,4 @@
+# Draws the revision 10 sheet (HTML, turned into a PNG with headless Edge) from the renders of plan_r10.py: folder b = before, folder n = after. Usage: python draw_r10.py <dir>
+import sys
+row=lambda t,f:'<p>%s</p><div class=g><img src="b/%s.png"><img src="n/%s.png"></div>'%(t,f,f)
+open(sys.argv[1]+'/r10.html','w',encoding='utf8').write('<meta charset=utf8><style>body{margin:0;padding:18px;width:1640px;background:#fff;font-family:Segoe UI,Arial}h1{font-size:27px;margin:0 0 4px}.g{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px}h2{font-size:21px;margin:10px 0 2px}img{width:810px;display:block}p{margin:8px 0 4px;font-size:17px}</style><h1>Sahne 1, 10. plan (onaylandı, 25 Aralık 2026): eğik duran evin kapısı</h1><p>Işık ve kapının rengi yalnızca bu resim için; sahnede değişmiyor.</p><div class=g><h2>8. maket</h2><h2>Yeni hâli</h2></div>'+row('Sarı noktanın yanından','spot')+row('Merdivenin tepesinden gelirken','stair'))

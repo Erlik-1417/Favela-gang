@@ -4,6 +4,15 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Option A, revision 10 (approved by the Owner 2026-12-25)
+
+[S1_option_A_r10_approved.png](maps/S1_option_A_r10_approved.png), before and after. Drawn after the Owner walked the eighth grey mockup. The route and the rest of the layout stay the same.
+
+- **Why:** revision 9 moved the wrong door. The Owner meant the front door of the slanted house `S5B_C02`, which had about 0.4 m free in front of it in the wedge beside `S1_E3`.
+- **Door of `S5B_C02`:** 2.35 m along its wall toward the street corner, with its porch roof and stoop and one more step. It now has 1.84 m free in front of its middle. The barred window takes its old place and becomes narrower.
+- A filler closes a 6 cm slit between the two houses. The door of `S1_E3` stays where revision 9 put it.
+- [plan_r10.py](scripts/plan_r10.py) writes the layout data and renders the views, [draw_r10.py](scripts/draw_r10.py) made the image, and [check_r10.py](scripts/check_r10.py) reads the data back and finds no way out in either state: [check_r10_output.txt](check_r10_output.txt). They use the geometry dump of the eighth mockup, outside the repository. Nothing has been built or walked. The mockup brief is [A-SCENE1-MOCKUP-09](../A-SCENE1-MOCKUP-09/README.md).
+
 ## Option A, revision 9 (approved by the Owner 2026-12-24)
 
 [S1_option_A_r9_approved.png](maps/S1_option_A_r9_approved.png), before and after. Drawn after the Owner walked the seventh grey mockup. The route and all walkable ground stay the same.
