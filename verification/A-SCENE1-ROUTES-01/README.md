@@ -4,6 +4,17 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Option A, revision 7 (approved by the Owner 2026-12-24)
+
+[S1_option_A_r7_approved.png](maps/S1_option_A_r7_approved.png). Drawn after the Owner walked the fifth grey mockup. The route, the lanes, the terrace, the lot, and the upper street do not change.
+
+- **Main street:** a two-way road of 5.5 m with worn sidewalks, about 1.2 m on the home side and 0.6 to 1.0 m across. From wall to wall that is about 7.5 m; in front of the home it was about 5 m.
+- The Owner first asked for equal sidewalks. The director drew 1.5 m + 6 m + 1.5 m, then advised the narrower and uneven version because equal sidewalks look planned. The Owner agreed. No source gave a fixed ratio of road to sidewalk in favelas, so the widths are the director's estimate.
+- **Houses across:** nine building groups move back by 1.1 to 2.8 m, not in one line. The poles on that side move to the edge of the sidewalk, and a motorcycle is parked there.
+- **Father's call:** on the main street the turn line lies on the sidewalk, so the child never steps on the road. East of the lot it moves 2.5 m nearer, between the two houses.
+- After the approval, the east side of the street's turn line moved 0.3 m inward, from x 27.5 to 27.2, because the child had no room to walk back in a wall corner there. The plan image shows the new position.
+- Layout data comes from [layout_r7.py](scripts/layout_r7.py), which uses [plan_r7b.py](scripts/plan_r7b.py). [check_r7.py](scripts/check_r7.py) reads the data back and finds no way out in either state: [check_r7_output.txt](check_r7_output.txt). It uses the geometry dump of the fifth mockup, outside the repository. [draw_r7b.py](scripts/draw_r7b.py) made the plan image. Nothing has been built or walked. The mockup brief is [A-SCENE1-MOCKUP-06](../A-SCENE1-MOCKUP-06/README.md).
+
 ## Option A, revision 6 (approved by the Owner 2026-12-24)
 
 [S1_option_A_r6_approved.png](maps/S1_option_A_r6_approved.png), and a larger view of the terrace in [S1_terrace_r6b_preview.png](maps/S1_terrace_r6b_preview.png). Drawn after the Owner walked the fourth grey mockup. The route, the lanes, the upper street, and the lot do not change.

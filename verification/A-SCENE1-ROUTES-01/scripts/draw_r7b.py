@@ -1,0 +1,12 @@
+# Draws the revision 7b proposal sheet (HTML, turned into a PNG with headless Edge) from map7.png and the renders of plan_r7b.py.
+import sys,json,re,os
+S=sys.argv[1]; H=os.path.dirname(os.path.abspath(__file__)); L=json.load(open(H+'/../../A-SCENE1-MOCKUP-05/data/mockup_layout.json',encoding='utf8')); src=open(H+'/plan_r7b.py',encoding='utf8').read()
+new=lambda k:eval(re.search(k+r"=dict\(first=\[.*?\],turn=(\[.*?\]),back",src).group(1)); old=lambda k:L['father_call'][k]['turn_line']
+K=20; X0,X1,Y0,Y1=14,57,-4,47; X=lambda x:(x-X0)*K; Y=lambda y:(Y1-y)*K; W,HH=(X1-X0)*K,(Y1-Y0)*K; o=[]
+def line(p,c,w,d=''): o.append('<polyline points="%s" fill="none" stroke="%s" stroke-width="%s" stroke-dasharray="%s"/>'%(' '.join('%.1f,%.1f'%(X(a),Y(b)) for a,b in p),c,w,d))
+def text(x,y,t,c='#222',s=17,a='middle'): o.append('<text x="%.1f" y="%.1f" fill="%s" font-size="%d" text-anchor="%s" stroke="#fff" stroke-width="4" paint-order="stroke">%s</text>'%(X(x),Y(y),c,s,a,t))
+for k in('cadde','dogu'): line(old(k),'#777',3,'5 5'); line(new(k),'#d01818',5)
+for a,b,t in((11.25,12.4,'1,2 m kaldırım'),(5.75,11.25,'5,5 m yol, çift yön'),(4.9,5.75,'0,6–1,0 m kaldırım')):
+    line([(37.2,a),(37.2,b)],'#111',2.5); [line([(37.0,q),(37.4,q)],'#111',2.5) for q in(a,b)]; text(37.7,(a+b)/2-.3,t,a='start')
+s=L['spawn']['position']; o.append('<circle cx="%.1f" cy="%.1f" r="8" fill="#1d7a35"/>'%(X(s[0]),Y(s[1]))); text(s[0],s[1]+.8,'Ev kapısı','#1d7a35'); text(42.6,15.2,'Market'); text(25.5,9.9,'yeni dönüş: kaldırımda','#d01818'); text(47.6,41.0,'yeni dönüş','#d01818',16,'end'); text(51.9,41.0,'eski','#555',16,'start'); text(30.4,1.8,'karşı sıra 1,1–2,8 m geri')
+open(S+'/r7.html','w',encoding='utf8').write('''<meta charset=utf8><style>body{margin:0;padding:18px;background:#fff;font-family:Segoe UI,Arial;width:1700px}h1{font-size:27px;margin:0 0 10px}p{margin:4px 0 10px;font-size:19px}svg text{font-family:Segoe UI,Arial;font-weight:600}.r{display:flex;gap:20px}img{width:800px;display:block}</style><h1>Sahne 1, 7. plan (onaylandı, 24 Aralık 2026): 5,5 m yol, düzensiz kaldırımlar</h1><div class=r><div><svg width=%d height=%d><image href="map7.png" x="%d" y="%d" width=1080 height=1280 />%s</svg></div><div><p>Yolun başından markete doğru</p><img src="r7_west.png"><p style="margin-top:22px">Senin 1. görselindeki yer</p><img src="r7_owner.png"><p style="margin-top:18px"><b style="color:#d01818">Kırmızı çizgi</b>: yeni dönüş yeri. <b style="color:#666">Gri kesik çizgi</b>: bugünkü. Çizgiler oyunda görünmez.</p></div></div>'''%(W,HH,(3-X0)*K,(Y1-60)*K,''.join(o)))
