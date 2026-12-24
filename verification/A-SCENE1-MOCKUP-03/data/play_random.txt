@@ -1,0 +1,3 @@
+PASS preset 1: random running, 180 s, 452 m: furthest off the reachable floor 0,070 m at (39,6,28,6), furthest below it 0,00 m, inside a house 0, safety net 0, frames held on the terrace curb 0
+PASS preset 2: random running, 180 s, 649 m: furthest off the reachable floor 0,071 m at (28,5,14,9), furthest below it 0,00 m, inside a house 0, safety net 0, frames held on the terrace curb 963
+PASS Console errors during this part: 0

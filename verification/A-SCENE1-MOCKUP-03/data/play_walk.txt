@@ -1,0 +1,30 @@
+start pose (25,45,16,20,2,45) yaw 0 preset 1 gate open False
+camera record child_door_to_lot: 148 samples, distance min 1,33 mean 2,35 max 2,40 m
+  distance < 1.2 m: 0 samples, 0,0% | 
+  Constrained: 0 samples, 0,0% | 
+PASS child walk, gate closed, door to lot: arrived at (33,15,35,85,3,22), 74,0 m, 74,0 s, longest without progress 0,05 s, largest frame move above speed 0,000 m, largest frame height change 0,071 m, limiter corrections 0
+PASS   length 74,0 m within 74 +- 3
+camera record child_lot_to_door: 148 samples, distance min 0,92 mean 2,29 max 2,40 m
+  distance < 1.2 m: 3 samples, 2,0% | 9,0-9,0 m from (25,0,38,2) to (25,0,38,2), min 1,18 m; 31,5-31,5 m from (10,8,49,1) to (10,8,49,1), min 0,92 m; 70,0-70,0 m from (21,6,16,5) to (21,6,16,5), min 1,12 m
+  Constrained: 0 samples, 0,0% | 
+PASS child walk, gate closed, lot to door: arrived at (25,38,16,35,2,45), 73,8 m, 73,9 s, longest without progress 0,13 s, largest frame move above speed 0,000 m, largest frame height change 0,054 m, limiter corrections 0
+PASS   length 73,8 m within 74 +- 3
+  on-screen counter after both: 147,8 m, 147,9 s
+PASS child run, gate closed, door to lot: arrived at (33,15,35,85,3,22), 74,1 m, 46,4 s, longest without progress 0,05 s, largest frame move above speed 0,000 m, largest frame height change 0,074 m, limiter corrections 0
+PASS child walk, gate open, lot to door through the passage: arrived at (25,37,16,35,2,45), 45,2 m, 45,3 s, longest without progress 0,23 s, largest frame move above speed 0,006 m, largest frame height change 0,054 m, limiter corrections 0
+PASS child walk, gate open, door to lot through the passage: arrived at (33,15,35,85,3,22), 45,1 m, 45,2 s, longest without progress 0,13 s, largest frame move above speed 0,000 m, largest frame height change 0,038 m, limiter corrections 0
+PASS child: reset closes the gate and returns to the start
+PASS child: closed gate stops the player from the lane side (0,23 m before the gate line)
+PASS child: closed gate stops the player from the market side (0,23 m before the gate line)
+PASS adult walk, gate closed, door to lot: arrived at (33,15,35,85,3,22), 74,1 m, 46,4 s, longest without progress 0,05 s, largest frame move above speed 0,000 m, largest frame height change 0,041 m, limiter corrections 0
+PASS   length 74,1 m within 74 +- 3
+PASS adult walk, gate closed, lot to door: arrived at (25,39,16,35,2,45), 74,0 m, 46,4 s, longest without progress 0,22 s, largest frame move above speed 0,000 m, largest frame height change 0,042 m, limiter corrections 0
+PASS   length 74,0 m within 74 +- 3
+  on-screen counter after both: 148,1 m, 92,8 s
+PASS adult run, gate closed, door to lot: arrived at (33,16,35,85,3,22), 74,5 m, 22,2 s, longest without progress 0,03 s, largest frame move above speed 0,000 m, largest frame height change 0,070 m, limiter corrections 0
+PASS adult walk, gate open, lot to door through the passage: arrived at (25,39,16,35,2,45), 45,9 m, 28,7 s, longest without progress 0,53 s, largest frame move above speed 0,026 m, largest frame height change 0,043 m, limiter corrections 0
+PASS adult walk, gate open, door to lot through the passage: arrived at (33,16,35,84,3,22), 45,3 m, 28,4 s, longest without progress 0,22 s, largest frame move above speed 0,000 m, largest frame height change 0,033 m, limiter corrections 0
+PASS adult: reset closes the gate and returns to the start
+PASS adult: closed gate stops the player from the lane side (0,35 m before the gate line)
+PASS adult: closed gate stops the player from the market side (0,35 m before the gate line)
+PASS Console errors during this part: 0

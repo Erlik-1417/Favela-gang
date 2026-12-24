@@ -1,0 +1,238 @@
+== plan
+4 plan length 74.10 m
+5 widths, 1.1 m above ground, wall to wall (window cards and the leaf of gate d left out)
+  1 (18.10,17.63) plan 2.60 measured 2.60 PASS | L 1.23 S1_A1 | R 1.37 NEW_W1_Walls
+  2 (15.68,20.70) plan 2.40 measured 2.40 PASS | L 1.18 S1_D1 | R 1.22 NEW_W1_Walls
+  3 (15.40,28.40) plan 2.60 measured 2.60 PASS | L 1.20 S1_A2 | R 1.40 NEW_W2_Walls
+  4 (10.40,42.80) plan 2.37 measured 2.37 PASS | L 1.20 S1_E3 | R 1.17 S5B_C03_Walls
+  5 (14.50,49.44) plan 2.79 measured 2.79 PASS | L 0.96 S1_C2 | R 1.83 S5B_C03_Walls
+  6 (23.90,45.20) plan 2.23 measured 2.23 PASS | L 1.03 CL08_D04_Walls | R 1.20 S1_C1
+  7 (24.50,40.80) plan 3.32 measured 3.32 PASS | L 2.18 CL08_D04_Walls | R 1.14 S1_C1
+  8 (29.30,37.68) plan 2.18 measured 2.16 PASS | L 1.42 CL08_Quintal_D03_D04_Wall_Walls | R 0.75 S1_mkt_shopfront
+  9 (17.60,35.65) plan 1.49 measured 1.49 PASS | L 0.76 S1_E2 | R 0.73 S1_C4
+     station 9 with the leaf of the closed gate in the way: [(0.5362901210506944, 'S1_GateLeaf'), (0.7259400113326556, 'S1_C4')]
+6 risers
+   S1_STAIR_1 risers 7 min 0.1540 max 0.1630 PASS
+   S1_STAIR_2 risers 11 min 0.1630 max 0.1680 PASS
+   S1_STAIR_3 risers 10 min 0.1550 max 0.1590 PASS
+== ground
+9 open ground against the height rule: 739 points, largest difference 0.002 m at (31.3, 38.0) PASS
+  first surface below 0.5 m above the rule: {'TERRAIN_District_Zones': 739} others: []
+  lot, apron, market floor: 272 points, z 3.200-3.200 PASS
+  lips above 0.05 m on 4933 samples 5 cm apart: none
+10 lot area: plan 38.15, built top face 38.15 m2, top z 3.206 PASS
+  materials on S1 objects: ['-', 'Bars_NearBlack', 'Gate_DarkMetalGrey', 'Ground_DarkGrey', 'Lot_BareEarthBrown', 'Market_PaleBlue', 'Market_Shopfront_Orange', 'Market_Window_Cyan', 'New_LightGrey', 'Opening_Dark', 'Spot_Yellow', 'Stair_NearWhite', 'Wall_DullBrownBrick']
+== views
+12 downhill glimpse
+  21 rays, blocked [(273.5, 8.3, 'UTIL_District_Poles'), (274.0, 8.3, 'UTIL_District_Poles'), (274.5, 8.3, 'UTIL_District_Poles')] PASS (only the pole, allowed)
+11 hillside above the near houses, 14.5 deg upward, 60 m
+  moment 4 az 7-27: 21 rays, neighborhood hits [] PASS
+     allowed backdrop hits [(9.0, 51.2, 'BKD_Favela_East'), (10.0, 51.0, 'BKD_Favela_East'), (11.0, 50.8, 'BKD_Favela_East'), (12.0, 50.7, 'BKD_Favela_East'), (13.0, 50.5, 'BKD_Favela_East'), (14.0, 50.4, 'BKD_Favela_East'), (15.0, 41.0, 'BKD_Favela_NE_Near'), (16.0, 41.0, 'BKD_Favela_NE_Near'), (17.0, 41.0, 'BKD_Favela_NE_Near'), (18.0, 41.1, 'BKD_Favela_NE_Near'), (19.0, 41.1, 'BKD_Favela_NE_Near'), (20.0, 41.2, 'BKD_Favela_NE_Near'), (21.0, 41.3, 'BKD_Favela_NE_Near'), (22.0, 52.3, 'BKD_Favela_NE_Near'), (23.0, 52.1, 'BKD_Favela_NE_Near'), (24.0, 51.9, 'BKD_Favela_NE_Near')]
+     highest neighborhood angle per 5 deg: [(7, np.float64(8.0)), (12, np.float64(4.5)), (17, np.float64(4.5)), (22, np.float64(9.0)), (27, np.float64(10.0))]
+  moment 5 az 29-70: 42 rays, neighborhood hits [] PASS
+     allowed backdrop hits [(29.0, 38.6, 'BKD_Favela_NE_Near'), (30.0, 38.8, 'BKD_Favela_NE_Near'), (31.0, 39.0, 'BKD_Favela_NE_Near'), (32.0, 39.2, 'BKD_Favela_NE_Near'), (33.0, 51.2, 'BKD_Favela_NE_Near'), (36.0, 55.1, 'BKD_Favela_NE_Near'), (37.0, 51.2, 'BKD_Favela_NE_Near'), (38.0, 50.5, 'BKD_Favela_NE_Near'), (39.0, 50.8, 'BKD_Favela_NE_Near'), (40.0, 51.0, 'BKD_Favela_NE_Near'), (41.0, 51.3, 'BKD_Favela_NE_Near'), (42.0, 51.6, 'BKD_Favela_NE_Near'), (43.0, 51.9, 'BKD_Favela_NE_Near'), (44.0, 47.2, 'BKD_Favela_NE_Near'), (45.0, 47.3, 'BKD_Favela_NE_Near'), (46.0, 47.3, 'BKD_Favela_NE_Near'), (47.0, 47.4, 'BKD_Favela_NE_Near'), (48.0, 47.5, 'BKD_Favela_NE_Near'), (49.0, 47.7, 'BKD_Favela_NE_Near'), (50.0, 47.8, 'BKD_Favela_NE_Near'), (51.0, 57.7, 'BKD_Favela_NE_Near'), (52.0, 57.7, 'BKD_Favela_NE_Near')]
+     highest neighborhood angle per 5 deg: [(29, np.float64(11.0)), (34, np.float64(11.0)), (39, np.float64(10.0)), (44, np.float64(9.5)), (49, np.float64(9.5)), (54, np.float64(12.5)), (59, np.float64(13.0)), (64, np.float64(9.5)), (69, np.float64(10.0))]
+== closures
+8 closures: gap between each end and the nearest wall, along the closure line
+   a PASS [(0.3, 'end 1', np.float64(0.0), 'S1_D0'), (0.3, 'end 2', np.float64(-0.0), 'S1_A1'), (1.0, 'end 1', np.float64(0.0), 'S1_D0'), (1.0, 'end 2', np.float64(-0.0), 'S1_A1')] | visible part ends within 0.000 m of the collider
+   b PASS [(0.3, 'end 1', np.float64(-0.0), 'S1_D1'), (0.3, 'end 2', np.float64(0.0), 'S1_A2'), (1.0, 'end 1', np.float64(-0.0), 'S1_D1'), (1.0, 'end 2', np.float64(0.0), 'S1_A2')] | visible part ends within 0.000 m of the collider
+   c PASS [(0.3, 'end 1', np.float64(-0.02), 'S5B_C04_Structure'), (0.3, 'end 2', np.float64(-0.0), 'CL08_D02_Walls'), (1.0, 'end 1', np.float64(-0.0), 'S5B_C04_Walls'), (1.0, 'end 2', np.float64(-0.0), 'CL08_D02_Walls')] | visible part ends within 0.000 m of the collider
+   d PASS [(0.3, 'end 1', np.float64(0.01), 'S1_E2'), (0.3, 'end 2', np.float64(0.01), 'S1_C4'), (1.0, 'end 1', np.float64(0.01), 'S1_E2'), (1.0, 'end 2', np.float64(0.01), 'S1_C4')] | visible part ends within 0.000 m of the collider
+   e PASS [(0.3, 'end 1', np.float64(0.0), 'S1_A4'), (0.3, 'end 2', np.float64(0.0), 'S1_F7'), (1.0, 'end 1', np.float64(0.0), 'S1_A4'), (1.0, 'end 2', np.float64(0.0), 'S1_F7')] | visible part ends within 0.000 m of the collider
+   f PASS [(0.3, 'end 1', np.float64(0.0), 'S1_F7'), (0.3, 'end 2', np.float64(0.0), 'S1_F5'), (1.0, 'end 1', np.float64(0.0), 'S1_F7'), (1.0, 'end 2', np.float64(0.0), 'S1_F5')] | visible part ends within 0.000 m of the collider
+   g PASS [(0.3, 'end 1', np.float64(0.0), 'S1_F23'), (0.3, 'end 2', np.float64(0.0), 'S1_F4'), (1.0, 'end 1', np.float64(0.0), 'S1_F23'), (1.0, 'end 2', np.float64(0.0), 'S1_F4')] | visible part ends within 0.000 m of the collider
+   h PASS [(0.3, 'end 1', np.float64(0.0), 'S1_N2'), (0.3, 'end 2', np.float64(0.0), 'S1_A4'), (1.0, 'end 1', np.float64(0.0), 'S1_N2'), (1.0, 'end 2', np.float64(0.0), 'S1_A4')] | visible part ends within 0.000 m of the collider
+   i PASS [(0.3, 'end 1', np.float64(0.0), 'S1_E1'), (0.3, 'end 2', np.float64(-0.02), 'S5B_C02_Annex_sideleft_Structure'), (1.0, 'end 1', np.float64(0.0), 'S1_E1'), (1.0, 'end 2', np.float64(0.0), 'S5B_C02_Annex_sideleft_Walls')] | visible part ends within 0.000 m of the collider
+   j PASS [(0.3, 'end 1', np.float64(0.0), 'S5B_C01_Walls'), (0.3, 'end 2', np.float64(-0.0), 'S1_C2'), (1.0, 'end 1', np.float64(0.0), 'S5B_C01_Walls'), (1.0, 'end 2', np.float64(-0.0), 'S1_C2')] | visible part ends within 0.000 m of the collider
+   k: S1_Closure_k x 29.540-29.660 y 14.900-17.600 z 2.300-4.430
+   k: S1_Closure_k_Post x 29.500-29.700 y 14.700-14.900 z 2.300-4.510
+   k: S1_TerraceCurb x 20.180-37.010 y 14.765-15.610 z 1.600-2.710
+   k: rays north from y 17.0 beside the gate at 0.3 m: [(0.6000003814697266, 'BLD_Residential_001_Brick_Red'), (0.6000003814697266, 'BLD_Residential_001_Brick_Red'), (0.6000003814697266, 'BLD_Residential_001_Brick_Red')]
+   k: rays north from y 17.0 beside the gate at 1.0 m: [(0.6000003814697266, 'BLD_Residential_001_Brick_Red'), (0.6000003814697266, 'BLD_Residential_001_Brick_Red'), (0.6000003814697266, 'BLD_Residential_001_Brick_Red')]
+   k PASS [(0.3, 'end 1', np.float64(0.0), 'BLD_Residential_001_Brick_Red'), (0.3, 'end 2', np.float64(-0.1), 'S1_TerraceCurb'), (1.0, 'end 1', np.float64(0.0), 'BLD_Residential_001_Brick_Red'), (1.0, 'end 2', np.float64(-0.0), 'S1_Closure_k_Post')] | visible part ends within 0.000 m of the collider
+   l PASS [(0.3, 'end 1', np.float64(0.0), 'NEW_W1_Walls'), (0.3, 'end 2', np.float64(0.0), 'BLD_Residential_001_Brick_Red'), (1.0, 'end 1', np.float64(0.0), 'NEW_W1_Walls'), (1.0, 'end 2', np.float64(-0.092), 'BLD_Residential_001_Concrete_Gray')] | visible part ends within 0.000 m of the collider
+== lips
+lips 0.05-0.25 m on the walking surface (5 cm steps, stairs excluded), lanes to 0.9 m off the line; taller objects are obstacles
+   lip route_out PROP_Street_Rust_Metal (s, side offset, height): [(1.2, -0.9, 0.11)]
+   lip route_out NEW_W1_Details (s, side offset, height): [(9.8, -0.9, 0.07), (9.9, -0.9, 0.06)]
+   lip route_out NEW_W1_Structure (s, side offset, height): [(15.1, -0.9, 0.18), (16.2, -0.9, 0.09)]
+   lip route_out S5B_C03_Structure (s, side offset, height): [(37.3, -0.9, 0.23), (38.4, -0.9, 0.09)]
+   lip route_out S5C_Edge_D04_Structure (s, side offset, height): [(58.3, 0.9, 0.07)]
+   obstacle route_out PROP_Street_Rust_Metal (s, side offset, height): [(0.8, -0.9, 0.87), (0.8, -0.6, 0.87), (1.3, -0.6, 0.5)]
+   obstacle route_out PROP_Street_Wood_Weathered (s, side offset, height): [(1.5, -0.9, 0.39), (1.6, -0.9, 0.37), (1.3, -0.6, 0.38), (1.5, -0.6, 0.39), (1.6, -0.6, 0.37)]
+   obstacle route_out NEW_W1_Structure (s, side offset, height): [(9.7, -0.9, 0.64), (9.7, -0.9, 0.64)]
+   obstacle route_out NEW_W2_Structure (s, side offset, height): [(21.1, -0.9, 0.29)]
+   obstacle route_out S1_mkt_window_to_lot (s, side offset, height): [(71.4, -0.9, 0.8), (71.4, -0.9, 0.8), (72.1, -0.9, 0.8), (72.2, -0.9, 0.8)]
+   lips within 0.6 m of the line on ground surfaces: 0
+ground against plan, max |d| off the stairs: 0.008
+== clear
+clear width between stair 2 and the passage wall / passage
+   s=0.0 (15.40,30.50) L 2.66 S1_E1 R 1.44 NEW_W2_Openings
+   s=0.7 (15.43,31.20) L 2.54 S1_E1_Openings R 1.27 S1_C4
+   s=1.4 (15.47,31.90) L 2.45 S1_E1 R 1.23 S1_C4
+   s=2.1 (15.50,32.60) L 2.17 S1_STAIR_2 R 1.41 S1_C4
+   s=2.9 (15.90,33.25) L 1.96 S1_STAIR_2 R 0.94 S1_C4
+   s=3.6 (16.30,33.90) L 0.80 S1_E2 R 0.68 S1_C4
+   s=4.4 (16.73,34.48) L 0.79 S1_E2 R 0.70 S1_C4
+   s=5.1 (17.17,35.07) L 0.78 S1_E2 R 0.71 S1_C4
+   s=5.8 (17.60,35.65) L 0.52 S1_GateLeaf R 0.73 S1_C4
+   s=6.5 (18.03,36.23) L 0.75 S1_E2 R 0.74 S1_C4
+   s=7.3 (18.47,36.82) L 0.73 S1_E2_Openings R 0.75 S1_C4
+   s=8.0 (18.90,37.40) L 0.81 S1_E2 R 0.85 S1_C4
+   s=8.7 (19.55,37.72) L 1.45 S1_E2 R 0.90 S1_C4
+   s=9.4 (20.20,38.05) L 1.14 S1_C1_Openings R 1.13 S1_C4
+   s=10.2 (20.94,38.05) L 1.15 S1_C1 R 1.13 S1_C4
+   s=10.9 (21.68,38.05) L 1.15 S1_C1 R 1.13 S1_mkt
+   s=11.7 (22.42,38.05) L 1.15 S1_C1 R 1.12 S1_mkt_shopfront
+   s=12.4 (23.16,38.05) L 1.15 S1_C1 R 1.12 S1_mkt_shopfront
+   s=13.1 (23.90,38.05) L - R 1.12 S1_mkt_shopfront
+   s=13.8 (24.60,37.97) L 6.34 CL08_D04_Walls R 1.05 S1_mkt_shopfront
+   s=14.6 (25.30,37.90) L 5.09 CL08_D04_Walls R 0.97 S1_mkt_shopfront
+   stair 2 t=0.00 ['2.52 S1_E1_Openings', '3.49 S1_GateLeaf']
+   stair 2 t=0.25 ['1.83 S1_E1', '1.27 S1_E2']
+   stair 2 t=0.50 ['1.78 S1_E1', '1.27 S1_E2']
+   stair 2 t=0.75 ['1.72 S1_E1', '1.28 S1_E2']
+   stair 2 t=1.00 ['2.37 S1_E1', '1.35 S1_E2']
+stair 1 clear half width at 0.5 m above the treads, left side (S1_A1) and right side
+   t=0.00 ['2.89 S1_A1', '2.07 BLD_Residential_001_Brick_Red']
+   t=0.12 ['2.40 S1_A1', '2.56 BLD_Residential_001_Brick_Red']
+   t=0.25 ['1.91 S1_A1', '2.66 S1_Closure_l']
+   t=0.38 ['1.42 S1_A1', '2.51 S1_Closure_l']
+   t=0.50 ['0.93 S1_A1', '2.36 S1_Closure_l']
+   t=0.62 ['0.81 S1_A1', '1.67 TERRAIN_District_Zones']
+   t=0.75 ['0.96 S1_A1', '1.59 TERRAIN_District_Zones']
+   t=0.88 ['1.11 S1_A1', '1.54 TERRAIN_District_Zones']
+   t=1.00 ['1.26 S1_A1', '1.51 TERRAIN_District_Zones']
+== flicker
+flicker: two front faces within 4 mm of each other on the new houses, projections and closures (0.25 m grid)
+   S1_Joint_N2_BLD004 + TERRAIN_Stage1_Dirt_Ground                        about 0.524 m2 near (37.00,27.17,2.32)
+   S1_TerraceCurb + TERRAIN_Stage1_Concrete_Gray                          about 0.335 m2 near (30.48,14.80,2.42)
+   BLD_Residential_004_Concrete_Gray + S1_Joint_N1_BLD004                 about 0.201 m2 near (31.90,26.78,3.59)
+   NEW_W2_Walls + S1_Joint_mkt_W2                                         about 0.193 m2 near (21.18,31.00,4.61)
+   S1_Closure_k_Post + S1_TerraceCurb                                     about 0.079 m2 near (29.65,14.83,2.30)
+   S1_TerraceCurb + TERRAIN_Stage1_Dirt_Ground                            about 0.037 m2 near (37.00,14.93,2.29)
+   S1_Joint_C4_W2 + S1_Joint_mkt_W2                                       about 0.012 m2 near (21.27,30.98,1.00)
+   pairs: 7
+== slits
+slits: gaps of 0.5-30 cm between a new house and its neighbour (samples every 0.1 m, 1.1 m above base and 1 m under the roof)
+   S1_mkt   BLD_Residential_003_Corrugated_Metal high 0.047-0.047 m wide along 6.7 m, x 23.70-30.30 y 29.16-29.16
+   S1_mkt   S1_N1                              low  0.059-0.059 m wide along 0.9 m, x 30.30-31.10 y 29.16-29.16
+   S1_mkt   S1_Joint_C4_W2                     low  0.049-0.049 m wide along 0.2 m, x 21.45-21.45 y 30.97-31.07
+   S1_mkt   S1_Joint_C4_W2                     high 0.049-0.049 m wide along 0.2 m, x 21.45-21.45 y 30.97-31.07
+   S1_mkt   NEW_W2_Walls                       low  0.249-0.249 m wide along 1.1 m, x 21.45-21.45 y 29.87-30.87
+   S1_mkt   NEW_W2_Walls                       high 0.249-0.249 m wide along 1.8 m, x 21.45-21.45 y 29.17-30.87
+   S1_mkt   S1_Joint_mkt_W2                    low  0.299-0.299 m wide along 0.6 m, x 21.45-21.45 y 29.27-29.77
+   S1_N1    BLD_Residential_004_Plaster_Old_White low  0.049-0.049 m wide along 2.4 m, x 31.95-31.95 y 26.25-28.55
+   S1_N1    BLD_Residential_004_Plaster_Old_White high 0.049-0.049 m wide along 2.4 m, x 31.95-31.95 y 26.25-28.55
+   S1_N1    BLD_Residential_004_Concrete_Gray  low  0.024-0.024 m wide along 0.2 m, x 31.95-31.95 y 28.65-28.75
+   S1_N1    BLD_Residential_004_Concrete_Gray  high 0.024-0.024 m wide along 0.2 m, x 31.95-31.95 y 28.65-28.75
+   S1_N1    S1_mkt                             low  0.059-0.059 m wide along 0.8 m, x 30.40-31.10 y 29.10-29.10
+   S1_N1    S1_mkt                             high 0.059-0.059 m wide along 0.8 m, x 30.40-31.10 y 29.10-29.10
+   S1_N1    BLD_Residential_003_Concrete_Gray  low  0.284-0.290 m wide along 0.2 m, x 30.30-30.30 y 28.75-28.85
+   S1_N1    BLD_Residential_003_Concrete_Gray  high 0.284-0.290 m wide along 0.2 m, x 30.30-30.30 y 28.75-28.85
+   S1_N1    BLD_Residential_003_Brick_Red      low  0.299-0.299 m wide along 2.5 m, x 30.30-30.30 y 26.25-28.65
+   S1_N1    BLD_Residential_003_Brick_Red      high 0.299-0.299 m wide along 2.5 m, x 30.30-30.30 y 26.25-28.65
+   S1_N2    BLD_Residential_004_Brick_Red      low  0.149-0.149 m wide along 2.5 m, x 36.95-36.95 y 26.00-28.40
+   S1_N2    BLD_Residential_004_Brick_Red      high 0.149-0.149 m wide along 2.5 m, x 36.95-36.95 y 26.00-28.40
+   S1_A2    S1_E1                              low  0.249-0.249 m wide along 0.1 m, x 12.75-12.75 y 30.40-30.40
+   S1_A2    S1_E1                              high 0.249-0.249 m wide along 0.1 m, x 12.75-12.75 y 30.40-30.40
+   S1_C1    S1_Projection_S1_C1                high 0.030-0.300 m wide along 1.0 m, x 22.91-23.17 y 41.93-42.79
+   S1_C2    S5B_C04_Structure                  high 0.299-0.299 m wide along 0.1 m, x 16.20-16.20 y 55.35-55.35
+   S1_C3    S1_E2                              low  0.149-0.149 m wide along 0.1 m, x 12.95-12.95 y 38.10-38.10
+   S1_C3    S5B_C03_Walls                      low  0.006-0.097 m wide along 1.1 m, x 11.70-15.60 y 41.35-41.60
+   S1_C3    S5B_C03_Walls                      high 0.006-0.097 m wide along 1.1 m, x 11.70-15.60 y 41.35-41.60
+   S1_C4    NEW_W2_Details                     low  0.174-0.174 m wide along 0.1 m, x 16.75-16.75 y 31.10-31.10
+   S1_C4    NEW_W2_Details                     high 0.174-0.174 m wide along 0.1 m, x 16.75-16.75 y 31.10-31.10
+   S1_C4    NEW_W2_Walls                       low  0.099-0.099 m wide along 4.3 m, x 16.85-21.05 y 31.10-31.10
+   S1_C4    NEW_W2_Walls                       high 0.099-0.099 m wide along 3.6 m, x 16.85-21.15 y 31.10-31.10
+   S1_C4    S1_Joint_C4_W2                     high 0.149-0.149 m wide along 1.0 m, x 18.65-21.35 y 31.10-31.10
+   S1_C4    S1_Joint_mkt_W2                    low  0.099-0.099 m wide along 0.3 m, x 21.15-21.35 y 31.10-31.10
+   S1_D0    S1_D1                              low  0.165-0.165 m wide along 0.1 m, x 11.95-11.95 y 17.00-17.00
+   S1_D0    S1_D1                              high 0.165-0.165 m wide along 0.1 m, x 11.95-11.95 y 17.00-17.00
+   S1_D0    S5A_B02_Annex_sideright_Walls      low  0.007-0.267 m wide along 1.2 m, x 11.60-11.75 y 16.05-17.00
+   S1_D0    S5A_B02_Annex_sideright_Walls      high 0.007-0.267 m wide along 1.2 m, x 11.60-11.75 y 16.05-17.00
+   S1_D1    S5A_B02_Annex_sideright_Walls      low  0.008-0.170 m wide along 5.6 m, x 11.92-13.49 y 17.08-22.41
+   S1_E1    S1_A2                              low  0.249-0.249 m wide along 0.1 m, x 12.71-12.71 y 30.45-30.45
+   S1_E1    S1_A2                              high 0.249-0.249 m wide along 0.1 m, x 12.71-12.71 y 30.45-30.45
+   S1_E1    WALL_District_Retaining_Rails      low  0.034-0.212 m wide along 0.4 m, x 9.83-9.86 y 33.35-33.75
+   S1_E2    S5B_C03_Walls                      high 0.147-0.147 m wide along 0.1 m, x 15.60-15.60 y 41.45-41.45
+   S1_E3    S5B_C02_Walls                      high 0.061-0.190 m wide along 0.3 m, x 5.45-5.65 y 39.20-39.20
+   S1_E3    S5B_C02_Walls                      low  0.149-0.149 m wide along 0.1 m, x 5.40-5.40 y 39.26-39.26
+   S1_E4    WALL_District_Retaining_Rails      low  0.005-0.247 m wide along 0.4 m, x 16.40-16.55 y 47.75-47.90
+   S1_E4    S5B_C03_Walls                      low  0.251-0.297 m wide along 1.0 m, x 16.40-16.40 y 46.55-47.45
+   S1_E4    S5B_C03_Walls                      high 0.251-0.297 m wide along 1.0 m, x 16.40-16.40 y 46.55-47.45
+   S1_E5    S5B_C04_Walls                      low  0.006-0.277 m wide along 2.7 m, x 17.15-20.35 y 52.30-52.30
+   S1_E5    S5B_C04_Walls                      high 0.006-0.277 m wide along 2.7 m, x 17.15-20.35 y 52.30-52.30
+   S1_E5    S1_Joint_E5_C04                    low  0.053-0.089 m wide along 0.5 m, x 17.35-17.75 y 52.30-52.30
+   S1_E5    S1_Joint_E5_C04                    high 0.053-0.089 m wide along 0.5 m, x 17.35-17.75 y 52.30-52.30
+   S1_F1    CL08_Wedge_D02_D03_D04_Infill_Walls low  0.032-0.273 m wide along 0.9 m, x 31.40-31.40 y 41.65-42.45
+   S1_F1    CL08_D04_Walls                     low  0.011-0.141 m wide along 0.8 m, x 31.40-31.40 y 40.75-41.45
+   S1_F5    WALL_District_Retaining_Rails      low  0.012-0.220 m wide along 0.4 m, x 47.95-50.40 y 43.95-46.00
+   S1_F5    WALL_District_Retaining_Rails      high 0.133-0.220 m wide along 0.3 m, x 47.95-48.15 y 46.00-46.00
+   S1_F7    S5B_F02_Walls                      low  0.007-0.204 m wide along 0.9 m, x 49.55-50.20 y 34.60-35.15
+   S1_F7    S5B_F02_Walls                      high 0.007-0.204 m wide along 0.9 m, x 49.55-50.20 y 34.60-35.15
+== sight
+143 eye points, 2 heights, 1800 directions each
+18 ('NEW_S1_Details', 'NEW_S1_Details') | [(0.1, 23.6, 7.7, 3.8, 'NEW_S1_Walls', (22.0, 15.0)), (0.08, 23.7, 7.7, 3.8, 'NEW_S1_Walls', (22.0, 15.0)), (0.08, 23.8, 7.7, 3.8, 'NEW_S1_Walls', (22.0, 15.0))]
+10 ('NEW_W2_Details', 'NEW_W2_Details') | [(0.08, 16.1, 29.2, 6.1, 'S1_C4', (14.7, 17.9)), (0.03, 16.1, 30.4, 5.8, 'NEW_W2_Walls', (10.9, 36.2)), (0.03, 16.1, 30.5, 5.8, 'NEW_W2_Walls', (10.9, 36.2))]
+9 ('NEW_S1_Details', 'NEW_S1_Walls') | [(0.17, 23.8, 7.0, 3.9, 'NEW_S1_Walls', (24.0, 15.0)), (0.06, 24.5, 7.0, 3.9, 'NEW_S1_Walls', (24.0, 15.0)), (0.21, 23.8, 6.8, 3.9, 'NEW_S1_Walls', (26.0, 15.0))]
+8 ('S5A_D05_Details', 'S5A_D05_Details') | [(0.05, 39.6, 48.4, 8.5, 'S5A_D05_Structure', (46.2, 36.9)), (0.05, 39.4, 48.4, 8.5, 'S5A_D05_Structure', (46.2, 36.9)), (0.09, 39.4, 50.3, 8.6, 'S5A_D05_Walls', (44.3, 37.7))]
+7 ('CL08_D04_Walls', 'CL08_D04_Walls') | [(0.07, 25.7, 43.7, 5.2, 'S1_E5', (38.9, 29.3)), (0.25, 26.6, 40.9, 5.2, 'S1_C1', (41.5, 30.4)), (0.17, 26.6, 40.9, 5.0, 'S1_C1', (39.6, 31.2))]
+5 ('NEW_E1_Details', 'S1_N2') | [(0.12, 40.7, 25.7, 4.6, 'NEW_S4_Walls', (41.1, 32.6)), (0.15, 40.6, 25.7, 4.7, 'NEW_S4_Walls', (42.0, 34.4)), (0.11, 40.7, 25.7, 4.7, 'NEW_S4_Walls', (40.9, 36.1))]
+4 ('NEW_W1_Walls', 'NEW_W1_Walls') | [(0.03, 16.9, 21.1, 3.8, 'S1_A2', (22.0, 15.0)), (0.16, 19.4, 19.0, 3.7, 'BKD_Favela_South_Lower', (14.4, 29.2)), (0.14, 17.1, 23.7, 3.7, 'NEW_W1_Walls', (14.7, 31.5))]
+4 ('CL08_D04_Walls', 'S1_F1') | [(0.06, 30.4, 40.5, 5.0, 'CL08_D04_Walls', (40.8, 28.5)), (0.15, 30.4, 40.6, 4.9, 'CL08_D04_Walls', (38.9, 29.3)), (0.17, 30.5, 40.5, 4.8, 'CL08_D04_Walls', (37.6, 30.9))]
+4 ('NEW_W2_Details', 'NEW_W2_Walls') | [(0.06, 16.8, 30.2, 5.8, 'NEW_W2_Walls', (10.9, 36.2)), (0.18, 17.0, 29.4, 5.8, 'NEW_W2_Walls', (12.7, 37.1)), (0.06, 16.8, 30.2, 5.8, 'NEW_W2_Walls', (12.7, 37.1))]
+4 ('CL08_D02_Details', 'CL08_D02_Details') | [(0.08, 24.9, 48.9, 8.0, 'BKD_Favela_North', (24.1, 37.1)), (0.18, 26.9, 51.5, 12.2, 'BKD_Favela_NE_Near', (10.1, 48.6)), (0.18, 27.1, 52.2, 12.3, 'CL08_D01_Roof', (10.1, 48.6))]
+4 ('S5A_Quintal_D05_Wall_Details', 'S5A_Quintal_D05_Wall_Details') | [(0.06, 38.7, 46.3, 4.9, 'S5A_D05_Walls', (46.3, 41.6)), (0.19, 38.6, 46.2, 4.9, 'S5A_D05_Walls', (46.3, 41.6)), (0.06, 38.6, 46.0, 4.9, 'S5A_D05_Walls', (46.3, 41.6))]
+3 ('BLD_Residential_001_Brick_Red', 'BLD_Residential_001_Door_Front') | [(0.02, 25.9, 17.7, 3.6, 'BLD_Residential_001_Wood_Weathered', (26.0, 15.0)), (0.0, 25.0, 17.7, 3.5, 'BLD_Residential_001_Glass_Dark', (24.9, 16.8)), (0.0, 25.0, 17.8, 3.7, 'BLD_Residential_001_Concrete_Gray', (24.9, 16.8))]
+3 ('NEW_S1_Walls', 'NEW_S2_Structure') | [(0.25, 19.3, 7.1, 4.0, 'NEW_S2_Details', (26.0, 15.0)), (0.2, 19.3, 7.0, 4.0, 'BKD_Favela_South_Lower', (24.9, 16.8)), (0.22, 19.3, 7.1, 4.1, 'NEW_S2_Details', (26.9, 16.8))]
+2 ('NEW_S2_Details', 'NEW_S2_Structure') | [(0.11, 16.0, 4.2, 4.3, 'sky', (28.0, 15.0)), (0.14, 18.3, 4.2, 4.1, 'sky', (22.9, 16.8))]
+2 ('BLD_Residential_001_Brick_Red', 'BLD_Residential_001_Galvanized_Steel') | [(0.03, 22.6, 17.6, 2.8, 'S1_Closure_k', (14.7, 17.9)), (0.03, 23.0, 17.6, 5.1, 'BLD_Residential_001_Galvanized_Steel', (14.7, 17.9))]
+2 ('CL08_D04_Walls', 'S1_mkt_window_to_lot') | [(0.14, 29.2, 39.8, 4.9, 'CL08_D04_Walls', (37.0, 28.6)), (0.18, 27.4, 39.0, 4.9, 'S1_C1', (38.5, 32.9))]
+2 ('NEW_W1_Details', 'NEW_W1_Walls') | [(0.04, 16.9, 18.6, 7.1, 'sky', (16.2, 30.1)), (0.03, 16.9, 23.2, 3.7, 'NEW_W1_Walls', (14.7, 31.5))]
+2 ('S1_ClimbingAlley_SideFill', 'S1_F23') | [(0.13, 41.5, 47.1, 4.9, 'S5A_D06_Walls', (42.0, 34.4)), (0.09, 41.5, 46.6, 4.7, 'S5A_D06_Walls', (41.8, 37.9))]
+2 ('NEW_E1_Details', 'NEW_E1_Walls') | [(0.04, 40.8, 25.7, 4.7, 'NEW_E1_Details', (40.9, 36.1)), (0.04, 40.8, 25.2, 7.7, 'sky', (40.9, 36.1))]
+2 ('CL08_Quintal_D03_D04_Wall_Structure', 'CL08_Quintal_D03_D04_Wall_Structure') | [(0.05, 30.7, 39.0, 4.6, 'BKD_Favela_East', (23.1, 38.9)), (0.06, 30.7, 39.0, 4.5, 'BKD_Favela_East', (25.1, 38.9))]
+2 ('S1_A2', 'S5B_C02_Annex_sideleft_Walls') | [(0.16, 9.4, 30.4, 6.5, 'S5A_B02_Walls', (9.4, 41.8)), (0.14, 9.4, 30.4, 6.8, 'S5A_B02_Structure', (9.4, 43.8))]
+2 ('CL08_D01_Details', 'S5B_C04_Details') | [(0.05, 27.7, 59.4, 6.1, 'BKD_Favela_North', (19.0, 48.0)), (0.05, 28.2, 60.0, 10.2, 'BKD_Favela_North', (19.0, 48.0))]
+1 ('NEW_S3_Roof', 'NEW_S3_Roof') | [(0.13, 33.5, 7.2, 7.4, 'sky', (24.0, 15.0))]
+1 ('NEW_S1_Walls', 'NEW_S2_Details') | [(0.23, 16.1, 4.1, 4.3, 'sky', (28.0, 15.0))]
+1 ('NEW_W1_Walls', 'S1_A2') | [(0.21, 14.3, 30.4, 3.8, 'S1_STAIR_2', (20.4, 16.3))]
+1 ('NEW_S1_Walls', 'NEW_S2_Roof') | [(0.34, 19.3, 7.1, 4.2, 'NEW_S2_Details', (29.4, 16.5))]
+1 ('NEW_S1_Roof', 'NEW_S1_Roof') | [(0.09, 21.5, 6.4, 7.6, 'sky', (29.4, 16.5))]
+1 ('BLD_Residential_001_Galvanized_Steel', 'NEW_W1_Walls') | [(0.12, 21.3, 20.8, 3.7, 'NEW_W1_Walls', (22.9, 16.8))]
+1 ('NEW_S2_Roof', 'NEW_S2_Roof') | [(0.22, 16.2, 7.4, 4.1, 'sky', (24.9, 16.8))]
+1 ('NEW_W1_Details', 'NEW_W1_Structure') | [(0.03, 16.9, 18.8, 5.3, 'sky', (16.6, 26.1))]
+1 ('NEW_W1_Walls', 'NEW_W2_Walls') | [(0.05, 17.1, 23.7, 3.3, 'NEW_W1_Walls', (16.1, 28.1))]
+1 ('NEW_W1_Details', 'NEW_W1_Roof') | [(0.02, 16.1, 23.2, 4.6, 'sky', (16.1, 28.1))]
+1 ('CL08_D04_Walls', 'S1_mkt') | [(0.09, 28.9, 40.3, 8.2, 'CL08_D04_Roof', (35.7, 30.2))]
+1 ('BLD_Residential_002_Rust_Metal', 'S1_N2') | [(0.23, 36.6, 16.8, 9.5, 'sky', (41.1, 32.6))]
+1 ('BLD_Residential_001_Concrete_Gray', 'S1_mkt') | [(0.34, 25.1, 24.9, 8.7, 'sky', (36.5, 32.7))]
+1 ('BLD_Residential_004_Concrete_Gray', 'S1_N2') | [(0.09, 36.9, 28.2, 5.7, 'sky', (36.5, 32.7))]
+1 ('S1_A4', 'S5B_F02_Roof') | [(0.06, 53.3, 30.8, 9.7, 'BKD_Favela_East', (36.5, 32.7))]
+1 ('BLD_Residential_002_Concrete_Gray', 'BLD_Residential_002_Rust_Metal') | [(0.11, 36.5, 16.9, 9.5, 'sky', (38.5, 32.9))]
+1 ('NEW_E1_Walls', 'S1_A4') | [(0.06, 42.6, 25.5, 7.0, 'NEW_E1_Structure', (38.5, 32.9))]
+1 ('BLD_Residential_004_Concrete_Gray', 'S1_N1') | [(0.07, 31.9, 28.6, 5.7, 'BLD_Residential_001_Concrete_Gray', (32.9, 33.2))]
+1 ('S1_A4', 'S1_Closure_e') | [(0.01, 46.1, 31.4, 5.6, 'NEW_E2_Walls', (44.8, 35.4))]
+1 ('S5A_D05_Details', 'S5A_D05_Walls') | [(0.1, 39.0, 49.7, 9.0, 'S5A_D05_Structure', (46.2, 36.9))]
+1 ('CL08_D02_Details', 'CL08_D04_Walls') | [(0.21, 25.1, 48.8, 8.0, 'BKD_Favela_North', (24.1, 37.1))]
+1 ('S1_F23', 'S1_F6') | [(0.21, 41.5, 50.0, 8.1, 'S5A_D06_Walls', (41.8, 37.9))]
+1 ('NEW_E1_Roof', 'S1_A4') | [(0.26, 42.6, 25.2, 9.1, 'NEW_E1_Structure', (35.5, 38.4))]
+1 ('S5B_C02_Walls', 'S5B_C02_Walls') | [(0.03, 1.9, 39.2, 6.1, 'BKD_Favela_West', (11.5, 38.7))]
+1 ('CL08_Quintal_D03_D04_Wall_Details', 'CL08_Quintal_D03_D04_Wall_Details') | [(0.01, 30.3, 39.0, 4.4, 'BKD_Favela_East', (27.1, 38.9))]
+1 ('CL08_D04_Walls', 'CL08_Quintal_D03_D04_Wall_Structure') | [(0.22, 27.5, 39.0, 4.8, 'S1_E2', (37.8, 39.1))]
+1 ('BLD_Residential_004_Brick_Red', 'BLD_Residential_004_Concrete_Gray') | [(0.18, 36.2, 24.1, 9.7, 'sky', (43.2, 39.4))]
+1 ('S1_E1', 'S5B_C02_Annex_sideleft_Roof') | [(0.06, 9.6, 30.5, 8.7, 'sky', (9.4, 39.8))]
+1 ('S5A_Quintal_D05_Wall_Details', 'S5A_Quintal_D05_Wall_Structure') | [(0.03, 38.5, 45.8, 4.9, 'S5A_Wedge_D05_CL08_Infill_Walls', (46.3, 41.6))]
+1 ('S5A_Quintal_D05_Wall_Structure', 'S5A_Quintal_D05_Wall_Walls') | [(0.15, 38.5, 45.6, 4.9, 'CL08_D02_Walls', (46.3, 41.6))]
+1 ('NEW_W2_Walls', 'S1_C3') | [(0.15, 17.0, 29.4, 6.7, 'NEW_W2_Walls', (9.4, 41.8))]
+1 ('S1_F23', 'S5A_D05_Walls') | [(0.13, 39.5, 50.1, 4.9, 'S5A_D05_Walls', (41.8, 43.1))]
+1 ('BLD_Residential_004_Rust_Metal', 'BLD_Residential_004_Rust_Metal') | [(0.06, 32.6, 27.8, 10.4, 'sky', (23.0, 43.2))]
+1 ('CL08_D04_Roof', 'CL08_D04_Roof') | [(0.06, 28.9, 45.8, 9.8, 'BKD_Favela_West', (45.0, 43.2))]
+1 ('S1_C3', 'S1_Projection_S1_A2') | [(0.31, 14.9, 29.9, 6.9, 'NEW_W1_Walls', (9.4, 43.8))]
+1 ('CL08_D02_Walls', 'CL08_D02_Walls') | [(0.13, 26.0, 51.0, 5.7, 'CL08_D02_Walls', (19.0, 48.0))]
+1 ('CL08_D01_Walls', 'CL08_D01_Walls') | [(0.27, 29.6, 58.9, 6.1, 'BKD_Favela_NE_Near', (19.0, 48.0))]
+1 ('CL08_D02_Details', 'CL08_D02_Roof') | [(0.25, 28.0, 49.1, 12.5, 'BKD_Favela_East', (10.1, 48.6))]
+1 ('CL08_D04_Roof', 'CL08_Wedge_D02_D04_LeanTo_Details') | [(0.08, 28.5, 46.6, 9.9, 'sky', (17.1, 48.8))]
+1 ('CL08_D04_Walls', 'S1_C1') | [(0.31, 27.7, 38.6, 9.1, 'sky', (20.7, 49.1))]
+1 ('S5B_C04_Walls', 'S5B_C04_Walls') | [(0.04, 22.3, 54.7, 6.3, 'S5B_C04_Structure', (23.7, 51.6))]

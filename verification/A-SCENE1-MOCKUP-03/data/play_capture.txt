@@ -1,0 +1,38 @@
+moment 1 preset 1: player (25,45,16,20,2,45), camera (24.90, 17.16, 4.75), distance 1,73
+capture moment1_childcam
+moment 1 preset 3: player (25,45,16,20,2,45), camera (25.45, 16.20, 3.45), distance 1,73
+capture moment1_eye1m
+moment 2 preset 1: player (19,30,17,50,1,37), camera (21.62, 17.95, 2.85), distance 2,40
+capture moment2_childcam
+moment 2 preset 3: player (19,30,17,50,1,37), camera (19.30, 17.50, 2.37), distance 2,40
+capture moment2_eye1m
+moment 3 preset 1: player (15,40,31,20,2,25), camera (16.57, 29.58, 3.65), distance 2,05
+capture moment3_childcam
+moment 3 preset 3: player (15,40,31,20,2,25), camera (15.40, 31.20, 3.25), distance 2,05
+capture moment3_eye1m
+moment 4 preset 1: player (33,20,35,80,3,22), camera (31.81, 33.94, 4.69), distance 2,35
+capture moment4_childcam
+moment 4 preset 3: player (33,20,35,80,3,22), camera (33.20, 35.80, 4.22), distance 2,35
+capture moment4_eye1m
+moment 5 preset 1: player (38,30,30,00,3,22), camera (37.57, 28.73, 5.10), distance 1,76
+capture moment5_childcam
+moment 5 preset 3: player (38,30,30,00,3,22), camera (38.30, 30.00, 4.22), distance 1,76
+capture moment5_eye1m
+open ground from the northeast corner: player (45,20,41,60,3,45), camera (46.16, 42.96, 4.99), distance 1,73
+capture open_ground_northeast_childcam
+closure e: seen from (42,3,33,9), 15 of 15 points visible
+capture closure_e
+closure g: seen from (42,3,39,6), 15 of 15 points visible
+capture closure_g
+closure h: seen from (41,1,32,4), 15 of 15 points visible
+capture closure_h
+closure i: seen from (12,9,36,9), 15 of 15 points visible
+capture closure_i
+closure j: seen from (10,5,45,3), 15 of 15 points visible
+capture closure_j
+closure k: seen from (25,5,15,6), 15 of 15 points visible
+capture closure_k
+closure l: seen from (22,2,15,0), 15 of 15 points visible
+capture closure_l
+capture topdown_route
+PASS Console errors during this part: 0
