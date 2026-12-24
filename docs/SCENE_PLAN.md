@@ -7,6 +7,7 @@ Story scenes come first; the neighborhood is designed to serve them (Owner, 2026
 **Decided (Owner, 2026-12-23):** one shared neighborhood, produced scene by scene.
 
 - A light one-page master map holds the main streets, heights, landmarks, and spots reserved for later scenes. It has no detail and may change as the story grows.
+- The same place may change between ages, like the side street that is under construction at age 3 and finished later (Owner, 2026-12-24).
 - Production covers only what a scene needs: walkable places get full detail and collision, places visible from the route get facades and rooftops, and places nobody sees are not built.
 - Distant places, such as a school, can be separate sets.
 
@@ -29,11 +30,13 @@ The look to reach is a dense hillside favela: continuous small irregular roofs, 
 - The son is about 3 years old, and the player controls him. He follows wherever the father goes.
 - The player may look around without straying far from the father, and finds small discoverables along the way.
 - The walk winds a little; the short Home→Plaza alley is closed.
-- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, now revision 4, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
+- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, now revision 5, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
 - The open ground west of the market is closed with a house, leaving a narrow gated passage as a possible short way back (Owner, 2026-12-23).
 - After walking the first grey mockup, the Owner approved tighter lanes with attached houses, houses and low terraces on the lot's uphill side, and gates or walls that close every side opening from wall to wall (2026-12-23).
 - After walking the second grey mockup (2026-12-23), the Owner accepted the tight lanes and the real closures. Around the lot, the Owner wants the first house (`S1_F1`) up to three storeys, `S1_F2` and `S1_F3` as one two-storey block, and a smaller lot. **The lot is bare earth, not grass. The Owner marked this as an important detail.**
 - Layout revision 4 is approved (Owner, 2026-12-24): the green terraces are removed, and the player may walk on all the open ground between the lot and the houses. No invisible wall stands on open ground; houses, walls, gates, or curbs stop the player.
+- After walking the third grey mockup, the Owner approved layout revision 5 (2026-12-24). **Roadworks**, not a gate, close the side street beside the home. At later ages the street is finished and becomes a short way to the market, about 20 m instead of 74 m.
+- **The neighborhood must not feel like a closed box** (Owner, 2026-12-24). Three places stay open: the street in front of the home, the upper street, and the ground east of the lot. If the child goes too far there, the father calls ("Oğlum, uzaklaşma") and the child comes back.
 - The route is finished first. Then 2–3 discoverables are added (Owner, 2026-12-23).
 - This route is the first and only part of the neighborhood made playable now. Everything else is unreachable but must look convincing from the route.
 
@@ -79,7 +82,8 @@ Moments 1 and 2 swapped places when the wall in front of the home was removed.
 | Is the return walked, and does it take the same route? | Doubles the use of the route or adds a second one. | Same route, shorter, playable, with a changed mood. |
 | Does the player enter the Mercadinho? | Decides whether the interior is part of this scene. | No; the interior is only seen from outside. |
 | What are the discoverables, and does any return at a later age? | They need places on the route. | — |
-| What happens if the child stops or wanders off? | Sets the father's behavior and the route limits. | — |
+| What happens if the child stops? (Wandering off is decided: the father calls him back.) | Sets the father's behavior. | — |
+| Does the area the father allows grow with the child's age? | Ties the open places and the finished street to the story. | Yes: home front and lot at 3, upper street around 9, main street around 15. |
 | How long should the walk last? | Sets route length together with the child's speed. | — |
 
 **Developer B dependencies:** father NPC that leads and waits, ball and mini-games, shopkeeper NPC, dialogue and choice system, child-sized player. NPC and dialogue work is not authorized in the Developer B roadmap yet; see [PROJECT_STATUS.md](PROJECT_STATUS.md#current-state).

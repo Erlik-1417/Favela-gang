@@ -1,0 +1,36 @@
+1. closure ends, gap to a wall 1.0 m above ground
+   a ['0.00 S1_D0', '-0.00 S1_A1']
+   b ['-0.00 S1_D1', '-0.00 S1_A2']
+   d ['-0.01 S1_GateLeaf', '0.00 S1_GateLeaf']
+   e ['-0.00 S1_A4', '0.00 S1_F7']
+   g ['0.00 S1_F23', '-0.00 S1_F4']
+   h ['0.00 S1_N2', '-0.00 S1_A4']
+   i ['-0.00 S1_E1', '0.00 S5B_C02_Annex_sideleft_Walls']
+   j ['-0.00 S5B_C01_Walls', '0.00 S1_C2']
+   l ['-0.00 NEW_W1_Walls', '-0.10 BLD_Residential_001_Concrete_Gray']
+   lane ['-0.05 BLD_Residential_001_Concrete_Gray', '-0.34 BLD_Residential_003_Concrete_Gray']
+   lane ['-0.20 BLD_Residential_003_Concrete_Gray', '-0.00 S1_mkt']
+   lane ['0.02 BLD_Residential_002_Concrete_Gray', '-0.13 BLD_Residential_004_Concrete_Gray']
+   fence_lot ['0.00 S1_mkt', '-0.03 BLD_Residential_004_Concrete_Gray']
+2. age 3: reachable 447 m2, cells at the map edge 0
+3. later state, child: door to lot 19.8 m (ends 0.0 m from the goal), cells at the map edge 0
+3. later state, adult: door to lot 19.9 m (ends 0.0 m from the goal), cells at the map edge 0
+4. hillside, moment 4 blocked: none
+4. hillside, moment 5 blocked: none
+5. below the horizon, upper street {'solid': 4100}
+5. below the horizon, east of the lot {'solid': 2325}
+6. backdrop house S1_U1 covered by something taller: no
+6. backdrop house S1_U2 covered by something taller: no
+6. backdrop house S1_U3 covered by something taller: no
+6. backdrop house S1_U4 covered by something taller: no
+6. backdrop house S1_G1 covered by something taller: no
+6. backdrop house S1_G2 covered by something taller: {'S5B_F02_Roof': 1}
+7. width plan 2.60 now 2.60
+7. width plan 2.40 now 2.40
+7. width plan 2.60 now 2.60
+7. width plan 2.37 now 2.37
+7. width plan 2.79 now 2.79
+7. width plan 2.23 now 2.23
+7. width plan 3.32 now 3.32
+7. width plan 2.18 now 2.18
+7. width plan 1.49 now 1.49

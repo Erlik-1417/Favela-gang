@@ -4,6 +4,16 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Option A, revision 5 (approved by the Owner 2026-12-24)
+
+[S1_option_A_r5_proposal.png](maps/S1_option_A_r5_proposal.png). Drawn after the Owner walked the third grey mockup. The route, the lanes, and the lot do not change.
+
+- **Roadworks** replace gate `k`: a trench from the street into the lane east of the home, with a mesh fence at both ends. When the street is finished, the way from the door to the lot is about 20 m instead of 74 m, for child and adult.
+- `S1_N1` is removed and the market moves 0.3 m west, same size. Otherwise a grown player cannot pass between the market and `BLD_Residential_004`; that spot is now 1.16 m wide.
+- Gates `c` and `f` are removed. With the opening in the terrace curb, the child can enter three places until the father calls.
+- Added after the plan image: six plain backdrop houses behind the upper street and east of the lot. Without them, the bare ground of the distant hillside shows there. In [layout_r5.py](scripts/layout_r5.py) they are `S1_U1` to `S1_U4`, `S1_G1`, and `S1_G2`.
+- Layout data comes from [layout_r5.py](scripts/layout_r5.py). [check_r5.py](scripts/check_r5.py) finds no way out in either state: [check_r5_output.txt](check_r5_output.txt). It uses the geometry dump of the third mockup, outside the repository. [plan_r5.py](scripts/plan_r5.py) and [draw_r5.py](scripts/draw_r5.py) made the plan image from the proposal values. Nothing has been built or walked.
+
 ## Option A, revision 4 (lot surroundings approved by the Owner 2026-12-24)
 
 [S1_option_A_r4.png](maps/S1_option_A_r4.png), and a preview of the lot in [S1_lot_r4b_preview.png](maps/S1_lot_r4b_preview.png). Drawn after the Owner walked the second grey mockup. The route and the lanes do not change.
@@ -20,7 +30,7 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 | Same, at the south side of the lot | 542 deg² | 430 deg² |
 
 - A flood fill along the whole route, without the invisible limit, found openings beyond the lot. New closures: `g` and `h` at the lot, `i` at the top of stair 2, `j` at the corner of the upper street, `k` and `l` at the home, and a longer terrace curb. The Owner approved all of them with the brief (2026-12-24).
-- With them, the child can reach about 430 m² and finds no way out: [check_r4.py](scripts/check_r4.py), results in [check_r4_output.txt](check_r4_output.txt). It uses the geometry dump of the second mockup, outside the repository. Nothing has been built or walked.
+- With them, the child can reach about 430 m² and finds no way out: [check_r4.py](scripts/check_r4.py), results in [check_r4_output.txt](check_r4_output.txt). It uses the geometry dump of the second mockup, outside the repository. **Correction (2026-12-24):** the 0.15 m grid missed a slot of about 0.40 m between `S1_E3` and `S5B_C01`. `A-SCENE1-MOCKUP-03` found it in Unity and closed it with a recessed filler, `S1_Joint_E3_C01`. The Owner walked the mockup on 2026-12-24.
 - The first proposal ([S1_lot_r4_preview.png](maps/S1_lot_r4_preview.png)) had a half-built house on the old lot edge. The Owner did not want a wall there.
 - Layout data comes from [layout_r4.py](scripts/layout_r4.py) and the plan image from [draw_r4.py](scripts/draw_r4.py).
 
@@ -111,4 +121,4 @@ Rebuild with `sh scripts/render_r3.sh`. The older maps are not rewritten.
 
 ## Rebuild
 
-`sh scripts/render.sh` in Git Bash. It uses Blender's Python only as an interpreter and headless Chrome for the PNGs. Geometry is in [layout.py](scripts/layout.py), and results are in [check_output.txt](check_output.txt). It reads the uncommitted survey in the `Favela-gang-a-stagea2-plan-01` worktree, so that worktree must stay.
+`sh scripts/render.sh` in Git Bash. It uses Blender's Python only as an interpreter and headless Chrome for the PNGs. Geometry is in [layout.py](scripts/layout.py), and results are in [check_output.txt](check_output.txt). It reads the survey (branch `env/a-stagea2-plan-01`) in the `Favela-gang-a-stagea2-plan-01` worktree, so that worktree must stay.
