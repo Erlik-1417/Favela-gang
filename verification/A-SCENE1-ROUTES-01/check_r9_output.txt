@@ -1,0 +1,31 @@
+check_r9.py on the layout data of A-SCENE1-MOCKUP-08, 2026-12-24
+check_adult_age3 reach 403 m2, cells at the map edge 0, stopped at call lines {'cadde': 93, 'ust': 80, 'dogu': 65}, reach points missed []
+  furthest onto the street: y 11.90 (kerb 11.68), x 23.45 to 27.20 | furthest east of the lot: x 49.00
+  walk back cadde: 86 spots, needed 0.4 m, shortest free 0.25 m, too short at 22 [(23.6, 11.9), (23.7, 11.9), (23.8, 11.9), (23.9, 11.9), (24.0, 11.9), (24.1, 11.9), (24.2, 11.9), (24.3, 11.9), (24.4, 11.9), (24.5, 11.9), (24.6, 11.9), (24.7, 11.9)]
+  walk back dogu: 130 spots, needed 0.8 m, shortest free 0.80 m, too short at 0 []
+check_adult_later reach 445 m2, cells at the map edge 0, stopped at call lines {'cadde': 93, 'dogu': 65, 'ust': 80}, reach points missed []
+  furthest onto the street: y 11.90 (kerb 11.68), x 23.45 to 27.20 | furthest east of the lot: x 49.00
+  walk back cadde: 86 spots, needed 0.4 m, shortest free 0.25 m, too short at 22 [(23.6, 11.9), (23.7, 11.9), (23.8, 11.9), (23.9, 11.9), (24.0, 11.9), (24.1, 11.9), (24.2, 11.9), (24.3, 11.9), (24.4, 11.9), (24.5, 11.9), (24.6, 11.9), (24.7, 11.9)]
+  walk back dogu: 130 spots, needed 0.8 m, shortest free 0.80 m, too short at 0 []
+check_child_age3 reach 436 m2, cells at the map edge 0, stopped at call lines {'cadde': 98, 'ust': 85, 'dogu': 69}, reach points missed []
+  furthest onto the street: y 11.90 (kerb 11.68), x 23.45 to 27.20 | furthest east of the lot: x 49.00
+  walk back cadde: 92 spots, needed 0.4 m, shortest free 0.40 m, too short at 0 []
+  walk back dogu: 138 spots, needed 0.8 m, shortest free 0.80 m, too short at 0 []
+check_child_later reach 484 m2, cells at the map edge 0, stopped at call lines {'cadde': 98, 'dogu': 69, 'ust': 85}, reach points missed []
+  furthest onto the street: y 11.90 (kerb 11.68), x 23.45 to 27.20 | furthest east of the lot: x 49.00
+  walk back cadde: 92 spots, needed 0.4 m, shortest free 0.40 m, too short at 0 []
+  walk back dogu: 138 spots, needed 0.8 m, shortest free 0.80 m, too short at 0 []
+
+plan_r9.py views
+from the door, azimuth 266 to 286: {('NEW_S1_Walls',): 4, ('NEW_S1_Details',): 2, ('sky',): 13, ('UTIL_District_Pole',): 3, ('BKD_Favela_South_L',): 12, ('NEW_S3_Walls',): 4, ('S1_Pillar_2',): 3}
+hillside moment 4 blocked: none
+hillside moment 5 blocked: none
+
+street mesh: thin gaps along six lines, and rays from the road to the foot of both kerbs (mockup 07 mesh: 383 rays to nothing)
+home sidewalk y 11.85 thin gaps under 6 cm: 5 [(19.79, 4.6), (25.99, 0.6), (27.12, 0.6), (38.71, 2.6), (38.92, 1.8)] | wider breaks: [(19.92, 9.8), (20.3, 14.0), (20.45, 24.4), (20.96, 46.6), (29.36, 59.4), (31.1, 41.8), (31.87, 34.6), (32.24, 9.0), (37.06, 48.2)]
+home sidewalk y 12.05 thin gaps under 6 cm: 0 [] | wider breaks: [(19.63, 49.6), (25.67, 64.2), (31.14, 49.2), (31.75, 59.8)]
+home sidewalk y 12.25 thin gaps under 6 cm: 0 [] | wider breaks: [(19.81, 27.6), (25.69, 63.6), (31.21, 19.0), (31.87, 37.8)]
+sidewalk across y 8.2 thin gaps under 6 cm: 2 [(2.69, 4.0), (49.83, 2.8)] | wider breaks: [(2.8, 23.2), (7.53, 15.0), (16.5, 30.6), (17.55, 30.6), (20.73, 47.0), (22.01, 23.4), (36.0, 8.6), (36.22, 62.2), (38.63, 6.6), (38.79, 41.4), (39.76, 31.0), (40.65, 31.8), (41.36, 43.0), (44.12, 30.8), (45.79, 22.4), (46.07, 56.4), (49.09, 27.4), (54.37, 44.0)]
+sidewalk across y 8.0 thin gaps under 6 cm: 0 [] | wider breaks: [(2.69, 33.2), (12.18, 12.2), (20.73, 36.2), (21.89, 35.4), (36.24, 48.6), (40.64, 34.8), (41.14, 65.0), (44.04, 69.4), (45.83, 49.2), (46.39, 9.4), (54.4, 24.2)]
+sidewalk across y 7.85 thin gaps under 6 cm: 1 [(22.12, 5.0)] | wider breaks: [(2.7, 33.6), (12.19, 11.6), (41.17, 63.4), (44.47, 28.6), (45.85, 48.2)]
+rays at the kerb foot 242970 through to nothing 0 []

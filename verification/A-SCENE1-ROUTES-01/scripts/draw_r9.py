@@ -1,0 +1,4 @@
+# Draws the revision 9 sheet (HTML, turned into a PNG with headless Edge) from the renders of plan_r9.py: folder b = BEFORE=1, folder n = proposal.
+import sys
+c=[('housee3','1. İkinci noktadaki evin kapısı: köşeden 3 m içeri'),('gatea','2. Yolun başındaki kapak: parmaklık ve kilitli demir kapı'),('gateg','3. Arsanın yukarısındaki merdiven: aynı tip demir kapı'),('joint','4. Kaldırım: koyu ek yerleri kapandı')]
+open(sys.argv[1]+'/r9.html','w',encoding='utf8').write('<meta charset=utf8><style>body{margin:0;padding:18px;width:1640px;background:#fff;font-family:Segoe UI,Arial}h1{font-size:27px;margin:0 0 4px}.g{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px}h2{font-size:21px;margin:14px 0 6px}img{width:810px;display:block}p{margin:0;font-size:17px}</style><h1>Sahne 1, 9. plan (onaylandı, 24 Aralık 2026): solda 7. maket, sağda yeni hâli</h1>'+''.join('<h2>%s</h2><div class=g><img src="b/r7_%s.png"><img src="n/r7_%s.png"></div>'%(t,f,f) for f,t in c))

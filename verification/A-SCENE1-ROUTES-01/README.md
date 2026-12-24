@@ -4,6 +4,16 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Option A, revision 9 (approved by the Owner 2026-12-24)
+
+[S1_option_A_r9_approved.png](maps/S1_option_A_r9_approved.png), before and after. Drawn after the Owner walked the seventh grey mockup. The route and all walkable ground stay the same.
+
+- **Door of `S1_E3`:** 3 m from the corner instead of 0.7 m; it swaps places with a window.
+- **Gates `a` and `g`:** iron bars with a locked iron door. Through gate `a` the main street is visible.
+- **Sidewalk:** neighbouring pieces share their edge, so the dark gaps are gone. They were a fault in the director's mesh of revision 8, as were the small holes at the foot of the kerb.
+- **Road:** a lighter grey in Unity.
+- Layout data comes from [layout_r9.py](scripts/layout_r9.py), which uses [plan_r9.py](scripts/plan_r9.py). [check_r9.py](scripts/check_r9.py) reads the data back and finds no way out in either state: [check_r9_output.txt](check_r9_output.txt). [draw_r9.py](scripts/draw_r9.py) made the image. Nothing has been built or walked. The mockup brief is [A-SCENE1-MOCKUP-08](../A-SCENE1-MOCKUP-08/README.md).
+
 ## Option A, revision 8 (approved by the Owner 2026-12-24)
 
 [S1_option_A_r8_approved.png](maps/S1_option_A_r8_approved.png). Drawn after the Owner walked the sixth grey mockup. Only the main street changes.
