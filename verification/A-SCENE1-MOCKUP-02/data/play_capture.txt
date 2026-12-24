@@ -1,0 +1,41 @@
+start pose (25,45,16,20,2,45) yaw 0 preset 1 gate open False
+moment 1 preset 1: player (25,45,16,20,2,45), camera (24.90, 17.16, 4.75), distance 1,73
+capture moment1_childcam
+moment 1 preset 3: player (25,45,16,20,2,45), camera (25.45, 16.20, 3.45), distance 1,73
+capture moment1_eye1m
+moment 2 preset 1: player (19,30,17,50,1,37), camera (21.62, 17.95, 2.85), distance 2,40
+capture moment2_childcam
+moment 2 preset 3: player (19,30,17,50,1,37), camera (19.30, 17.50, 2.37), distance 2,40
+capture moment2_eye1m
+moment 3 preset 1: player (15,40,31,20,2,25), camera (16.57, 29.58, 3.65), distance 2,05
+capture moment3_childcam
+moment 3 preset 3: player (15,40,31,20,2,25), camera (15.40, 31.20, 3.25), distance 2,05
+capture moment3_eye1m
+moment 4 preset 1: player (33,20,35,80,3,22), camera (31.81, 33.94, 4.69), distance 2,35
+capture moment4_childcam
+moment 4 preset 3: player (33,20,35,80,3,22), camera (33.20, 35.80, 4.22), distance 2,35
+capture moment4_eye1m
+moment 5 preset 1: player (38,30,30,00,3,22), camera (37.57, 28.73, 5.10), distance 1,76
+capture moment5_childcam
+moment 5 preset 3: player (38,30,30,00,3,22), camera (38.30, 30.00, 4.22), distance 1,76
+capture moment5_eye1m
+lane view 1: camera (16.18, 17.69, 2.96), distance 2,40, constrained False
+capture lane1_childcam
+lane view 2: camera (10.93, 39.19, 6.36), distance 2,40, constrained False
+capture lane2_childcam
+lane view 3: camera (23.37, 48.11, 5.21), distance 2,40, constrained False
+capture lane3_childcam
+closure a: seen from (15,7,19,4), 15 of 15 points visible
+capture closure_a
+closure b: seen from (15,6,23,7), 15 of 15 points visible
+capture closure_b
+closure c: seen from (22,5,48,0), 15 of 15 points visible
+capture closure_c
+closure d: seen from (15,0,32,4), 15 of 15 points visible
+capture closure_d
+closure e: seen from (37,7,30,8), 15 of 15 points visible
+capture closure_e
+closure f: seen from (36,2,32,5), 11 of 15 points visible
+capture closure_f
+capture topdown_route
+PASS Console errors during Play Mode: 0  (not counted: 1 known Editor exception from UnityEditor.Search startup indexing)

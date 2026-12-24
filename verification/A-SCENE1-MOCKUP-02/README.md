@@ -133,3 +133,147 @@ If a check fails because the plan itself is wrong, keep the plan's values, repor
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–12 with commands and numbers, the camera record, every check that did not run, every object hidden or cut beyond the list, and a short **Play Mode checklist in Turkish** for the Owner with the exact folder to add in Unity Hub, the scene to open, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. The Unity copy must stay in place until the Owner has walked it.
+
+---
+
+## Implementation Report (Claude Code, 2026-12-23)
+
+**Result:** the revision 3 mockup is built and walkable. Criteria 1–7 and 9–12 pass. **Criterion 8 passes for the houses; the electricity pole blocks 3 of 21 rays, which the brief allows.** Criterion 13 is the Owner's.
+
+### Checkpoint
+
+- **Task ID:** `A-SCENE1-MOCKUP-02`
+- **Developer role:** Developer A, implementation (terminal Claude Code)
+- **Branch and workspace:** `env/a-scene1-mockup-02` in `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-mockup-02`, from `37802b4b027162a8135b43708205a4382d7fbcf9`. Nothing is committed.
+- **Modified files:** this README (report appended) and new files in `scripts/`, `data/` and `captures/`
+- **Output assets:** `Assets/Scene1Mockup/` in the Unity copy only; scene `Scene1_Mockup_R2.unity`
+- **Visual evidence paths:** [captures/](captures/), 20 JPG, 1280 × 720, 1.2 MB
+- **Validation results:** table below; raw output in [geometry_checks.txt](data/geometry_checks.txt), [play_walk.txt](data/play_walk.txt), [play_push.txt](data/play_push.txt), [play_capture.txt](data/play_capture.txt) and [build_report.txt](data/build_report.txt)
+- **Unperformed checks / known limitations:** sections below
+- **Approval requirements:** Owner Play Mode, then Owner approval for any commit or cleanup
+
+### Commands
+
+In Git Bash, from `scripts/`: `sh run_unity.sh build`, `sh run_unity.sh dump`, then `sh run_unity.sh play walk`, `play capture` and `play push`. Then Blender's Python: `check_geometry.py -- <copy>/../work/mockup <part>`, with the parts `plan views closures lips clear flicker slits`. All results below come from the final scene. Every final Unity run exited 0 with 0 compile errors.
+
+### Criteria
+
+| # | Result | Numbers |
+| --- | --- | --- |
+| 1 | **PASS** | Build exit 0, 0 compile errors, 0 Console errors from the scene in three Play Mode runs. The known `UnityEditor.Search` startup exception appeared once per run and is counted separately. |
+| 2 | **PASS** | Presets 1 and 2, gate closed, both directions: arrived, no jump, no reset. Longest time without progress 0.22 s. |
+| 3 | **PASS** | Gate open: 45.1–45.2 m (child) and 45.3–45.9 m (adult), both directions; longest time without progress 0.53 s. Gate closed: both presets are stopped from both sides. |
+| 4 | **PASS** | 74.0 m walked. Preset 1 takes **74.0 s** walking and 46.4 s running. Preset 2 takes 46.4 s walking. |
+| 5 | **PASS, 9 of 9** | Largest difference 0.02 m. Table below. |
+| 6 | **PASS** | 7, 11 and 10 risers. Measured 0.154–0.163, 0.163–0.168 and 0.155–0.159 m. |
+| 7 | **PASS** | 27 points on the lot, apron and market floor, all z 3.200. |
+| 8 | **PASS for houses** | 18 of 21 rays are clear. `UTIL_District_Poles` near (26.0, 7.9) blocks 273.5° to 274.5°. No house is hit. |
+| 9 | **PASS** | 0 of 24 rays (moment 4) and 0 of 51 rays (moment 5) hit a neighborhood object. Allowed hits on `BKD_Favela_NE_Near`: 17 rays at 47–57 m, and 27 rays at 39–58 m. |
+| 10 | **PASS, 6 of 6** | Largest gap 0.01 m, at the passage gate. |
+| 11 | **PASS** | 242 outward pushes per preset at run speed, plus 120 s of random running each: 0 escapes, 0 falls. 9 runs per preset into each of gates `a`, `b` and `c`: none passed. `e` and `f` end 3.5 m and 7.5 m outside the playable area, so the player cannot reach them. |
+| 12 | **PASS** | SHA-256 of all 685 files in `Assets`, `ProjectSettings` and `Packages` is identical before and after. `git status` shows only this task's folder. |
+| 13 | **Owner** | Not judged here. |
+
+**Widths, wall to wall, 1.1 m above the ground**
+
+| Station | Plan | Measured |
+| --- | --- | --- |
+| 1 (18.10, 17.63) | 2.60 | 2.60 |
+| 2 (15.68, 20.70) | 2.40 | 2.40 |
+| 3 (15.40, 28.40) | 2.60 | 2.60 |
+| 4 (10.40, 42.80) | 2.37 | 2.37 |
+| 5 (14.50, 49.44) | 2.79 | 2.79 |
+| 6 (23.90, 45.20) | 2.23 | 2.23 |
+| 7 (24.50, 40.80) | 3.32 | 3.32 |
+| 8 (29.30, 37.68) | 2.18 | 2.16 |
+| 9 (17.60, 35.65) | 1.49 | 1.49 |
+
+The window cards and the leaf of gate `d` are left out, because they are not walls. The ray at station 9 crosses the closed leaf; with it, the reading is 1.26 m.
+
+### Camera record
+
+Preset 1, walking, one sample every 0.5 m, 148 samples per direction. Full data: [door to lot](data/camera_record_child_door_to_lot.csv), [lot to door](data/camera_record_child_lot_to_door.csv).
+
+| | Door to lot | Lot to door |
+| --- | --- | --- |
+| Camera distance, min / mean / max | 1.33 / 2.35 / 2.40 m | 0.92 / 2.29 / 2.40 m |
+| Distance under 1.2 m | **0%** | **2.0%** (3 samples) |
+| `Constrained` true | **0%** | **0%** |
+
+The three close samples are single points at sharp turns on the way back: (25.0, 38.2) 1.18 m, (10.8, 49.1) 0.92 m, and (21.6, 16.5) 1.12 m. The scripted player turns instantly at each corner, so a real player may see different values there. The walk stays on the middle line with the default pitch; standing against a wall or looking around was not recorded.
+
+### Findings for the director
+
+1. **The child camera still does not show the downhill glimpse at the front door.** It rises to about 2.3 m above the ground and looks down at the terrace, as in the first mockup. Compare [childcam](captures/moment1_childcam.jpg) with [eye1m](captures/moment1_eye1m.jpg). At the south side of the lot it also crops the hill ([childcam](captures/moment5_childcam.jpg)).
+2. **The projection on `S1_C1` barely projects at its south end.** The house wall there already reaches x 23.3, past the projection's edge at x 23.2. It shows only north of about y 41.8 and reaches the full 0.5 m from y 43.5.
+3. **The plan leaves slits of 2–30 cm between some attached houses.** Nine recessed fillers (`S1_Joint_*`) close the ones that could be seen from the playable area. The plan polygons are unchanged. Slits behind the houses remain, for example `S1_mkt` to the roof edge of `BLD_Residential_003` (5 cm) and `S1_D1` to `S5A_B02` (up to 17 cm).
+4. **Open side at the top of stair 2.** West of the stair, between `S1_E1` and `S5B_C02`, the plan has no wall or closure. The invisible limit stops the player there.
+5. **`S1_A1` and stair 1:** clear width from the walking line to the house is now 0.81 m at the tightest point, against 0.69 m in the first mockup. The stair half width is 0.95 m, so the house still covers a corner of the lower steps. Both presets pass.
+6. **Stair 2 is narrower than its lane.** Sloped ground fills 0.3 m on one side and up to 0.9 m on the other. The player can walk on it.
+7. **`S1_C3`, `S1_D1`, `S1_E3`:** the flicker check found no visible overlapping faces between them and the existing houses.
+8. **`S5C_Edge_D04_Structure`:** a 0.07 m lip, 0.9 m off the walking line. It did not trip either preset.
+9. The street props beside the front door still stand 0.6 m from the walking line. They do not block it and were left in place.
+
+### Hidden, cut or added beyond the lists
+
+- **Hidden:** `ALLEY_Decals_001`, `ALLEY_Decals_002`, `BLD_Residential_001_Decals` to `_004_Decals`, and the old `ControlsHud`.
+- **Rails:** pieces inside `S1_C2`, `S1_C3`, `S1_E1`, `S1_E2`, `S1_E4`, `S1_F4` and `S1_F5`, plus the 1.9 m gap at stair 3.
+- **Stairs:** the old flight under stair 2, and the pieces of `STAIR_District_Platforms` inside `S1_C2`.
+- **Pole and cables:** the part of one `UTIL_District_Poles` pole inside `S1_D0`, and the parts of `CABLE_W1_Service` and `CABLE_W2_Service` inside `S1_D1`. The upper end of the pole now stands on the roof of `S1_D0`.
+- **Doors:** the player's door list is empty, so `E` does nothing and the house stays shut.
+- **Closure `c`** was trimmed by 0.10 m and 0.27 m where the plan line ran into the walls.
+- **Projections:** the underside is 2.60 m above the highest lane point below it, so it is up to 2.91 m where the lane is lower. Their roofs sit 5 mm under the house roof to prevent flicker.
+- **Openings:** 18 doors and 69 windows. `S1_N1`, `S1_F5` and `S1_F6` have none, because no wall run suited the automatic placement. `S1_E4` and `S1_E5` have windows only.
+- **Climbing alley:** the 0.10 m strips between its steps and the houses are filled.
+- **Ground:** 0.008 m largest difference from the plan heights off the stairs. No ground lip above 0.05 m within 0.6 m of the line.
+
+### How the player is kept on the route
+
+`S1RouteLimit` works as in the first mockup and adds no collider. In the lanes it reaches past the walls, so the walls stop the player. Of the 242 pushes with preset 1, walls stopped 189 and the limit stopped 53. The limit acts at the home terrace and stair 1, at the open side of stair 2, and around the lot. With preset 2 it also acts once near (10.2, 47), at the gap between `S5B_C01` and `S1_C2`. The player can walk up to gates `a`, `b` and `c`.
+
+### Checks that did not run
+
+- **No keyboard or mouse test.** The scripted runs drive the real `PlayableController`, but inject its input and call the preset, gate and reset functions directly. The keys, mouse look and on-screen label have not been seen working.
+- Preset 3 was used for captures only; it was not walked. It shares the capsule and speeds of preset 1.
+- No frame rate measurement and no player build.
+- The scene was opened in batch mode, not in a normal Editor window.
+- The backs of the new houses, away from the playable area, were not inspected by eye.
+
+### Open questions
+
+- Should something real close the open side at the top of stair 2?
+- Should the projection on `S1_C1` move or become deeper?
+- How should the downhill view at the door be shown to a third-person player? (With Developer B; still open from the first mockup.)
+- The brief's open questions on child values, the return and the discoverables are unchanged.
+
+### Play Mode kontrol listesi (Owner)
+
+1. Unity Hub > **Projects > Add > Add project from disk** ile şu klasörü ekle:
+   `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-02\FavelaURPTest`
+   İlk maketin adı da `FavelaURPTest`. Doğru olanın yolunda `a-scene1-mockup-02` yazar.
+2. Projeyi Unity `6000.3.12f1` ile aç.
+3. Şu sahneyi aç: `Assets/Scene1Mockup/Scene1_Mockup_R2.unity`
+4. **Play**'e bas ve Game penceresine bir kez tıkla.
+
+| Tuş | İş |
+| --- | --- |
+| `W A S D`, fare, `Shift` | Yürü, bak, koş |
+| `1` / `2` / `3` | Çocuk / yetişkin / 1,0 m göz hizası |
+| `G` | Geçit kapısını aç veya kapat |
+| `R` | Başa dön |
+| `Esc` | Fareyi bırak |
+
+Renkler: turuncu = market cephesi, camgöbeği = arsaya bakan pencere, yeşil = arsa, sarı daire = keşif yeri, koyu gri = sac kapı, kahverengi = tuğla duvar, siyah çubuk = parmaklık.
+
+- [ ] Sol üstteki yazı görünüyor; tuşlar ve fare çalışıyor.
+- [ ] **Favela hissi:** Kapıdan arsaya çocukla yürü (yaklaşık 74 saniye). Sokaklar yeterince dar mı, evler üst üste ve bitişik duruyor mu?
+- [ ] **Çıkmalar:** Sokağa taşan üst katlar sıkışıklık hissini artırıyor mu?
+- [ ] **Kapılar ve duvarlar:** Sac kapı, parmaklıklar ve tuğla duvar doğal duruyor mu? Yanlarında boşluk görüyor musun?
+- [ ] **Arsanın karşısı:** Yeni evler, alçak setler ve yukarı çıkan merdivenle dolu görünüyor mu? Yamaç arkada hâlâ etkili mi?
+- [ ] **Kamera:** Dar sokaklarda kamera rahatsız edici biçimde yaklaşıyor mu? Köşelerde ve duvar dibinde de dene.
+- [ ] **Merdiven 2'nin üstü:** Solda, iki evin arasında açık bir yer var; seni görünmez sınır durdurur. Rahatsız ediyor mu?
+- [ ] `G` ile geçidi aç ve eve kısa yoldan dön (yaklaşık 45 m).
+- [ ] `2` ile yetişkin olarak da yürü. Sokaklar fazla mı dar?
+- [ ] Console'da kırmızı hata var mı? Açılışta `UnityEditor.Search` hatası çıkabilir; bilinen bir Editor sorunudur.
+
+**Stopped here.** Nothing was committed, pushed or merged. The Unity copy stays in place.
