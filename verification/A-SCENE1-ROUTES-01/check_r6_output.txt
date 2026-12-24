@@ -1,0 +1,53 @@
+== check_child_age3
+check_child_age3 reach 480 m2, cells at the map edge 0, stopped at call lines {'cadde': 213, 'ust': 85, 'dogu': 139}, drops > 0.6 m: 0 []
+  street reached at (25.4,11.2): 0.00 m away | terrace west (21.5,13.8): 0.00 | terrace east (35,14): 5.10 | lot (37,31.5): 0.00 | in the trench: 0 cells
+  reach points missed [] | what stops the player at the home front: {'S1_Railing': 261, 'S1_Wall_json': 194, 'S1_Bricks': 72, 'S1_A1': 72, 'S1_LinePost': 51, 'S1_Fence_home_1': 46, 'PROP_Street_Concrete_Gray': 44, 'S1_Fence_home_2': 44, 'PROP_Street_Rust_Metal': 24}
+  walk back cadde: 232 spots at the turn line, needed 1.5 m, shortest free 0.35 m, too short at 1 [(22.6, 12.4, 0.4)]
+  walk back ust: 168 spots at the turn line, needed 1.5 m, shortest free 0.00 m, too short at 50 [(22.5, 56.0, 0), (22.5, 56.0, 0.1), (22.5, 56.0, 0.2), (22.6, 56.0, 0.2), (22.7, 56.0, 0.2), (22.8, 56.0, 0.2), (22.9, 56.0, 0.2), (23.0, 56.0, 0.1), (23.0, 56.0, 0.2), (23.1, 56.0, 0.1), (23.1, 56.0, 0.2), (26.1, 56.0, 0.1), (26.1, 56.0, 0.2), (26.2, 56.0, 0.2), (26.3, 56.0, 0.2), (26.4, 56.0, 0.2), (26.4, 56.0, 0.3), (26.5, 56.0, 0.2), (26.5, 56.0, 0.3), (26.6, 56.0, 0.1), (26.6, 56.0, 0.2)]
+  walk back dogu: 404 spots at the turn line, needed 0.7 m, shortest free 0.70 m, too short at 0 []
+== check_child_later
+check_child_later reach 529 m2, cells at the map edge 0, stopped at call lines {'cadde': 213, 'dogu': 139, 'ust': 85}, drops > 0.6 m: 0 []
+  street reached at (25.4,11.2): 0.00 m away | terrace west (21.5,13.8): 0.00 | terrace east (35,14): 0.00 | lot (37,31.5): 0.00 | in the trench: 0 cells
+  reach points missed [] | what stops the player at the home front: {'S1_Railing': 472, 'S1_Wall_json': 194, 'PROP_Street_Concrete_Gray': 88, 'PROP_Street_Tire_Rubber': 76, 'S1_Bricks': 72, 'S1_A1': 72, 'S1_TankBase': 71, 'S1_LinePost': 51, 'S1_Pillar': 30}
+  later points missed []
+  walk back cadde: 232 spots at the turn line, needed 1.5 m, shortest free 0.35 m, too short at 1 [(22.6, 12.4, 0.4)]
+  walk back ust: 168 spots at the turn line, needed 1.5 m, shortest free 0.00 m, too short at 50 [(22.5, 56.0, 0), (22.5, 56.0, 0.1), (22.5, 56.0, 0.2), (22.6, 56.0, 0.2), (22.7, 56.0, 0.2), (22.8, 56.0, 0.2), (22.9, 56.0, 0.2), (23.0, 56.0, 0.1), (23.0, 56.0, 0.2), (23.1, 56.0, 0.1), (23.1, 56.0, 0.2), (26.1, 56.0, 0.1), (26.1, 56.0, 0.2), (26.2, 56.0, 0.2), (26.3, 56.0, 0.2), (26.4, 56.0, 0.2), (26.4, 56.0, 0.3), (26.5, 56.0, 0.2), (26.5, 56.0, 0.3), (26.6, 56.0, 0.1), (26.6, 56.0, 0.2)]
+  walk back dogu: 404 spots at the turn line, needed 0.7 m, shortest free 0.70 m, too short at 0 []
+== check_adult_age3
+check_adult_age3 reach 444 m2, cells at the map edge 0, stopped at call lines {'cadde': 207, 'ust': 80, 'dogu': 135}, drops > 0.6 m: 0 []
+  street reached at (25.4,11.2): 0.00 m away | terrace west (21.5,13.8): 0.00 | terrace east (35,14): 5.25 | lot (37,31.5): 0.00 | in the trench: 0 cells
+  reach points missed [] | what stops the player at the home front: {'S1_Railing': 248, 'S1_Wall_json': 166, 'S1_A1': 74, 'S1_LinePost': 63, 'PROP_Street_Concrete_Gray': 60, 'S1_Bricks': 54, 'S1_Fence_home_1': 45, 'S1_Fence_home_2': 41, 'S1_Pillar': 32}
+  walk back cadde: 223 spots at the turn line, needed 1.5 m, shortest free 1.50 m, too short at 0 []
+  walk back ust: 159 spots at the turn line, needed 1.5 m, shortest free 0.00 m, too short at 35 [(22.6, 56.0, 0), (22.6, 56.0, 0.1), (22.7, 56.0, 0.2), (22.8, 56.0, 0.2), (22.9, 56.0, 1.2), (26.0, 56.0, 1.2), (26.1, 56.0, 1.1), (26.2, 56.0, 0.4), (26.2, 56.0, 0.5), (26.2, 56.0, 0.6), (26.2, 56.0, 1.0), (26.2, 56.0, 1.1), (26.3, 56.0, 0.2), (26.4, 56.0, 0.1), (26.4, 56.0, 0.2), (26.5, 56.0, 0.1)]
+  walk back dogu: 394 spots at the turn line, needed 0.7 m, shortest free 0.70 m, too short at 0 []
+== check_adult_later
+check_adult_later reach 487 m2, cells at the map edge 0, stopped at call lines {'cadde': 207, 'dogu': 135, 'ust': 80}, drops > 0.6 m: 0 []
+  street reached at (25.4,11.2): 0.00 m away | terrace west (21.5,13.8): 0.00 | terrace east (35,14): 0.00 | lot (37,31.5): 0.00 | in the trench: 0 cells
+  reach points missed [] | what stops the player at the home front: {'S1_Railing': 426, 'S1_Wall_json': 166, 'PROP_Street_Concrete_Gray': 120, 'PROP_Street_Tire_Rubber': 92, 'S1_A1': 74, 'S1_LinePost': 63, 'S1_Bricks': 54, 'S1_Pillar': 41, 'S1_Tank': 38}
+  later points missed []
+  walk back cadde: 223 spots at the turn line, needed 1.5 m, shortest free 1.50 m, too short at 0 []
+  walk back ust: 159 spots at the turn line, needed 1.5 m, shortest free 0.00 m, too short at 35 [(22.6, 56.0, 0), (22.6, 56.0, 0.1), (22.7, 56.0, 0.2), (22.8, 56.0, 0.2), (22.9, 56.0, 1.2), (26.0, 56.0, 1.2), (26.1, 56.0, 1.1), (26.2, 56.0, 0.4), (26.2, 56.0, 0.5), (26.2, 56.0, 0.6), (26.2, 56.0, 1.0), (26.2, 56.0, 1.1), (26.3, 56.0, 0.2), (26.4, 56.0, 0.1), (26.4, 56.0, 0.2), (26.5, 56.0, 0.1)]
+  walk back dogu: 394 spots at the turn line, needed 0.7 m, shortest free 0.70 m, too short at 0 []
+== street
+stair: 9 risers of 0.149 to 0.177 m, treads 0.265 to 0.330 m, width 1.9 m
+street height along the road, before -> after
+  y  9.0 16: 0.69>0.69 19: 0.65>0.65 22: 0.60>0.60 25: 0.55>0.55 28: 0.51>0.51 31: 0.49>0.49 34: 0.49>0.49 37: 0.51>0.51 40: 0.54>0.54 43: 0.58>0.58
+  y 10.0 16: 0.77>0.77 19: 0.73>0.65 22: 0.74>0.65 25: 0.70>0.65 28: 0.67>0.65 31: 0.65>0.65 34: 0.65>0.65 37: 0.66>0.65 40: 0.71>0.71 43: 0.74>0.74
+  y 11.0 16: 0.84>0.84 19: 0.84>0.77 22: 1.22>0.77 25: 1.20>0.77 28: 1.19>0.77 31: 1.18>0.77 34: 1.18>0.77 37: 1.17>0.77 40: 0.95>0.95 43: 0.95>0.95
+  y 12.0 16: 0.91>0.91 19: 1.10>0.88 22: 1.83>0.88 25: 1.83>0.88 28: 1.82>0.88 31: 1.82>0.88 34: 1.82>0.88 37: 1.70>0.88 40: 1.01>1.01 43: 1.01>1.01
+  y 12.4 16: 0.94>0.94 19: 1.21>0.93 22: 2.04>0.93 25: 2.04>0.93 28: 2.04>0.93 31: 2.04>0.93 34: 2.04>0.93 37: 1.89>0.93 40: 1.01>1.01 43: 1.01>1.01
+  street width at x 20: 5.50 m NEW_S1_Details S1_A1
+  street width at x 23: 5.57 m NEW_S1_Openings S1_Wall_json
+  street width at x 26: 5.91 m UTIL_District_Poles S1_STAIR_home
+  street width at x 29: 5.02 m NEW_S3_Walls S1_Wall_json
+  street width at x 32: 4.70 m NEW_S3_Openings S1_Wall_json
+  street width at x 35: 100.79 m False S1_Wall_json
+  street width at x 38: 14.92 m NEW_S4_Walls TERRAIN_District_Zones
+  width between market and new wall at x 29.3: 2.44 m (plan 5: 2.44)
+  yard wall end (28.15, 39.42) ['S1_YardWall', 'S1_YardWall', 'S1_YardWall']
+  yard wall end (31.42, 39.45) ['S1_YardWall', 'S1_YardWall', 'S1_YardWall']
+  gap from the wall ends to a house: [(0.04, 'CL08_D04_Structure'), (0.02, 'CL08_D04_Walls'), (0.02, 'S1_F1'), (0.02, 'S1_F1')]
+== views
+downhill glimpse from the door: {'sky': 9, 'UTIL_District_Poles': 3, 'BKD_Favela_South_Lower': 9} [(273.5, 'UTIL_District_Poles', 8.3), (274.0, 'UTIL_District_Poles', 8.2), (274.5, 'UTIL_District_Poles', 8.3)]
+hillside moment 4 blocked: none
+hillside moment 5 blocked: none

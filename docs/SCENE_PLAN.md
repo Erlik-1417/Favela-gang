@@ -30,13 +30,17 @@ The look to reach is a dense hillside favela: continuous small irregular roofs, 
 - The son is about 3 years old, and the player controls him. He follows wherever the father goes.
 - The player may look around without straying far from the father, and finds small discoverables along the way.
 - The walk winds a little; the short Home→Plaza alley is closed.
-- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, now revision 5, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
+- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, now revision 6, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
 - The open ground west of the market is closed with a house, leaving a narrow gated passage as a possible short way back (Owner, 2026-12-23).
 - After walking the first grey mockup, the Owner approved tighter lanes with attached houses, houses and low terraces on the lot's uphill side, and gates or walls that close every side opening from wall to wall (2026-12-23).
 - After walking the second grey mockup (2026-12-23), the Owner accepted the tight lanes and the real closures. Around the lot, the Owner wants the first house (`S1_F1`) up to three storeys, `S1_F2` and `S1_F3` as one two-storey block, and a smaller lot. **The lot is bare earth, not grass. The Owner marked this as an important detail.**
 - Layout revision 4 is approved (Owner, 2026-12-24): the green terraces are removed, and the player may walk on all the open ground between the lot and the houses. No invisible wall stands on open ground; houses, walls, gates, or curbs stop the player.
 - After walking the third grey mockup, the Owner approved layout revision 5 (2026-12-24). **Roadworks**, not a gate, close the side street beside the home. At later ages the street is finished and becomes a short way to the market, about 20 m instead of 74 m.
 - **The neighborhood must not feel like a closed box** (Owner, 2026-12-24). Three places stay open: the street in front of the home, the upper street, and the ground east of the lot. If the child goes too far there, the father calls ("Oğlum, uzaklaşma") and the child comes back.
+- After walking the fourth grey mockup, the Owner approved layout revision 6 (2026-12-24). **The main street has no bulge.** The home stands on a terrace with a retaining wall, a stair down to the street, and a railing that keeps the downhill view.
+- **The home front must not look tidy**, because that would damage the favela mood (Owner, 2026-12-24). It is made of pieces built at different times.
+- On the lot side the roadworks are closed with striped tape and an orange diamond-shaped roadworks sign, without text, pipes, or earth (Owner, 2026-12-24).
+- The Owner is happy with the upper street and wants no change there (2026-12-24).
 - The route is finished first. Then 2–3 discoverables are added (Owner, 2026-12-23).
 - This route is the first and only part of the neighborhood made playable now. Everything else is unreachable but must look convincing from the route.
 
@@ -69,7 +73,7 @@ Moments 1 and 2 swapped places when the wall in front of the home was removed.
 
 | Question | Why it matters | Proposed |
 | --- | --- | --- |
-| Do `Rua Principal` and the home block (H1–H4) stay fixed? | Decides what the redesign may touch. | Yes. |
+| Do `Rua Principal` and the home block (H1–H4) stay fixed? | Decides what the redesign may touch. | Yes, except the street surface and the terrace in front of the home, which revision 6 changes. |
 | Child height, speed, and camera | Needed before street widths are fixed. Agree with Developer B. | None yet. Planning uses a 1.0 m camera as an assumption. |
 
 **Open later**

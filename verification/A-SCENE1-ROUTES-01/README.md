@@ -4,6 +4,17 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Option A, revision 6 (approved by the Owner 2026-12-24)
+
+[S1_option_A_r6_approved.png](maps/S1_option_A_r6_approved.png), and a larger view of the terrace in [S1_terrace_r6b_preview.png](maps/S1_terrace_r6b_preview.png). Drawn after the Owner walked the fourth grey mockup. The route, the lanes, the upper street, and the lot do not change.
+
+- **Main street:** the bulge of about 1.2 m in front of the home is gone. It was already in the terrain of the earlier mockups, and the director had overlooked it. The street is now 4.7 to 5.9 m wide there.
+- **Home terrace:** a retaining wall about 1.5 m high, a stair of nine uneven steps in front of the door, and a railing. The Owner found the first drawing too tidy for a favela, so the edge is now 13 pieces of different age, material, and height, with unfinished pillars, a washing line, stacked bricks, and a water tank.
+- **Roadworks, lot side:** striped tape and an orange diamond-shaped roadworks sign without text. The Owner did not want pipes, earth, or a text sign there, and chose the orange diamond over a red triangle.
+- **Beside the market:** a straight wall from `CL08_D04` to `S1_F1` replaces the old yard wall and its gap. The lane there is 2.44 m wide instead of 2.18 m.
+- **Father's call:** on the street the first line crosses the stair, and the turn line is a box on the street. East of the lot the child walks back 0.7 m instead of 1.5 m, because a house stands behind the line.
+- Layout data comes from [layout_r6.py](scripts/layout_r6.py). [check_r6.py](scripts/check_r6.py) rebuilds the plan from that data and finds no way out in either state: [check_r6_output.txt](check_r6_output.txt). It uses the geometry dump of the fourth mockup, outside the repository. [plan_r6d.py](scripts/plan_r6d.py) and [draw_r6d.py](scripts/draw_r6d.py) made the plan image. Nothing has been built or walked. The mockup brief is [A-SCENE1-MOCKUP-05](../A-SCENE1-MOCKUP-05/README.md).
+
 ## Option A, revision 5 (approved by the Owner 2026-12-24)
 
 [S1_option_A_r5_proposal.png](maps/S1_option_A_r5_proposal.png). Drawn after the Owner walked the third grey mockup. The route, the lanes, and the lot do not change.
