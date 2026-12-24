@@ -1,0 +1,4 @@
+# Draws the revision 8b sheet (HTML, turned into a PNG with headless Edge) from the renders of plan_r8b.py.
+import sys
+c=[('r7_owner.png','Senin görselindeki yer, 3,3 m yolla'),('r7_close.png','Kaldırım yakından: çizgi ve yama yok'),('r7_west.png','Yolun başından markete doğru'),('r7_door.png','Evin kapısından')]
+open(sys.argv[1]+'/r8b.html','w',encoding='utf8').write('<meta charset=utf8><style>body{margin:0;padding:18px;width:1640px;background:#fff;font-family:Segoe UI,Arial}h1{font-size:27px;margin:0 0 12px}.g{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}p{margin:0 0 6px;font-size:20px;font-weight:600}img{width:810px;display:block}</style><h1>Sahne 1, 8. plan (onaylandı, 24 Aralık 2026): 3,3 m yol, 0,72 m kaldırım, kaba beton</h1><div class=g>'+''.join('<div><p>%s</p><img src="%s"></div>'%(t,f) for f,t in c)+'</div>')

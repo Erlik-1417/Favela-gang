@@ -1,0 +1,75 @@
+check_r8.py on the layout data of A-SCENE1-MOCKUP-07, 2026-12-24
+check_adult_age3 reach 403 m2, cells at the map edge 0, stopped at call lines {'cadde': 93, 'ust': 80, 'dogu': 65}, reach points missed []
+  furthest onto the street: y 11.90 (kerb 11.68), x 23.45 to 27.20 | furthest east of the lot: x 49.00
+  walk back cadde: 86 spots, needed 0.4 m, shortest free 0.25 m, too short at 22 [(23.6, 11.9), (23.7, 11.9), (23.8, 11.9), (23.9, 11.9), (24.0, 11.9), (24.1, 11.9), (24.2, 11.9), (24.3, 11.9), (24.4, 11.9), (24.5, 11.9), (24.6, 11.9), (24.7, 11.9)]
+  walk back dogu: 130 spots, needed 0.8 m, shortest free 0.80 m, too short at 0 []
+check_adult_later reach 445 m2, cells at the map edge 0, stopped at call lines {'cadde': 93, 'dogu': 65, 'ust': 80}, reach points missed []
+  furthest onto the street: y 11.90 (kerb 11.68), x 23.45 to 27.20 | furthest east of the lot: x 49.00
+  walk back cadde: 86 spots, needed 0.4 m, shortest free 0.25 m, too short at 22 [(23.6, 11.9), (23.7, 11.9), (23.8, 11.9), (23.9, 11.9), (24.0, 11.9), (24.1, 11.9), (24.2, 11.9), (24.3, 11.9), (24.4, 11.9), (24.5, 11.9), (24.6, 11.9), (24.7, 11.9)]
+  walk back dogu: 130 spots, needed 0.8 m, shortest free 0.80 m, too short at 0 []
+check_child_age3 reach 436 m2, cells at the map edge 0, stopped at call lines {'cadde': 98, 'ust': 85, 'dogu': 69}, reach points missed []
+  furthest onto the street: y 11.90 (kerb 11.68), x 23.45 to 27.20 | furthest east of the lot: x 49.00
+  walk back cadde: 92 spots, needed 0.4 m, shortest free 0.40 m, too short at 0 []
+  walk back dogu: 138 spots, needed 0.8 m, shortest free 0.80 m, too short at 0 []
+check_child_later reach 484 m2, cells at the map edge 0, stopped at call lines {'cadde': 98, 'dogu': 69, 'ust': 85}, reach points missed []
+  furthest onto the street: y 11.90 (kerb 11.68), x 23.45 to 27.20 | furthest east of the lot: x 49.00
+  walk back cadde: 92 spots, needed 0.4 m, shortest free 0.40 m, too short at 0 []
+  walk back dogu: 138 spots, needed 0.8 m, shortest free 0.80 m, too short at 0 []
+
+plan_r8b.py street, views
+houses across: move south / lift {'NEW_S1': (-0.7, 0.36), 'NEW_S2': (0.0, 0.2), 'NEW_S3': (0.0, 0.43), 'NEW_S4': (-0.86, 0.54), 'S5C_A04': (-1.2, 0.45), 'S5A_B03': (-1.26, 0.24), 'S5A_Gap': (-1.26, 0.26), 'S5A_B04': (-1.33, 0.26), 'S5B_F01': (0.0, 0.16)}
+x: height at north wall, road north, road south, south wall | wall to wall at 1.3 m
+   1: 0.94 0.74 0.59 0.45 | (7.39, 'S5A_B04_Walls') (18.93, 'S5A_B01_Walls')
+   4: 0.95 0.75 0.62 0.48 | (7.37, 'S5A_B04_Openings') (17.92, 'S5A_B01_Openings')
+   7: 0.95 0.76 0.63 0.50 | (7.43, 'S5A_B04_Walls') (16.55, 'S5A_B02_Openings')
+  10: 0.95 0.75 0.63 0.49 | (7.34, 'S5A_B03_Openings') (16.52, 'S5A_B02_Annex_sideright_')
+  13: 0.94 0.75 0.61 0.47 | (7.39, 'S5A_Gap_B03_S2_Gate_Stru') (13.4, 'S1_D0')
+  16: 0.93 0.73 0.57 0.43 | (7.6, 'NEW_S2_Walls') (12.6, 'S1_A1')
+  19: 0.91 0.72 0.54 0.38 | (7.6, 'NEW_S2_Walls') (12.6, 'S1_A1')
+  22: 0.91 0.72 0.51 0.34 | (7.7, 'NEW_S1_Walls') (12.85, 'S1_Edge_01')
+  25: 0.91 0.72 0.49 0.30 | (7.7, 'NEW_S1_Walls') (14.51, 'S1_HomeStair')
+  28: 0.91 0.72 0.47 0.27 | (None, '') (12.69, 'S1_EdgeWall_06')
+  31: 0.91 0.72 0.46 0.25 | (7.7, 'NEW_S3_Walls') (12.36, 'S1_Edge_08')
+  34: 0.91 0.72 0.46 0.25 | (7.66, 'NEW_S3_Openings') (12.9, 'S1_EdgeWall_10')
+  37: 0.96 0.76 0.50 0.29 | (7.76, 'NEW_S4_Walls') (12.5, 'S1_Edge_11')
+  40: 1.00 0.80 0.55 0.35 | (7.76, 'NEW_S4_Walls') (12.4, 'BLD_M1_Mercadinho_Shell')
+  43: 1.00 0.81 0.58 0.39 | (None, '') (14.1, 'BLD_M1_Mercadinho_Int_Go')
+  46: 1.00 0.81 0.61 0.43 | (7.6, 'S5C_A04_Openings') (12.4, 'BLD_M1_Mercadinho_Shell')
+  49: 1.00 0.81 0.63 0.47 | (-11.06, 'BKD_Favela_South_Lower') (20.7, 'NEW_E2_Walls')
+  52: 0.95 0.75 0.61 0.46 | (5.63, 'S5B_F01_Openings') (13.66, 'S5C_A05_Walls')
+  55: 0.95 0.75 0.62 0.49 | (7.43, 'S5B_F01_Walls') (28.55, 'S5B_F02_Structure')
+  58: 0.95 0.76 0.63 0.50 | (-9.98, 'BKD_Favela_South_Lower') (29.53, 'TERRAIN_District_Zones')
+parts of the moved houses past the south kerb, below 2.2 m:
+poles 1.5 m above the ground (x, y south, y north):
+   14.9 8.08 8.28
+   26.0 8.09 8.29
+   47.5 8.08 8.28
+   47.5 8.08 8.28
+   57.5 8.08 8.28
+   57.5 8.08 8.28
+moved houses: lowest point / rear y / ground there
+    NEW_S1_Structure -0.17 1.28 0.02
+    NEW_S1_Walls 0.99 1.3 0.02
+    NEW_S2_Structure -0.12 1.08 0.11
+    NEW_S2_Walls 0.97 1.1 0.11
+    NEW_S3_Structure -0.16 1.18 -0.05
+    NEW_S3_Walls 0.96 1.2 -0.06
+    NEW_S4_Structure -0.02 2.14 0.07
+    NEW_S4_Walls 1.06 2.16 0.08
+    S5A_B03_Structure 0.04 1.54 0.29
+    S5A_B03_Walls 0.96 1.56 0.29
+    S5A_B04_Structure -0.0 1.48 0.24
+    S5A_B04_Walls 0.98 1.58 0.26
+    S5A_Gap_B03_S2_Gate_Structure 0.44 7.21 0.8
+    S5A_Gap_B03_S2_RearWall_Walls 0.11 2.12 0.34
+    S5B_F01_Structure -0.01 0.39 0.15
+    S5B_F01_Walls 0.95 0.41 0.15
+    S5C_A04_Structure 0.25 4.32 0.5
+    S5C_A04_Walls 1.05 4.35 0.5
+    S5C_Edge_B03_Structure 0.7 7.38 0.81
+    S5C_Edge_B04_Structure 0.65 7.42 0.8
+    S5C_Edge_F01_Structure 0.26 2.4 0.36
+nearest backdrop house to the moved houses: 5.6 m
+from the door, azimuth 266 to 286: {('NEW_S1_Walls',): 4, ('NEW_S1_Details',): 2, ('sky',): 13, ('UTIL_District_Pole',): 3, ('BKD_Favela_South_L',): 12, ('NEW_S3_Walls',): 4, ('S1_Pillar_2',): 3}
+hillside moment 4 blocked: none
+hillside moment 5 blocked: none

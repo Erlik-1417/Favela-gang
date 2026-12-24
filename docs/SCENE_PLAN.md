@@ -30,7 +30,7 @@ The look to reach is a dense hillside favela: continuous small irregular roofs, 
 - The son is about 3 years old, and the player controls him. He follows wherever the father goes.
 - The player may look around without straying far from the father, and finds small discoverables along the way.
 - The walk winds a little; the short Home→Plaza alley is closed.
-- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, now revision 7, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
+- The route is approved (Owner, 2026-12-23): west from home and over the upper terrace, about 74 m. See option A, now revision 8, in [A-SCENE1-ROUTES-01](../verification/A-SCENE1-ROUTES-01/README.md). The wall in front of the home is removed.
 - The open ground west of the market is closed with a house, leaving a narrow gated passage as a possible short way back (Owner, 2026-12-23).
 - After walking the first grey mockup, the Owner approved tighter lanes with attached houses, houses and low terraces on the lot's uphill side, and gates or walls that close every side opening from wall to wall (2026-12-23).
 - After walking the second grey mockup (2026-12-23), the Owner accepted the tight lanes and the real closures. Around the lot, the Owner wants the first house (`S1_F1`) up to three storeys, `S1_F2` and `S1_F3` as one two-storey block, and a smaller lot. **The lot is bare earth, not grass. The Owner marked this as an important detail.**
@@ -42,6 +42,7 @@ The look to reach is a dense hillside favela: continuous small irregular roofs, 
 - On the lot side the roadworks are closed with striped tape and an orange diamond-shaped roadworks sign, without text, pipes, or earth (Owner, 2026-12-24).
 - The Owner is happy with the upper street and wants no change there (2026-12-24).
 - After walking the fifth grey mockup, the Owner accepted it and approved layout revision 7 (2026-12-24). **The main street carries two-way traffic and has old, worn sidewalks on both sides.** They are narrow and uneven, as in a real favela: road 5.5 m, home sidewalk about 1.2 m, sidewalk across 0.6 to 1.0 m.
+- After walking the sixth grey mockup, the Owner approved layout revision 8 (2026-12-24), which **replaces the two-way road and the slabs**. The main street is 3.3 m wide, for one car, and the home sidewalk is 0.72 m. **The sidewalks are rough concrete, poured piece by piece, with crumbled edges**, never slabs that look like marble, and without drawn crack lines.
 - The father turns the child back sooner (Owner, 2026-12-24): on the main street the child stays on the sidewalk, and east of the lot he stays between the two houses.
 - The route is finished first. Then 2–3 discoverables are added (Owner, 2026-12-23).
 - This route is the first and only part of the neighborhood made playable now. Everything else is unreachable but must look convincing from the route.
@@ -75,7 +76,7 @@ Moments 1 and 2 swapped places when the wall in front of the home was removed.
 
 | Question | Why it matters | Proposed |
 | --- | --- | --- |
-| Do `Rua Principal` and the home block (H1–H4) stay fixed? | Decides what the redesign may touch. | Yes, except the terrace in front of the home (revision 6), and the street itself and the houses across from the home (revision 7). |
+| Do `Rua Principal` and the home block (H1–H4) stay fixed? | Decides what the redesign may touch. | Yes, except the terrace in front of the home (revision 6), and the street itself and the houses across from the home (revisions 7 and 8). |
 | Child height, speed, and camera | Needed before street widths are fixed. Agree with Developer B. | None yet. Planning uses a 1.0 m camera as an assumption. |
 
 **Open later**

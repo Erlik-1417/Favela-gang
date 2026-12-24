@@ -4,6 +4,16 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Option A, revision 8 (approved by the Owner 2026-12-24)
+
+[S1_option_A_r8_approved.png](maps/S1_option_A_r8_approved.png). Drawn after the Owner walked the sixth grey mockup. Only the main street changes.
+
+- **Size:** the home sidewalk is 40 % narrower, 0.72 m instead of 1.2 m. The road is 3.3 m instead of 5.5 m. The director recommended 4.5 m so that two cars can still pass; the Owner saw both and chose 3.3 m. From wall to wall that is about 5 m.
+- **Material:** the slabs of revision 7 looked like broken marble. The sidewalks are now rough concrete, poured piece by piece, with crumbled edges and broken spots. A version with crack lines and patches was rejected because the lines looked like cables.
+- **Houses across:** six groups stand 0.7 to 1.3 m nearer to the street than in the source scene; the other three are back in their old line.
+- **Father's call:** the turn line follows the narrower sidewalk, and the child walks back 0.4 m instead of 0.7 m.
+- Layout data comes from [layout_r8.py](scripts/layout_r8.py), which uses [plan_r8b.py](scripts/plan_r8b.py). [check_r8.py](scripts/check_r8.py) reads the data back and finds no way out in either state: [check_r8_output.txt](check_r8_output.txt). It uses the geometry dump of the fifth mockup, outside the repository. [draw_r8b.py](scripts/draw_r8b.py) made the image. Nothing has been built or walked. The mockup brief is [A-SCENE1-MOCKUP-07](../A-SCENE1-MOCKUP-07/README.md).
+
 ## Option A, revision 7 (approved by the Owner 2026-12-24)
 
 [S1_option_A_r7_approved.png](maps/S1_option_A_r7_approved.png). Drawn after the Owner walked the fifth grey mockup. The route, the lanes, the terrace, the lot, and the upper street do not change.
