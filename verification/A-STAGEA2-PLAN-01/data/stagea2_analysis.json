@@ -1,0 +1,2705 @@
+{
+ "task": "A-STAGEA2-PLAN-01",
+ "r7_md5": "64b52aeb30456192d2152666658c2259",
+ "layout_pkl_md5": "5d91a5b3f312043d14ba118eaffbad60",
+ "campinho_candidates": {
+  "Camp_Rec_10x7_m35deg": {
+   "name": "Recommended (Area 1, 10.0 x 7.0 m = 70.0 m2, -35 deg; 0% overlap, >=2.2 m S1, compatible with OptA)",
+   "poly": [
+    [
+     33.4,
+     31.5
+    ],
+    [
+     41.59,
+     25.77
+    ],
+    [
+     45.6,
+     31.5
+    ],
+    [
+     37.41,
+     37.23
+    ]
+   ],
+   "bbox": [
+    33.4,
+    25.77,
+    45.6,
+    37.23
+   ],
+   "area_m2": 69.91,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 30.2,
+   "bbox_overlaps": [
+    {
+     "building": "NEW_E1",
+     "bbox_penetration_m": 0.08
+    }
+   ],
+   "z_min": 2.17,
+   "z_max": 3.13,
+   "z_delta": 0.96,
+   "z_mean_pad": 2.63,
+   "corners_z": [
+    2.55,
+    2.16,
+    2.53,
+    3.14
+   ],
+   "slope_mean_pct": 9.7,
+   "slope_max_pct": 21.0,
+   "leveling_cut_m3": 6.7,
+   "leveling_fill_m3": 6.7,
+   "max_cut_m": 0.5,
+   "max_fill_m": 0.46,
+   "overhead_hits_below_4p5m": 0,
+   "overhead_min_clear_m": null
+  },
+  "Camp_Alt_9p5x7_0deg": {
+   "name": "Axis-Aligned Alt (Area 1, 9.5 x 7.0 m = 66.5 m2, 0 deg; lowest cut/fill dz=0.72 m, compatible with OptA)",
+   "poly": [
+    [
+     32.75,
+     29.0
+    ],
+    [
+     42.25,
+     29.0
+    ],
+    [
+     42.25,
+     36.0
+    ],
+    [
+     32.75,
+     36.0
+    ]
+   ],
+   "bbox": [
+    32.75,
+    29.0,
+    42.25,
+    36.0
+   ],
+   "area_m2": 66.5,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 26.9,
+   "bbox_overlaps": [
+    {
+     "building": "S5B_E01",
+     "bbox_penetration_m": 0.1
+    }
+   ],
+   "z_min": 2.36,
+   "z_max": 3.08,
+   "z_delta": 0.72,
+   "z_mean_pad": 2.72,
+   "corners_z": [
+    2.36,
+    2.42,
+    2.98,
+    3.08
+   ],
+   "slope_mean_pct": 9.9,
+   "slope_max_pct": 21.1,
+   "leveling_cut_m3": 6.8,
+   "leveling_fill_m3": 6.8,
+   "max_cut_m": 0.36,
+   "max_fill_m": 0.36,
+   "overhead_hits_below_4p5m": 0,
+   "overhead_min_clear_m": null
+  },
+  "Camp_Full_10x8_if_OptB": {
+   "name": "Full 8x10 m (10.0 x 8.0 m = 80.0 m2, 0 deg; requires Mercadinho OptB NW Volta \u2014 overlaps OptA by 2.9%)",
+   "poly": [
+    [
+     30.8,
+     28.8
+    ],
+    [
+     40.8,
+     28.8
+    ],
+    [
+     40.8,
+     36.8
+    ],
+    [
+     30.8,
+     36.8
+    ]
+   ],
+   "bbox": [
+    30.8,
+    28.8,
+    40.8,
+    36.8
+   ],
+   "area_m2": 80.0,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 41.9,
+   "bbox_overlaps": [
+    {
+     "building": "H4_CasaAzul",
+     "bbox_penetration_m": 0.05
+    }
+   ],
+   "z_min": 2.36,
+   "z_max": 3.13,
+   "z_delta": 0.77,
+   "z_mean_pad": 2.74,
+   "corners_z": [
+    2.4,
+    2.44,
+    3.07,
+    3.13
+   ],
+   "slope_mean_pct": 9.8,
+   "slope_max_pct": 28.3,
+   "leveling_cut_m3": 9.4,
+   "leveling_fill_m3": 9.4,
+   "max_cut_m": 0.39,
+   "max_fill_m": 0.38,
+   "overhead_hits_below_4p5m": 0,
+   "overhead_min_clear_m": null
+  },
+  "Camp_Swap_Area2_9p5x7p2": {
+   "name": "Swap Alt on Area 2 (9.5 x 7.2 m = 68.4 m2, 0 deg on former Plaza; paired with Mercadinho OptC)",
+   "poly": [
+    [
+     21.45,
+     29.2
+    ],
+    [
+     30.95,
+     29.2
+    ],
+    [
+     30.95,
+     36.4
+    ],
+    [
+     21.45,
+     36.4
+    ]
+   ],
+   "bbox": [
+    21.45,
+    29.2,
+    30.95,
+    36.4
+   ],
+   "area_m2": 68.4,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 51.9,
+   "bbox_overlaps": [],
+   "z_min": 2.36,
+   "z_max": 3.1,
+   "z_delta": 0.74,
+   "z_mean_pad": 2.7,
+   "corners_z": [
+    2.36,
+    2.36,
+    3.1,
+    2.98
+   ],
+   "slope_mean_pct": 9.7,
+   "slope_max_pct": 20.8,
+   "leveling_cut_m3": 7.5,
+   "leveling_fill_m3": 7.5,
+   "max_cut_m": 0.4,
+   "max_fill_m": 0.34,
+   "overhead_hits_below_4p5m": 0,
+   "overhead_min_clear_m": null
+  }
+ },
+ "campinho_devb_interface": {
+  "pad_z_m": 2.63,
+  "playable_rect_blender": [
+   [
+    33.4,
+    31.5
+   ],
+   [
+    41.59,
+    25.77
+   ],
+   [
+    45.6,
+    31.5
+   ],
+   [
+    37.41,
+    37.23
+   ]
+  ],
+  "center_blender": [
+   39.5,
+   31.5,
+   2.63
+  ],
+  "center_unity": [
+   -39.5,
+   2.63,
+   -31.5
+  ],
+  "nw_entry_from_route2_blender": [
+   35.4,
+   34.37,
+   2.63
+  ],
+  "nw_entry_from_route2_unity": [
+   -35.4,
+   2.63,
+   -34.37
+  ],
+  "se_entry_from_route1_blender": [
+   43.6,
+   28.63,
+   2.63
+  ],
+  "se_entry_from_route1_unity": [
+   -43.6,
+   2.63,
+   -28.63
+  ],
+  "child_play_spawn_blender": [
+   37.5,
+   32.9,
+   2.63
+  ],
+  "child_play_spawn_unity": [
+   -37.5,
+   2.63,
+   -32.9
+  ],
+  "father_play_spawn_blender": [
+   41.5,
+   30.1,
+   2.63
+  ],
+  "father_play_spawn_unity": [
+   -41.5,
+   2.63,
+   -30.1
+  ],
+  "ball_center_blender": [
+   39.5,
+   31.5,
+   2.74
+  ],
+  "ball_center_unity": [
+   -39.5,
+   2.74,
+   -31.5
+  ],
+  "enclosure_walls": {
+   "SW_side_length_m": 10.0,
+   "SW_wall_desc": "Solid 1.6-2.2 m masonry retaining/backstop wall + H4_CasaAzul (z_top=10.9m) & INF-21/NEW_E1",
+   "NW_side_length_m": 7.0,
+   "NW_wall_desc": "1.5 m masonry wall + 2.5 m wire-mesh top fence with 2.0 m clear opening at NW entry (35.40, 34.37)",
+   "NE_side_length_m": 10.0,
+   "NE_wall_desc": "1.4 m curb + chain-link/mureta along S1 Rua da Volta edge (keeps ball from rolling downhill while preserving sightline & camera openness)",
+   "SE_side_length_m": 7.0,
+   "SE_wall_desc": "1.6 m masonry wall with 2.0 m clear opening at SE entry (43.60, 28.63) toward S1 east / A2"
+  }
+ },
+ "mercadinho_options": {
+  "OptA_Area2_Plaza": {
+   "name": "Option A (Recommended \u2014 Owner Area 2 / Former Plaza, 9.70 x 7.77 m, 0 deg; faces N onto S1 + E corner toward Campinho)",
+   "poly": [
+    [
+     21.45,
+     29.16
+    ],
+    [
+     31.15,
+     29.16
+    ],
+    [
+     31.15,
+     36.92
+    ],
+    [
+     21.45,
+     36.92
+    ]
+   ],
+   "bbox": [
+    21.45,
+    29.16,
+    31.15,
+    36.92
+   ],
+   "area_m2": 75.27,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 53.1,
+   "bbox_overlaps": [],
+   "z_min": 2.36,
+   "z_max": 3.13,
+   "z_delta": 0.77,
+   "z_mean_pad": 2.72,
+   "corners_z": [
+    2.36,
+    2.36,
+    3.14,
+    3.02
+   ],
+   "slope_mean_pct": 9.6,
+   "slope_max_pct": 20.9,
+   "leveling_cut_m3": 8.5,
+   "leveling_fill_m3": 8.5,
+   "max_cut_m": 0.41,
+   "max_fill_m": 0.36,
+   "overhead_hits_below_4p5m": 0,
+   "overhead_min_clear_m": null
+  },
+  "OptB_NW_Volta_Hub": {
+   "name": "Option B (Alt \u2014 NW Rua da Volta / S2-S3 Hub, 9.70 x 7.77 m, -5 deg; frees E Plaza for 8x10 m Campinho or D6a house)",
+   "poly": [
+    [
+     17.83,
+     31.35
+    ],
+    [
+     27.49,
+     30.51
+    ],
+    [
+     28.17,
+     38.25
+    ],
+    [
+     18.51,
+     39.09
+    ]
+   ],
+   "bbox": [
+    17.83,
+    30.51,
+    28.17,
+    39.09
+   ],
+   "area_m2": 75.34,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 39.7,
+   "bbox_overlaps": [
+    {
+     "building": "NEW_W2",
+     "bbox_penetration_m": 0.1
+    }
+   ],
+   "z_min": 2.4,
+   "z_max": 3.2,
+   "z_delta": 0.8,
+   "z_mean_pad": 2.85,
+   "corners_z": [
+    2.45,
+    2.4,
+    3.2,
+    3.16
+   ],
+   "slope_mean_pct": 9.9,
+   "slope_max_pct": 19.6,
+   "leveling_cut_m3": 7.0,
+   "leveling_fill_m3": 7.0,
+   "max_cut_m": 0.35,
+   "max_fill_m": 0.45,
+   "overhead_hits_below_4p5m": 0,
+   "overhead_min_clear_m": null
+  },
+  "OptC_East_Hub_Swap": {
+   "name": "Option C (Alt \u2014 East S1/A2 Hub / Area 1-Area 2 Swap, 9.70 x 7.77 m, +5 deg; serves BOTH Route 1 & Route 2; Campinho moves to Area 2)",
+   "poly": [
+    [
+     31.01,
+     28.71
+    ],
+    [
+     40.67,
+     29.55
+    ],
+    [
+     39.99,
+     37.29
+    ],
+    [
+     30.33,
+     36.45
+    ]
+   ],
+   "bbox": [
+    30.33,
+    28.71,
+    40.67,
+    37.29
+   ],
+   "area_m2": 75.34,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 43.3,
+   "bbox_overlaps": [
+    {
+     "building": "H4_CasaAzul",
+     "bbox_penetration_m": 0.06
+    }
+   ],
+   "z_min": 2.36,
+   "z_max": 3.13,
+   "z_delta": 0.77,
+   "z_mean_pad": 2.76,
+   "corners_z": [
+    2.4,
+    2.5,
+    3.11,
+    3.1
+   ],
+   "slope_mean_pct": 10.0,
+   "slope_max_pct": 21.1,
+   "leveling_cut_m3": 8.8,
+   "leveling_fill_m3": 8.8,
+   "max_cut_m": 0.37,
+   "max_fill_m": 0.4,
+   "overhead_hits_below_4p5m": 0,
+   "overhead_min_clear_m": null
+  }
+ },
+ "mercadinho_rejected_rua_principal": {
+  "Rej_West_RuaP_North": {
+   "name": "Rejected \u2014 West Rua Principal N-side (12.5, 12.8, +18 deg): overlaps Rua Principal carriageway/sidewalk (33%)",
+   "poly": [
+    [
+     9.09,
+     7.61
+    ],
+    [
+     18.31,
+     10.6
+    ],
+    [
+     15.91,
+     17.99
+    ],
+    [
+     6.69,
+     15.0
+    ]
+   ],
+   "bbox": [
+    6.69,
+    7.61,
+    18.31,
+    17.99
+   ],
+   "area_m2": 75.31,
+   "bld_overlap_pct": 0.8,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 31.8,
+   "path_overlap_pct": 33.9,
+   "bbox_overlaps": [
+    {
+     "building": "S5A_B02",
+     "bbox_penetration_m": 1.86
+    }
+   ],
+   "z_min": 0.67,
+   "z_max": 1.33,
+   "z_delta": 0.66,
+   "z_mean_pad": 0.98,
+   "corners_z": [
+    0.67,
+    0.78,
+    1.33,
+    1.11
+   ],
+   "slope_mean_pct": 6.4,
+   "slope_max_pct": 7.9,
+   "leveling_cut_m3": 4.7,
+   "leveling_fill_m3": 4.7,
+   "max_cut_m": 0.35,
+   "max_fill_m": 0.3,
+   "overhead_hits_below_4p5m": 3,
+   "overhead_min_clear_m": 0.52
+  },
+  "Rej_West_RuaP_ShiftedN": {
+   "name": "Rejected \u2014 West Rua Principal N-side clear of road (10.0, 15.2, 0 deg): demolishes 3F S5A_B02 (37% overlap)",
+   "poly": [
+    [
+     5.15,
+     11.31
+    ],
+    [
+     14.85,
+     11.31
+    ],
+    [
+     14.85,
+     19.09
+    ],
+    [
+     5.15,
+     19.09
+    ]
+   ],
+   "bbox": [
+    5.15,
+    11.31,
+    14.85,
+    19.09
+   ],
+   "area_m2": 75.47,
+   "bld_overlap_pct": 27.9,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 1.3,
+   "path_overlap_pct": 32.7,
+   "bbox_overlaps": [
+    {
+     "building": "S5A_B01",
+     "bbox_penetration_m": 1.89
+    },
+    {
+     "building": "S5A_B02",
+     "bbox_penetration_m": 3.73
+    }
+   ],
+   "z_min": 0.87,
+   "z_max": 1.4,
+   "z_delta": 0.52,
+   "z_mean_pad": 1.13,
+   "corners_z": [
+    0.89,
+    0.87,
+    1.4,
+    1.36
+   ],
+   "slope_mean_pct": 6.1,
+   "slope_max_pct": 7.1,
+   "leveling_cut_m3": 4.5,
+   "leveling_fill_m3": 4.5,
+   "max_cut_m": 0.27,
+   "max_fill_m": 0.25,
+   "overhead_hits_below_4p5m": 90,
+   "overhead_min_clear_m": 0.51
+  },
+  "Rej_South_RuaP_A04": {
+   "name": "Rejected \u2014 South Rua Principal at S5C_A04 (46.8, 4.7, 0 deg): overlaps S5C_A04 (18%) + Rua Principal south edge (16%)",
+   "poly": [
+    [
+     41.95,
+     0.82
+    ],
+    [
+     51.65,
+     0.82
+    ],
+    [
+     51.65,
+     8.59
+    ],
+    [
+     41.95,
+     8.59
+    ]
+   ],
+   "bbox": [
+    41.95,
+    0.82,
+    51.65,
+    8.59
+   ],
+   "area_m2": 75.37,
+   "bld_overlap_pct": 17.9,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 15.7,
+   "path_overlap_pct": 14.5,
+   "bbox_overlaps": [
+    {
+     "building": "NEW_S4",
+     "bbox_penetration_m": 1.05
+    },
+    {
+     "building": "S5B_F01",
+     "bbox_penetration_m": 0.67
+    },
+    {
+     "building": "S5C_A04",
+     "bbox_penetration_m": 3.73
+    }
+   ],
+   "z_min": -0.17,
+   "z_max": 0.69,
+   "z_delta": 0.86,
+   "z_mean_pad": 0.29,
+   "corners_z": [
+    -0.18,
+    0.1,
+    0.69,
+    0.53
+   ],
+   "slope_mean_pct": 8.7,
+   "slope_max_pct": 9.6,
+   "leveling_cut_m3": 6.4,
+   "leveling_fill_m3": 6.4,
+   "max_cut_m": 0.4,
+   "max_fill_m": 0.46,
+   "overhead_hits_below_4p5m": 51,
+   "overhead_min_clear_m": 0.59
+  },
+  "Rej_East_RuaP_A05": {
+   "name": "Rejected \u2014 East Rua Principal at S5C_A05 (50.8, 15.8, 0 deg): overlaps M1/A05/NEW_E2 (45%) + MARKET_STAIR (8%)",
+   "poly": [
+    [
+     45.95,
+     11.92
+    ],
+    [
+     55.65,
+     11.92
+    ],
+    [
+     55.65,
+     19.69
+    ],
+    [
+     45.95,
+     19.69
+    ]
+   ],
+   "bbox": [
+    45.95,
+    11.92,
+    55.65,
+    19.69
+   ],
+   "area_m2": 75.37,
+   "bld_overlap_pct": 44.5,
+   "stair_overlap_pct": 8.2,
+   "road_overlap_pct": 1.3,
+   "path_overlap_pct": 15.2,
+   "bbox_overlaps": [
+    {
+     "building": "M1_Mercadinho",
+     "bbox_penetration_m": 3.15
+    },
+    {
+     "building": "S5C_A05",
+     "bbox_penetration_m": 3.44
+    }
+   ],
+   "z_min": 0.92,
+   "z_max": 3.75,
+   "z_delta": 2.83,
+   "z_mean_pad": 1.21,
+   "corners_z": [
+    1.01,
+    0.93,
+    1.4,
+    1.01
+   ],
+   "slope_mean_pct": 28.7,
+   "slope_max_pct": 1937.5,
+   "leveling_cut_m3": 10.0,
+   "leveling_fill_m3": 10.0,
+   "max_cut_m": 2.54,
+   "max_fill_m": 0.29,
+   "overhead_hits_below_4p5m": 129,
+   "overhead_min_clear_m": 0.54
+  }
+ },
+ "routes": {
+  "current_shortcut_closed_in_A2": {
+   "name": "Current direct H1->H1_Plaza_Gap->Area1 shortcut (TO CLOSE)",
+   "waypoints": [
+    [
+     25.45,
+     16.6
+    ],
+    [
+     31.5,
+     16.6
+    ],
+    [
+     31.5,
+     22.0
+    ],
+    [
+     31.5,
+     28.5
+    ],
+    [
+     35.5,
+     31.5
+    ]
+   ],
+   "length_2d_m": 23.0,
+   "length_3d_m": 23.0,
+   "time_1p0_ms_sec": 23.0,
+   "time_1p6_ms_sec": 14.3,
+   "z_start": 2.43,
+   "z_end": 2.54,
+   "z_min": 2.36,
+   "z_max": 2.54,
+   "elev_gain_m": 0.18,
+   "elev_loss_m": 0.07,
+   "max_grade_pct": 10.2,
+   "max_grade_deg": 5.8,
+   "stair_samples_0p5m": 0,
+   "w2w_before_min_m": 1.34,
+   "w2w_before_median_m": 10.8,
+   "w2w_before_lt_2m_pts": 10,
+   "w2w_after_est_min_m": 0.17,
+   "w2w_after_est_median_m": 3.4,
+   "w2w_after_est_lt_2m_pts": 17,
+   "pinch_after_samples": [
+    {
+     "xy": [
+      25.92,
+      16.6
+     ],
+     "w2w_m": 2.0
+    },
+    {
+     "xy": [
+      28.71,
+      16.6
+     ],
+     "w2w_m": 1.99
+    },
+    {
+     "xy": [
+      31.5,
+      19.05
+     ],
+     "w2w_m": 1.4
+    },
+    {
+     "xy": [
+      31.5,
+      19.55
+     ],
+     "w2w_m": 1.4
+    },
+    {
+     "xy": [
+      31.5,
+      20.04
+     ],
+     "w2w_m": 1.49
+    },
+    {
+     "xy": [
+      31.5,
+      20.53
+     ],
+     "w2w_m": 1.34
+    }
+   ]
+  },
+  "Route_1_Grand_SE_Loop_Paved": {
+   "name": "Option 1 (Paved): H1 -> Beco da Casa -> S1 South -> Rua Principal East -> S1 East -> Campinho SE",
+   "waypoints": [
+    [
+     25.45,
+     16.6
+    ],
+    [
+     22.6,
+     16.3
+    ],
+    [
+     21.0,
+     16.7
+    ],
+    [
+     17.5,
+     17.4
+    ],
+    [
+     14.4,
+     17.0
+    ],
+    [
+     14.1,
+     14.3
+    ],
+    [
+     15.0,
+     10.4
+    ],
+    [
+     21.5,
+     9.8
+    ],
+    [
+     28.0,
+     10.6
+    ],
+    [
+     35.0,
+     10.7
+    ],
+    [
+     42.0,
+     9.5
+    ],
+    [
+     49.0,
+     9.3
+    ],
+    [
+     55.3,
+     11.0
+    ],
+    [
+     55.3,
+     16.5
+    ],
+    [
+     54.8,
+     22.0
+    ],
+    [
+     52.0,
+     27.0
+    ],
+    [
+     47.5,
+     30.8
+    ],
+    [
+     45.8,
+     29.4
+    ],
+    [
+     43.6,
+     28.63
+    ]
+   ],
+   "length_2d_m": 85.8,
+   "length_3d_m": 86.1,
+   "time_1p0_ms_sec": 86.1,
+   "time_1p6_ms_sec": 53.8,
+   "z_start": 2.43,
+   "z_end": 2.35,
+   "z_min": 0.62,
+   "z_max": 2.43,
+   "elev_gain_m": 2.1,
+   "elev_loss_m": 2.18,
+   "max_grade_pct": 38.3,
+   "max_grade_deg": 21.0,
+   "stair_samples_0p5m": 0,
+   "w2w_before_min_m": 2.09,
+   "w2w_before_median_m": 14.95,
+   "w2w_before_lt_2m_pts": 0,
+   "w2w_after_est_min_m": 2.09,
+   "w2w_after_est_median_m": 10.8,
+   "w2w_after_est_lt_2m_pts": 0,
+   "pinch_after_samples": []
+  },
+  "Route_1b_SE_Loop_WestSlope": {
+   "name": "Option 1b (West-Slope Variant): H1 -> SelfTest West Slope -> Rua Principal East -> S1 East -> Campinho SE",
+   "waypoints": [
+    [
+     25.45,
+     16.6
+    ],
+    [
+     22.6,
+     16.3
+    ],
+    [
+     21.45,
+     16.0
+    ],
+    [
+     21.45,
+     13.5
+    ],
+    [
+     21.5,
+     10.6
+    ],
+    [
+     28.0,
+     10.6
+    ],
+    [
+     35.0,
+     10.7
+    ],
+    [
+     42.0,
+     9.5
+    ],
+    [
+     49.0,
+     9.3
+    ],
+    [
+     55.3,
+     11.0
+    ],
+    [
+     55.3,
+     16.5
+    ],
+    [
+     54.8,
+     22.0
+    ],
+    [
+     52.0,
+     27.0
+    ],
+    [
+     47.5,
+     30.8
+    ],
+    [
+     45.8,
+     29.4
+    ],
+    [
+     43.6,
+     28.63
+    ]
+   ],
+   "length_2d_m": 70.8,
+   "length_3d_m": 71.2,
+   "time_1p0_ms_sec": 71.2,
+   "time_1p6_ms_sec": 44.5,
+   "z_start": 2.43,
+   "z_end": 2.35,
+   "z_min": 0.62,
+   "z_max": 2.43,
+   "elev_gain_m": 1.84,
+   "elev_loss_m": 1.92,
+   "max_grade_pct": 61.8,
+   "max_grade_deg": 31.7,
+   "stair_samples_0p5m": 0,
+   "w2w_before_min_m": 2.09,
+   "w2w_before_median_m": 15.05,
+   "w2w_before_lt_2m_pts": 0,
+   "w2w_after_est_min_m": 2.09,
+   "w2w_after_est_median_m": 12.48,
+   "w2w_after_est_lt_2m_pts": 0,
+   "pinch_after_samples": []
+  },
+  "Route_2_WestNorth_Hillside": {
+   "name": "Option 2 (Hillside): H1 -> Beco da Casa -> Rua da Volta W & N (past Area 2 Mercadinho) -> Campinho NW",
+   "waypoints": [
+    [
+     25.45,
+     16.6
+    ],
+    [
+     22.6,
+     16.3
+    ],
+    [
+     21.0,
+     16.7
+    ],
+    [
+     17.5,
+     17.4
+    ],
+    [
+     14.4,
+     17.0
+    ],
+    [
+     15.2,
+     21.0
+    ],
+    [
+     13.6,
+     27.5
+    ],
+    [
+     15.6,
+     32.8
+    ],
+    [
+     19.5,
+     36.6
+    ],
+    [
+     22.5,
+     38.0
+    ],
+    [
+     26.5,
+     38.0
+    ],
+    [
+     31.0,
+     38.1
+    ],
+    [
+     34.2,
+     35.8
+    ],
+    [
+     35.4,
+     34.37
+    ]
+   ],
+   "length_2d_m": 50.7,
+   "length_3d_m": 51.0,
+   "time_1p0_ms_sec": 51.0,
+   "time_1p6_ms_sec": 31.8,
+   "z_start": 2.43,
+   "z_end": 2.97,
+   "z_min": 1.25,
+   "z_max": 3.21,
+   "elev_gain_m": 1.96,
+   "elev_loss_m": 1.42,
+   "max_grade_pct": 38.3,
+   "max_grade_deg": 21.0,
+   "stair_samples_0p5m": 0,
+   "w2w_before_min_m": 2.09,
+   "w2w_before_median_m": 13.09,
+   "w2w_before_lt_2m_pts": 0,
+   "w2w_after_est_min_m": 2.09,
+   "w2w_after_est_median_m": 5.69,
+   "w2w_after_est_lt_2m_pts": 0,
+   "pinch_after_samples": []
+  }
+ },
+ "discovery_pockets": {
+  "Route_1_Grand_SE_Loop_Paved": [
+   {
+    "id": "DP1-1",
+    "xy": [
+     23.2,
+     16.7
+    ],
+    "z": 2.43,
+    "dist_to_route_m": 0.33,
+    "type": "Threshold",
+    "host": "H1_PlayerHome",
+    "hook": "Home front alley stoop & potted herbs beside front door"
+   },
+   {
+    "id": "DP1-2",
+    "xy": [
+     18.8,
+     17.8
+    ],
+    "z": 1.57,
+    "dist_to_route_m": 0.65,
+    "type": "Under-bridge / corner",
+    "host": "H1 / NEW_W1 (INF-18)",
+    "hook": "Shaded corner under Beco da Casa laje bridge"
+   },
+   {
+    "id": "DP1-3",
+    "xy": [
+     13.8,
+     14.8
+    ],
+    "z": 1.1,
+    "dist_to_route_m": 0.35,
+    "type": "Alley mouth / window",
+    "host": "S5A_B02 / S12",
+    "hook": "Low window & laundry-line mouth of Beco da Lavanderia"
+   },
+   {
+    "id": "DP1-4",
+    "xy": [
+     20.0,
+     10.6
+    ],
+    "z": 0.86,
+    "dist_to_route_m": 0.66,
+    "type": "Retaining-wall alcove",
+    "host": "E8 Mirante da rua",
+    "hook": "Painted mural & tire planter at foot of west ramp"
+   },
+   {
+    "id": "DP1-5",
+    "xy": [
+     28.4,
+     11.4
+    ],
+    "z": 1.44,
+    "dist_to_route_m": 0.79,
+    "type": "Retaining wall / bench",
+    "host": "E5 Rua Principal",
+    "hook": "Concrete retaining-wall niche under Player Home terrace"
+   },
+   {
+    "id": "DP1-6",
+    "xy": [
+     42.5,
+     11.8
+    ],
+    "z": 1.01,
+    "dist_to_route_m": 2.31,
+    "type": "Storefront threshold",
+    "host": "Old M1 replacement house",
+    "hook": "New ground-floor barbershop/kiosk threshold on Rua Principal"
+   },
+   {
+    "id": "DP1-7",
+    "xy": [
+     52.8,
+     13.2
+    ],
+    "z": 1.0,
+    "dist_to_route_m": 2.5,
+    "type": "Kiosk corner / stair foot",
+    "host": "S5C_A05",
+    "hook": "Corner snack kiosk & electrical pole flyer board at S1 East mouth"
+   },
+   {
+    "id": "DP1-8",
+    "xy": [
+     52.5,
+     25.4
+    ],
+    "z": 1.84,
+    "dist_to_route_m": 0.35,
+    "type": "Window & balcony overhang",
+    "host": "NEW_E2 / S5B_F02",
+    "hook": "Upper-floor clothesline & birdcage balcony on S1 climb"
+   }
+  ],
+  "Route_2_WestNorth_Hillside": [
+   {
+    "id": "DP2-1",
+    "xy": [
+     23.2,
+     16.7
+    ],
+    "z": 2.43,
+    "dist_to_route_m": 0.33,
+    "type": "Threshold",
+    "host": "H1_PlayerHome",
+    "hook": "Home front alley stoop & doorstep shoes/ball pump"
+   },
+   {
+    "id": "DP2-2",
+    "xy": [
+     18.8,
+     17.8
+    ],
+    "z": 1.57,
+    "dist_to_route_m": 0.65,
+    "type": "Under-bridge / corner",
+    "host": "H1 / NEW_W1 (INF-18)",
+    "hook": "Shaded alcove beneath Beco da Casa laje bridge"
+   },
+   {
+    "id": "DP2-3",
+    "xy": [
+     14.9,
+     18.2
+    ],
+    "z": 1.34,
+    "dist_to_route_m": 0.25,
+    "type": "Corner wall",
+    "host": "E4 / NEW_W1",
+    "hook": "Chalk hopscotch & corner utility box at Beco da Casa exit"
+   },
+   {
+    "id": "DP2-4",
+    "xy": [
+     13.4,
+     24.1
+    ],
+    "z": 1.74,
+    "dist_to_route_m": 1.01,
+    "type": "Alley mouth",
+    "host": "S11 Beco do Muro",
+    "hook": "Peek down Beco do Muro retaining-wall steps & potted ferns"
+   },
+   {
+    "id": "DP2-5",
+    "xy": [
+     15.8,
+     29.5
+    ],
+    "z": 2.23,
+    "dist_to_route_m": 1.35,
+    "type": "Window sill",
+    "host": "NEW_W2 west facade",
+    "hook": "Ground-level shuttered window with radio/birdcage"
+   },
+   {
+    "id": "DP2-6",
+    "xy": [
+     16.2,
+     34.8
+    ],
+    "z": 2.73,
+    "dist_to_route_m": 1.01,
+    "type": "Under-stair / stair foot",
+    "host": "S2 Ladeira Oeste foot",
+    "hook": "Foot of Ladeira Oeste stepped climb with painted riser mural"
+   },
+   {
+    "id": "DP2-7",
+    "xy": [
+     24.0,
+     38.6
+    ],
+    "z": 3.19,
+    "dist_to_route_m": 0.6,
+    "type": "Beco mouth / corner",
+    "host": "S3 Beco da Caixa",
+    "hook": "Corner noticeboard & view up Beco da Caixa water-tank lane"
+   },
+   {
+    "id": "DP2-8",
+    "xy": [
+     27.5,
+     37.2
+    ],
+    "z": 3.13,
+    "dist_to_route_m": 0.82,
+    "type": "Storefront produce stand",
+    "host": "Mercadinho Option A",
+    "hook": "Relocated Mercadinho exterior produce crates & chalk prices (pt-BR)"
+   }
+  ]
+ },
+ "mercadinho_d5_v2_measured": {
+  "shell_outer_m": [
+   9.7,
+   7.77
+  ],
+  "clear_interior_m": [
+   8.84,
+   7.06
+  ],
+  "clear_interior_area_m2": 62.41,
+  "active_retail_area_m2": 45.44,
+  "back_stock_area_m2": 16.97,
+  "fixture_footprint_m2": 18.92,
+  "gondola_shelf_faces_lin_m": 8.0,
+  "wall_and_stock_shelf_lin_m": 11.34,
+  "cooler_lin_m": 2.18,
+  "indoor_produce_m2": 0.0,
+  "exterior_produce_m2": 0.6,
+  "min_public_aisle_m": 1.4,
+  "min_back_aisle_m": 0.71,
+  "max_wasted_aisle_m": 2.24
+ },
+ "mercadinho_d5_proposed": {
+  "shell_outer_m": [
+   9.7,
+   7.77
+  ],
+  "clear_interior_m": [
+   8.84,
+   7.06
+  ],
+  "clear_interior_area_m2": 62.41,
+  "active_retail_area_m2": 58.49,
+  "back_stock_area_m2": 3.92,
+  "gondola_shelf_faces_lin_m": 11.2,
+  "wall_and_stock_shelf_lin_m": 13.66,
+  "cooler_lin_m": 3.4,
+  "indoor_produce_m2": 1.76,
+  "exterior_produce_m2": 1.68,
+  "aisles": {
+   "entry_decompression_front_to_gondolas_m": 1.6,
+   "checkout_to_gondolaA_m": 1.4,
+   "west_shelf_to_gondolaA_m": 2.5,
+   "gondolaA_to_gondolaB_m": 1.5,
+   "gondolaB_to_east_coolers_m": 2.49,
+   "gondolaB_to_front_produce_m": 1.03,
+   "front_produce_to_coolers_m": 1.25,
+   "gondolas_to_stock_partition_m": 1.26,
+   "gondolas_to_rear_wall_shelf_m": 2.21,
+   "min_clear_public_aisle_m": 1.25
+  },
+  "fixtures": [
+   {
+    "name": "Checkout / POS L-Counter",
+    "role": "checkout",
+    "rect": [
+     0.0,
+     0.45,
+     1.55,
+     2.55
+    ],
+    "h_m": 1.05
+   },
+   {
+    "name": "Back-Counter Shelf (cigarettes/drinks)",
+    "role": "wall_shelf",
+    "rect": [
+     0.0,
+     0.45,
+     0.35,
+     2.55
+    ],
+    "h_m": 2.1
+   },
+   {
+    "name": "West Wall Dry-Goods Shelving",
+    "role": "wall_shelf",
+    "rect": [
+     0.0,
+     3.0,
+     0.45,
+     6.56
+    ],
+    "h_m": 2.0
+   },
+   {
+    "name": "Gondola A (double-sided, 2.80 m)",
+    "role": "gondola",
+    "rect": [
+     2.95,
+     1.6,
+     3.55,
+     4.4
+    ],
+    "h_m": 1.45
+   },
+   {
+    "name": "Gondola B (double-sided, 2.80 m)",
+    "role": "gondola",
+    "rect": [
+     5.05,
+     1.6,
+     5.65,
+     4.4
+    ],
+    "h_m": 1.45
+   },
+   {
+    "name": "East Wall Coolers (4-door glass, 3.40 m)",
+    "role": "cooler",
+    "rect": [
+     8.14,
+     2.05,
+     8.84,
+     5.45
+    ],
+    "h_m": 2.0
+   },
+   {
+    "name": "Indoor Produce / Bread Bin (front-E)",
+    "role": "produce_in",
+    "rect": [
+     6.3,
+     0.0,
+     8.5,
+     0.8
+    ],
+    "h_m": 0.9
+   },
+   {
+    "name": "Rear Wall Bulk & Cleaning Shelving",
+    "role": "wall_shelf",
+    "rect": [
+     0.45,
+     6.61,
+     5.85,
+     7.06
+    ],
+    "h_m": 2.0
+   },
+   {
+    "name": "Back Stock Room (partitioned SE)",
+    "role": "stock",
+    "rect": [
+     6.04,
+     5.66,
+     8.84,
+     7.06
+    ],
+    "h_m": 2.7
+   },
+   {
+    "name": "Exterior Produce Stand (street side)",
+    "role": "produce_ext",
+    "rect": [
+     6.3,
+     -0.7,
+     8.7,
+     0.0
+    ],
+    "h_m": 0.9
+   }
+  ]
+ },
+ "densification_candidates": [
+  {
+   "id": "INF-01",
+   "type": "Puxadinho / shortcut closure",
+   "host": "H3_CasaRosa + H4_CasaAzul",
+   "street_closed": "H1_Plaza_Gap (closed)",
+   "center": [
+    31.12,
+    27.6
+   ],
+   "size_m": [
+    1.5,
+    2.8
+   ],
+   "angle_deg": 0.0,
+   "storeys": 1,
+   "height_m": 3.0,
+   "is_overhead": false,
+   "footprint_m2": 4.2,
+   "new_built_m2": 4.2,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 100.0,
+   "z_mean": 2.4,
+   "z_delta": 0.0,
+   "poly": [
+    [
+     30.37,
+     26.2
+    ],
+    [
+     31.87,
+     26.2
+    ],
+    [
+     31.87,
+     29.0
+    ],
+    [
+     30.37,
+     29.0
+    ]
+   ],
+   "note": "Closes direct Home->Plaza shortcut north of H4 south door (y=24.69 preserved); forms dead-end residential courtyard"
+  },
+  {
+   "id": "INF-02",
+   "type": "Quintal wall / retaining curb",
+   "host": "H2_Armarinho (SE corner)",
+   "street_closed": "Stage1_E -> A2 drop-off",
+   "center": [
+    37.3,
+    16.0
+   ],
+   "size_m": [
+    0.8,
+    1.8
+   ],
+   "angle_deg": 0.0,
+   "storeys": 0,
+   "height_m": 1.8,
+   "is_overhead": false,
+   "footprint_m2": 1.44,
+   "new_built_m2": 0.0,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 61.8,
+   "z_mean": 2.03,
+   "z_delta": 2.22,
+   "poly": [
+    [
+     36.9,
+     15.1
+    ],
+    [
+     37.7,
+     15.1
+    ],
+    [
+     37.7,
+     16.9
+    ],
+    [
+     36.9,
+     16.9
+    ]
+   ],
+   "note": "Closes smooth 34-deg eastern dirt cut-through at x=37.3, y=16.0 so both walk routes exit westward from H1"
+  },
+  {
+   "id": "INF-03",
+   "type": "Attached corner room (2F)",
+   "host": "NEW_W1 (south embankment)",
+   "street_closed": "Rua Principal (N) / W slope",
+   "center": [
+    18.0,
+    14.0
+   ],
+   "size_m": [
+    4.2,
+    3.0
+   ],
+   "angle_deg": 0.0,
+   "storeys": 2,
+   "height_m": 5.8,
+   "is_overhead": false,
+   "footprint_m2": 12.6,
+   "new_built_m2": 12.6,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.0,
+   "z_mean": 1.25,
+   "z_delta": 1.02,
+   "poly": [
+    [
+     15.9,
+     12.5
+    ],
+    [
+     20.1,
+     12.5
+    ],
+    [
+     20.1,
+     15.5
+    ],
+    [
+     15.9,
+     15.5
+    ]
+   ],
+   "note": "Pulls street wall down to Rua Principal north sidewalk west of Home slope (keeps P full width & >=2.4 m west slope)"
+  },
+  {
+   "id": "INF-04",
+   "type": "Attached gap puxadinho (2F)",
+   "host": "NEW_W2 + H3_CasaRosa",
+   "street_closed": "W of Plaza / S of OptA",
+   "center": [
+    22.45,
+    27.3
+   ],
+   "size_m": [
+    2.1,
+    3.4
+   ],
+   "angle_deg": 0.0,
+   "storeys": 2,
+   "height_m": 5.6,
+   "is_overhead": false,
+   "footprint_m2": 7.14,
+   "new_built_m2": 7.1,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 71.4,
+   "z_mean": 2.39,
+   "z_delta": 0.04,
+   "poly": [
+    [
+     21.4,
+     25.6
+    ],
+    [
+     23.5,
+     25.6
+    ],
+    [
+     23.5,
+     29.0
+    ],
+    [
+     21.4,
+     29.0
+    ]
+   ],
+   "note": "Closes 2.3 m detached side gap between NEW_W2 and H3_CasaRosa, creating continuous attached wall behind Mercadinho OptA"
+  },
+  {
+   "id": "INF-05",
+   "type": "Quintal wall + yard enclosure",
+   "host": "H1_PlayerHome + NEW_W1",
+   "street_closed": "Gap between H1 & NEW_W1",
+   "center": [
+    21.88,
+    22.0
+   ],
+   "size_m": [
+    1.1,
+    5.6
+   ],
+   "angle_deg": 0.0,
+   "storeys": 0,
+   "height_m": 2.0,
+   "is_overhead": false,
+   "footprint_m2": 6.16,
+   "new_built_m2": 0.0,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 36.4,
+   "z_mean": 2.37,
+   "z_delta": 0.05,
+   "poly": [
+    [
+     21.33,
+     19.2
+    ],
+    [
+     22.43,
+     19.2
+    ],
+    [
+     22.43,
+     24.8
+    ],
+    [
+     21.33,
+     24.8
+    ]
+   ],
+   "note": "Closes 1.25 m unusable side-yard gap between H1 west facade and NEW_W1 east facade"
+  },
+  {
+   "id": "INF-06",
+   "type": "Attached storefront room (2F)",
+   "host": "S5A_B02 (south)",
+   "street_closed": "Rua Principal (N) / S12",
+   "center": [
+    9.6,
+    12.9
+   ],
+   "size_m": [
+    5.8,
+    1.9
+   ],
+   "angle_deg": -6.0,
+   "storeys": 2,
+   "height_m": 5.8,
+   "is_overhead": false,
+   "footprint_m2": 11.01,
+   "new_built_m2": 11.0,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 13.3,
+   "z_mean": 0.99,
+   "z_delta": 0.14,
+   "poly": [
+    [
+     6.62,
+     12.26
+    ],
+    [
+     12.38,
+     11.65
+    ],
+    [
+     12.58,
+     13.54
+    ],
+    [
+     6.82,
+     14.15
+    ]
+   ],
+   "note": "Fills bare soil strip north of Rua Principal & south of S12 (keeps P full width >=4.8 m w2w & S12 >=2.0 m)"
+  },
+  {
+   "id": "INF-07",
+   "type": "Attached corner room (1-2F)",
+   "host": "S5A_B01 (south)",
+   "street_closed": "Rua Principal (N) / S12",
+   "center": [
+    3.5,
+    13.0
+   ],
+   "size_m": [
+    5.2,
+    2.4
+   ],
+   "angle_deg": 4.0,
+   "storeys": 1,
+   "height_m": 3.2,
+   "is_overhead": false,
+   "footprint_m2": 12.52,
+   "new_built_m2": 12.5,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 1.4,
+   "z_mean": 0.99,
+   "z_delta": 0.18,
+   "poly": [
+    [
+     0.99,
+     11.62
+    ],
+    [
+     6.18,
+     11.98
+    ],
+    [
+     6.01,
+     14.38
+    ],
+    [
+     0.82,
+     14.02
+    ]
+   ],
+   "note": "Fills far-west bare embankment north of Rua Principal & south of S12"
+  },
+  {
+   "id": "INF-08",
+   "type": "Attached hillside annex (2F)",
+   "host": "S5A_B01 (north)",
+   "street_closed": "S11 (Beco do Muro)",
+   "center": [
+    5.0,
+    28.9
+   ],
+   "size_m": [
+    6.2,
+    2.8
+   ],
+   "angle_deg": -10.0,
+   "storeys": 2,
+   "height_m": 6.0,
+   "is_overhead": false,
+   "footprint_m2": 17.39,
+   "new_built_m2": 17.4,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.5,
+   "z_mean": 2.25,
+   "z_delta": 1.34,
+   "poly": [
+    [
+     1.7,
+     28.06
+    ],
+    [
+     7.81,
+     26.98
+    ],
+    [
+     8.3,
+     29.74
+    ],
+    [
+     2.19,
+     30.82
+    ]
+   ],
+   "note": "Pulls building mass to north side of S11 Beco do Muro, shrinking 14.3 m open grass slope to ~3.4 m w2w (>=2.1 m min)"
+  },
+  {
+   "id": "INF-09",
+   "type": "Attached hillside room (2F)",
+   "host": "S5A_B02 / S11 (east)",
+   "street_closed": "S1 (W) / S11 junction",
+   "center": [
+    10.6,
+    29.8
+   ],
+   "size_m": [
+    3.2,
+    4.4
+   ],
+   "angle_deg": -14.0,
+   "storeys": 2,
+   "height_m": 6.0,
+   "is_overhead": false,
+   "footprint_m2": 14.05,
+   "new_built_m2": 14.1,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.0,
+   "z_mean": 2.22,
+   "z_delta": 1.34,
+   "poly": [
+    [
+     8.52,
+     28.05
+    ],
+    [
+     11.62,
+     27.28
+    ],
+    [
+     12.68,
+     31.55
+    ],
+    [
+     9.58,
+     32.32
+    ]
+   ],
+   "note": "Closes huge bare west grass terrace facing S1 west leg (keeps S1 >=2.5 m w2w for Route 2 climb)"
+  },
+  {
+   "id": "INF-10",
+   "type": "Attached yard/room infill (2F)",
+   "host": "S5B_C03 (south)",
+   "street_closed": "S2 / S1 (NW corner)",
+   "center": [
+    16.0,
+    38.6
+   ],
+   "size_m": [
+    4.6,
+    3.6
+   ],
+   "angle_deg": -20.0,
+   "storeys": 2,
+   "height_m": 6.0,
+   "is_overhead": false,
+   "footprint_m2": 16.58,
+   "new_built_m2": 16.6,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.0,
+   "z_mean": 3.95,
+   "z_delta": 1.95,
+   "poly": [
+    [
+     13.22,
+     37.7
+    ],
+    [
+     17.55,
+     36.12
+    ],
+    [
+     18.78,
+     39.5
+    ],
+    [
+     14.45,
+     41.08
+    ]
+   ],
+   "note": "Closes bare NW dirt triangle at S1/S2 junction above C12 stairs; keeps >=2.5 m w2w on S1 & S2"
+  },
+  {
+   "id": "INF-11",
+   "type": "Attached terrace annex (2F)",
+   "host": "S5B_C03 (SE terrace)",
+   "street_closed": "S3 (Beco da Caixa W)",
+   "center": [
+    21.6,
+    41.8
+   ],
+   "size_m": [
+    2.2,
+    5.0
+   ],
+   "angle_deg": 5.0,
+   "storeys": 2,
+   "height_m": 6.0,
+   "is_overhead": false,
+   "footprint_m2": 10.99,
+   "new_built_m2": 11.0,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.0,
+   "z_mean": 3.42,
+   "z_delta": 0.42,
+   "poly": [
+    [
+     20.72,
+     39.21
+    ],
+    [
+     22.91,
+     39.41
+    ],
+    [
+     22.48,
+     44.39
+    ],
+    [
+     20.29,
+     44.19
+    ]
+   ],
+   "note": "Pulls west flank of S3 Beco da Caixa forward from open hillside (0% path overlap; keeps S3 >=2.4 m w2w)"
+  },
+  {
+   "id": "INF-12",
+   "type": "Attached side infill (2F)",
+   "host": "S5B_C03 (east)",
+   "street_closed": "S3 (Beco da Caixa)",
+   "center": [
+    18.6,
+    45.2
+   ],
+   "size_m": [
+    3.6,
+    5.2
+   ],
+   "angle_deg": -8.0,
+   "storeys": 2,
+   "height_m": 6.0,
+   "is_overhead": false,
+   "footprint_m2": 18.7,
+   "new_built_m2": 18.7,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.0,
+   "z_mean": 4.3,
+   "z_delta": 1.94,
+   "poly": [
+    [
+     16.46,
+     42.88
+    ],
+    [
+     20.02,
+     42.37
+    ],
+    [
+     20.74,
+     47.52
+    ],
+    [
+     17.18,
+     48.03
+    ]
+   ],
+   "note": "Fills bare hillside pocket east of C03 facing S3 Beco da Caixa (narrows 10.2 m median w2w to ~4.8 m)"
+  },
+  {
+   "id": "INF-13",
+   "type": "Attached corner room (2F)",
+   "host": "S5B_C04 (south)",
+   "street_closed": "S3 / S8 junction",
+   "center": [
+    15.8,
+    50.0
+   ],
+   "size_m": [
+    4.8,
+    3.0
+   ],
+   "angle_deg": 6.0,
+   "storeys": 2,
+   "height_m": 5.8,
+   "is_overhead": false,
+   "footprint_m2": 14.37,
+   "new_built_m2": 14.3,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.0,
+   "z_mean": 5.27,
+   "z_delta": 1.72,
+   "poly": [
+    [
+     13.57,
+     48.26
+    ],
+    [
+     18.34,
+     48.76
+    ],
+    [
+     18.03,
+     51.74
+    ],
+    [
+     13.26,
+     51.24
+    ]
+   ],
+   "note": "Closes exposed dirt hillside south of S5B_C04 between S8 Viela Norte and S3 Beco da Caixa"
+  },
+  {
+   "id": "INF-14",
+   "type": "Attached uphill annex (2F)",
+   "host": "S5B_E01 (north)",
+   "street_closed": "S4 (Ladeira Leste) / S5",
+   "center": [
+    45.9,
+    42.9
+   ],
+   "size_m": [
+    4.4,
+    3.0
+   ],
+   "angle_deg": 8.0,
+   "storeys": 2,
+   "height_m": 6.0,
+   "is_overhead": false,
+   "footprint_m2": 13.21,
+   "new_built_m2": 13.2,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 1.4,
+   "z_mean": 3.88,
+   "z_delta": 1.71,
+   "poly": [
+    [
+     43.93,
+     41.11
+    ],
+    [
+     48.29,
+     41.72
+    ],
+    [
+     47.87,
+     44.69
+    ],
+    [
+     43.51,
+     44.08
+    ]
+   ],
+   "note": "Closes open pocket between S5B_E01 and upper retaining platform along Ladeira Leste / Rua do Alto"
+  },
+  {
+   "id": "INF-15",
+   "type": "Attached terrace house (2F)",
+   "host": "S5B_E03 (west)",
+   "street_closed": "S4 (Ladeira Leste)",
+   "center": [
+    47.0,
+    47.2
+   ],
+   "size_m": [
+    3.2,
+    5.2
+   ],
+   "angle_deg": -6.0,
+   "storeys": 2,
+   "height_m": 5.8,
+   "is_overhead": false,
+   "footprint_m2": 16.62,
+   "new_built_m2": 16.6,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.0,
+   "z_mean": 4.64,
+   "z_delta": 1.88,
+   "poly": [
+    [
+     45.14,
+     44.78
+    ],
+    [
+     48.32,
+     44.45
+    ],
+    [
+     48.86,
+     49.62
+    ],
+    [
+     45.68,
+     49.95
+    ]
+   ],
+   "note": "Pulls east wall of S4 Ladeira Leste forward from S5B_E03, tightening 10.2 m w2w to ~7.0 m"
+  },
+  {
+   "id": "INF-16",
+   "type": "Attached corner extension (2F)",
+   "host": "NEW_E2 (east)",
+   "street_closed": "S1 (East leg / Route 1)",
+   "center": [
+    52.5,
+    21.8
+   ],
+   "size_m": [
+    2.0,
+    4.6
+   ],
+   "angle_deg": 8.0,
+   "storeys": 2,
+   "height_m": 5.6,
+   "is_overhead": false,
+   "footprint_m2": 9.21,
+   "new_built_m2": 9.2,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 3.4,
+   "z_mean": 1.57,
+   "z_delta": 0.35,
+   "poly": [
+    [
+     51.83,
+     19.38
+    ],
+    [
+     53.81,
+     19.66
+    ],
+    [
+     53.17,
+     24.22
+    ],
+    [
+     51.19,
+     23.94
+    ]
+   ],
+   "note": "Pulls NEW_E2 east facade toward S1 east curve (keeps >=2.8 m w2w for Route 1)"
+  },
+  {
+   "id": "INF-17",
+   "type": "Attached east-edge row (2F)",
+   "host": "S1 East border",
+   "street_closed": "S1 (East leg / Route 1)",
+   "center": [
+    57.8,
+    19.0
+   ],
+   "size_m": [
+    2.4,
+    9.6
+   ],
+   "angle_deg": 0.0,
+   "storeys": 2,
+   "height_m": 6.0,
+   "is_overhead": false,
+   "footprint_m2": 23.04,
+   "new_built_m2": 23.0,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.5,
+   "z_mean": 1.35,
+   "z_delta": 0.59,
+   "poly": [
+    [
+     56.6,
+     14.2
+    ],
+    [
+     59.0,
+     14.2
+    ],
+    [
+     59.0,
+     23.8
+    ],
+    [
+     56.6,
+     23.8
+    ]
+   ],
+   "note": "Adds east-side attached facades along S1 east leg (x=56.6..59.0), turning single-sided edge into enclosed favela lane (>=2.5 m w2w)"
+  },
+  {
+   "id": "INF-18",
+   "type": "Laje bridge (overhead z>=3.6m)",
+   "host": "H1_PlayerHome <-> NEW_W1",
+   "street_closed": "A1 (Beco da Casa)",
+   "center": [
+    20.8,
+    17.5
+   ],
+   "size_m": [
+    2.4,
+    2.2
+   ],
+   "angle_deg": 0.0,
+   "storeys": 1,
+   "height_m": 2.8,
+   "is_overhead": true,
+   "footprint_m2": 5.28,
+   "new_built_m2": 0.0,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 59.1,
+   "z_mean": 2.2,
+   "z_delta": 0.53,
+   "poly": [
+    [
+     19.6,
+     16.4
+    ],
+    [
+     22.0,
+     16.4
+    ],
+    [
+     22.0,
+     18.6
+    ],
+    [
+     19.6,
+     18.6
+    ]
+   ],
+   "note": "Overhead concrete laje walkway/bridge at z=3.6..6.4 m spanning Beco da Casa; clear below for camera & walk"
+  },
+  {
+   "id": "INF-19",
+   "type": "Attached hillside house (2F)",
+   "host": "S5B_C01 (north)",
+   "street_closed": "S8 (Viela Norte)",
+   "center": [
+    2.8,
+    55.6
+   ],
+   "size_m": [
+    4.0,
+    4.4
+   ],
+   "angle_deg": 0.0,
+   "storeys": 2,
+   "height_m": 5.8,
+   "is_overhead": false,
+   "footprint_m2": 17.6,
+   "new_built_m2": 17.6,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 0.0,
+   "z_mean": 5.6,
+   "z_delta": 1.35,
+   "poly": [
+    [
+     0.8,
+     53.4
+    ],
+    [
+     4.8,
+     53.4
+    ],
+    [
+     4.8,
+     57.8
+    ],
+    [
+     0.8,
+     57.8
+    ]
+   ],
+   "note": "Fills bare NW hillside pocket north of S5B_C01 west of S8 Viela Norte stairs (keeps S8 >=2.7 m w2w)"
+  },
+  {
+   "id": "INF-20",
+   "type": "Upper-floor 2F overhang (z>=3.5m)",
+   "host": "H2_Armarinho / H4_CasaAzul",
+   "street_closed": "A2 (Beco do Mercado)",
+   "center": [
+    37.5,
+    22.0
+   ],
+   "size_m": [
+    1.2,
+    5.8
+   ],
+   "angle_deg": 0.0,
+   "storeys": 1,
+   "height_m": 2.8,
+   "is_overhead": true,
+   "footprint_m2": 6.96,
+   "new_built_m2": 0.0,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 53.2,
+   "z_mean": 2.11,
+   "z_delta": 1.04,
+   "poly": [
+    [
+     36.9,
+     19.1
+    ],
+    [
+     38.1,
+     19.1
+    ],
+    [
+     38.1,
+     24.9
+    ],
+    [
+     36.9,
+     24.9
+    ]
+   ],
+   "note": "Cantilevered 2F laje/room projecting 1.2 m over A2 alley at z>=3.5 m; frames favela canyon while keeping ground >=2.6 m clear"
+  },
+  {
+   "id": "INF-21",
+   "type": "Quintal wall (1.8 m high)",
+   "host": "H4_CasaAzul (E) -> NEW_E1 (NW)",
+   "street_closed": "A2 / Campinho SW backstop",
+   "center": [
+    38.4,
+    27.1
+   ],
+   "size_m": [
+    4.2,
+    0.55
+   ],
+   "angle_deg": -35.0,
+   "storeys": 0,
+   "height_m": 1.8,
+   "is_overhead": false,
+   "footprint_m2": 2.32,
+   "new_built_m2": 0.0,
+   "bld_overlap_pct": 3.4,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 31.6,
+   "z_mean": 2.34,
+   "z_delta": 0.15,
+   "poly": [
+    [
+     36.52,
+     28.08
+    ],
+    [
+     39.96,
+     25.67
+    ],
+    [
+     40.28,
+     26.12
+    ],
+    [
+     36.84,
+     28.53
+    ]
+   ],
+   "note": "Solid masonry quintal/backstop wall bridging H4_CasaAzul east corner to NEW_E1 along Campinho SW edge (ball containment)"
+  },
+  {
+   "id": "INF-22",
+   "type": "External concrete stair to laje",
+   "host": "Mercadinho Option A (west flank)",
+   "street_closed": "S1 (W) -> M1 roof laje",
+   "center": [
+    20.6,
+    33.4
+   ],
+   "size_m": [
+    1.4,
+    4.0
+   ],
+   "angle_deg": 0.0,
+   "storeys": 1,
+   "height_m": 2.8,
+   "is_overhead": false,
+   "footprint_m2": 5.6,
+   "new_built_m2": 5.6,
+   "bld_overlap_pct": 0.0,
+   "stair_overlap_pct": 0.0,
+   "road_overlap_pct": 0.0,
+   "path_overlap_pct": 14.1,
+   "z_mean": 2.69,
+   "z_delta": 0.43,
+   "poly": [
+    [
+     19.9,
+     31.4
+    ],
+    [
+     21.3,
+     31.4
+    ],
+    [
+     21.3,
+     35.4
+    ],
+    [
+     19.9,
+     35.4
+    ]
+   ],
+   "note": "Attached 1.4 m exterior stair on Option A west wall climbing from S1 (z=2.65 m) to Mercadinho roof laje (z=5.44 m); replaces MARKET_STAIR"
+  }
+ ],
+ "street_w2w_before_after_model": {
+  "P": {
+   "name": "Rua Principal",
+   "before_measured": {
+    "min_m": 5.57,
+    "p10_m": 7.39,
+    "median_m": 12.06,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 4.81,
+    "p10_m": 5.81,
+    "median_m": 9.2,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -2.86
+  },
+  "S1": {
+   "name": "Rua da Volta",
+   "before_measured": {
+    "min_m": 3.54,
+    "p10_m": 5.87,
+    "median_m": 14.72,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 2.12,
+    "p10_m": 2.97,
+    "median_m": 7.56,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -7.16
+  },
+  "A1": {
+   "name": "Beco da Casa",
+   "before_measured": {
+    "min_m": 11.44,
+    "p10_m": 11.5,
+    "median_m": 11.64,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 3.5,
+    "p10_m": 3.53,
+    "median_m": 3.58,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -8.06
+  },
+  "A2": {
+   "name": "Beco do Mercado",
+   "before_measured": {
+    "min_m": 2.7,
+    "p10_m": 2.7,
+    "median_m": 13.16,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 1.8,
+    "p10_m": 2.7,
+    "median_m": 4.36,
+    "pct_lt_2m": 9.8
+   },
+   "delta_median_m": -8.8
+  },
+  "A3": {
+   "name": "Escada Sul 1",
+   "before_measured": {
+    "min_m": 3.7,
+    "p10_m": 3.72,
+    "median_m": 3.78,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 3.7,
+    "p10_m": 3.72,
+    "median_m": 3.78,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": 0.0
+  },
+  "A4": {
+   "name": "Escada Sul 2",
+   "before_measured": {
+    "min_m": 4.45,
+    "p10_m": 4.59,
+    "median_m": 5.89,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 4.45,
+    "p10_m": 4.59,
+    "median_m": 5.89,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": 0.0
+  },
+  "S2": {
+   "name": "Ladeira Oeste",
+   "before_measured": {
+    "min_m": 3.28,
+    "p10_m": 5.75,
+    "median_m": 13.82,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 3.28,
+    "p10_m": 5.75,
+    "median_m": 8.58,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -5.24
+  },
+  "S3": {
+   "name": "Beco da Caixa",
+   "before_measured": {
+    "min_m": 2.95,
+    "p10_m": 3.83,
+    "median_m": 10.24,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 2.83,
+    "p10_m": 3.29,
+    "median_m": 4.91,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -5.33
+  },
+  "S4": {
+   "name": "Ladeira Leste",
+   "before_measured": {
+    "min_m": 4.61,
+    "p10_m": 5.21,
+    "median_m": 10.18,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 3.04,
+    "p10_m": 4.8,
+    "median_m": 7.0,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -3.18
+  },
+  "S5": {
+   "name": "Rua do Alto",
+   "before_measured": {
+    "min_m": 3.16,
+    "p10_m": 3.81,
+    "median_m": 16.36,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 3.16,
+    "p10_m": 3.81,
+    "median_m": 14.93,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -1.43
+  },
+  "S6": {
+   "name": "Beco do Leste",
+   "before_measured": {
+    "min_m": 13.4,
+    "p10_m": 13.5,
+    "median_m": 23.81,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 5.95,
+    "p10_m": 8.25,
+    "median_m": 15.29,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -8.52
+  },
+  "S8": {
+   "name": "Viela Norte",
+   "before_measured": {
+    "min_m": 2.72,
+    "p10_m": 4.68,
+    "median_m": 13.39,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 2.72,
+    "p10_m": 4.68,
+    "median_m": 11.86,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -1.53
+  },
+  "S10": {
+   "name": "Viela do Alto",
+   "before_measured": {
+    "min_m": 2.52,
+    "p10_m": 2.58,
+    "median_m": 13.3,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 2.52,
+    "p10_m": 2.58,
+    "median_m": 8.15,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -5.15
+  },
+  "S11": {
+   "name": "Beco do Muro",
+   "before_measured": {
+    "min_m": 8.78,
+    "p10_m": 13.4,
+    "median_m": 14.28,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 2.68,
+    "p10_m": 3.81,
+    "median_m": 5.37,
+    "pct_lt_2m": 0.0
+   },
+   "delta_median_m": -8.91
+  },
+  "S12": {
+   "name": "Beco da Lavanderia",
+   "before_measured": {
+    "min_m": 9.56,
+    "p10_m": 9.92,
+    "median_m": 11.59,
+    "pct_lt_2m": 0.0
+   },
+   "after_model_estimate": {
+    "min_m": 1.73,
+    "p10_m": 2.03,
+    "median_m": 2.98,
+    "pct_lt_2m": 6.4
+   },
+   "delta_median_m": -8.61
+  }
+ },
+ "cover_before_after_estimate": {
+  "status": "ESTIMATE (computed from measured R7 60x60m baseline + Option A Mercadinho + Campinho 70 m2 + 20 ground/wall INF polygons)",
+  "before_measured": {
+   "built_cover_m2": 1256.2,
+   "built_cover_pct": 34.9,
+   "paved_m2": 883.4,
+   "paved_pct": 24.54,
+   "walls_structures_pct": 0.49,
+   "exposed_soil_m2": 1442.8,
+   "exposed_soil_pct": 40.08
+  },
+  "after_model_estimate": {
+   "added_infill_m2": 224.7,
+   "added_relocated_mercadinho_m2": 75.4,
+   "campinho_court_m2": 69.91,
+   "built_cover_m2": 1556.3,
+   "built_cover_pct": 43.2,
+   "paved_plus_campinho_m2": 919.8,
+   "paved_plus_campinho_pct": 25.6,
+   "walls_structures_pct": 0.8,
+   "exposed_soil_m2": 1094.3,
+   "exposed_soil_pct": 30.4
+  }
+ }
+}
