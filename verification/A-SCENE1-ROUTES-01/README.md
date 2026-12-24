@@ -4,6 +4,13 @@ Planning only, by the Developer A director, 2026-12-23. No Blender or Unity scen
 
 **Status (2026-12-23): the Owner picked option A and asked for a longer route.** The Owner also said the wall in front of the home can go, and wants 2–3 discoverables, added after the route itself is finished. **The Owner approved revision 2 below** and asked for the mockup brief: [A-SCENE1-MOCKUP-01](../A-SCENE1-MOCKUP-01/README.md).
 
+## Look of the test corner (approved by the Owner 2026-12-25)
+
+The pictures are in [A-SCENE1-CORNER-01/reference](../A-SCENE1-CORNER-01/reference/). They show the houses around the second yellow spot with real materials. The Owner liked the houses at once and asked for a more broken, patched, and lived-in lane; the second lane is approved.
+
+- [look_corner.py](scripts/look_corner.py) draws them and exports the raw data, with [look_corner_road.py](scripts/look_corner_road.py) for the lane and [look_corner_materials.json](scripts/look_corner_materials.json) for the materials of the existing houses. They read the geometry dump of the ninth mockup, outside the repository.
+- [check_corner.py](scripts/check_corner.py) compares the brief's data with the ninth mockup: [check_corner_output.txt](check_corner_output.txt).
+
 ## Option A, revision 10 (approved by the Owner 2026-12-25)
 
 [S1_option_A_r10_approved.png](maps/S1_option_A_r10_approved.png), before and after. Drawn after the Owner walked the eighth grey mockup. The route and the rest of the layout stay the same.

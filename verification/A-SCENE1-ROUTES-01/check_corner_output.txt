@@ -1,0 +1,36 @@
+S5B_C02: S5B_C02_Details 1676 1676 largest difference to the nearest triangle, position and facing 0.0007
+S5B_C02: S5B_C02_Openings 2808 2808 largest difference to the nearest triangle, position and facing 0.0002
+S5B_C02: S5B_C02_Roof 168 168 largest difference to the nearest triangle, position and facing 0.0002
+S5B_C02: S5B_C02_Structure 144 144 largest difference to the nearest triangle, position and facing 0.0002
+S5B_C02: S5B_C02_Walls 1004 1004 largest difference to the nearest triangle, position and facing 0.0003
+S5B_C02: S5C_Edge_C02_Structure 72 72 largest difference to the nearest triangle, position and facing 0.0001
+S5B_C02: S1_Joint_E3_C02 only in c02_door.obj
+materials 20
+S1_E1 door moved 0.00 m sideways, z 2.40-4.38 (mockup 2.40-4.38) | sill above ground 0.05 
+S1_E1 win moved 0.00 m sideways, z 6.08-6.98 (mockup 6.08-6.98) | sill above ground 3.73 
+S1_E1 win moved 0.00 m sideways, z 4.59-5.49 (mockup 4.59-5.49) | sill above ground 1.17 
+S1_E1 win moved 0.00 m sideways, z 7.29-8.19 (mockup 7.29-8.19) | sill above ground 3.87 
+S1_E1 mockup cards without an opening: 0
+S1_E2 win moved 0.00 m sideways, z 3.68-4.58 (mockup 3.68-4.58) | sill above ground 1.05 
+S1_E2 door moved 0.00 m sideways, z 3.10-5.08 (mockup 3.10-5.08) | sill above ground 0.07 
+S1_E2 win moved 0.00 m sideways, z 6.45-7.28 (mockup 6.38-7.28) | sill above ground 3.82 
+S1_E2 win moved 0.00 m sideways, z 6.78-7.68 (mockup 6.78-7.68) | sill above ground 3.75 
+S1_E2 win moved 0.00 m sideways, z 5.40-5.98 (mockup 5.40-6.30) | sill above ground 1.04 
+S1_E2 win moved 0.00 m sideways, z 8.05-8.80 (mockup 8.10-9.00) | sill above ground 3.69 
+S1_E2 win moved 0.00 m sideways, z 4.60-5.50 (mockup 4.60-5.50) | sill above ground 1.12 
+S1_E2 win moved 0.00 m sideways, z 7.30-8.20 (mockup 7.30-8.20) | sill above ground 3.82 
+S1_E2 mockup cards without an opening: 0
+S1_E3 win NEW, not in the mockup | sill above ground 4.63 
+S1_E3 win moved 0.00 m sideways, z 5.79-6.69 (mockup 5.79-6.69) | sill above ground 1.06 
+S1_E3 door moved 0.00 m sideways, z 5.04-7.02 (mockup 5.04-7.02) | sill above ground 0.07 | awning clearance 2.28
+S1_E3 win moved 0.00 m sideways, z 6.29-7.19 (mockup 6.29-7.19) | sill above ground 1.05 
+S1_E3 win moved 0.00 m sideways, z 8.47-9.37 (mockup 8.47-9.37) | sill above ground 3.74 
+S1_E3 win moved 0.00 m sideways, z 8.72-9.62 (mockup 8.72-9.62) | sill above ground 3.74 
+S1_E3 win moved 0.00 m sideways, z 8.99-9.89 (mockup 8.99-9.89) | sill above ground 3.75 
+S1_E3 mockup cards without an opening: 0
+S1_C3 win moved 0.03 m sideways, z 5.75-6.50 (mockup 5.42-6.32) | sill above ground 1.35 
+S1_C3 win moved 0.03 m sideways, z 8.12-9.02 (mockup 8.12-9.02) | sill above ground 3.72 
+S1_C3 door moved 0.00 m sideways, z 4.71-6.69 (mockup 4.71-6.69) | sill above ground 0.06 
+S1_C3 win moved 0.00 m sideways, z 8.39-9.29 (mockup 8.39-9.29) | sill above ground 3.73 
+S1_C3 mockup cards without an opening: 0
+openings too near a wall end: 0

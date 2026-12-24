@@ -1,0 +1,853 @@
+{
+ "task": "A-SCENE1-CORNER-01",
+ "source": "verification/A-SCENE1-ROUTES-01/scripts/look_corner.py export (approved look, 2026-12-25)",
+ "frame": "Blender metres: +X east, +Y north and uphill, +Z up. Unity position = (-X, Z, -Y). Polygons counter-clockwise. s runs from wall_from to wall_to, outward is to the right of that direction.",
+ "houses": [
+  {
+   "id": "S1_E1",
+   "polygon_xy": [
+    [9.6, 30.4],
+    [12.7, 30.4],
+    [13.1, 32.4],
+    [11.3, 34.6],
+    [9.9, 34.2]
+   ],
+   "base_z": 2.7,
+   "height_m": 5.9,
+   "top_z": 8.6,
+   "walls": [
+    {
+     "wall_from": [9.6, 30.4],
+     "wall_to": [12.7, 30.4],
+     "s_range": [0.0, 3.1],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.3,
+       "z1": 5.7,
+       "look": "PlasterOld_Sage"
+      },
+      {
+       "z0": 5.85,
+       "z1": 8.35,
+       "look": "PlasterInc_Sage"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [12.7, 30.4],
+     "wall_to": [13.1, 32.4],
+     "s_range": [0.0, 2.04],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.3,
+       "z1": 5.7,
+       "look": "PlasterOld_Sage"
+      },
+      {
+       "z0": 5.85,
+       "z1": 8.35,
+       "look": "PlasterInc_Sage"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "door",
+       "frame": "Door_Metal_Grey",
+       "s0": 0.69,
+       "s1": 1.502,
+       "z0": 2.4,
+       "z1": 4.38,
+       "leaf": "Door_Metal_Grey"
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_Wood",
+       "s0": 0.639,
+       "s1": 1.553,
+       "z0": 6.08,
+       "z1": 6.98,
+       "shutters": "Shutter_White"
+      }
+     ]
+    },
+    {
+     "wall_from": [13.1, 32.4],
+     "wall_to": [11.3, 34.6],
+     "s_range": [0.0, 2.843],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.3,
+       "z1": 5.7,
+       "look": "PlasterOld_Sage"
+      },
+      {
+       "z0": 5.85,
+       "z1": 8.35,
+       "look": "PlasterInc_Sage"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "win",
+       "frame": "Frame_Wood",
+       "s0": 0.95,
+       "s1": 1.85,
+       "z0": 4.59,
+       "z1": 5.49,
+       "grille": true
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_Wood",
+       "s0": 0.95,
+       "s1": 1.85,
+       "z0": 7.29,
+       "z1": 8.19
+      }
+     ]
+    },
+    {
+     "wall_from": [11.3, 34.6],
+     "wall_to": [9.9, 34.2],
+     "s_range": [0.0, 1.456],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.3,
+       "z1": 5.7,
+       "look": "PlasterOld_Sage"
+      },
+      {
+       "z0": 5.85,
+       "z1": 8.35,
+       "look": "PlasterInc_Sage"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [9.9, 34.2],
+     "wall_to": [9.6, 30.4],
+     "s_range": [0.0, 3.812],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.3,
+       "z1": 5.7,
+       "look": "PlasterOld_Sage"
+      },
+      {
+       "z0": 5.85,
+       "z1": 8.35,
+       "look": "PlasterInc_Sage"
+      }
+     ],
+     "openings": []
+    }
+   ]
+  },
+  {
+   "id": "S1_E2",
+   "polygon_xy": [
+    [15.6, 34.3],
+    [18.9, 38.6],
+    [18.9, 41.6],
+    [15.6, 41.6],
+    [15.6, 38.1],
+    [12.9, 38.1],
+    [13.35, 36.75]
+   ],
+   "base_z": 3.2,
+   "height_m": 5.9,
+   "top_z": 9.1,
+   "walls": [
+    {
+     "wall_from": [15.6, 34.3],
+     "wall_to": [18.9, 38.6],
+     "s_range": [0.0, 5.42],
+     "inset_m": 0.02,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 6.1,
+       "look": "Brick"
+      },
+      {
+       "z0": 6.35,
+       "z1": 8.83,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "win",
+       "frame": "Frame_Alu",
+       "s0": 0.602,
+       "s1": 1.502,
+       "z0": 3.68,
+       "z1": 4.58,
+       "grille": true
+      },
+      {
+       "kind": "door",
+       "frame": "Door_Metal_Grey",
+       "s0": 3.551,
+       "s1": 4.351,
+       "z0": 3.1,
+       "z1": 5.08,
+       "leaf": "Door_Metal_Grey"
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_Wood",
+       "s0": 0.602,
+       "s1": 1.502,
+       "z0": 6.45,
+       "z1": 7.28
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_Wood",
+       "s0": 3.501,
+       "s1": 4.401,
+       "z0": 6.78,
+       "z1": 7.68
+      }
+     ]
+    },
+    {
+     "wall_from": [18.9, 38.6],
+     "wall_to": [18.9, 41.6],
+     "s_range": [0.0, 3.0],
+     "inset_m": 0.02,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 6.1,
+       "look": "Brick"
+      },
+      {
+       "z0": 6.35,
+       "z1": 8.83,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [18.9, 41.6],
+     "wall_to": [15.6, 41.6],
+     "s_range": [0.0, 3.3],
+     "inset_m": 0.02,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 6.1,
+       "look": "Brick"
+      },
+      {
+       "z0": 6.35,
+       "z1": 8.83,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [15.6, 41.6],
+     "wall_to": [15.6, 38.1],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.02,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 6.1,
+       "look": "Brick"
+      },
+      {
+       "z0": 6.35,
+       "z1": 8.83,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [15.6, 38.1],
+     "wall_to": [12.9, 38.1],
+     "s_range": [0.0, 2.7],
+     "inset_m": 0.02,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 6.1,
+       "look": "Brick"
+      },
+      {
+       "z0": 6.35,
+       "z1": 8.83,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [12.9, 38.1],
+     "wall_to": [13.35, 36.75],
+     "s_range": [0.0, 1.423],
+     "inset_m": 0.02,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 6.1,
+       "look": "Brick"
+      },
+      {
+       "z0": 6.35,
+       "z1": 8.83,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "win",
+       "frame": "Frame_Alu",
+       "s0": 0.298,
+       "s1": 1.198,
+       "z0": 5.4,
+       "z1": 5.98,
+       "grille": true
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_Wood",
+       "s0": 0.298,
+       "s1": 1.198,
+       "z0": 8.05,
+       "z1": 8.8
+      }
+     ]
+    },
+    {
+     "wall_from": [13.35, 36.75],
+     "wall_to": [15.6, 34.3],
+     "s_range": [0.0, 3.326],
+     "inset_m": 0.02,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 6.1,
+       "look": "Brick"
+      },
+      {
+       "z0": 6.35,
+       "z1": 8.83,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "win",
+       "frame": "Frame_Alu",
+       "s0": 0.948,
+       "s1": 1.848,
+       "z0": 4.6,
+       "z1": 5.5,
+       "grille": true
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_Wood",
+       "s0": 0.948,
+       "s1": 1.848,
+       "z0": 7.3,
+       "z1": 8.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1_E3",
+   "polygon_xy": [
+    [5.4, 39.2],
+    [9.2, 39.2],
+    [9.2, 45.9],
+    [5.6, 42.4]
+   ],
+   "base_z": 4.8,
+   "height_m": 5.9,
+   "top_z": 10.7,
+   "walls": [
+    {
+     "wall_from": [5.4, 39.2],
+     "wall_to": [9.2, 39.2],
+     "s_range": [0.0, 3.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 1.8,
+       "z1": 5.75,
+       "look": "Dado_Turq"
+      },
+      {
+       "z0": 5.75,
+       "z1": 7.75,
+       "look": "PlasterOld_Turq"
+      },
+      {
+       "z0": 7.9,
+       "z1": 10.55,
+       "look": "PlasterOld_Turq"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "win",
+       "frame": "Frame_White",
+       "s0": 2.55,
+       "s1": 3.15,
+       "z0": 9.2,
+       "z1": 9.65
+      }
+     ]
+    },
+    {
+     "wall_from": [9.2, 39.2],
+     "wall_to": [9.2, 45.9],
+     "s_range": [0.0, 6.7],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 1.8,
+       "z1": 5.75,
+       "look": "Dado_Turq"
+      },
+      {
+       "z0": 5.75,
+       "z1": 7.75,
+       "look": "PlasterOld_Turq"
+      },
+      {
+       "z0": 7.9,
+       "z1": 10.55,
+       "look": "PlasterOld_Turq"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "win",
+       "frame": "Frame_White",
+       "s0": 0.67,
+       "s1": 1.57,
+       "z0": 5.79,
+       "z1": 6.69,
+       "grille": true,
+       "surround": "White_Trim"
+      },
+      {
+       "kind": "door",
+       "frame": "Door_Metal_Maroon",
+       "s0": 2.87,
+       "s1": 3.67,
+       "z0": 5.04,
+       "z1": 7.02,
+       "leaf": "Door_Metal_Maroon",
+       "surround": "White_Trim",
+       "awning": true
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_White",
+       "s0": 5.13,
+       "s1": 6.03,
+       "z0": 6.29,
+       "z1": 7.19,
+       "grille": true,
+       "surround": "White_Trim"
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_White",
+       "s0": 0.67,
+       "s1": 1.57,
+       "z0": 8.47,
+       "z1": 9.37,
+       "surround": "White_Trim",
+       "shutters": "Shutter_White"
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_White",
+       "s0": 2.9,
+       "s1": 3.8,
+       "z0": 8.72,
+       "z1": 9.62,
+       "surround": "White_Trim"
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_White",
+       "s0": 5.13,
+       "s1": 6.03,
+       "z0": 8.99,
+       "z1": 9.89,
+       "surround": "White_Trim",
+       "shutters": "Shutter_White"
+      }
+     ]
+    },
+    {
+     "wall_from": [9.2, 45.9],
+     "wall_to": [5.6, 42.4],
+     "s_range": [0.0, 5.021],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 1.8,
+       "z1": 5.75,
+       "look": "Dado_Turq"
+      },
+      {
+       "z0": 5.75,
+       "z1": 7.75,
+       "look": "PlasterOld_Turq"
+      },
+      {
+       "z0": 7.9,
+       "z1": 10.55,
+       "look": "PlasterOld_Turq"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [5.6, 42.4],
+     "wall_to": [5.4, 39.2],
+     "s_range": [0.0, 3.206],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 1.8,
+       "z1": 5.75,
+       "look": "Dado_Turq"
+      },
+      {
+       "z0": 5.75,
+       "z1": 7.75,
+       "look": "PlasterOld_Turq"
+      },
+      {
+       "z0": 7.9,
+       "z1": 10.55,
+       "look": "PlasterOld_Turq"
+      }
+     ],
+     "openings": []
+    }
+   ]
+  },
+  {
+   "id": "S1_C3",
+   "polygon_xy": [
+    [11.7, 38.1],
+    [15.6, 38.1],
+    [15.6, 41.6],
+    [11.7, 41.6]
+   ],
+   "base_z": 4.7,
+   "height_m": 5.9,
+   "top_z": 10.6,
+   "walls": [
+    {
+     "wall_from": [11.7, 38.1],
+     "wall_to": [15.6, 38.1],
+     "s_range": [0.0, 3.9],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 1.7,
+       "z1": 5.62,
+       "look": "Dado_Blue"
+      },
+      {
+       "z0": 5.62,
+       "z1": 7.4,
+       "look": "PlasterOld_White"
+      },
+      {
+       "z0": 7.58,
+       "z1": 10.45,
+       "look": "Render_Grey"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "win",
+       "frame": "Frame_White",
+       "s0": 0.15,
+       "s1": 1.0,
+       "z0": 5.75,
+       "z1": 6.5,
+       "grille": true
+      },
+      {
+       "kind": "win",
+       "frame": "Frame_Alu",
+       "s0": 0.15,
+       "s1": 1.0,
+       "z0": 8.12,
+       "z1": 9.02
+      }
+     ]
+    },
+    {
+     "wall_from": [15.6, 38.1],
+     "wall_to": [15.6, 41.6],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 1.7,
+       "z1": 5.62,
+       "look": "Dado_Blue"
+      },
+      {
+       "z0": 5.62,
+       "z1": 7.4,
+       "look": "PlasterOld_White"
+      },
+      {
+       "z0": 7.58,
+       "z1": 10.45,
+       "look": "Render_Grey"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [15.6, 41.6],
+     "wall_to": [11.7, 41.6],
+     "s_range": [0.0, 3.9],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 1.7,
+       "z1": 5.62,
+       "look": "Dado_Blue"
+      },
+      {
+       "z0": 5.62,
+       "z1": 7.4,
+       "look": "PlasterOld_White"
+      },
+      {
+       "z0": 7.58,
+       "z1": 10.45,
+       "look": "Render_Grey"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [11.7, 41.6],
+     "wall_to": [11.7, 38.1],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 1.7,
+       "z1": 5.62,
+       "look": "Dado_Blue"
+      },
+      {
+       "z0": 5.62,
+       "z1": 7.4,
+       "look": "PlasterOld_White"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "door",
+       "frame": "Frame_Wood",
+       "s0": 1.5,
+       "s1": 2.3,
+       "z0": 4.71,
+       "z1": 6.69,
+       "leaf": "Door_Wood"
+      }
+     ]
+    },
+    {
+     "wall_from": [11.7, 41.6],
+     "wall_to": [11.7, 38.1],
+     "s_range": [0, 0.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 7.58,
+       "z1": 10.45,
+       "look": "Render_Grey"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [11.7, 41.6],
+     "wall_to": [11.7, 38.1],
+     "s_range": [3.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 7.58,
+       "z1": 10.45,
+       "look": "Render_Grey"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [11.2, 38.6],
+     "wall_to": [11.75, 38.6],
+     "s_range": [0.0, 0.55],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 7.58,
+       "z1": 10.45,
+       "look": "Render_Grey"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [11.75, 40.8],
+     "wall_to": [11.2, 40.8],
+     "s_range": [0.0, 0.55],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 7.58,
+       "z1": 10.45,
+       "look": "Render_Grey"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [11.2, 40.8],
+     "wall_to": [11.2, 38.6],
+     "s_range": [0.0, 2.2],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 7.58,
+       "z1": 10.45,
+       "look": "Render_Grey"
+      }
+     ],
+     "openings": [
+      {
+       "kind": "win",
+       "frame": "Frame_Alu",
+       "s0": 0.65,
+       "s1": 1.55,
+       "z0": 8.39,
+       "z1": 9.29,
+       "shutters": "Shutter_Green"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "slanted_house": {
+  "id": "S5B_C02",
+  "mesh": "data/c02_door_materials.obj",
+  "filler": "S1_Joint_E3_C02 from verification/A-SCENE1-MOCKUP-09/data/c02_door.obj"
+ },
+ "looks_linear_rgb": {
+  "Brick": null,
+  "Cable": [0.02, 0.02, 0.02],
+  "Cloth_Blue": [0.1, 0.2, 0.48],
+  "Cloth_Red": [0.6, 0.08, 0.06],
+  "Cloth_White": [0.8, 0.8, 0.76],
+  "Cloth_Yellow": [0.8, 0.6, 0.12],
+  "Concrete": null,
+  "Concrete_Sill": null,
+  "Corrugated": null,
+  "Dado_Blue": [0.2, 0.3, 0.4],
+  "Dado_Turq": [0.19, 0.34, 0.33],
+  "Door_Metal_Grey": [0.38, 0.39, 0.4],
+  "Door_Metal_Maroon": [0.36, 0.1, 0.08],
+  "Door_Wood": [0.8, 0.62, 0.45],
+  "Frame_Alu": [0.55, 0.56, 0.56],
+  "Frame_White": [0.74, 0.73, 0.7],
+  "Frame_Wood": [0.26, 0.16, 0.09],
+  "Glass": [0.02, 0.025, 0.03],
+  "Grille": [0.05, 0.05, 0.05],
+  "Metal_Dark": [0.06, 0.06, 0.06],
+  "Meter": [0.45, 0.46, 0.44],
+  "PVC": [0.68, 0.66, 0.6],
+  "PlasterInc_Sage": [0.5, 0.56, 0.42],
+  "PlasterOld_Sage": [0.52, 0.55, 0.4],
+  "PlasterOld_Turq": [0.4, 0.56, 0.52],
+  "PlasterOld_White": [0.8, 0.76, 0.67],
+  "Rebar": [0.25, 0.1, 0.05],
+  "Render_Grey": [0.5, 0.48, 0.44],
+  "Render_Splash": [0.44, 0.41, 0.37],
+  "Shutter_Green": [0.2, 0.34, 0.26],
+  "Shutter_White": [0.72, 0.7, 0.63],
+  "Tank_Blue": [0.06, 0.2, 0.5],
+  "White_Trim": [0.82, 0.79, 0.71]
+ },
+ "lane": {
+  "rect_xy": [8.0, 32.4, 15.6, 48.0],
+  "script": "verification/A-SCENE1-ROUTES-01/scripts/look_corner_road.py",
+  "relief_m": [-0.034, 0.04],
+  "collider": "visible height smoothed over 0.4 m",
+  "visible_minus_collider_m": [-0.02, 0.02]
+ },
+ "views": [
+  {
+   "name": "road",
+   "position": [10.75, 36.9, 5.55],
+   "look_at": [10.15, 40.2, 4.75],
+   "vertical_fov_deg": 62
+  },
+  {
+   "name": "stair",
+   "position": [15.2, 32.2, 3.75],
+   "look_at": [11.6, 37.2, 5.6],
+   "vertical_fov_deg": 58
+  },
+  {
+   "name": "top",
+   "position": [10.95, 37.75, 5.75],
+   "look_at": [7.0, 38.75, 5.75],
+   "vertical_fov_deg": 72
+  },
+  {
+   "name": "lane",
+   "position": [10.35, 36.6, 5.9],
+   "look_at": [10.35, 44, 6.1],
+   "vertical_fov_deg": 64
+  },
+  {
+   "name": "back",
+   "position": [10.35, 45.2, 6.5],
+   "look_at": [10.7, 38.2, 5.7],
+   "vertical_fov_deg": 62
+  },
+  {
+   "name": "over2",
+   "position": [21.5, 30.5, 20.5],
+   "look_at": [10.6, 39.0, 6.5],
+   "vertical_fov_deg": 38
+  }
+ ]
+}

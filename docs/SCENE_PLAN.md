@@ -45,6 +45,7 @@ The look to reach is a dense hillside favela: continuous small irregular roofs, 
 - After walking the sixth grey mockup, the Owner approved layout revision 8 (2026-12-24), which **replaces the two-way road and the slabs**. The main street is 3.3 m wide, for one car, and the home sidewalk is 0.72 m. **The sidewalks are rough concrete, poured piece by piece, with crumbled edges**, never slabs that look like marble, and without drawn crack lines.
 - Revision 9 (Owner, 2026-12-24): the start of the lane and the climbing stair above the lot are closed by **iron bars with a locked iron door**, not by a solid sheet or a plain row of bars.
 - Revision 10 (Owner, 2026-12-25): the front door of the slanted house `S5B_C02`, beside the second yellow spot, moves out of the narrow wedge beside `S1_E3`. **A house door needs free space in front of it** and is not squeezed into a corner.
+- The grey mockup stage is closed (Owner, 2026-12-25). The houses are modeled and textured next; the fine tuning of shading and flicker comes after that.
 - The father turns the child back sooner (Owner, 2026-12-24): on the main street the child stays on the sidewalk, and east of the lot he stays between the two houses.
 - The route is finished first. Then 2–3 discoverables are added (Owner, 2026-12-23).
 - This route is the first and only part of the neighborhood made playable now. Everything else is unreachable but must look convincing from the route.
