@@ -1,0 +1,1826 @@
+{
+ "task": "A-SCENE1-LOT-01",
+ "source": "verification/A-SCENE1-ROUTES-01/scripts/look_lot/look_lot.py export (look approved 2026-12-28)",
+ "frame": "Blender metres: +X east, +Y north and uphill, +Z up. Unity position = (-X, Z, -Y). Polygons counter-clockwise. s runs from wall_from to wall_to, outward is to the right of that direction. Openings: s and z ranges in metres; k door, window or hole, m leaf, fr frame, gr grille, sh shutters, surr surround, aw awning. S1_F23 has two entries for its street wall: two homes in one block.",
+ "houses": [
+  {
+   "id": "S1_mkt",
+   "polygon_xy": [
+    [21.15, 29.16],
+    [30.85, 29.16],
+    [30.85, 36.92],
+    [21.15, 36.92]
+   ],
+   "grey_base_z": 3.2,
+   "grey_top_z": 6.9,
+   "walls": [
+    {
+     "wall_from": [21.15, 29.16],
+     "wall_to": [30.85, 29.16],
+     "s_range": [0.0, 9.7],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 4.12,
+       "look": "Dado_LotRed"
+      },
+      {
+       "z0": 4.12,
+       "z1": 6.72,
+       "look": "PlasterOld_LotCream"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [30.85, 29.16],
+     "wall_to": [30.85, 36.92],
+     "s_range": [0.0, 7.76],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 4.12,
+       "look": "Dado_LotRed"
+      },
+      {
+       "z0": 4.12,
+       "z1": 6.72,
+       "look": "PlasterOld_LotCream"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 5.14,
+       "s1": 7.24,
+       "z0": 4.06,
+       "z1": 5.44,
+       "k": "hole"
+      }
+     ]
+    },
+    {
+     "wall_from": [30.85, 36.92],
+     "wall_to": [21.15, 36.92],
+     "s_range": [0.0, 9.7],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 4.12,
+       "look": "Dado_LotRed"
+      },
+      {
+       "z0": 4.12,
+       "z1": 6.72,
+       "look": "PlasterOld_LotCream"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.75,
+       "s1": 3.75,
+       "z0": 3.22,
+       "z1": 5.62,
+       "k": "hole"
+      },
+      {
+       "s0": 5.15,
+       "s1": 7.75,
+       "z0": 3.22,
+       "z1": 5.62,
+       "k": "hole"
+      }
+     ]
+    },
+    {
+     "wall_from": [21.15, 36.92],
+     "wall_to": [21.15, 29.16],
+     "s_range": [0.0, 7.76],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 4.12,
+       "look": "Dado_LotRed"
+      },
+      {
+       "z0": 4.12,
+       "z1": 6.72,
+       "look": "PlasterOld_LotCream"
+      }
+     ],
+     "openings": []
+    }
+   ]
+  },
+  {
+   "id": "S1_F1",
+   "polygon_xy": [
+    [31.4, 39.4],
+    [34.9, 39.4],
+    [34.9, 43.0],
+    [31.4, 43.0]
+   ],
+   "grey_base_z": 3.2,
+   "grey_top_z": 11.8,
+   "walls": [
+    {
+     "wall_from": [31.4, 39.4],
+     "wall_to": [34.9, 39.4],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.287,
+       "look": "Dado_Navy"
+      },
+      {
+       "z0": 4.287,
+       "z1": 5.9,
+       "look": "PlasterOld_LotBlue"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.45,
+       "s1": 1.25,
+       "z0": 3.377,
+       "z1": 5.357,
+       "k": "door",
+       "m": "Door_Metal_Grey",
+       "fr": "Door_Metal_Grey",
+       "surr": "White_Trim"
+      },
+      {
+       "s0": 2.05,
+       "s1": 2.95,
+       "z0": 4.42,
+       "z1": 5.32,
+       "gr": 1,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      }
+     ]
+    },
+    {
+     "wall_from": [31.4, 39.4],
+     "wall_to": [34.9, 39.4],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 6.05,
+       "z1": 8.6,
+       "look": "Render_Splash"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.55,
+       "s1": 1.45,
+       "z0": 7.0,
+       "z1": 7.95,
+       "fr": "Frame_Wood"
+      },
+      {
+       "s0": 2.05,
+       "s1": 2.95,
+       "z0": 7.0,
+       "z1": 7.95,
+       "fr": "Frame_Wood"
+      }
+     ]
+    },
+    {
+     "wall_from": [31.4, 39.4],
+     "wall_to": [34.9, 39.4],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 8.75,
+       "z1": 11.35,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.55,
+       "s1": 1.45,
+       "z0": 9.75,
+       "z1": 10.65,
+       "fr": "Frame_Wood"
+      },
+      {
+       "s0": 2.05,
+       "s1": 2.95,
+       "z0": 9.75,
+       "z1": 10.65,
+       "fr": "Frame_Wood"
+      }
+     ]
+    },
+    {
+     "wall_from": [34.9, 39.4],
+     "wall_to": [34.9, 43.0],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.287,
+       "look": "Dado_Navy"
+      },
+      {
+       "z0": 4.287,
+       "z1": 5.9,
+       "look": "PlasterOld_LotBlue"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [34.9, 39.4],
+     "wall_to": [34.9, 43.0],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 6.05,
+       "z1": 8.6,
+       "look": "Render_Splash"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [34.9, 39.4],
+     "wall_to": [34.9, 43.0],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 8.75,
+       "z1": 11.35,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 1.3,
+       "s1": 2.2,
+       "z0": 9.9,
+       "z1": 10.7,
+       "fr": "Frame_Wood"
+      }
+     ]
+    },
+    {
+     "wall_from": [34.9, 43.0],
+     "wall_to": [31.4, 43.0],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.287,
+       "look": "Dado_Navy"
+      },
+      {
+       "z0": 4.287,
+       "z1": 5.9,
+       "look": "PlasterOld_LotBlue"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [34.9, 43.0],
+     "wall_to": [31.4, 43.0],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 6.05,
+       "z1": 8.6,
+       "look": "Render_Splash"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [34.9, 43.0],
+     "wall_to": [31.4, 43.0],
+     "s_range": [0.0, 3.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 8.75,
+       "z1": 11.35,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [31.4, 43.0],
+     "wall_to": [31.4, 39.4],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.287,
+       "look": "Dado_Navy"
+      },
+      {
+       "z0": 4.287,
+       "z1": 5.9,
+       "look": "PlasterOld_LotBlue"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [31.4, 43.0],
+     "wall_to": [31.4, 39.4],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 6.05,
+       "z1": 8.6,
+       "look": "Render_Splash"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [31.4, 43.0],
+     "wall_to": [31.4, 39.4],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 8.75,
+       "z1": 11.35,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    }
+   ]
+  },
+  {
+   "id": "S1_F23",
+   "polygon_xy": [
+    [34.9, 40.5],
+    [41.6, 40.5],
+    [41.6, 43.7],
+    [34.9, 43.7]
+   ],
+   "grey_base_z": 3.4,
+   "grey_top_z": 9.3,
+   "walls": [
+    {
+     "wall_from": [34.9, 40.5],
+     "wall_to": [41.6, 40.5],
+     "s_range": [0, 3.15],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 6.1,
+       "look": "PlasterOld_LotRose"
+      },
+      {
+       "z0": 6.25,
+       "z1": 9.1,
+       "look": "PlasterOld_LotRose"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.55,
+       "s1": 1.35,
+       "z0": 3.446,
+       "z1": 5.426,
+       "k": "door",
+       "m": "Door_Wood",
+       "fr": "Frame_Wood",
+       "surr": "White_Trim"
+      },
+      {
+       "s0": 1.95,
+       "s1": 2.75,
+       "z0": 4.55,
+       "z1": 5.4,
+       "gr": 1,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      },
+      {
+       "s0": 1.2,
+       "s1": 2.0,
+       "z0": 6.3,
+       "z1": 8.28,
+       "k": "door",
+       "m": "Door_Wood",
+       "fr": "Frame_Wood",
+       "surr": "White_Trim"
+      }
+     ]
+    },
+    {
+     "wall_from": [34.9, 40.5],
+     "wall_to": [41.6, 40.5],
+     "s_range": [3.15, 6.7],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.306,
+       "look": "Dado_LotBrown"
+      },
+      {
+       "z0": 4.306,
+       "z1": 6.1,
+       "look": "PlasterOld_LotLime"
+      },
+      {
+       "z0": 6.25,
+       "z1": 8.75,
+       "look": "PlasterOld_LotLime"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 3.7,
+       "s1": 4.6,
+       "z0": 4.5,
+       "z1": 5.4,
+       "gr": 1,
+       "fr": "Frame_Alu"
+      },
+      {
+       "s0": 5.35,
+       "s1": 6.15,
+       "z0": 3.446,
+       "z1": 5.426,
+       "k": "door",
+       "m": "Door_Metal_Green",
+       "fr": "Door_Metal_Green",
+       "aw": 1
+      },
+      {
+       "s0": 3.7,
+       "s1": 4.6,
+       "z0": 7.15,
+       "z1": 8.05,
+       "fr": "Frame_Alu",
+       "sh": "Shutter_White"
+      },
+      {
+       "s0": 5.35,
+       "s1": 6.25,
+       "z0": 7.15,
+       "z1": 8.05,
+       "fr": "Frame_Alu",
+       "sh": "Shutter_White"
+      }
+     ]
+    },
+    {
+     "wall_from": [41.6, 40.5],
+     "wall_to": [41.6, 43.7],
+     "s_range": [0.0, 3.2],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.306,
+       "look": "Dado_LotBrown"
+      },
+      {
+       "z0": 4.306,
+       "z1": 6.1,
+       "look": "PlasterOld_LotLime"
+      },
+      {
+       "z0": 6.25,
+       "z1": 8.75,
+       "look": "PlasterOld_LotLime"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 1.1,
+       "s1": 1.9,
+       "z0": 7.15,
+       "z1": 8.0,
+       "fr": "Frame_Alu"
+      }
+     ]
+    },
+    {
+     "wall_from": [41.6, 43.7],
+     "wall_to": [34.9, 43.7],
+     "s_range": [0.0, 6.7],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.306,
+       "look": "Dado_LotBrown"
+      },
+      {
+       "z0": 4.306,
+       "z1": 6.1,
+       "look": "PlasterOld_LotLime"
+      },
+      {
+       "z0": 6.25,
+       "z1": 8.75,
+       "look": "PlasterOld_LotLime"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [34.9, 43.7],
+     "wall_to": [34.9, 40.5],
+     "s_range": [0.0, 3.2],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 6.1,
+       "look": "PlasterOld_LotRose"
+      },
+      {
+       "z0": 6.25,
+       "z1": 9.1,
+       "look": "PlasterOld_LotRose"
+      }
+     ],
+     "openings": []
+    }
+   ]
+  },
+  {
+   "id": "S1_F4",
+   "polygon_xy": [
+    [43.2, 43.6],
+    [46.8, 43.6],
+    [46.8, 47.2],
+    [43.2, 47.2]
+   ],
+   "grey_base_z": 3.6,
+   "grey_top_z": 6.8,
+   "walls": [
+    {
+     "wall_from": [43.2, 43.6],
+     "wall_to": [46.8, 43.6],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.45,
+       "look": "Render_Splash"
+      },
+      {
+       "z0": 4.45,
+       "z1": 6.2,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.5,
+       "s1": 1.3,
+       "z0": 3.64,
+       "z1": 5.62,
+       "k": "door",
+       "m": "Door_Metal_Blue",
+       "fr": "Door_Metal_Blue"
+      },
+      {
+       "s0": 2.0,
+       "s1": 2.9,
+       "z0": 4.65,
+       "z1": 5.5,
+       "gr": 1,
+       "fr": "Frame_Wood"
+      }
+     ]
+    },
+    {
+     "wall_from": [46.8, 43.6],
+     "wall_to": [46.8, 47.2],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.45,
+       "look": "Render_Splash"
+      },
+      {
+       "z0": 4.45,
+       "z1": 6.2,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [46.8, 47.2],
+     "wall_to": [43.2, 47.2],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.45,
+       "look": "Render_Splash"
+      },
+      {
+       "z0": 4.45,
+       "z1": 6.2,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [43.2, 47.2],
+     "wall_to": [43.2, 43.6],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.45,
+       "look": "Render_Splash"
+      },
+      {
+       "z0": 4.45,
+       "z1": 6.2,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    }
+   ]
+  },
+  {
+   "id": "S1_F5",
+   "polygon_xy": [
+    [46.8, 42.4],
+    [50.4, 42.4],
+    [50.4, 46.0],
+    [46.8, 46.0]
+   ],
+   "grey_base_z": 3.8,
+   "grey_top_z": 7.0,
+   "walls": [
+    {
+     "wall_from": [46.8, 42.4],
+     "wall_to": [50.4, 42.4],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.375,
+       "look": "Dado_LotBrown"
+      },
+      {
+       "z0": 4.375,
+       "z1": 6.7,
+       "look": "PlasterOld_LotMustard"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.55,
+       "s1": 1.35,
+       "z0": 3.565,
+       "z1": 5.545,
+       "k": "door",
+       "m": "Door_Wood",
+       "fr": "Frame_Wood",
+       "surr": "White_Trim"
+      },
+      {
+       "s0": 2.05,
+       "s1": 2.95,
+       "z0": 4.5,
+       "z1": 5.4,
+       "gr": 1,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      }
+     ]
+    },
+    {
+     "wall_from": [50.4, 42.4],
+     "wall_to": [50.4, 46.0],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.375,
+       "look": "Dado_LotBrown"
+      },
+      {
+       "z0": 4.375,
+       "z1": 6.7,
+       "look": "PlasterOld_LotMustard"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [50.4, 46.0],
+     "wall_to": [46.8, 46.0],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.375,
+       "look": "Dado_LotBrown"
+      },
+      {
+       "z0": 4.375,
+       "z1": 6.7,
+       "look": "PlasterOld_LotMustard"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [46.8, 46.0],
+     "wall_to": [46.8, 42.4],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.4,
+       "z1": 4.375,
+       "look": "Dado_LotBrown"
+      },
+      {
+       "z0": 4.375,
+       "z1": 6.7,
+       "look": "PlasterOld_LotMustard"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 1.6,
+       "s1": 2.5,
+       "z0": 4.7,
+       "z1": 5.6,
+       "gr": 1,
+       "fr": "Frame_White"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1_F6",
+   "polygon_xy": [
+    [41.6, 49.4],
+    [45.2, 49.4],
+    [45.2, 53.2],
+    [41.6, 53.2]
+   ],
+   "grey_base_z": 5.3,
+   "grey_top_z": 8.5,
+   "walls": [
+    {
+     "wall_from": [41.6, 49.4],
+     "wall_to": [45.2, 49.4],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 2.3,
+       "z1": 8.35,
+       "look": "PlasterOld_Turq"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.6,
+       "s1": 1.5,
+       "z0": 6.7,
+       "z1": 7.6,
+       "gr": 1,
+       "fr": "Frame_White"
+      },
+      {
+       "s0": 2.2,
+       "s1": 3.1,
+       "z0": 6.7,
+       "z1": 7.6,
+       "gr": 1,
+       "fr": "Frame_White"
+      }
+     ]
+    },
+    {
+     "wall_from": [45.2, 49.4],
+     "wall_to": [45.2, 53.2],
+     "s_range": [0.0, 3.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 2.3,
+       "z1": 8.35,
+       "look": "PlasterOld_Turq"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [45.2, 53.2],
+     "wall_to": [41.6, 53.2],
+     "s_range": [0.0, 3.6],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 2.3,
+       "z1": 8.35,
+       "look": "PlasterOld_Turq"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [41.6, 53.2],
+     "wall_to": [41.6, 49.4],
+     "s_range": [0.0, 3.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 2.3,
+       "z1": 8.35,
+       "look": "PlasterOld_Turq"
+      }
+     ],
+     "openings": []
+    }
+   ]
+  },
+  {
+   "id": "S1_F7",
+   "polygon_xy": [
+    [46.4, 34.6],
+    [50.2, 34.6],
+    [50.2, 38.6],
+    [46.4, 38.6]
+   ],
+   "grey_base_z": 2.9,
+   "grey_top_z": 6.1,
+   "walls": [
+    {
+     "wall_from": [46.4, 34.6],
+     "wall_to": [50.2, 34.6],
+     "s_range": [0.0, 3.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.1,
+       "z1": 5.95,
+       "look": "PlasterOld_LotMint"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [50.2, 34.6],
+     "wall_to": [50.2, 38.6],
+     "s_range": [0.0, 4.0],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.1,
+       "z1": 5.95,
+       "look": "PlasterOld_LotMint"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [50.2, 38.6],
+     "wall_to": [46.4, 38.6],
+     "s_range": [0.0, 3.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.1,
+       "z1": 5.95,
+       "look": "PlasterOld_LotMint"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 2.0,
+       "s1": 2.9,
+       "z0": 4.3,
+       "z1": 5.2,
+       "gr": 1,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      }
+     ]
+    },
+    {
+     "wall_from": [46.4, 38.6],
+     "wall_to": [46.4, 34.6],
+     "s_range": [0.0, 4.0],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.1,
+       "z1": 5.95,
+       "look": "PlasterOld_LotMint"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.75,
+       "s1": 1.55,
+       "z0": 3.29,
+       "z1": 5.27,
+       "k": "door",
+       "m": "Door_Metal_Maroon",
+       "fr": "Door_Metal_Maroon",
+       "surr": "White_Trim"
+      },
+      {
+       "s0": 2.35,
+       "s1": 3.25,
+       "z0": 4.25,
+       "z1": 5.15,
+       "gr": 1,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1_A4",
+   "polygon_xy": [
+    [41.8, 26.95],
+    [46.0, 26.95],
+    [46.0, 31.6],
+    [41.8, 31.6]
+   ],
+   "grey_base_z": 3.2,
+   "grey_top_z": 8.5,
+   "walls": [
+    {
+     "wall_from": [41.8, 26.95],
+     "wall_to": [46.0, 26.95],
+     "s_range": [0.0, 4.2],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 5.85,
+       "look": "PlasterOld_LotTerra"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [41.8, 26.95],
+     "wall_to": [46.0, 26.95],
+     "s_range": [0.0, 4.2],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 6.0,
+       "z1": 8.35,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [46.0, 26.95],
+     "wall_to": [46.0, 31.6],
+     "s_range": [0.0, 4.65],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 5.85,
+       "look": "PlasterOld_LotTerra"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [46.0, 26.95],
+     "wall_to": [46.0, 31.6],
+     "s_range": [0.0, 4.65],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 6.0,
+       "z1": 8.35,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [46.0, 31.6],
+     "wall_to": [41.8, 31.6],
+     "s_range": [0.0, 4.2],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 5.85,
+       "look": "PlasterOld_LotTerra"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.75,
+       "s1": 1.55,
+       "z0": 3.29,
+       "z1": 5.27,
+       "k": "door",
+       "m": "Door_Metal_Green",
+       "fr": "Door_Metal_Green",
+       "surr": "White_Trim"
+      },
+      {
+       "s0": 2.5,
+       "s1": 3.4,
+       "z0": 4.25,
+       "z1": 5.15,
+       "gr": 1,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      }
+     ]
+    },
+    {
+     "wall_from": [46.0, 31.6],
+     "wall_to": [41.8, 31.6],
+     "s_range": [0.0, 4.2],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 6.0,
+       "z1": 8.35,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.75,
+       "s1": 1.65,
+       "z0": 6.95,
+       "z1": 7.8,
+       "fr": "Frame_Wood"
+      },
+      {
+       "s0": 2.5,
+       "s1": 3.4,
+       "z0": 6.95,
+       "z1": 7.8,
+       "fr": "Frame_Wood"
+      }
+     ]
+    },
+    {
+     "wall_from": [41.8, 31.6],
+     "wall_to": [41.8, 26.95],
+     "s_range": [0.0, 4.65],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 5.85,
+       "look": "PlasterOld_LotTerra"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 1.1,
+       "s1": 2.0,
+       "z0": 4.3,
+       "z1": 5.15,
+       "gr": 1,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      }
+     ]
+    },
+    {
+     "wall_from": [41.8, 31.6],
+     "wall_to": [41.8, 26.95],
+     "s_range": [0.0, 4.65],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 6.0,
+       "z1": 8.35,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 1.1,
+       "s1": 2.0,
+       "z0": 6.95,
+       "z1": 7.8,
+       "fr": "Frame_Wood"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1_N2",
+   "polygon_xy": [
+    [36.95, 25.95],
+    [40.6, 25.95],
+    [40.6, 28.45],
+    [36.95, 28.45]
+   ],
+   "grey_base_z": 2.4,
+   "grey_top_z": 5.6,
+   "walls": [
+    {
+     "wall_from": [36.95, 25.95],
+     "wall_to": [40.6, 25.95],
+     "s_range": [0.0, 3.65],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.6,
+       "z1": 4.1,
+       "look": "Dado_Turq"
+      },
+      {
+       "z0": 4.1,
+       "z1": 5.3,
+       "look": "PlasterOld_White"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [40.6, 25.95],
+     "wall_to": [40.6, 28.45],
+     "s_range": [0.0, 2.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.6,
+       "z1": 4.1,
+       "look": "Dado_Turq"
+      },
+      {
+       "z0": 4.1,
+       "z1": 5.3,
+       "look": "PlasterOld_White"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [40.6, 28.45],
+     "wall_to": [36.95, 28.45],
+     "s_range": [0.0, 3.65],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.6,
+       "z1": 4.1,
+       "look": "Dado_Turq"
+      },
+      {
+       "z0": 4.1,
+       "z1": 5.3,
+       "look": "PlasterOld_White"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.5,
+       "s1": 1.3,
+       "z0": 3.29,
+       "z1": 5.2,
+       "k": "door",
+       "m": "Door_Wood",
+       "fr": "Frame_Wood"
+      },
+      {
+       "s0": 2.0,
+       "s1": 2.9,
+       "z0": 4.25,
+       "z1": 5.05,
+       "gr": 1,
+       "fr": "Frame_Wood"
+      }
+     ]
+    },
+    {
+     "wall_from": [36.95, 28.45],
+     "wall_to": [36.95, 25.95],
+     "s_range": [0.0, 2.5],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": -0.6,
+       "z1": 4.1,
+       "look": "Dado_Turq"
+      },
+      {
+       "z0": 4.1,
+       "z1": 5.3,
+       "look": "PlasterOld_White"
+      }
+     ],
+     "openings": []
+    }
+   ]
+  },
+  {
+   "id": "S1_G1",
+   "polygon_xy": [
+    [54.6, 39.6],
+    [58.4, 39.6],
+    [58.4, 44.4],
+    [54.6, 44.4]
+   ],
+   "grey_base_z": 3.2,
+   "grey_top_z": 9.1,
+   "walls": [
+    {
+     "wall_from": [54.6, 39.6],
+     "wall_to": [58.4, 39.6],
+     "s_range": [0.0, 3.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 8.95,
+       "look": "PlasterInc_Pink"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.25,
+       "s1": 1.15,
+       "z0": 6.9,
+       "z1": 7.8,
+       "fr": "Frame_White"
+      }
+     ]
+    },
+    {
+     "wall_from": [58.4, 39.6],
+     "wall_to": [58.4, 44.4],
+     "s_range": [0.0, 4.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 8.95,
+       "look": "PlasterInc_Pink"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [58.4, 44.4],
+     "wall_to": [54.6, 44.4],
+     "s_range": [0.0, 3.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 8.95,
+       "look": "PlasterInc_Pink"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [54.6, 44.4],
+     "wall_to": [54.6, 39.6],
+     "s_range": [0.0, 4.8],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 8.95,
+       "look": "PlasterInc_Pink"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.75,
+       "s1": 1.65,
+       "z0": 5.99,
+       "z1": 6.89,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      },
+      {
+       "s0": 3.15,
+       "s1": 4.05,
+       "z0": 4.47,
+       "z1": 5.37,
+       "gr": 1,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      },
+      {
+       "s0": 3.15,
+       "s1": 4.05,
+       "z0": 7.17,
+       "z1": 8.07,
+       "fr": "Frame_White",
+       "surr": "White_Trim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S1_G2",
+   "polygon_xy": [
+    [54.6, 35.2],
+    [58.0, 35.2],
+    [58.0, 39.6],
+    [54.6, 39.6]
+   ],
+   "grey_base_z": 3.2,
+   "grey_top_z": 6.4,
+   "walls": [
+    {
+     "wall_from": [54.6, 35.2],
+     "wall_to": [58.0, 35.2],
+     "s_range": [0.0, 3.4],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 4.3,
+       "look": "Render_Splash"
+      },
+      {
+       "z0": 4.3,
+       "z1": 6.0,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [58.0, 35.2],
+     "wall_to": [58.0, 39.6],
+     "s_range": [0.0, 4.4],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 4.3,
+       "look": "Render_Splash"
+      },
+      {
+       "z0": 4.3,
+       "z1": 6.0,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [58.0, 39.6],
+     "wall_to": [54.6, 39.6],
+     "s_range": [0.0, 3.4],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 4.3,
+       "look": "Render_Splash"
+      },
+      {
+       "z0": 4.3,
+       "z1": 6.0,
+       "look": "Brick"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "wall_from": [54.6, 39.6],
+     "wall_to": [54.6, 35.2],
+     "s_range": [0.0, 4.4],
+     "inset_m": 0.0,
+     "bands": [
+      {
+       "z0": 0.2,
+       "z1": 4.3,
+       "look": "Render_Splash"
+      },
+      {
+       "z0": 4.3,
+       "z1": 6.0,
+       "look": "Brick"
+      }
+     ],
+     "openings": [
+      {
+       "s0": 0.65,
+       "s1": 1.45,
+       "z0": 3.22,
+       "z1": 5.2,
+       "k": "door",
+       "m": "Door_Metal_Blue",
+       "fr": "Door_Metal_Blue"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "looks_linear_rgb": {
+  "Ball": [0.78, 0.75, 0.68],
+  "Banana": [0.75, 0.55, 0.08],
+  "Brick": null,
+  "Brick_Goal": [0.42, 0.15, 0.08],
+  "Crate_Red": [0.5, 0.06, 0.05],
+  "Crate_Yellow": [0.75, 0.5, 0.06],
+  "Dado_LotBrown": [0.3, 0.17, 0.11],
+  "Dado_LotRed": [0.46, 0.12, 0.08],
+  "Dado_Navy": [0.12, 0.18, 0.27],
+  "Dado_Turq": [0.19, 0.34, 0.33],
+  "Door_Metal_Blue": [0.13, 0.25, 0.42],
+  "Door_Metal_Green": [0.16, 0.3, 0.22],
+  "Door_Metal_Grey": [0.38, 0.39, 0.4],
+  "Door_Metal_Maroon": [0.36, 0.1, 0.08],
+  "Door_Wood": [0.8, 0.62, 0.45],
+  "Fabric_Yellow": [0.8, 0.52, 0.06],
+  "Floor_Shop": [0.42, 0.38, 0.32],
+  "Frame_Alu": [0.55, 0.56, 0.56],
+  "Frame_White": [0.74, 0.73, 0.7],
+  "Frame_Wood": [0.26, 0.16, 0.09],
+  "Furniture": [0.3, 0.2, 0.13],
+  "Gas_Blue": [0.1, 0.22, 0.42],
+  "Gas_Grey": [0.42, 0.42, 0.4],
+  "Orange": [0.8, 0.27, 0.03],
+  "PlasterInc_Pink": [0.7, 0.5, 0.45],
+  "PlasterOld_LotBlue": [0.33, 0.43, 0.6],
+  "PlasterOld_LotCream": [0.8, 0.73, 0.58],
+  "PlasterOld_LotLime": [0.62, 0.66, 0.44],
+  "PlasterOld_LotMint": [0.42, 0.62, 0.56],
+  "PlasterOld_LotMustard": [0.72, 0.52, 0.2],
+  "PlasterOld_LotRose": [0.68, 0.42, 0.38],
+  "PlasterOld_LotTerra": [0.7, 0.37, 0.2],
+  "PlasterOld_Turq": [0.4, 0.56, 0.52],
+  "PlasterOld_White": [0.8, 0.76, 0.67],
+  "Plastic_Blue": [0.05, 0.14, 0.45],
+  "Plastic_OffWhite": [0.7, 0.68, 0.62],
+  "Plastic_Red": [0.55, 0.05, 0.04],
+  "Render_Splash": [0.44, 0.41, 0.37],
+  "Rubber_Black": [0.03, 0.03, 0.03],
+  "Shutter_LotGrey": [0.42, 0.42, 0.4],
+  "Shutter_LotRed": [0.42, 0.13, 0.1],
+  "Shutter_White": [0.72, 0.7, 0.63],
+  "Tomato": [0.6, 0.06, 0.03],
+  "TreeLeaf": [0.12, 0.28, 0.07],
+  "Wall_Shop": [0.5, 0.47, 0.38],
+  "White_Trim": [0.82, 0.79, 0.71],
+  "Wood": [0.36, 0.23, 0.13],
+  "Wood_Mercadinho": [0.36, 0.23, 0.13]
+ },
+ "market": {
+  "floor_z": 3.225,
+  "room_inner_xy": [21.2, 31.7, 30.64, 36.72],
+  "ceiling_z": 6.6,
+  "shutter_open_s": [0.75, 3.75],
+  "shutter_closed_s": [5.15, 7.75],
+  "interior_copies": {
+   "meshes": ["BLD_M1_Mercadinho_Int_Coolers", "BLD_M1_Mercadinho_Int_Counter", "BLD_M1_Mercadinho_Int_CounterShelf", "BLD_M1_Mercadinho_Int_EastShelf", "BLD_M1_Mercadinho_Int_Gondola_A", "BLD_M1_Mercadinho_Int_Gondola_B"],
+   "place": "turned by 180 degrees: x = 70.4 - x0, y = 49.2 - y0, z = z0 + 2.18"
+  },
+  "gas_cage_s": [0.35, 1.55],
+  "drink_crates_s": [1.83, 2.73],
+  "fruit_stand_s": [3.96, 5.0]
+ },
+ "letters": [
+  {
+   "on": "S1_mkt east wall",
+   "text": "MERCADINHO",
+   "s": 0.75,
+   "z": 5.86,
+   "cap_height_m": 0.6,
+   "colour": "red",
+   "shadow": "blue"
+  },
+  {
+   "on": "S1_mkt east wall",
+   "text": "ARROZ  FEIJÃO",
+   "s": 0.75,
+   "z": 5.1,
+   "cap_height_m": 0.27,
+   "colour": "blue",
+   "shadow": null
+  },
+  {
+   "on": "S1_mkt east wall",
+   "text": "CAFÉ  PÃO",
+   "s": 0.75,
+   "z": 4.7,
+   "cap_height_m": 0.27,
+   "colour": "blue",
+   "shadow": null
+  },
+  {
+   "on": "S1_mkt east wall",
+   "text": "GÁS  GELO",
+   "s": 0.75,
+   "z": 4.3,
+   "cap_height_m": 0.27,
+   "colour": "red",
+   "shadow": null
+  },
+  {
+   "on": "S1_mkt north wall",
+   "text": "MERCADINHO",
+   "s": 0.8,
+   "z": 6.06,
+   "cap_height_m": 0.46,
+   "colour": "red",
+   "shadow": "blue"
+  },
+  {
+   "on": "wooden board, S1_mkt north wall, s 3.97 to 4.95, z 4.57 to 5.19",
+   "text": "FIADO",
+   "s": 4.2,
+   "z": 4.9,
+   "cap_height_m": 0.17,
+   "colour": "red",
+   "shadow": null
+  },
+  {
+   "on": "the same board",
+   "text": "SÓ AMANHÃ",
+   "s": 4.09,
+   "z": 4.69,
+   "cap_height_m": 0.125,
+   "colour": "blue",
+   "shadow": null
+  },
+  {
+   "on": "BLD_Residential_004 north wall, frame from (36.78, 28.86) to (32.02, 28.86)",
+   "text": "FRETES E",
+   "s": 0.62,
+   "z": 4.3,
+   "cap_height_m": 0.34,
+   "colour": "blue",
+   "shadow": null
+  },
+  {
+   "on": "BLD_Residential_004 north wall, frame from (36.78, 28.86) to (32.02, 28.86)",
+   "text": "MUDANÇAS",
+   "s": 0.62,
+   "z": 3.83,
+   "cap_height_m": 0.34,
+   "colour": "red",
+   "shadow": null
+  }
+ ],
+ "letter_colours_linear_rgb": {
+  "red": [0.5, 0.07, 0.045],
+  "blue": [0.07, 0.14, 0.34]
+ },
+ "ground": {
+  "open_ground_polygon_xy": [
+   [30.85, 29.35],
+   [30.85, 36.9],
+   [30.55, 36.9],
+   [30.55, 39.5],
+   [35, 39.5],
+   [35, 40.6],
+   [41.6, 40.6],
+   [41.6, 43.95],
+   [43.2, 43.95],
+   [43.2, 43.7],
+   [46.9, 43.7],
+   [46.9, 42.5],
+   [50.4, 42.5],
+   [50.4, 38.5],
+   [46.5, 38.5],
+   [46.5, 34.6],
+   [46.1, 31.5],
+   [41.8, 31.6],
+   [41.8, 28.3],
+   [40.6, 28.3],
+   [36.9, 28.45],
+   [36.9, 28.85],
+   [32.1, 28.9],
+   [32.1, 29.35]
+  ],
+  "height_rule": "z 3.20 where y <= 38.0; from there a straight slope to 3.55 at y 43.6; meets S1_LaneUp at x 31.4",
+  "bare_earth_polygon_xy": [
+   [33.45, 29.35],
+   [35.6, 28.95],
+   [38.4, 29.1],
+   [40.9, 28.85],
+   [41.35, 30.6],
+   [41.2, 32.4],
+   [41.35, 33.7],
+   [38.9, 34.15],
+   [36.3, 33.95],
+   [33.85, 34.3],
+   [33.6, 32.0]
+  ],
+  "bare_earth_m2_in_drawing": 39.9,
+  "cement_patches_x_y_rx_ry_angle_tone": [
+   [32.6, 37.6, 1.15, 0.62, 0.25, 0.95],
+   [34.9, 36.9, 0.75, 1.05, -0.2, -0.9],
+   [37.2, 38.3, 1.5, 0.55, 0.08, 0.7],
+   [39.6, 36.2, 0.7, 0.6, 0.5, -1.0],
+   [41.9, 38.9, 1.2, 0.8, -0.3, 0.9],
+   [44.4, 36.6, 0.75, 1.25, 0.1, -0.8],
+   [44.0, 41.2, 1.3, 0.6, 0.2, 0.75],
+   [37.6, 40.0, 0.9, 0.38, 0.0, -0.75],
+   [32.3, 33.0, 0.6, 1.1, 0.1, 0.85],
+   [32.2, 30.6, 0.7, 0.6, 0.3, -0.7],
+   [43.6, 33.6, 0.9, 0.55, 0.6, 0.8],
+   [47.5, 40.4, 1.1, 0.7, 0.1, -0.8],
+   [34.0, 38.7, 0.7, 0.34, 0.1, -0.95]
+  ]
+ },
+ "goal": {
+  "piles_xy": [
+   [34.29, 29.75],
+   [34.46, 31.81]
+  ],
+  "bricks_per_pile": 5,
+  "brick_m": [0.22, 0.11, 0.065],
+  "opens_towards": "west, the market wall is 3.5 m behind it",
+  "ball": {
+   "place": [37.0, 31.2],
+   "radius_m": 0.11
+  }
+ },
+ "small_fixes": {
+  "paint_edges": [
+   {
+    "house": "CL08_D02",
+    "strip_xy": [
+     [24.36, 48.42],
+     [24.5, 48.38]
+    ],
+    "z": [4.48, 7.28],
+    "wall_beside": "brick",
+    "picture": "approved_paint_edge.jpg"
+   },
+   {
+    "house": "CL08_D04",
+    "strip_xy": [
+     [24.88, 45.18],
+     [25.02, 45.24]
+    ],
+    "z": [3.77, 6.57],
+    "wall_beside": "grey cement render"
+   },
+   {
+    "house": "CL08_D04",
+    "strip_xy": [
+     [27.5, 39.12],
+     [27.64, 39.18]
+    ],
+    "z": [3.77, 6.57],
+    "wall_beside": "grey plaster"
+   }
+  ],
+  "flush_ends": [
+   {
+    "object": "CL08_D04_Roof",
+    "part": "ends of the three wooden beams, both gable walls",
+    "z": [9.45, 9.82]
+   },
+   {
+    "object": "S5B_C01_Roof",
+    "part": "wooden beam ends, both gable walls",
+    "z": [11.3, 11.64]
+   },
+   {
+    "object": "S5B_C02_Details",
+    "part": "ends against S5B_C02_Structure, both sides",
+    "z": [10.84, 11.84]
+   }
+  ],
+  "dark_ground_beside_step": {
+   "house": "S1_E1",
+   "rect_xy": [12.6, 30.4, 12.95, 31.0]
+  }
+ },
+ "views": [
+  {
+   "name": "arrive",
+   "position": [31.5, 38.35, 4.3],
+   "look_at": [37.6, 34.3, 4.35],
+   "vertical_fov_deg": 66
+  },
+  {
+   "name": "market",
+   "position": [25.0, 38.75, 4.3],
+   "look_at": [28.6, 36.3, 4.35],
+   "vertical_fov_deg": 68
+  },
+  {
+   "name": "window",
+   "position": [38.6, 32.6, 4.25],
+   "look_at": [31.0, 34.4, 4.7],
+   "vertical_fov_deg": 62
+  },
+  {
+   "name": "north",
+   "position": [37.6, 29.7, 4.25],
+   "look_at": [38.6, 41, 5.7],
+   "vertical_fov_deg": 68
+  },
+  {
+   "name": "east",
+   "position": [33.4, 33.6, 4.25],
+   "look_at": [44.5, 33.0, 4.9],
+   "vertical_fov_deg": 66
+  },
+  {
+   "name": "shop",
+   "position": [28.7, 38.7, 4.3],
+   "look_at": [28.2, 34.5, 4.35],
+   "vertical_fov_deg": 66
+  },
+  {
+   "name": "kick",
+   "position": [40.4, 31.2, 4.25],
+   "look_at": [31.0, 32.6, 4.5],
+   "vertical_fov_deg": 60
+  },
+  {
+   "name": "south",
+   "position": [38.6, 38.9, 4.4],
+   "look_at": [37.8, 29.5, 4.7],
+   "vertical_fov_deg": 66
+  },
+  {
+   "name": "front",
+   "position": [32.6, 39.0, 4.35],
+   "look_at": [27.5, 36.6, 4.5],
+   "vertical_fov_deg": 64
+  },
+  {
+   "name": "fiado",
+   "position": [26.9, 38.6, 4.25],
+   "look_at": [26.4, 36.9, 4.35],
+   "vertical_fov_deg": 58
+  },
+  {
+   "name": "plan",
+   "position": [36.2, 32.6, 32],
+   "look_at": [36.2, 32.61, 3.2],
+   "vertical_fov_deg": 26
+  },
+  {
+   "name": "over",
+   "position": [38.5, 13, 27],
+   "look_at": [38.6, 36.5, 3.2],
+   "vertical_fov_deg": 42
+  },
+  {
+   "name": "edge",
+   "position": [23.75, 46.2, 4.88],
+   "look_at": [24.95, 48.4, 6.15],
+   "vertical_fov_deg": 64
+  }
+ ]
+}
