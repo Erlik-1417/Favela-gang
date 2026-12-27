@@ -1,0 +1,51 @@
+{
+ "task": "A-SCENE1-LANE-05",
+ "frame": "Blender metres, +X east, +Y north and uphill, +Z up. Unity position = (-X, Z, -Y).",
+ "doors": {
+  "note": "raise_m is added to z0 and z1 of the door opening in the older layout files, which stay unchanged. Door, frame, sill, surround, and awning move together.",
+  "S1_C2": {"raise_m": 0.09, "z0": 5.88, "z1": 7.86, "step": true},
+  "S1_E2": {"raise_m": 0.05, "z0": 3.15, "z1": 5.13},
+  "S1_C4": {"raise_m": 0.04, "z0": 3.05, "z1": 5.03},
+  "S1_E1": {"raise_m": 0.04, "z0": 2.44, "z1": 4.42},
+  "S1_A2": {"raise_m": 0.04, "z0": 2.04, "z1": 4.02},
+  "S1_C1": {"raise_m": 0.04, "z0": 3.26, "z1": 5.24},
+  "S1_C3": {"raise_m": 0.03, "z0": 4.74, "z1": 6.72},
+  "unchanged": ["S1_A1", "S1_D1", "S1_E3"]
+ },
+ "step_S1_C2": {"x": [9.36, 10.46], "y_front": 50.10, "top_z": 5.875, "collider": "S1_C2_Step_Walk"},
+ "yard_gate": {
+  "replaces_renderer_of": "S1_Closure_i",
+  "corners_xy": [[8.906, 34.781], [8.972, 34.881], [9.933, 34.250], [9.867, 34.150]],
+  "board_top_z": [5.97, 6.11], "board_width_m": [0.085, 0.145], "post_top_z": 6.22,
+  "sheet": {"width_m": 0.63, "z": [4.15, 4.96]}, "chain_z": 5.30, "opens": false
+ },
+ "passage_gate": {
+  "replaces_renderer_of": "S1_GateLeaf",
+  "corners_xy": [[16.983, 36.095], [17.027, 36.134], [18.024, 35.018], [17.979, 34.979]],
+  "hinge_xy": [17.00, 36.11], "hinge_house": "S1_E2", "bolt_house": "S1_C4", "open_angle_deg": {"now": 77, "min": 60, "note": "as far as every part stays 2 cm clear of the window of S1_E2"},
+  "leaf_z": [2.87, 4.96], "post_width_m": 0.07, "head_beam_z": [4.99, 5.045], "bolt_z": 3.925, "handle_z": [4.10, 4.30],
+  "opens": true
+ },
+ "brick_patches_S5B_C03": {
+  "wall": "north side, y about 47.73",
+  "large": {"x": [11.76, 12.32], "z": [6.95, 8.00], "note": "wraps around the corner at x 11.76 onto the west side, as in approved_turn.jpg of A-SCENE1-LANE-04"},
+  "small": {"x": [11.90, 12.19], "z": [6.50, 6.76]}
+ },
+ "unpainted_ground_xy": {
+  "passage_gate": [16.4, 36.0, 22.6, 38.2],
+  "yard_gate": [8.0, 33.5, 9.6, 36.9],
+  "beside_S5B_C03": [11.60, 46.1, 11.85, 47.3],
+  "small": [[14.5, 15.4, 15.7, 15.6], [17.8, 34.4, 18.0, 34.6], [8.0, 44.7, 8.3, 45.6], [8.0, 32.4, 9.7, 32.7], [8.0, 32.8, 8.3, 33.3], [22.8, 53.4, 25.8, 53.6]],
+  "next_package_leave_as_is": [[31.1, 36.9, 31.4, 39.4]]
+ },
+ "stair3_head": {"notch_block": {"x": [16.0, 16.4], "y_max": 47.9}, "landing_z": 5.55},
+ "views": [
+  {"name": "yard", "position": [12.75, 36.35, 5.25], "look_at": [9.75, 35.05, 4.95], "vertical_fov_deg": 62},
+  {"name": "yard_near", "position": [10.75, 36.0, 5.2], "look_at": [9.42, 34.5, 5.05], "vertical_fov_deg": 58},
+  {"name": "iron", "position": [20.15, 38.95, 4.2], "look_at": [18.15, 36.1, 3.65], "vertical_fov_deg": 64},
+  {"name": "iron_near", "position": [18.95, 37.75, 3.95], "look_at": [17.55, 35.4, 3.75], "vertical_fov_deg": 62},
+  {"name": "iron_back", "position": [16.75, 33.55, 3.6], "look_at": [17.5, 35.6, 3.75], "vertical_fov_deg": 62},
+  {"name": "house", "position": [10.95, 44.7, 6.5], "look_at": [9.05, 48.9, 6.45], "vertical_fov_deg": 66},
+  {"name": "step", "position": [10.75, 48.3, 6.7], "look_at": [9.95, 50.4, 6.3], "vertical_fov_deg": 58}
+ ]
+}
