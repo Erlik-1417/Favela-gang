@@ -1,0 +1,181 @@
+run,overshoot_m,back_inside_s,control_back_s,camera_min_m,camera_mean_m
+roadworks street preset 1 walk -40,0.008,0.05,1.58,2.40,2.40
+roadworks street preset 1 walk -20,0.012,0.07,1.58,2.40,2.40
+roadworks street preset 1 walk 0,0.017,0.08,1.60,2.40,2.40
+roadworks street preset 1 walk 20,0.012,0.07,1.58,2.40,2.40
+roadworks street preset 1 walk 40,0.008,0.05,1.58,2.40,2.40
+roadworks street preset 1 run -40,0.020,0.10,1.62,2.40,2.44
+roadworks street preset 1 run -20,0.024,0.10,1.63,2.40,2.44
+roadworks street preset 1 run 0,0.038,0.13,1.65,2.40,2.44
+roadworks street preset 1 run 20,0.024,0.10,1.63,2.40,2.44
+roadworks street preset 1 run 40,0.020,0.10,1.62,2.40,2.44
+roadworks street preset 2 walk -40,0.019,0.08,1.07,3.23,3.39
+roadworks street preset 2 walk -20,0.023,0.10,1.07,2.74,3.26
+roadworks street preset 2 walk 0,0.038,0.13,1.08,2.58,3.18
+roadworks street preset 2 walk 20,0.023,0.10,1.07,2.74,3.26
+roadworks street preset 2 walk 40,0.019,0.08,1.07,3.23,3.39
+roadworks street preset 2 run -40,0.090,0.22,1.18,3.22,3.44
+roadworks street preset 2 run -20,0.130,0.27,1.22,2.73,3.30
+roadworks street preset 2 run 0,0.147,0.28,1.23,2.57,3.22
+roadworks street preset 2 run 20,0.130,0.27,1.22,2.73,3.30
+roadworks street preset 2 run 40,0.090,0.22,1.18,3.22,3.44
+roadworks upper street preset 1 walk -24,0.015,0.07,1.58,0.24,1.83
+roadworks upper street preset 1 walk -12,0.015,0.07,1.60,2.40,2.40
+roadworks upper street preset 1 walk 0,0.017,0.08,1.60,2.40,2.40
+roadworks upper street preset 1 walk 9,0.016,0.07,1.60,2.40,2.40
+roadworks upper street preset 1 walk 18,0.010,0.07,1.58,2.38,2.39
+roadworks upper street preset 1 run -24,0.022,0.10,1.63,0.21,1.85
+roadworks upper street preset 1 run -12,0.038,0.13,1.65,2.40,2.44
+roadworks upper street preset 1 run 0,0.034,0.12,1.63,2.40,2.44
+roadworks upper street preset 1 run 9,0.034,0.12,1.63,2.40,2.44
+roadworks upper street preset 1 run 18,0.033,0.12,1.63,2.39,2.43
+roadworks upper street preset 2 walk -24,0.022,0.10,1.22,2.58,2.89
+roadworks upper street preset 2 walk -12,0.038,0.12,1.08,3.40,3.40
+roadworks upper street preset 2 walk 0,0.034,0.12,1.08,3.40,3.40
+roadworks upper street preset 2 walk 9,0.034,0.12,1.08,3.40,3.40
+roadworks upper street preset 2 walk 18,0.032,0.12,1.08,2.97,3.15
+roadworks upper street preset 2 run -24,0.142,0.27,1.38,0.97,2.32
+roadworks upper street preset 2 run -12,0.150,0.28,1.23,3.40,3.45
+roadworks upper street preset 2 run 0,0.139,0.27,1.23,3.40,3.45
+roadworks upper street preset 2 run 9,0.156,0.28,1.23,3.40,3.45
+roadworks upper street preset 2 run 18,0.124,0.27,1.22,2.98,3.23
+roadworks east of the lot preset 1 walk -24,0.008,0.05,1.77,0.15,0.88
+roadworks east of the lot preset 1 walk -12,0.013,0.07,1.58,2.40,2.40
+roadworks east of the lot preset 1 walk 0,0.017,0.08,1.60,2.40,2.40
+roadworks east of the lot preset 1 walk 9,0.009,0.07,1.58,2.40,2.40
+roadworks east of the lot preset 1 walk 18,0.014,0.07,1.58,2.40,2.40
+roadworks east of the lot preset 1 run -24,0.034,0.12,1.83,0.16,0.97
+roadworks east of the lot preset 1 run -12,0.039,0.13,1.65,2.40,2.44
+roadworks east of the lot preset 1 run 0,0.030,0.12,1.63,2.40,2.44
+roadworks east of the lot preset 1 run 9,0.039,0.13,1.65,2.40,2.44
+roadworks east of the lot preset 1 run 18,0.035,0.12,1.63,2.40,2.44
+roadworks east of the lot preset 2 walk -24,0.033,0.12,1.20,0.23,1.60
+roadworks east of the lot preset 2 walk -12,0.039,0.13,1.08,3.40,3.40
+roadworks east of the lot preset 2 walk 0,0.030,0.12,1.08,3.40,3.40
+roadworks east of the lot preset 2 walk 9,0.039,0.13,1.08,3.40,3.40
+roadworks east of the lot preset 2 walk 18,0.035,0.12,1.08,3.40,3.40
+roadworks east of the lot preset 2 run -24,0.139,0.27,1.37,0.37,1.70
+roadworks east of the lot preset 2 run -12,0.149,0.28,1.23,3.40,3.45
+roadworks east of the lot preset 2 run 0,0.149,0.28,1.23,3.40,3.45
+roadworks east of the lot preset 2 run 9,0.160,0.28,1.23,3.40,3.45
+roadworks east of the lot preset 2 run 18,0.142,0.27,1.22,3.40,3.46
+roadworks east strip behind S1_F7 preset 1 walk -40,0.010,0.05,2.97,0.21,1.27
+roadworks east strip behind S1_F7 preset 1 walk -20,0.008,0.05,2.97,0.17,1.26
+roadworks east strip behind S1_F7 preset 1 walk 0,0.010,0.07,2.97,0.18,1.27
+roadworks east strip behind S1_F7 preset 1 walk 30,0.013,0.07,2.48,0.19,0.81
+roadworks east strip behind S1_F7 preset 1 walk 60,0.002,0.03,1.57,0.22,0.63
+roadworks east strip behind S1_F7 preset 1 run -40,0.017,0.08,2.97,0.23,1.28
+roadworks east strip behind S1_F7 preset 1 run -20,0.025,0.12,2.97,0.19,1.25
+roadworks east strip behind S1_F7 preset 1 run 0,0.032,0.12,2.97,0.17,1.24
+roadworks east strip behind S1_F7 preset 1 run 30,0.029,0.12,2.50,0.19,0.81
+roadworks east strip behind S1_F7 preset 1 run 60,0.009,0.07,1.58,0.21,0.67
+roadworks east strip behind S1_F7 preset 2 walk -40,0.016,0.08,2.65,0.30,0.90
+roadworks east strip behind S1_F7 preset 2 walk -20,0.025,0.12,2.37,0.30,0.80
+roadworks east strip behind S1_F7 preset 2 walk 0,0.032,0.12,2.13,0.30,0.76
+roadworks east strip behind S1_F7 preset 2 walk 30,0.028,0.10,1.72,0.21,0.88
+roadworks east strip behind S1_F7 preset 2 walk 60,0.009,0.05,1.05,0.29,0.79
+roadworks east strip behind S1_F7 preset 2 run -40,0.092,0.22,2.85,0.30,0.84
+roadworks east strip behind S1_F7 preset 2 run -20,0.121,0.25,2.55,0.30,0.70
+roadworks east strip behind S1_F7 preset 2 run 0,0.152,0.28,2.28,0.30,0.69
+roadworks east strip behind S1_F7 preset 2 run 30,0.130,0.25,1.77,0.19,0.80
+roadworks east strip behind S1_F7 preset 2 run 60,0.038,0.15,1.12,0.08,1.02
+finished street preset 1 walk -40,0.008,0.05,1.58,2.40,2.40
+finished street preset 1 walk -20,0.012,0.07,1.58,2.40,2.40
+finished street preset 1 walk 0,0.017,0.08,1.60,2.40,2.40
+finished street preset 1 walk 20,0.012,0.07,1.58,2.40,2.40
+finished street preset 1 walk 40,0.008,0.05,1.58,2.40,2.40
+finished street preset 1 run -40,0.020,0.10,1.62,2.40,2.44
+finished street preset 1 run -20,0.024,0.10,1.63,2.40,2.44
+finished street preset 1 run 0,0.038,0.13,1.65,2.40,2.44
+finished street preset 1 run 20,0.024,0.10,1.63,2.40,2.44
+finished street preset 1 run 40,0.020,0.10,1.62,2.40,2.44
+finished street preset 2 walk -40,0.019,0.08,1.07,3.23,3.39
+finished street preset 2 walk -20,0.023,0.10,1.07,2.74,3.26
+finished street preset 2 walk 0,0.038,0.13,1.08,2.58,3.18
+finished street preset 2 walk 20,0.023,0.10,1.07,2.74,3.26
+finished street preset 2 walk 40,0.019,0.08,1.07,3.23,3.39
+finished street preset 2 run -40,0.090,0.22,1.18,3.22,3.44
+finished street preset 2 run -20,0.130,0.27,1.22,2.73,3.30
+finished street preset 2 run 0,0.147,0.28,1.23,2.57,3.22
+finished street preset 2 run 20,0.130,0.27,1.22,2.73,3.30
+finished street preset 2 run 40,0.090,0.22,1.18,3.22,3.44
+finished upper street preset 1 walk -24,0.015,0.07,1.58,0.24,1.83
+finished upper street preset 1 walk -12,0.015,0.07,1.60,2.40,2.40
+finished upper street preset 1 walk 0,0.017,0.08,1.60,2.40,2.40
+finished upper street preset 1 walk 9,0.016,0.07,1.60,2.40,2.40
+finished upper street preset 1 walk 18,0.010,0.07,1.58,2.38,2.39
+finished upper street preset 1 run -24,0.022,0.10,1.63,0.21,1.85
+finished upper street preset 1 run -12,0.038,0.13,1.65,2.40,2.44
+finished upper street preset 1 run 0,0.034,0.12,1.63,2.40,2.44
+finished upper street preset 1 run 9,0.034,0.12,1.63,2.40,2.44
+finished upper street preset 1 run 18,0.033,0.12,1.63,2.39,2.43
+finished upper street preset 2 walk -24,0.022,0.10,1.22,2.58,2.89
+finished upper street preset 2 walk -12,0.038,0.12,1.08,3.40,3.40
+finished upper street preset 2 walk 0,0.034,0.12,1.08,3.40,3.40
+finished upper street preset 2 walk 9,0.034,0.12,1.08,3.40,3.40
+finished upper street preset 2 walk 18,0.032,0.12,1.08,2.97,3.15
+finished upper street preset 2 run -24,0.142,0.27,1.38,0.97,2.32
+finished upper street preset 2 run -12,0.150,0.28,1.23,3.40,3.45
+finished upper street preset 2 run 0,0.139,0.27,1.23,3.40,3.45
+finished upper street preset 2 run 9,0.156,0.28,1.23,3.40,3.45
+finished upper street preset 2 run 18,0.124,0.27,1.22,2.98,3.23
+finished east of the lot preset 1 walk -24,0.008,0.05,1.77,0.15,0.88
+finished east of the lot preset 1 walk -12,0.013,0.07,1.58,2.40,2.40
+finished east of the lot preset 1 walk 0,0.017,0.08,1.60,2.40,2.40
+finished east of the lot preset 1 walk 9,0.009,0.07,1.58,2.40,2.40
+finished east of the lot preset 1 walk 18,0.014,0.07,1.58,2.40,2.40
+finished east of the lot preset 1 run -24,0.034,0.12,1.83,0.16,0.97
+finished east of the lot preset 1 run -12,0.039,0.13,1.65,2.40,2.44
+finished east of the lot preset 1 run 0,0.030,0.12,1.63,2.40,2.44
+finished east of the lot preset 1 run 9,0.039,0.13,1.65,2.40,2.44
+finished east of the lot preset 1 run 18,0.035,0.12,1.63,2.40,2.44
+finished east of the lot preset 2 walk -24,0.033,0.12,1.20,0.23,1.60
+finished east of the lot preset 2 walk -12,0.039,0.13,1.08,3.40,3.40
+finished east of the lot preset 2 walk 0,0.030,0.12,1.08,3.40,3.40
+finished east of the lot preset 2 walk 9,0.039,0.13,1.08,3.40,3.40
+finished east of the lot preset 2 walk 18,0.035,0.12,1.08,3.40,3.40
+finished east of the lot preset 2 run -24,0.139,0.27,1.37,0.37,1.70
+finished east of the lot preset 2 run -12,0.149,0.28,1.23,3.40,3.45
+finished east of the lot preset 2 run 0,0.149,0.28,1.23,3.40,3.45
+finished east of the lot preset 2 run 9,0.160,0.28,1.23,3.40,3.45
+finished east of the lot preset 2 run 18,0.142,0.27,1.22,3.40,3.46
+finished east strip behind S1_F7 preset 1 walk -40,0.010,0.05,2.97,0.21,1.27
+finished east strip behind S1_F7 preset 1 walk -20,0.008,0.05,2.97,0.17,1.26
+finished east strip behind S1_F7 preset 1 walk 0,0.010,0.07,2.97,0.18,1.27
+finished east strip behind S1_F7 preset 1 walk 30,0.013,0.07,2.48,0.19,0.81
+finished east strip behind S1_F7 preset 1 walk 60,0.002,0.03,1.57,0.22,0.63
+finished east strip behind S1_F7 preset 1 run -40,0.017,0.08,2.97,0.23,1.28
+finished east strip behind S1_F7 preset 1 run -20,0.025,0.12,2.97,0.19,1.25
+finished east strip behind S1_F7 preset 1 run 0,0.032,0.12,2.97,0.17,1.24
+finished east strip behind S1_F7 preset 1 run 30,0.029,0.12,2.50,0.19,0.81
+finished east strip behind S1_F7 preset 1 run 60,0.009,0.07,1.58,0.21,0.67
+finished east strip behind S1_F7 preset 2 walk -40,0.016,0.08,2.65,0.30,0.90
+finished east strip behind S1_F7 preset 2 walk -20,0.025,0.12,2.37,0.30,0.80
+finished east strip behind S1_F7 preset 2 walk 0,0.032,0.12,2.13,0.30,0.76
+finished east strip behind S1_F7 preset 2 walk 30,0.028,0.10,1.72,0.21,0.88
+finished east strip behind S1_F7 preset 2 walk 60,0.009,0.05,1.05,0.29,0.79
+finished east strip behind S1_F7 preset 2 run -40,0.092,0.22,2.85,0.30,0.84
+finished east strip behind S1_F7 preset 2 run -20,0.121,0.25,2.55,0.30,0.70
+finished east strip behind S1_F7 preset 2 run 0,0.152,0.28,2.28,0.30,0.69
+finished east strip behind S1_F7 preset 2 run 30,0.130,0.25,1.77,0.19,0.80
+finished east strip behind S1_F7 preset 2 run 60,0.038,0.15,1.12,0.08,1.02
+finished street east line at x 32.8 preset 1 walk -40,0.021,0.10,1.62,2.39,2.40
+finished street east line at x 32.8 preset 1 walk -20,0.036,0.12,1.63,2.40,2.40
+finished street east line at x 32.8 preset 1 walk 0,0.033,0.12,1.63,2.40,2.40
+finished street east line at x 32.8 preset 1 walk 20,0.036,0.12,1.63,2.40,2.40
+finished street east line at x 32.8 preset 1 walk 40,0.025,0.12,1.63,2.40,2.40
+finished street east line at x 32.8 preset 1 run -40,0.056,0.17,1.68,2.40,2.42
+finished street east line at x 32.8 preset 1 run -20,0.075,0.20,1.72,2.40,2.44
+finished street east line at x 32.8 preset 1 run 0,0.080,0.22,1.73,2.40,2.43
+finished street east line at x 32.8 preset 1 run 20,0.075,0.20,1.72,2.40,2.44
+finished street east line at x 32.8 preset 1 run 40,0.063,0.18,1.70,2.40,2.44
+finished street east line at x 32.8 preset 2 walk -40,0.060,0.17,1.13,2.73,2.89
+finished street east line at x 32.8 preset 2 walk -20,0.081,0.20,1.15,3.31,3.38
+finished street east line at x 32.8 preset 2 walk 0,0.086,0.22,1.17,3.40,3.40
+finished street east line at x 32.8 preset 2 walk 20,0.081,0.20,1.15,3.40,3.40
+finished street east line at x 32.8 preset 2 walk 40,0.086,0.20,1.17,3.40,3.40
+finished street east line at x 32.8 preset 2 run -40,0.239,0.40,1.37,2.27,2.89
+finished street east line at x 32.8 preset 2 run -20,0.231,0.00,1.38,3.18,3.38
+finished street east line at x 32.8 preset 2 run 0,0.223,0.00,1.38,3.40,3.43
+finished street east line at x 32.8 preset 2 run 20,0.231,0.00,1.38,3.40,3.43
+finished street east line at x 32.8 preset 2 run 40,0.290,0.47,1.52,3.40,3.44

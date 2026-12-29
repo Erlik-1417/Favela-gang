@@ -1,0 +1,25 @@
+PASS roadworks, cadde, preset 1, held outward 60 s: called back 15 times, furthest past the turn line 0.04 m at (25.6,12.8), longest without control 1.65 s, safety net 0
+PASS roadworks, cadde, preset 1, random input 60 s: called back 9 times, furthest past the turn line 0.03 m at (29.9,12.8), longest without control 1.63 s, safety net 0
+PASS roadworks, ust, preset 1, held outward 60 s: called back 11 times, furthest past the turn line 0.03 m at (25.0,56.0), longest without control 1.63 s, safety net 0
+PASS roadworks, ust, preset 1, random input 60 s: called back 5 times, furthest past the turn line 0.02 m at (25.1,56.0), longest without control 1.62 s, safety net 0
+PASS roadworks, dogu, preset 1, held outward 60 s: called back 14 times, furthest past the turn line 0.04 m at (51.5,39.9), longest without control 2.42 s, safety net 0
+PASS roadworks, dogu, preset 1, random input 60 s: called back 9 times, furthest past the turn line 0.03 m at (51.5,41.4), longest without control 2.30 s, safety net 0
+PASS roadworks, cadde, preset 2, held outward 60 s: called back 23 times, furthest past the turn line 0.15 m at (24.6,12.6), longest without control 2.97 s, safety net 0
+PASS roadworks, cadde, preset 2, random input 60 s: called back 10 times, furthest past the turn line 0.15 m at (22.3,12.6), longest without control 1.22 s, safety net 0
+PASS roadworks, ust, preset 2, held outward 60 s: called back 15 times, furthest past the turn line 0.16 m at (25.9,56.2), longest without control 1.33 s, safety net 0
+PASS roadworks, ust, preset 2, random input 60 s: called back 12 times, furthest past the turn line 0.16 m at (23.3,56.2), longest without control 1.43 s, safety net 0
+PASS roadworks, dogu, preset 2, held outward 60 s: called back 21 times, furthest past the turn line 0.15 m at (51.7,41.3), longest without control 2.85 s, safety net 0
+PASS roadworks, dogu, preset 2, random input 60 s: called back 12 times, furthest past the turn line 0.15 m at (51.7,41.5), longest without control 2.03 s, safety net 0
+PASS finished street, cadde, preset 1, held outward 60 s: called back 15 times, furthest past the turn line 0.04 m at (25.6,12.8), longest without control 1.65 s, safety net 0
+PASS finished street, cadde, preset 1, random input 60 s: called back 9 times, furthest past the turn line 0.03 m at (30.5,12.8), longest without control 1.63 s, safety net 0
+PASS finished street, ust, preset 1, held outward 60 s: called back 11 times, furthest past the turn line 0.03 m at (25.0,56.0), longest without control 1.63 s, safety net 0
+PASS finished street, ust, preset 1, random input 60 s: called back 5 times, furthest past the turn line 0.02 m at (25.1,56.0), longest without control 1.62 s, safety net 0
+PASS finished street, dogu, preset 1, held outward 60 s: called back 14 times, furthest past the turn line 0.04 m at (51.5,39.9), longest without control 2.42 s, safety net 0
+PASS finished street, dogu, preset 1, random input 60 s: called back 9 times, furthest past the turn line 0.03 m at (51.5,41.4), longest without control 2.30 s, safety net 0
+PASS finished street, cadde, preset 2, held outward 60 s: called back 23 times, furthest past the turn line 0.15 m at (24.6,12.6), longest without control 2.97 s, safety net 0
+PASS finished street, cadde, preset 2, random input 60 s: called back 11 times, furthest past the turn line 0.22 m at (33.0,14.9), longest without control 1.37 s, safety net 0
+PASS finished street, ust, preset 2, held outward 60 s: called back 15 times, furthest past the turn line 0.16 m at (25.9,56.2), longest without control 1.33 s, safety net 0
+PASS finished street, ust, preset 2, random input 60 s: called back 12 times, furthest past the turn line 0.16 m at (23.3,56.2), longest without control 1.43 s, safety net 0
+PASS finished street, dogu, preset 2, held outward 60 s: called back 21 times, furthest past the turn line 0.15 m at (51.7,41.3), longest without control 2.85 s, safety net 0
+PASS finished street, dogu, preset 2, random input 60 s: called back 12 times, furthest past the turn line 0.15 m at (51.7,41.5), longest without control 2.03 s, safety net 0
+PASS Console errors during this part: 0

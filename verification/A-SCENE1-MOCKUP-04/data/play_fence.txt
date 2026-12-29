@@ -1,0 +1,13 @@
+PASS preset 1 walk, fence home_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.03 m
+PASS preset 1 run , fence home_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.03 m
+PASS preset 1 walk, fence home_2: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 20, highest rise beside it 0.38 m
+PASS preset 1 run , fence home_2: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 22, highest rise beside it 0.38 m
+PASS preset 1 walk, fence lot_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 19, highest rise beside it 0.03 m
+PASS preset 1 run , fence lot_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 21, highest rise beside it 0.03 m
+PASS preset 2 walk, fence home_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.30 m
+PASS preset 2 run , fence home_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.30 m
+PASS preset 2 walk, fence home_2: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 25, highest rise beside it 0.41 m
+PASS preset 2 run , fence home_2: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.40 m
+PASS preset 2 walk, fence lot_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 21, highest rise beside it 0.03 m
+PASS preset 2 run , fence lot_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 21, highest rise beside it 0.03 m
+PASS Console errors during this part: 0

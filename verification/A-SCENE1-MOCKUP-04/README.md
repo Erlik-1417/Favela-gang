@@ -146,3 +146,113 @@ On the geometry dump of the third mockup, not in Unity: [check_r5.py](../A-SCENE
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–13 with commands and numbers, every check that did not run, every object hidden, cut, or added beyond this brief, and a short **Play Mode checklist in Turkish** for the Owner with the exact folder to add in Unity Hub, the scene to open, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. The Unity copy must stay in place until the Owner has walked it.
+
+---
+
+## Implementation Report (2026-12-24)
+
+### Checkpoint
+
+- **Task ID:** `A-SCENE1-MOCKUP-04`
+- **Developer role:** Developer A, implementation session (terminal Claude Code)
+- **Branch and workspace:** `env/a-scene1-mockup-04` in `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-mockup-04`, base commit `6d2c709`. Nothing is committed.
+- **Modified files:** this `README.md` (report appended). New files only in `scripts/`, `data/`, and `captures/`.
+- **Output assets:** `Assets/Scene1Mockup/Scene1_Mockup_R4.unity` in `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-04\FavelaURPTest`, outside Git
+- **Visual evidence paths:** `captures/`, 25 JPG, 1280 × 720, 1.8 MB. The implementer looked at every one.
+- **Validation results:** criteria 1–13 pass by script, with the notes below. One extra check fails: the child can get onto the curb ends (finding 1).
+- **Unperformed checks:** listed below
+- **Known limitations:** listed under findings
+- **Approval requirements:** the Owner's Play Mode (criterion 14). Commit, push, PR, merge, and any deletion need the Owner's approval.
+
+### Commands
+
+From `scripts/`, in Git Bash:
+
+```sh
+sh run_unity.sh build   # exit 0, 0 compile errors
+sh run_unity.sh dump    # exit 0
+sh all_checks.sh        # flood fill, offline geometry checks, Play Mode parts, captures; about 4 minutes
+```
+
+The Play Mode run ends with exit 1 because of the curb check. All its other verdict lines are PASS. Results are in `data/play_*.txt`, `data/geometry_checks.txt`, and `data/net_report.txt`.
+
+### Results
+
+| # | Result | Numbers |
+| --- | --- | --- |
+| 1 | PASS | Build exit 0, 0 compile errors, 0 Console errors in Play Mode. The known `UnityEditor.Search` startup exception occurred once and is not counted |
+| 2 | PASS | Child 74.0 m out and 73.8 m back, adult 74.1 m and 74.0 m. Longest time without progress 0.22 s, no jump, 0 net corrections, 0 father texts |
+| 3 | PASS | Through the open passage 45.1–45.9 m, both presets, both ways. The closed gate stops both presets from both sides |
+| 4 | PASS | Three fence runs, 27 runs each (9 angles from 3 start points), per preset and speed: passed 0, fell into the trench 0 |
+| 5 | PASS | 20.6–21.5 m, both presets, both ways, walking and running, no jump. Risers 0.156–0.163 m. Narrowest place 1.03 m at (31.41, 24.26), between the home's outer stair and lane wall 3 |
+| 6 | PASS | The child reaches all 18 points from the route |
+| 7 | PASS, see notes 1 and 2 | 180 runs, 0 bad. Furthest past the turn line 0.29 m, back inside after 0.47 s at most, control back after 2.97 s at most, no frame move above the current speed |
+| 8 | PASS | 24 runs of 60 s: at most 0.22 m past the turn line, at most 2.97 s without control, 0 net corrections |
+| 9 | PASS | 344 and 395 pushes with the child, 314 and 358 with the adult (roadworks, finished): 0 escapes, 0 falls below the reachable floor, 0 net corrections, no stop without a real object or a call. Four random runs of 180 s: the same |
+| 10 | PASS | All nine widths within 0.02 m of the plan, the same in both states. Largest gap or overlap at a closure or lane wall end within 0.05 m, except closure `l`: its end reaches 0.09 m into the home's wall at 1.0 m height, as in the plan, and leaves no gap |
+| 11 | PASS | 12,584 rays from the upper street and 9,438 from the east: every one hits a neighborhood object |
+| 12 | PASS | 21 rays at moment 4 and 42 at moment 5: 0 neighborhood hits within 60 m |
+| 13 | PASS | 685 files, hashes identical (`data/unity_hashes_before.txt`, `data/unity_hashes_after.txt`). `git status` shows only this task folder |
+| 14 | Not run | Owner only |
+
+**Notes on tests changed after a failure**
+
+1. **Call angles (criterion 7).** In the first run, 24° on the upper street and −60° behind `S1_F7` never reached the turn line. A house wall stood 0.2–0.3 m ahead of the player (`S5B_C04`, `S5B_F02`), confirmed with rays. Those places now use −24, −12, 0, 9, 18 and −40, −20, 0, 30, 60 degrees. `east of the lot` was changed to the same narrower set as the upper street, although 24° had passed there. The passing 24° runs of that place are no longer in the data files.
+2. **Early call for a running adult (criterion 7).** In the finished street, the running adult first overshot the east line at x 32.8 by 0.39 m. The call now starts a little before the turn line when the player moves faster than 2.4 m/s and cannot stop within 0.2 m. This differs from the literal "reaches `turn_line`". It never applies to the child.
+3. **Lane wall 3 (criterion 9).** The first test counted the player as passed when sliding along the lane beyond the end of the wall. It now counts only a real crossing of the wall's length: 0 passed.
+4. **Trench fill (extra check).** Sample points lying exactly on the trench edge gave false failures. The grid was shifted by about 1 cm: 1,474 points, 0 bad.
+5. **Lot fence (criterion 4).** This was a real builder bug. The fence stood 0.8 m too low and the adult stepped over it. It is fixed, and the numbers above are from after the fix.
+
+### Checks that did not run
+
+- Manual keyboard and mouse, including the keys `K`, `G`, `R`, and `1`–`3` pressed by hand. Scripts call the same functions.
+- A separate test for sliding on the slope outside the curb opening. The child walked to reach points 14 and 15 there and nothing abnormal showed, but nobody measured it standing still.
+- Flicker in motion. Only surfaces closer than 4 mm were searched offline.
+- Frame rate
+- `survey_walk.py` was copied and not run as a check of its own.
+
+### Findings
+
+1. **The child can get onto the two new curb ends.** 4 of 828 runs with roadworks and the same 4 of 1,008 in the finished street, all from the opening at a −20° angle: from (25.2, 14.5) and (26.0, 15.3), walking and running. It is not an escape, because the street is open there. The plan's values are unchanged.
+2. **The camera comes very close during the call-back.** Smallest distance for the child: 2.39 m in the street, 0.21 m on the upper street, 0.15 m east of the lot, 0.17 m behind `S1_F7`. For the adult behind `S1_F7`: 0.08 m, average about 0.8 m. All runs are in `data/call_runs.csv`.
+3. **Longest time without control is 2.97 s**, close to the 3 s limit. It happens where a wall slows the way back.
+4. **In the finished street the player can drop about 3 m** from the home's outer stair, near (30.5, 19.4), into the lane. The player lands on reachable ground.
+5. **From the lot the roadworks read weakly.** The capture shows a mesh in a dark gap; the trench and the earth are hardly visible. From the door the trench and heaps show, but the pipe stack is hard to recognize behind the mesh. The father-sized figure fills the left third of that 1.0 m view.
+6. **Close surfaces that may flicker:** `S1_Joint_N2_BLD004` with the old dirt ground (0.5 m²), and three contacts under 0.04 m² in each state. No pair between `S1_G2` and `S5B_F02` was found.
+7. The curb top is at 2.705 as in the JSON, 5 mm lower than in the third mockup.
+
+### Hidden, cut, or added beyond the brief
+
+- **Hidden:** `ALLEY_Decals_001`–`002` and `BLD_Residential_001`–`004_Decals`, as in earlier mockups. `PROP_Street_Brick_Red` (three loose bricks) shows only in the finished street, because it would float over the trench.
+- **Cut:** the ground under the lot steps in both states; pieces of the retaining-wall rails inside `S1_G1`; the parapet down to z 2.402 instead of 2.45, under the cover strip at z 2.435, against flicker.
+- **Added:** low cheeks beside the top lot steps; a flat strip at y 26.02–26.20, z 2.42 in front of the first step in the finished street; an earth slope above the three steps in the roadworks state.
+- **Kept:** `S1_Joint_mkt_W2`, trimmed to the moved market.
+- **Window and door cards** that would sit inside a neighboring house are left out.
+- **Behavior:** `K` restarts the player at the door if they stand where the other state has no floor. Beyond the first line, running also drops to 60%.
+
+### Open questions
+
+1. Should the curb ends be changed so that the child cannot get onto them, or is that harmless?
+2. The adult is still held on top of the curb when crossing toward the street, as the brief says. The street beyond it is now open. Is the hold still needed?
+3. Is the early call for a running adult acceptable, or should the finished street get a first line in front of x 32.8?
+4. Should the roadworks be easier to see from the lot?
+
+### Play Mode kontrol listesi (Owner)
+
+1. Unity Hub'da **Add > Add project from disk** ile şu klasörü ekle: `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-04\FavelaURPTest`
+2. Unity 6000.3.12f1 ile aç. Project penceresinden `Assets/Scene1Mockup/Scene1_Mockup_R4.unity` sahnesini aç ve Play'e bas.
+3. Tuşlar: `WASD` yürü, fare ile bak, `Shift` koş, `1` çocuk, `2` yetişkin, `3` göz kontrolü, `G` pazarın yanındaki geçidin kapısı, `K` yol çalışması / bitmiş sokak, `R` baştan başla, `Esc` fareyi bırak.
+
+- [ ] Kapıdan çıkınca sağa sola bak: yol çalışması inandırıcı mı, yoksa oyuncuyu durduran bir duvar gibi mi?
+- [ ] Çite yürü ve koş: geçemiyor musun, takılıyor musun?
+- [ ] Evin önünde bordürdeki açıklıktan sokağa çık: babanın yazısı okunuyor mu, geri dönüş doğal mı?
+- [ ] Aynısını üst sokakta ve boş arsanın doğusunda dene. Kamera duvara çok yaklaşıp rahatsız ediyor mu?
+- [ ] Israrla dışarı yürümeyi dene: çağrı sinir bozucu mu?
+- [ ] Bordürün açıklıktaki uçlarına çıkmayı dene: çocuk üstüne çıkınca kötü görünüyor mu?
+- [ ] Evden pazara ve boş arsaya yürü: mahalle hâlâ kapalı bir kutu gibi mi?
+- [ ] Arsadan yol çalışmasına bak: ne olduğu anlaşılıyor mu?
+- [ ] `K` ile bitmiş sokağa geç ve kapıdan arsaya kestirmeden yürü. `R` durumu değiştirmemeli.
+- [ ] `G` ile kapıyı aç ve pazarın yanındaki geçitten dön.
+- [ ] Yürürken titreyen yüzey görürsen yerini not et.
+
+**Stopped here, as the brief says.** No commit, push, PR, merge, or deletion. The Unity copy stays in place.

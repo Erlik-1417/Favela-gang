@@ -1,0 +1,3 @@
+FAIL roadworks, preset 1: 828 runs into the terrace curb from both sides (180 into its ends at the opening): got on top 4 times (25.2,14.5) -20 deg run end; (25.2,14.5) -20 deg walk end; (26.0,15.3) -20 deg run end; (26.0,15.3) -20 deg walk end
+FAIL finished street, preset 1: 1008 runs into the terrace curb from both sides (180 into its ends at the opening): got on top 4 times (25.2,14.5) -20 deg run end; (25.2,14.5) -20 deg walk end; (26.0,15.3) -20 deg run end; (26.0,15.3) -20 deg walk end
+PASS Console errors during this part: 0

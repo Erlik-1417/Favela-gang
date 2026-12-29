@@ -1,0 +1,52 @@
+roadworks_from_the_door_childcam: player (26.50,16.10,2.45), camera (24.20, 15.53, 3.93), distance 2.40
+capture roadworks_from_the_door_childcam
+roadworks_from_the_door_eye1m: player (26.50,16.10,2.45), camera (26.50, 16.10, 3.45), distance 2.40
+capture roadworks_from_the_door_eye1m
+roadworks_from_the_lot_childcam: player (33.20,31.20,3.22), camera (34.05, 33.41, 4.70), distance 2.40
+capture roadworks_from_the_lot_childcam
+roadworks_from_the_lot_eye1m: player (33.20,31.20,3.22), camera (33.20, 31.20, 4.22), distance 2.40
+capture roadworks_from_the_lot_eye1m
+upper_street_childcam: player (24.40,52.60,4.24), camera (24.44, 50.23, 5.72), distance 2.40
+capture upper_street_childcam
+upper_street_eye1m: player (24.40,52.60,4.24), camera (24.40, 52.60, 5.24), distance 2.40
+capture upper_street_eye1m
+east_of_the_lot_childcam: player (47.40,40.50,3.38), camera (45.07, 40.05, 4.86), distance 2.40
+capture east_of_the_lot_childcam
+east_of_the_lot_eye1m: player (47.40,40.50,3.38), camera (47.40, 40.50, 4.38), distance 2.40
+capture east_of_the_lot_eye1m
+street_in_front_of_the_home_childcam: player (25.60,15.60,2.46), camera (25.15, 17.32, 3.78), distance 1.77
+capture street_in_front_of_the_home_childcam
+street_in_front_of_the_home_eye1m: player (25.60,15.60,2.46), camera (25.60, 15.60, 3.46), distance 1.77
+capture street_in_front_of_the_home_eye1m
+moment4_eye1m: player (33.20,35.80,3.22), camera (33.20, 35.80, 4.22), distance 1.77
+capture moment4_eye1m
+moment5_eye1m: player (38.30,30.00,3.22), camera (38.30, 30.00, 4.22), distance 1.77
+capture moment5_eye1m
+roadworks_from_the_door_later_eye1m: player (26.50,16.10,2.45), camera (26.50, 16.10, 3.45), distance 1.77
+capture roadworks_from_the_door_later_eye1m
+roadworks_from_the_lot_later_eye1m: player (33.20,31.20,3.22), camera (33.20, 31.20, 4.22), distance 1.77
+capture roadworks_from_the_lot_later_eye1m
+call text cadde 1: Oğlum, yola çıkma!
+capture call_cadde_1
+call text cadde 2: Oğlum, gel buraya!
+capture call_cadde_2
+call text cadde 3: Araba geçiyor, oğlum!
+capture call_cadde_3
+PASS call texts captured for cadde: 3 of 3
+call text ust 1: Oğlum, uzaklaşma!
+capture call_ust_1
+call text ust 2: Oğlum, nereye?
+capture call_ust_2
+call text ust 3: Yanımda kal, oğlum!
+capture call_ust_3
+PASS call texts captured for ust: 3 of 3
+call text dogu 1: Gel buraya, oğlum!
+capture call_dogu_1
+call text dogu 2: Oğlum, uzaklaşma!
+capture call_dogu_2
+call text dogu 3: Yanımda kal, oğlum!
+capture call_dogu_3
+PASS call texts captured for dogu: 3 of 3
+capture topdown_age3
+capture topdown_later
+PASS Console errors during this part: 0
