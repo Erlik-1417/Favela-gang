@@ -1,0 +1,3 @@
+CHK PASS 1 34 mesh objects, 103720 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+CHK PASS 1 39 mesh objects, 117970 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+CHK PASS 1 14 images byte-equal in both runs

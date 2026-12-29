@@ -1,0 +1,8 @@
+CHK      6 scene: 1038 object paths before, 1048 now; gone ['S1_LaneLow_Stair', 'S1_Lane_Stair']; new ['S1_Stair1', 'S1_Stair1_Grass', 'S1_Stair1_Shadow', 'S1_Stair1_Walk', 'S1_Stair2', 'S1_Stair2_Grass', 'S1_Stair2_Shadow', 'S1_Stair2_Walk', 'TERRAIN_District_Zones_LaneLowEdge_Stair1Edge', 'TERRAIN_District_Zones_Stair1Edge', 'TERRAIN_Stage1_Dirt_Ground_StreetEdge_Stair1Edge', 'TERRAIN_Stage1_Pavement_Worn_Stair1Edge']
+CHK PASS 6 changed objects: ['S5A_B02_Roof', 'S5A_B02_Walls', 'TERRAIN_District_Zones', 'TERRAIN_Stage1_Pavement_Worn', 'S1_D1_Cracks', 'S1_D1_Openings', 'S1_D1_Walls', 'S1_Lane', 'S1_LaneLow', 'S1_LaneLow_Walk', 'S1_LaneLow_Weeds', 'S1_Lane_Walk', 'S1_Lane_Weeds', 'S1_Patch_1', 'S1_STAIR_1', 'S1_STAIR_2', 'TERRAIN_District_Zones_LaneLowEdge', 'TERRAIN_Stage1_Dirt_Ground_StreetEdge']
+CHK PASS 6 S5A_B02_Roof: triangles and collider equal, materials 156:M_B2_Brick;12:M_B2_Corrugated; -> 156:M_S1_Render_Rain;12:M_B2_Corrugated;
+CHK PASS 6 S5A_B02_Walls: triangles and collider equal, materials 120:M_B2_PlasterInc_Sage;408:M_B2_Brick; -> 120:M_B2_PlasterInc_Sage;408:M_S1_Render_Rain;
+CHK PASS 6 S1_STAIR_1: switched off, mesh unchanged
+CHK PASS 6 S1_STAIR_2: switched off, mesh unchanged
+CHK PASS 6 old ground: 117828 different corner points farther than 0.8 m from the stairs, not equal 0
+CHK_OK

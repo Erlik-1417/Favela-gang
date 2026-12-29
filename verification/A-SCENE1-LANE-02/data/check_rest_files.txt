@@ -1,0 +1,11 @@
+CHK PASS 6 Materials/Scene1/: 90 files of the last delivery, not byte-equal [], new ['M_S1_Render_Rain.mat', 'M_S1_Render_Rain.mat.meta', 'M_S1_Stair.mat', 'M_S1_Stair.mat.meta', 'M_S1_StairBroken.mat', 'M_S1_StairBroken.mat.meta']
+CHK PASS 6 Materials/Scene1/: the same files in the Unity copy after the build, not byte-equal []
+CHK PASS 6 Textures/Scene1/: 34 files of the last delivery, not byte-equal ['T_S1_GroundHeightMap.png', 'T_S1_LaneLow_BaseSmooth.png', 'T_S1_LaneLow_GroundHeightMap.png', 'T_S1_LaneLow_Normal.png', 'T_S1_Lane_BaseSmooth.png', 'T_S1_Lane_Normal.png', 'T_S1_Wedge_BaseSmooth.png'], new []
+CHK PASS 6 Textures/Scene1/: the same files in the Unity copy after the build, not byte-equal []
+CHK PASS 6 Shaders/: 6 files of the last delivery, not byte-equal [], new []
+CHK PASS 6 Shaders/: the same files in the Unity copy after the build, not byte-equal []
+CHK PASS 6 Models/Scene1CornerR1/: 4 files of the last delivery, not byte-equal ['favela_scene1_corner_r1.fbx', 'favela_scene1_corner_r1.fbx.meta', 'favela_scene1_corner_r1.json'], new []
+CHK PASS 6 Models/Scene1CornerR1/: the same files in the Unity copy after the build, not byte-equal []
+CHK PASS 6 Models/Scene1LaneLowR1/: 4 files of the last delivery, not byte-equal ['favela_scene1_lane_low_r1.fbx', 'favela_scene1_lane_low_r1.fbx.meta', 'favela_scene1_lane_low_r1.json'], new []
+CHK PASS 6 Models/Scene1LaneLowR1/: the same files in the Unity copy after the build, not byte-equal []
+CHK_OK

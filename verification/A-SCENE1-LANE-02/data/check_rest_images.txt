@@ -1,0 +1,12 @@
+CHK PASS 6 corner: frame of the maps unchanged [8.0, 32.4, 15.6, 48.0]
+CHK PASS 6 lower lane: frame of the maps unchanged [13.0, 15.4, 19.7, 36.6]
+CHK PASS 6 T_S1_Lane_BaseSmooth: 1520 x 3120, 14.45 % of the pixels changed, of these 229820 under a house, where nobody sees them (the old painted risers lay there); the others at most 0.020 m from a stair, 0 farther than 0.80 m
+CHK PASS 6 T_S1_Lane_Normal: 1520 x 3120, 14.30 % of the pixels changed, of these 229073 under a house, where nobody sees them (the old painted risers lay there); the others at most 0.129 m from a stair, 0 farther than 0.80 m
+CHK PASS 6 T_S1_Wedge_BaseSmooth: 560 x 420, 0.00 % of the pixels changed, of these 0 under a house, where nobody sees them (the old painted risers lay there); the others at most -1.000 m from a stair, 0 farther than 0.80 m
+CHK FAIL 6 T_S1_LaneLow_BaseSmooth: 1340 x 4240, 17.04 % of the pixels changed, of these 664915 under a house, where nobody sees them (the old painted risers lay there); the others at most 5.071 m from a stair, 2822 farther than 0.80 m
+CHK      far pixels around 19.35 31.05
+CHK FAIL 6 T_S1_LaneLow_Normal: 1340 x 4240, 16.78 % of the pixels changed, of these 661629 under a house, where nobody sees them (the old painted risers lay there); the others at most 5.071 m from a stair, 2535 farther than 0.80 m
+CHK      far pixels around 19.38 31.05
+CHK PASS 6 T_S1_GroundHeightMap: 226 x 288, 0.91 % of the pixels changed, of these 101 under a house, where nobody sees them (the old painted risers lay there); the others at most 0.424 m from a stair, 0 farther than 0.90 m
+CHK PASS 6 T_S1_LaneLow_GroundHeightMap: 201 x 351, 2.06 % of the pixels changed, of these 154 under a house, where nobody sees them (the old painted risers lay there); the others at most 0.400 m from a stair, 0 farther than 0.90 m
+CHK_FAIL

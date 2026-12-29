@@ -1,0 +1,12 @@
+CHK PASS 6 corner: 37 mesh objects before, gone ['S1_Lane_Stair'], new ['S1_Stair2', 'S1_Stair2_Grass', 'S1_Stair2_Walk']
+CHK PASS 6 corner: changed ['S1_Lane', 'S1_Lane_Walk', 'S1_Lane_Weeds']; all others equal in points, faces, materials, normals and map coordinates
+CHK PASS 6 S1_Lane: 15666 places farther than 0.8 m from the stairs, not in both 0; 1264 of them under a house, largest difference there 0.0 mm; the 14402 others: height equal within 0.01 mm at 14402, largest difference 0.00 mm at (15.66, 48.0), over 0.5 mm at 0 places []
+CHK PASS 6 S1_Lane_Walk: 25007 places farther than 0.8 m from the stairs, not in both 0; 3608 of them under a house, largest difference there 24.3 mm; the 21399 others: height equal within 0.01 mm at 21399, largest difference 0.00 mm at (15.35, 32.7), over 0.5 mm at 0 places []
+CHK PASS 6 S1_Lane_Weeds: 1467 places farther than 0.8 m from the stairs, not in both 0; 209 of them under a house, largest difference there 0.0 mm; the 1258 others: height equal within 0.01 mm at 1258, largest difference 0.00 mm at (12.068, 38.084), over 0.5 mm at 0 places []
+CHK PASS 6 lane_low: 32 mesh objects before, gone ['S1_LaneLow_Stair'], new ['S1_Stair1', 'S1_Stair1_Grass', 'S1_Stair1_Walk']
+CHK PASS 6 lane_low: changed ['S1_D1_Cracks', 'S1_D1_Openings', 'S1_D1_Walls', 'S1_LaneLow', 'S1_LaneLow_Walk', 'S1_LaneLow_Weeds']; all others equal in points, faces, materials, normals and map coordinates
+CHK PASS 6 S1_LaneLow: 18325 places farther than 0.8 m from the stairs, not in both 0; 3060 of them under a house, largest difference there 11.0 mm; the 15265 others: height equal within 0.01 mm at 15265, largest difference 0.00 mm at (15.962, 33.24), over 0.5 mm at 0 places []
+CHK PASS 6 S1_LaneLow_Walk: 34288 places farther than 0.8 m from the stairs, not in both 0; 9137 of them under a house, largest difference there 16.9 mm; the 25151 others: height equal within 0.01 mm at 25132, largest difference 0.03 mm at (14.25, 31.7), over 0.5 mm at 0 places []
+CHK PASS 6 S1_LaneLow_Weeds: 1492 places farther than 0.8 m from the stairs, not in both 0; 167 of them under a house, largest difference there 0.0 mm; the 1325 others: height equal within 0.01 mm at 1325, largest difference 0.00 mm at (18.079, 16.49), over 0.5 mm at 0 places []
+CHK      6 S1_D1_Walls: points 328 -> 328, box before [11.9 17.  -1.5] [15.   23.6   7.05], now [11.9 17.  -1.5] [15.   23.6   7.05], materials [np.str_('S1_Brick'), np.str_('S1_Dado_Maroon'), np.str_('S1_PlasterOld_Coral')] -> [np.str_('S1_Dado_Maroon'), np.str_('S1_PlasterOld_Coral')]
+CHK_OK

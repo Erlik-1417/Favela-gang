@@ -95,3 +95,93 @@ The limits in 2 to 6, 8, and 9 are the director's assumptions. If one cannot be 
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–10 with commands and numbers, every check that did not run, what differs from the pictures, and a short **Play Mode checklist in Turkish** with the exact folder for Unity Hub, the scene, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. Keep the Unity copy until the Owner has walked it.
+
+
+---
+
+## Delivery Report (implementation session, 2026-12-27)
+
+**Task ID:** A-SCENE1-LANE-02
+**Developer role:** Developer A, implementation
+**Branch and workspace:** `env/a-scene1-lane-02` from `546ff9b`, worktree `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-lane-02`. Unity copy `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-lane-02\FavelaURPTest`. Nothing is committed.
+
+**Result:** both stairs go from wall to wall and are worn and broken in their shape. `S1_D1` is coral upstairs, and the back building `S5A_B02` is grey render. Criteria 1 to 4 and 7 to 10 are met. Two are not fully met by the letter: two small wrong-facing hits in an old, unchanged part (5), and changed picture points in a slit between two houses (6).
+
+### Output assets
+
+- New meshes `S1_Stair1`, `S1_Stair2`, each with `_Grass` and `_Walk` (collider only)
+- New materials `M_S1_Stair`, `M_S1_StairBroken`, `M_S1_Render_Rain`, copied back with their `.meta` files
+- Test scene, only in the Unity copy: `Assets/Scene1Production/Scene1_LaneLow_R2.unity`, both reflection probes baked again
+
+### Modified files (copied from A-SCENE1-LANE-01)
+
+`src/favela_res/worn_lane.py`, `src/build_scene1_corner_r1.py`, `src/build_scene1_lane_low_r1.py`, and what they write: both `.blend` and `.report.json` files, both FBX and JSON files, `T_S1_Lane_*`, `T_S1_LaneLow_*`, the two ground height maps, and `T_S1_Wedge_BaseSmooth` (3 pixels, 1 of 255). The two `.fbx.meta` files gained the entries for the stair materials.
+
+### Visual evidence
+
+`captures/contact_sheet.jpg` (left: approved picture or last delivery, right: new) and `houses`, `stair1`, `stair2`, `stair2_near`, `low_start`, `low_lane`, `low_back`, `low_end`, `stair`, `steps_1_child`. I opened every picture.
+
+### Validation results
+
+Scripts are in `scripts/`, results in `data/`. Automated checks only; no keyboard-and-mouse Play Mode.
+
+| # | Result | Numbers | Command, result file |
+| --- | --- | --- | --- |
+| 1 | Pass | Second run of both generators: 39 and 34 mesh objects equal in points, faces, normals, colours, map coordinates and materials; 14 images byte-equal. Meshes were compared in the `.blend` files | `check_repeat.py`, `check_repeat.txt` |
+| 2 | Pass | Walking risers 14.8–15.6 cm (first stair) and 16.2–17.4 cm (second), first ones included. Walking tops at most 0.5 mm off the data, visible surface at most 5.5 mm | `check_stairs.py`, `check_stairs.txt` |
+| 3 | Pass | 5 cm grid: no hole, no other ground, one walking surface. Largest gap to a wall 2 mm and 8 mm. Edge at x = 22.0: 0.60 cm walking, 1.04 cm visible. Ground in front of the second stair 2.489–2.500, at the door sill of `S1_E1` at most 2.395 | same |
+| 4 | Pass | Visible minus walking outside broken places −1.50 to +0.77 cm, inside at most +0.45 cm | same |
+| 5 | **2 old hits left** | 0 coplanar pairs. 458 eye points, 1,374,000 rays: 0 wrong-facing hits on the stairs, 2 on `S1_E1_Openings`. Those two were already in the A-SCENE1-LANE-01 report and the mesh is unchanged | `check_geometry.sh`, `check_facing.txt`, `check_overlap.txt`, `check_match.txt` |
+| 6 | **Pass except one place** | 90 material and 6 shader files byte-equal; all other meshes equal; visible ground farther than 0.8 m from the stairs differs by at most 0.03 mm. `T_S1_LaneLow_BaseSmooth` and `_Normal` have 2,822 and 2,535 changed pixels farther away, up to 5.07 m. All lie in the 10 cm slit between `NEW_W2` and `S1_C4` (y 31.0–31.1), more than 2 m in from the lane, where the old painted risers ran under the houses | `check_rest.sh`, `check_rest_*.txt` |
+| 7 | Pass | Build exit 0, 0 compile and shader errors, no renderer without a material, 0 Console errors. Presets 1 and 2: home to lot and back; 24 of 24 stair walks (both stairs, up and down, left, middle, right) arrived, longest stop 0.22 s. Flood fill, both street states: 0 cells leave the map | `run_unity.sh build`, `net`, `play aa,walk,stoop,walls,wedge,low,stairs`; `build_report.txt`, `play_*.txt`, `safety_net.txt` |
+| 8 | Pass | Both stairs with crumbs and grass 47,122 triangles. `Textures/Scene1` images 21.9 MB. Evidence 6.8 MB | generator reports, `du` |
+| 9 | Pass | Medians, round 1 / round 2, new against `Scene1_LaneLow_R1`: `low_start` 6.09 / 6.12 against 5.85 / 5.82 ms, `low_lane` 5.84 / 5.87 against 5.76 / 5.74, `low_back` 5.53 / 5.54 against 5.48 / 5.49, `stair` 4.91 / 4.90 against 6.03 / 4.81. Largest growth 0.30 ms. The 6.03 is an outlier of the old scene | `frame_time.sh`, `frame_time.txt` |
+| 10 | Pass | Main clone, the A-SCENE1-LANE-01 worktree and the assets of its Unity copy unchanged; here only the files listed above changed. `git status` shows only writable paths and the files copied from the last delivery | `hashes.sh after`, `file_hashes_after.txt` |
+| 11 | Open | Owner only | |
+
+`tools/test_favela_res_families.py`: exit 0, report file restored. `tools/check_setup.ps1 -Role A`: 0 failures, 0 warnings (run at the start).
+
+**How the checks were set up**
+
+- Criterion 6 counts ground more than 2 mm inside a house plan as hidden and lists it apart. Largest height difference there: 24 mm. Heights are compared with a tolerance of 0.5 mm.
+- Points within 1.2 cm of a step's front edge are left out of criterion 4, because visible and walking edge are never on exactly the same line (171 and 306 points).
+- The lower-lane check of the build does not count the stair colliders as a second walking surface at the 1 cm strip where the ground tucks under the stair. `check_stairs.py` tests the stairs themselves.
+
+### What differs from the approved pictures
+
+- The light in the game is warmer and darker, so the stairs look browner than the grey ones in the pictures.
+- The broken places are in the same style but not the same positions, and fewer small crumbs are visible. A few larger breaks still show soft folds.
+- Broken plaster on `S1_D1` is at other positions, because the approved shared images make it. `NEW_W1` has much more fallen plaster and is more yellow-green than in the picture, and `S1_A1` is a stronger blue; both are unchanged houses.
+- `S1_D0` stays raw brick, as ordered.
+
+### Unperformed checks
+
+- Manual Play Mode, and flicker while moving: a still picture cannot show it.
+- No standalone player build and no other graphics card. Frame times come from the Editor.
+- The repository's own Unity project was not opened.
+
+### Known limitations
+
+- The window runs of Unity sometimes end with exit code 139 after the test has reported `S1TEST_OK`, as in the last delivery. One known Editor search exception at startup is not counted.
+- The player walks on straight steps, so a foot can stand up to 13.5 cm above the bottom of a deep break.
+
+### Approval requirements
+
+The Owner's Play Mode (criterion 11), and acceptance of the two notes at criteria 5 and 6. Commit, push, PR and merge need separate approval.
+
+### Play Mode kontrol listesi (Türkçe)
+
+1. Unity Hub → **Add → Add project from disk** → `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-lane-02\FavelaURPTest`
+2. Şu sahneyi aç: `Assets/Scene1Production/Scene1_LaneLow_R2.unity`. Sonra **Play**'e bas.
+3. Tuşlar: `1`, `2`, `3` oyuncu ayarı · `G` arsa kapısını aç/kapat · `K` evin yanındaki yolun iki hali · `R` başa dön.
+
+Bakılacaklar:
+
+- [ ] İki merdiven de duvardan duvara uzanıyor mu? Kenarda boşluk görüyor musun?
+- [ ] Basamaklar yeterince eski ve kırık mı? Yakından bak: kırıklar taş gibi mi duruyor?
+- [ ] İki merdiveni solda, ortada ve sağda in çık. Takıldığın bir yer var mı?
+- [ ] Merdivenlerin başında ve dibinde zemin düzgün birleşiyor mu?
+- [ ] Yürürken basamak kenarlarında, çatlaklarda veya otlarda titreme var mı?
+- [ ] Merdivenler kuru ve mat mı?
+- [ ] `S1_D1` evinin mercan üst katı ve arkadaki gri bina sana uygun mu? Tuğla şimdi yeterince az mı?
+- [ ] `G` ile kapıyı aç, arsaya geç ve geri dön.
