@@ -1,0 +1,8 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+Game view found: (x:394.00, y:79.00, width:1385.00, height:599.00), docked True
+PASS Game view 1280x720, open Game views 1, camera 1280x720, aspect 1.778
+door_of_the_slanted_house_from_the_spot: player (9.90,39.00,4.61), camera (9.90, 39.00, 5.61)
+PASS capture door_of_the_slanted_house_from_the_spot_eye1m: Game view 1280x720, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+door_of_the_slanted_house_from_the_stair: player (10.90,38.00,4.50), camera (10.90, 38.00, 5.50)
+PASS capture door_of_the_slanted_house_from_the_stair_eye1m: Game view 1280x720, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS Console errors during this part: 0

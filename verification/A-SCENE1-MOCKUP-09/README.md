@@ -89,3 +89,81 @@ On the geometry dump of the eighth mockup, not in Unity: [check_r10.py](../A-SCE
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–8 with commands and numbers, every check that did not run, anything added beyond this brief, and a short **Play Mode checklist in Turkish** with the exact folder to add in Unity Hub, the scene to open, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. The Unity copy must stay in place until the Owner has walked it.
+
+---
+
+## Implementation Report (2026-12-25)
+
+### Checkpoint
+
+- **Task ID:** `A-SCENE1-MOCKUP-09`
+- **Developer role:** Developer A, implementation session (terminal Claude Code)
+- **Branch and workspace:** `env/a-scene1-mockup-09` in `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-mockup-09`, base commit `0099501`. Nothing is committed.
+- **Modified files:** this `README.md` (report appended). New files only in `scripts/`, `data/`, and `captures/`.
+- **Output assets:** `Assets/Scene1Mockup/Scene1_Mockup_R9.unity` in `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-09\FavelaURPTest`, outside Git
+- **Visual evidence paths:** `captures/door_of_the_slanted_house_from_the_spot_eye1m.jpg`, `captures/door_of_the_slanted_house_from_the_stair_eye1m.jpg`
+- **Validation results:** criteria 1–8 pass by script on the final scene. Criterion 9 is the Owner's; see finding 1 first.
+- **Unperformed checks:** listed below
+- **Known limitations:** listed under findings
+- **Approval requirements:** the Owner's Play Mode (criterion 9). Commit, push, PR, merge, and any deletion need the Owner's approval.
+
+### Commands
+
+From `scripts/`, in Git Bash:
+
+```sh
+sh hashes.sh before
+sh run_unity.sh build     # exit 0, 0 compile errors
+sh all_checks.sh          # house, same, net, play, window: every part exit 0
+sh hashes.sh after        # PASS hashes identical
+```
+
+### Results
+
+| # | Result | Numbers |
+| --- | --- | --- |
+| 1 | PASS | Build exit 0, 0 compile errors, 0 Console errors in both Play Mode runs. The known `UnityEditor.Search` startup exception occurred once per run and is not counted |
+| 2 | PASS | Seven groups: triangle counts equal to the file (1004, 2808, 168, 1676, 144, 72, 12), largest bounds difference 0.0000 m. The six old objects are inactive, so they neither render nor collide |
+| 3 | PASS | 956 objects compared with the dump of the eighth mockup, every triangle, material, and collider: only the six hidden objects differ, largest vertex difference elsewhere 0.000000 m. Only the seven groups are new |
+| 4 | PASS | Presets 1 and 2 arrive at the door (feet z 4.96 and 4.94, sill 4.94) and return to the spot. Longest time without progress 0.15 s. 0 frames inside a collider. Pushing against the door for 1 s, the body center stays 0.168 m (radius 0.18) and 0.288 m (radius 0.30) in front of the door line of the layout file |
+| 5 | PASS | 74.0 m out, 73.8 m back, 0 father texts, 0 net corrections |
+| 6 | PASS | Preset 1: 0 cells leave the map in both states |
+| 7 | PASS | Read back in Play Mode: MSAA 4, SMAA High on the only active camera. It uses `FavelaURP_Renderer_StageB1`; `ScreenSpaceAmbientOcclusion` is inactive in the asset and in the live renderer |
+| 8 | PASS | 685 files each in this worktree and in the main clone, hashes identical before and after. `git status` in the worktree shows only this task folder |
+| 9 | Not run | Owner only |
+
+### Checks that did not run
+
+- Manual keyboard and mouse, and flicker in motion.
+- The other checks of the eighth mockup, as the brief says: gates, father's call, random running, holes in the ground, street heights, the short cut walk.
+
+### Findings
+
+1. **The moved door can hardly be seen in the scene.** The wall of `S5B_C02` lies in shade, and door and wall have the same grey. Without the corner shading there is no edge left around the door. In both captures the stoop, the window bars, and the meter box can be made out, but the door leaf cannot. A copy of the first capture with strong contrast shows the door frame above the stoop, and the bounds match the data, so the mesh is there. The untouched annex beside it is just as dark, so this is not a fault of the new meshes. Nothing was changed, because the brief excludes colors, light, and other settings.
+2. **Some thin lines still look dashed in the still pictures**, for example the top bars of the window. SSAO was therefore not the only cause of broken lines. Whether they flicker in motion was not tested.
+
+### Open question
+
+- Should the door get its own flat color in the mockup, as the dark door cards of the new houses have, so that the Owner can judge its place?
+
+### Added beyond the brief, and side effects
+
+- The flood fill also ran for preset 2, because the safety net in the scene is built from both presets. Also 0 cells leave the map.
+- The house is swapped after all other geometry is built, so closures and cards that measure walls stay as in the eighth mockup.
+- The capture run changed Unity's saved window layout again. It was backed up before and restored afterwards; the hash equals the backup. The Owner's open Unity (eighth mockup) was not touched. Unity may write this file again when it closes.
+
+### Play Mode kontrol listesi (Owner)
+
+1. Unity Hub'da **Add > Add project from disk** ile şu klasörü ekle: `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-09\FavelaURPTest`
+2. Unity 6000.3.12f1 ile aç. Project penceresinden `Assets/Scene1Mockup/Scene1_Mockup_R9.unity` sahnesini aç ve Play'e bas.
+3. Tuşlar: `WASD` yürü, fare ile bak, `Shift` koş, `1` çocuk, `2` yetişkin, `3` göz kontrolü, `G` geçidin kapısı, `K` yol çalışması / bitmiş sokak, `R` baştan başla, `Esc` fareyi bırak.
+
+- [ ] İkinci sarı noktada dur, eğik eve bak: basamakların üstündeki kapıyı seçebiliyor musun? Kapı duvarla aynı gri ve gölgede, zor görünüyor.
+- [ ] Kapının yeni yeri doğru mu? Merdivenden gelirken de bak.
+- [ ] Basamaklardan kapıya çık ve geri in, hem `1` hem `2` ile. Takılma var mı?
+- [ ] Köşedeki dar pencere doğru duruyor mu?
+- [ ] Terasta ve yolda yürürken kamerayı yavaşça çevir: demirler ve ince çizgiler titriyor mu?
+- [ ] Köşe gölgeleri olmadan görüntü fazla düz mü?
+- [ ] Evden arsaya kadar bir kez yürü.
+
+**Stopped here, as the brief says.** No commit, push, PR, or merge. No worktree, branch, or Unity copy was deleted. The Unity copy stays in place.

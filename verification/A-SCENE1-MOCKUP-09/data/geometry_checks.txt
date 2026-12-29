@@ -1,0 +1,18 @@
+2 groups in the file: 7, the seven of the layout file PASS
+2 S5B_C02_Walls: 1004 triangles, file 1004, largest bounds difference 0.0000 m, active True, collider MeshCollider PASS
+2 S5B_C02_Openings: 2808 triangles, file 2808, largest bounds difference 0.0000 m, active True, collider MeshCollider PASS
+2 S5B_C02_Roof: 168 triangles, file 168, largest bounds difference 0.0000 m, active True, collider MeshCollider PASS
+2 S5B_C02_Details: 1676 triangles, file 1676, largest bounds difference 0.0000 m, active True, collider MeshCollider PASS
+2 S5B_C02_Structure: 144 triangles, file 144, largest bounds difference 0.0000 m, active True, collider MeshCollider PASS
+2 S5C_Edge_C02_Structure: 72 triangles, file 72, largest bounds difference 0.0000 m, active True, collider MeshCollider PASS
+2 S1_Joint_E3_C02: 12 triangles, file 12, largest bounds difference 0.0000 m, active True, collider MeshCollider PASS
+2 old CompositionV2_IntegratedR7StageAFinal/S5B_C02_Details: active False PASS
+2 old CompositionV2_IntegratedR7StageAFinal/S5B_C02_Openings: active False PASS
+2 old CompositionV2_IntegratedR7StageAFinal/S5B_C02_Roof: active False PASS
+2 old CompositionV2_IntegratedR7StageAFinal/S5B_C02_Structure: active False PASS
+2 old CompositionV2_IntegratedR7StageAFinal/S5B_C02_Walls: active False PASS
+2 old CompositionV2_IntegratedR7StageAFinal/S5C_Edge_C02_Structure: active False PASS
+2 old objects found: 6 of 6 PASS
+3 956 objects compared by path: active state, components, collider, materials, position, every triangle. Largest vertex difference 0.000000 m PASS
+3 only in one of the two scenes, besides the seven groups: [set(), set()] PASS
+3 differing objects: 6, the six hidden ones: True PASS
