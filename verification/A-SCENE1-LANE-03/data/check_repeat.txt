@@ -1,0 +1,22 @@
+CHK PASS 1 39 mesh objects, 117970 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+CHK PASS 1 34 mesh objects, 103720 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+CHK PASS 1 T_S1_BreakCells.png: byte-equal in both runs
+CHK PASS 1 T_S1_BreakNoise.png: byte-equal in both runs
+CHK PASS 1 T_S1_ConcreteDetail_Grain.png: byte-equal in both runs
+CHK PASS 1 T_S1_ConcreteDetail_Normal.png: byte-equal in both runs
+CHK PASS 1 T_S1_CrackStrip.png: byte-equal in both runs
+CHK PASS 1 T_S1_GroundHeightMap.png: byte-equal in both runs
+CHK PASS 1 T_S1_LaneLow_BaseSmooth.png: byte-equal in both runs
+CHK PASS 1 T_S1_LaneLow_GroundHeightMap.png: byte-equal in both runs
+CHK PASS 1 T_S1_LaneLow_Normal.png: byte-equal in both runs
+CHK PASS 1 T_S1_Lane_BaseSmooth.png: byte-equal in both runs
+CHK PASS 1 T_S1_Lane_Normal.png: byte-equal in both runs
+CHK PASS 1 T_S1_SheetRust_BaseSmooth.png: byte-equal in both runs
+CHK PASS 1 T_S1_Stair1_Base.jpg: byte-equal in both runs
+CHK PASS 1 T_S1_Stair1_Normal.png: byte-equal in both runs
+CHK PASS 1 T_S1_Stair2_Base.jpg: byte-equal in both runs
+CHK PASS 1 T_S1_Stair2_Normal.png: byte-equal in both runs
+CHK PASS 1 T_S1_StairGrain.png: byte-equal in both runs
+CHK PASS 1 T_S1_StairGrain_Normal.png: byte-equal in both runs
+CHK PASS 1 T_S1_Wedge_BaseSmooth.png: byte-equal in both runs
+CHK PASS 1 T_S1_Wedge_Normal.png: byte-equal in both runs

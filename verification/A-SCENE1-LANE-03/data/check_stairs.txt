@@ -1,0 +1,16 @@
+CHK PASS 2 S1_Stair1 walking surface: 199 places, risers 14.8 to 15.6 cm (first riser 14.8 to 15.6), tops off the data at most 0.4 mm, risers off the data at most 0.0 mm; lowest (0.1478169560432434, 1, np.float64(2.46), 'S1_LaneLow_Walk'), highest (0.1559281349182129, 1, np.float64(1.06), 'S1_LaneLow_Walk')
+CHK PASS 2 S1_Stair1 visible: 348 places on risers off the data at most 4.9 mm, 348 on treads at most 5.1 mm; 228 places in broken places or at cracks left out
+CHK PASS 3 S1_Stair1: 3429 grid points, 62 row ends at a wall, 52 open; no hole, no other ground below, one walking surface everywhere
+CHK PASS 3 S1_Stair1: largest gap to a wall 2 mm (t, side (np.float64(2.01), 1)), over 10 mm at 0 of 62 row ends
+CHK PASS 4 S1_Stair1: outside broken places 2081 points, visible minus walking -1.50 to 0.72 cm; in broken places 1177 points, -13.23 to 0.45 cm; 171 points within 1.2 cm of a front edge left out; extremes (-0.01499032974243164, np.float64(20.86), np.float64(17.76)) (0.00449332594871521, np.float64(21.36), np.float64(15.81))
+CHK PASS 2 S1_Stair2 walking surface: 329 places, risers 16.2 to 17.4 cm (first riser 16.2 to 17.4), tops off the data at most 0.5 mm, risers off the data at most 0.1 mm; lowest (0.162256121635437, 1, np.float64(2.26), 'S1_Lane_Walk'), highest (0.1737837791442871, 1, np.float64(0.06), 'S1_LaneLow_Walk')
+CHK PASS 2 S1_Stair2 visible: 650 places on risers off the data at most 5.3 mm, 650 on treads at most 5.5 mm; 331 places in broken places or at cracks left out
+CHK PASS 3 S1_Stair2: 5166 grid points, 129 row ends at a wall, 41 open; no hole, no other ground below, one walking surface everywhere
+CHK PASS 3 S1_Stair2: largest gap to a wall 8 mm (t, side (np.float64(3.31), -1)), over 10 mm at 0 of 129 row ends
+CHK PASS 4 S1_Stair2: outside broken places 3123 points, visible minus walking -0.90 to 0.77 cm; in broken places 1737 points, -13.51 to 0.44 cm; 306 points within 1.2 cm of a front edge left out; extremes (-0.009000003337860107, np.float64(14.43), np.float64(32.97)) (0.004448980093002319, np.float64(14.75), np.float64(34.97))
+CHK PASS 3 x = 22.0, walking surface: largest step 0.60 cm at y 17.4
+CHK PASS 3 x = 22.0, visible surface: largest step 1.04 cm at y 15.92
+CHK PASS 3 ground in front of the first stair: 1.349 to 1.358 (1.35 wanted)
+CHK PASS 4 ground in front of the second stair: 2.489 to 2.500 (2.50 wanted)
+CHK PASS 4 ground at the door sill of S1_E1: 2.311 to 2.395, at most 2.40 wanted
+CHK_OK

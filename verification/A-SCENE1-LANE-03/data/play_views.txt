@@ -1,0 +1,11 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+Game view found: (x:60.00, y:60.00, width:1440.00, height:831.00), docked False
+PASS Game view 1440x810, open Game views 1, camera 1440x810, aspect 1.778
+PASS capture stair: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture low_lane: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture steps_1_child: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture stair1: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture stair2_near: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture close: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture corner: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS Console errors during this part: 0

@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_S1_PlasterOld_Coral
+  m_Shader: {fileID: 4800000, guid: eb6260615d620234398552fe2a7a5467, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _WALL_ALIGNED
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 3fa3aefbaa4bb1745a0f23edbdd403f9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BreakCells:
+        m_Texture: {fileID: 2800000, guid: 2970ea91fe16af74689e0a67e8fced9c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BreakNoise:
+        m_Texture: {fileID: 2800000, guid: c8ebe1e3dc961d444b9f85cc3085dc6d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 81a491e9900bd83499d64d39bd26c37b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GroundHeightMap:
+        m_Texture: {fileID: 2800000, guid: e9bdef4dd3098f548aab288bc4cdd864, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PeelBrickMap:
+        m_Texture: {fileID: 2800000, guid: e3b47d478c185f54db9ea8efcbbb3ed7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PeelBrickNormal:
+        m_Texture: {fileID: 2800000, guid: cf95799f7464ffa46853c6e9a6b4fc68, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RoughMap:
+        m_Texture: {fileID: 2800000, guid: 48ffd931485046149865d2c19b82726b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BumpScale: 1.2
+    - _CementTileScale: 1.1
+    - _Cull: 2
+    - _DampHeight: 0.5
+    - _DampStrength: 0.4
+    - _MacroRoughnessVariation: 0.08
+    - _MacroScale: 0.18
+    - _MacroVariationStrength: 0.11
+    - _PeelScale: 1.21
+    - _PeelStrength: 1
+    - _PeelThreshold: 0.67
+    - _Smoothness: 1
+    - _SmoothnessMax: 1
+    - _StreakStrength: 0.62
+    - _SunFade: 0.06
+    - _TopWearStrength: 0.2
+    - _TriplanarSharpness: 8
+    - _WallAligned: 1
+    - _WeatheringStrength: 0.3
+    m_Colors:
+    - _BaseColor: {r: 1.1992564, g: 1.026744, b: 0.9589241, a: 1}
+    - _BreakMaps: {r: 0.1736111, g: 2.7777777, b: 512, a: 1536}
+    - _DampColor: {r: 0.42, g: 0.37, b: 0.3, a: 1}
+    - _GroundBounds: {r: -24.04, g: -39.04, b: 0.062189054, a: 0.035612535}
+    - _GroundHeightRange: {r: -2.6, g: 4.7, b: 0, a: 0}
+    - _MoldColor: {r: 0.33, g: 0.36, b: 0.27, a: 1}
+    - _PeelBand: {r: 2.15, g: 0.755, b: 0.22, a: 0}
+    - _PeelBrickTile: {r: 0.81967, g: 0.81301, b: 0, a: 0}
+    - _PeelChips: {r: 0.045, g: 0.016, b: 0, a: 0}
+    - _PeelDepth: {r: 0.004, g: 0.009, b: 0, a: 0}
+    - _PeelMortarColor: {r: 0.8912309, g: 1.0024667, b: 1.0415738, a: 1}
+    - _StreakColor: {r: 0.5, g: 0.45, b: 0.4, a: 1}
+    - _StreakScale: {r: 1.6, g: 0.22, b: 0, a: 0}
+    - _TileOffset: {r: 0.37, g: 0.21, b: 0, a: 0}
+    - _TileScale: {r: 0.5, g: 0.5, b: 0, a: 0}
+    - _TopTileScale: {r: 0.5, g: 0.5, b: 0, a: 0}
+    - _TopWearColor: {r: 0.8, g: 0.76, b: 0.68, a: 1}
+    - _WeatheringColor: {r: 0.7, g: 0.62, b: 0.52, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

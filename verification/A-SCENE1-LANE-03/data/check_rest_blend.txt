@@ -1,0 +1,3 @@
+CHK PASS 2 corner: 39 mesh objects, 117970 points; different: {'S1_Stair2': ['slots', 'uv', 'materials']}; S1_Stair2: 16476 points, corners, faces and normals equal, S1_Stair2_Walk: 156 points equal in everything
+CHK PASS 2 lane_low: 34 mesh objects, 103720 points; different: {'S1_Stair1': ['slots', 'uv', 'materials']}; S1_Stair1: 11441 points, corners, faces and normals equal, S1_Stair1_Walk: 416 points equal in everything
+CHK_OK

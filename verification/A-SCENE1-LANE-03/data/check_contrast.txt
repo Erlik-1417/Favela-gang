@@ -1,0 +1,4 @@
+CHK      3 old close.jpg contrast [0.1957, 0.1483, 0.1518, 0.1458] mean brightness [0.0408, 0.0552, 0.0536, 0.0263]
+CHK PASS 3 close.jpg contrast [0.4255, 0.2698, 0.3285, 0.3083] mean brightness [0.0528, 0.0719, 0.0774, 0.0333] ratio [2.17, 1.82, 2.16, 2.11] average 2.07, at least 1.6 wanted
+CHK PASS 3 approved_close.jpg contrast [0.3035, 0.2794, 0.2332, 0.2846] mean brightness [0.1344, 0.1279, 0.1525, 0.0898] ratio [1.55, 1.88, 1.54, 1.95] average 1.73, at least 1.6 wanted
+CHK_OK

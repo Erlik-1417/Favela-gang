@@ -1,0 +1,6 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+active cameras: Main Camera; pipeline asset FavelaURP; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High; allowMSAA True, post-processing True
+PASS anti-aliasing on the active camera
+renderer of the camera: UniversalRenderer, index 1, data FavelaURP_Renderer_StageB1; its features: ScreenSpaceAmbientOcclusion active True
+PASS ambient occlusion: 2 feature objects ScreenSpaceAmbientOcclusion found (renderer data and live renderer), active 2; AOMethod InterleavedGradient, Falloff 10; AOMethod InterleavedGradient, Falloff 10
+PASS Console errors during this part: 0

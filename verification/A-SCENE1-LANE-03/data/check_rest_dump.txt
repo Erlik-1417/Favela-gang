@@ -1,0 +1,8 @@
+CHK PASS 2 scene: 1049 object paths before, 1051 now; gone ['S1_Stair1_Shadow', 'S1_Stair2_Shadow']; new ['S1_Patch_1_DentFill', 'TERRAIN_District_Zones_DentEdge', 'TERRAIN_District_Zones_DentFill', 'TERRAIN_District_Zones_Stair1Edge_DentEdge']
+CHK PASS 2 changed objects: ['TERRAIN_District_Zones', 'S1_Stair2', 'S1_Stair1', 'S1_Patch_1', 'TERRAIN_District_Zones_Stair1Edge']
+CHK PASS 2 S1_Stair1: 17298 triangles, all points of each, renderer and collider equal (in any order), materials 13814:M_S1_Stair;3484:M_S1_StairBroken; -> 17298:M_S1_Stair1;
+CHK PASS 2 S1_Stair1_Walk: 172 triangles, all points of each, renderer and collider equal (in any order), materials 172:-; -> 172:-;
+CHK PASS 2 S1_Stair2: 26278 triangles, all points of each, renderer and collider equal (in any order), materials 20950:M_S1_Stair;5328:M_S1_StairBroken; -> 26278:M_S1_Stair2;
+CHK PASS 2 S1_Stair2_Walk: 78 triangles, all points of each, renderer and collider equal (in any order), materials 78:-; -> 78:-;
+CHK PASS 2 ground outside x 20.7 to 21.6, y 15.2 to 15.7: 118616 different corner points, lost 0 [], added on the border of the cut 4 [(20.549999237060547, 15.199999809265137, 2.180299997329712), (20.600000381469727, 15.199999809265137, 2.2037999629974365), (21.649999618530273, 15.199999809265137, 2.418299913406372), (21.75, 15.199999809265137, 2.418600082397461)] (heights there: check_dent.py)
+CHK_OK

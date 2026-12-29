@@ -1,0 +1,21 @@
+CHK PASS 4 visible: 1848 grid points, without ground 0, on top {'S1_Patch_1_DentFill': 1035, 'S1_Patch_1': 488, 'S1_Stair1': 325}
+CHK PASS 4 visible: along y = 15.65 from x 21.15 to 22.0 +0.67 to +0.90 cm against the landing (2.436), -2.0 to +1.5 allowed; before -16.3
+CHK PASS 4 visible: ramp from 2.326 at x 20.90 to 2.443 at x 21.15, off a straight line at most 2.3 mm, always rising
+CHK PASS 4 visible: largest rise between neighbouring points 15.5 cm (18 allowed), on the ground south of the stair 2.2 cm
+CHK PASS 4 visible: from the edge to the south, x 20.90 to 21.6, largest bend over 4 cm 0.6 mm
+CHK PASS 4 visible: widest slit between ground and stair along y = 15.65, x 20.3 to 22.0: 0 mm 
+CHK PASS 4 visible: 12936 points outside the area, largest change 0.000 mm
+CHK PASS 5 visible: largest step over the open edges of the filled piece, 0.5 mm on both sides: 0.59 mm at (20.7, np.float64(15.632))
+CHK PASS 4 walking: 1848 grid points, without ground 0, on top {'TERRAIN_District_Zones_DentFill': 1035, 'TERRAIN_District_Zones_DentEdge': 160, 'TERRAIN_District_Zones': 260, 'TERRAIN_District_Zones_Stair1Edge_DentEdge': 24, 'TERRAIN_District_Zones_Stair1Edge': 44, 'S1_Stair1_Walk': 325}
+CHK PASS 4 walking: along y = 15.65 from x 21.15 to 22.0 -0.84 to -0.60 cm against the landing (2.436), -2.0 to +1.5 allowed; before -19.8
+CHK PASS 4 walking: ramp from 2.311 at x 20.90 to 2.428 at x 21.15, off a straight line at most 2.3 mm, always rising
+CHK PASS 4 walking: largest rise between neighbouring points 15.5 cm (18 allowed), on the ground south of the stair 2.6 cm
+CHK PASS 4 walking: from the edge to the south, x 20.90 to 21.6, largest bend over 4 cm 0.5 mm
+CHK PASS 4 walking: widest slit between ground and stair along y = 15.65, x 20.3 to 22.0: 0 mm 
+CHK PASS 4 walking: 12936 points outside the area, largest change 0.000 mm
+CHK PASS 5 walking: largest step over the open edges of the filled piece, 0.5 mm on both sides: 0.62 mm at (20.7, np.float64(15.632))
+CHK PASS 4 visible minus walking on the filled piece 1.48 to 3.80 cm, before 0.00 to 7.72
+CHK PASS 5 overlapping coplanar pairs (within 1 mm, same side) on the changed ground: 0 {}; 4538 triangles tested against 4850
+CHK PASS 5 wrong-facing triangles 0 of 4538
+CHK PASS 5 48167 rays from eye height that meet the filled ground, on a back face 0 []
+CHK_OK
