@@ -1,0 +1,13 @@
+PASS preset 1, lower lane, west wall, up, 42 points: arrived at (13.36,31.55,2.38), 20.4 m, 20.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 1, lower lane, west wall, down: arrived at (18.73,16.70,1.37), 20.4 m, 20.5 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 1, lower lane, east wall, up, 43 points: arrived at (16.40,33.52,2.52), 17.7 m, 17.8 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.035 m, limiter corrections 0
+PASS preset 1, lower lane, east wall, down: arrived at (18.73,18.70,1.39), 17.7 m, 17.8 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.022 m, limiter corrections 0
+PASS preset 1, through gate d (open True): arrived at (25.23,37.91,3.22), 14.5 m, 14.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 1, back through gate d: arrived at (15.40,30.56,2.18), 14.4 m, 14.5 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 2, lower lane, west wall, up, 42 points: arrived at (13.45,31.56,2.39), 20.2 m, 12.8 s, longest without progress 0.18 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+PASS preset 2, lower lane, west wall, down: arrived at (18.74,16.80,1.37), 20.3 m, 13.0 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+PASS preset 2, lower lane, east wall, up, 43 points: arrived at (16.30,33.53,2.52), 17.7 m, 11.2 s, longest without progress 0.05 s, largest frame move above speed 0.000 m, largest frame height change 0.076 m, limiter corrections 0
+PASS preset 2, lower lane, east wall, down: arrived at (18.73,18.60,1.37), 17.8 m, 11.3 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS preset 2, through gate d (open True): arrived at (25.25,37.91,3.22), 14.5 m, 9.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.006 m, limiter corrections 0
+PASS preset 2, back through gate d: arrived at (15.40,30.58,2.19), 14.6 m, 9.2 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.006 m, limiter corrections 0
+PASS Console errors during this part: 0

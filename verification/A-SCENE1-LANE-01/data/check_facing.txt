@@ -1,0 +1,3 @@
+CHK FAIL 398 eye points, 1194000 rays: 0 back faces of S5B_C02 as supplied in the OBJ; rays that slipped along an edge {}; wrong-facing first hits on new parts 3 {'NEW:S1_E1_Openings': 2, 'NEW:S1_Lane': 1} {'NEW:S1_E1_Openings': [((13.2, 30.6, 3.2), (12.83, 31.45, 3.86)), ((13.2, 31.2, 3.26), (12.88, 31.65, 3.85))], 'NEW:S1_Lane': [((15.6, 32.4, 3.31), (13.03, 36.55, 4.25))]}
+CHK PASS rays that get into a new house or past a joint piece (more than 0.45 m deeper than in the ninth mockup): 0 {}
+CHK_FAIL

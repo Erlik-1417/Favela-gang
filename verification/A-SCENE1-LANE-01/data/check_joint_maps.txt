@@ -1,0 +1,48 @@
+CHK PASS 5 Materials/Scene1/: 56 files of the corner, not byte-equal: []; new here: 0
+CHK PASS 5 Textures/Scene1/: 28 files of the corner, not byte-equal: ['T_S1_Lane_BaseSmooth.png', 'T_S1_Lane_Normal.png']; new here: 3
+CHK PASS 5 Shaders/: 6 files of the corner, not byte-equal: []; new here: 0
+CHK PASS 5 Models/Scene1CornerR1/: 4 files of the corner, not byte-equal: ['favela_scene1_corner_r1.fbx']; new here: 0
+CHK PASS 5 T_S1_Lane_BaseSmooth: 3.03 % of the pixels changed, 0 outside the allowed zones; farthest 1.042 m from the shared edges, 0.413 m from the two corrected crack ends
+CHK PASS 5 T_S1_Lane_Normal: 2.61 % of the pixels changed, 0 outside the allowed zones; farthest 1.110 m from the shared edges, 0.458 m from the two corrected crack ends
+CHK PASS 6 smoothness of T_S1_LaneLow_BaseSmooth: highest 128 of 255, 1340 x 4240
+CHK FAIL 4 average colour of 0.5 m squares on both sides of the shared edges, 36 pairs, largest difference of a channel 11.6 of 255
+CHK      y 32.4, x 13.10: [151.8 152.3 140.3] [156.2 157.2 145.3] difference 5.0
+CHK      y 32.4, x 13.20: [155.  155.7 143.7] [158.5 159.8 148.2] difference 4.5
+CHK      y 32.4, x 13.30: [156.7 157.6 145.6] [157.3 158.9 147.4] difference 1.8
+CHK      y 32.4, x 13.40: [157.3 158.3 146.3] [155.8 157.3 146. ] difference 1.5
+CHK      y 32.4, x 13.50: [158.1 159.  147. ] [155.1 156.6 145.3] difference 2.9
+CHK      y 32.4, x 13.60: [158.2 159.2 147.1] [155.3 156.7 145.3] difference 2.9
+CHK      y 32.4, x 13.70: [159.  160.  147.9] [157.4 158.7 147.1] difference 1.6
+CHK      y 32.4, x 13.80: [159.9 160.9 148.8] [159.8 161.1 149.2] difference 0.4
+CHK      y 32.4, x 13.90: [160.5 161.4 149.3] [161.5 162.7 150.7] difference 1.4
+CHK      y 32.4, x 14.00: [159.7 160.7 148.5] [162.2 163.5 151.5] difference 2.9
+CHK      y 32.4, x 14.10: [159.1 160.1 148. ] [162.3 163.8 151.8] difference 3.8
+CHK      y 32.4, x 14.20: [157.9 158.9 146.9] [162.1 163.6 151.7] difference 4.9
+CHK      y 32.4, x 14.30: [156.5 157.4 145.5] [160.6 162.2 150.5] difference 5.0
+CHK      y 32.4, x 14.40: [155.7 156.6 144.8] [159.2 160.8 149.3] difference 4.5
+CHK      y 32.4, x 14.50: [155.5 156.4 144.6] [158.  159.6 148.1] difference 3.5
+CHK      y 32.4, x 14.60: [155.9 156.8 144.9] [156.3 157.9 146.5] difference 1.6
+CHK      y 32.4, x 14.70: [156.  156.9 145.1] [154.1 155.6 144.4] difference 1.9
+CHK      y 32.4, x 14.80: [157.5 158.5 146.5] [152.6 154.1 143. ] difference 4.9
+CHK      y 32.4, x 14.90: [158.8 159.7 147.6] [151.1 152.5 141.4] difference 7.7
+CHK      y 32.4, x 15.00: [159.8 160.8 148.6] [148.9 150.1 139.1] difference 11.0
+CHK      y 32.4, x 15.10: [159.1 160.  147.9] [147.4 148.6 137.5] difference 11.6
+CHK      x 15.6, y 32.40: [157.2 158.2 146.2] [147.4 148.6 137.5] difference 9.8
+CHK      x 15.6, y 32.50: [154.8 155.7 143.9] [146.2 147.4 136.4] difference 8.6
+CHK      x 15.6, y 32.60: [153.2 154.2 142.5] [145.2 146.4 135.6] difference 8.0
+CHK      x 15.6, y 32.70: [151.9 152.8 141.2] [145.4 146.7 136. ] difference 6.5
+CHK      x 15.6, y 32.80: [152.2 153.1 141.5] [146.7 148.  137.2] difference 5.5
+CHK      x 15.6, y 32.90: [154.1 155.  143.3] [149.  150.4 139.4] difference 5.1
+CHK      x 15.6, y 33.00: [156.7 157.6 145.7] [152.6 154.1 142.9] difference 4.0
+CHK      x 15.6, y 33.10: [159.  159.9 147.8] [156.3 157.8 146.5] difference 2.7
+CHK      x 15.6, y 33.20: [160.9 161.9 149.6] [158.4 159.9 148.4] difference 2.5
+CHK      x 15.6, y 33.30: [161.6 162.6 150.3] [160.3 161.7 150. ] difference 1.3
+CHK      x 15.6, y 33.40: [161.8 162.9 150.7] [161.4 162.8 150.9] difference 0.4
+CHK      x 15.6, y 33.50: [162.3 163.7 151.7] [161.9 163.2 151.3] difference 0.5
+CHK      x 15.6, y 33.60: [161.4 163.  151.3] [163.4 164.8 152.8] difference 2.0
+CHK      x 15.6, y 33.70: [160.1 161.8 150.4] [167.7 169.5 157.6] difference 7.7
+CHK      x 15.6, y 33.80: [159.7 161.6 150.3] [168.9 171.  159.3] difference 9.4
+CHK      4 neighbouring pixels across y = 32.4 differ by 2.17 on average, two neighbouring rows inside the new map by 4.66
+CHK PASS 8 new images 9,760,811 bytes, all of Textures/Scene1 25,350,032 bytes
+CHK PASS 8 five houses 13,952 triangles, visible lane 40,177, crack strips 3,154
+CHK_FAIL

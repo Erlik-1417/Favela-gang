@@ -1,0 +1,4 @@
+CHK PASS 5 37 mesh objects of the corner, same names; different: ['S1_Lane', 'S1_Lane_Walk']
+CHK PASS 5 S1_Lane: 804 of 20561 points moved, height -0.19 to +1.87 cm, farthest 0.720 m from the shared edges, 0.420 m from the crack ends, 0 outside the zones; some squares are split along the other diagonal; 775 points with a turned normal, 0 of them outside; map coordinates and materials equal: True
+CHK PASS 5 S1_Lane_Walk: 2106 of 35954 points moved, height -0.00 to +1.88 cm, farthest 1.031 m from the shared edges, 0.522 m from the crack ends, 0 outside the zones; some squares are split along the other diagonal; 1508 points with a turned normal, 0 of them outside; map coordinates and materials equal: True
+CHK_OK

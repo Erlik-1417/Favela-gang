@@ -1,0 +1,22 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+Game view found: (x:60.00, y:60.00, width:1440.00, height:831.00), docked False
+PASS Game view 1440x810, open Game views 1, camera 1440x810, aspect 1.778
+PASS capture road: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture stair: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture top: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture lane: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture back: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture over2: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture low_lane: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture low_start: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture low_back: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture low_end: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture low_over: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture joint_south_adult: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture joint_south_child: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture joint_east_adult: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture joint_east_child: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture steps_1_child: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture close_cracks_NEW_W1: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture close_edge_S1_D1: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS Console errors during this part: 0

@@ -1,0 +1,5 @@
+CHK PASS 31 new parts found in the dump, 6 of them cracks
+CHK  pairs of a crack strip and its wall that are more than 2 mm apart at the strip, not counted: 0
+CHK PASS coplanar overlapping pairs with a new part: 0 {} {}; inside or between the existing houses' own parts (as in R10, unchanged): 0
+CHK PASS 3154 triangles of crack strips, distance to the wall behind them 4.00 to 4.00 mm
+CHK_OK

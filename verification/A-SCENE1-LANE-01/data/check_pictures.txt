@@ -1,0 +1,13 @@
+CHK      5 road: average difference 0.01; 0.00 % of the pixels differ by more than 12; on objects this task may change {'S1_Lane': 20}; on others 0.000 % of the picture {}
+CHK PASS 5 road: other objects changed on less than 0.2 % of the picture
+CHK      5 stair: average difference 0.40; 0.00 % of the pixels differ by more than 12; on objects this task may change {}; on others 0.004 % of the picture {'S1_E1_Details': 19, 'S1_E2_Walls': 19, 'S1_E2_Structure': 8, 'S1_E2_Openings': 1}
+CHK PASS 5 stair: other objects changed on less than 0.2 % of the picture
+CHK      5 top: average difference 0.01; 0.00 % of the pixels differ by more than 12; on objects this task may change {}; on others 0.000 % of the picture {}
+CHK PASS 5 top: other objects changed on less than 0.2 % of the picture
+CHK      5 lane: average difference 0.02; 0.00 % of the pixels differ by more than 12; on objects this task may change {'S1_Lane': 28}; on others 0.000 % of the picture {'S1_C3_Openings': 5}
+CHK PASS 5 lane: other objects changed on less than 0.2 % of the picture
+CHK      5 back: average difference 0.09; 0.07 % of the pixels differ by more than 12; on objects this task may change {'S1_A2_Walls': 472, 'S1_A2_Roof': 258, 'S1_Lane': 58}; on others 0.003 % of the picture {'S1_E1_Roof': 14, 'S5A_B02_Walls': 12, 'S1_E3_Walls': 7, 'S1_E1_Walls': 4, 'S1_E3_Openings': 1}
+CHK PASS 5 back: other objects changed on less than 0.2 % of the picture
+CHK      5 over2: average difference 2.09; 3.55 % of the pixels differ by more than 12; on objects this task may change {'S1_A2_Roof': 3562, 'S1_A2_Details': 2320, 'S1_Lane': 1}; on others 0.069 % of the picture {'S1_E1_Roof': 97, 'TERRAIN_District_Zones': 17, 'S1_E2_Details': 1, 'WALL_District_Retaining_Rails': 1, 'S1_E1_Walls': 1}
+CHK PASS 5 over2: other objects changed on less than 0.2 % of the picture
+CHK_OK
