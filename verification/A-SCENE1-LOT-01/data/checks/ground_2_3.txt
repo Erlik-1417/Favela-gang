@@ -1,0 +1,8 @@
+CHK      7 25046 points of a 5 cm grid where a player can stand or look down: {'points': 25046, 'top S1_EarthSlope': 8, 'top S1_LotSteps': 40, 'top S1_LotGround': 24716, 'top S1_Lot_Steps': 282}
+CHK PASS 7 visible minus walking height -1.62 to 1.34 cm over 24716 points, more than 2 cm: 0
+CHK PASS 7 no visible ground: 0 []
+CHK PASS 7 no walking surface: 0 []
+CHK PASS 7 other ground on top: 0 []
+CHK PASS 7 old ground close under it: 0 []
+CHK PASS 7 two walking surfaces: 0 []
+CHK_OK ground

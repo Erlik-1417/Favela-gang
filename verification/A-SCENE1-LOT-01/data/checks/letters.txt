@@ -1,0 +1,11 @@
+CHK PASS 2 text "MERCADINHO": left edge off by -1 mm, foot -20 mm, cap height 0.638 for 0.6; accents wanted [], marks above the letters 19, below True
+CHK PASS 2 text "ARROZ  FEIJÃO": left edge off by 2 mm, foot -6 mm, cap height 0.283 for 0.27; accents wanted ['tilde'], marks above the letters 1, below True
+CHK PASS 2 text "CAFÉ  PÃO": left edge off by -4 mm, foot -3 mm, cap height 0.277 for 0.27; accents wanted ['acute', 'tilde'], marks above the letters 2, below True
+CHK PASS 2 text "GÁS  GELO": left edge off by -1 mm, foot -3 mm, cap height 0.277 for 0.27; accents wanted ['acute'], marks above the letters 1, below False
+CHK PASS 2 text "MERCADINHO": left edge off by -4 mm, foot -20 mm, cap height 0.496 for 0.46; accents wanted [], marks above the letters 23, below True
+CHK PASS 2 text "FIADO": left edge off by -2 mm, foot 2 mm, cap height 0.174 for 0.17; accents wanted [], marks above the letters 0, below True
+CHK PASS 2 text "SÓ AMANHÃ": left edge off by -1 mm, foot -0 mm, cap height 0.146 for 0.125; accents wanted ['acute', 'tilde'], marks above the letters 2, below False
+CHK PASS 2 text "FRETES E": left edge off by -7 mm, foot -8 mm, cap height 0.354 for 0.34; accents wanted [], marks above the letters 19, below False
+CHK PASS 2 text "MUDANÇAS": left edge off by -4 mm, foot -5 mm, cap height 0.351 for 0.34; accents wanted ['cedilla'], marks above the letters 0, below True
+CHK PASS 2 9 painted texts found
+CHK_OK letters

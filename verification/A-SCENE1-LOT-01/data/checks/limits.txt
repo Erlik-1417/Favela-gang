@@ -1,0 +1,4 @@
+CHK PASS 12 triangles that are drawn: houses, closures, goal and crumbs 81277, market with goods 59988, visible ground 59012
+CHK PASS 12 16 new images, 22.00 MB, longest side 2048; all of Textures/Scene1 69.57 MB
+CHK PASS 12 evidence of this task 14.33 MB
+CHK_OK limits

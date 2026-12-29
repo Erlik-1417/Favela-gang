@@ -1,0 +1,7 @@
+corner: CHK PASS 1 39 mesh objects, 117970 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+gates: CHK PASS 1 3 mesh objects, 13306 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+lane_low: CHK PASS 1 34 mesh objects, 103998 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+lane_up: CHK PASS 1 37 mesh objects, 147937 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+lot: CHK PASS 1 67 mesh objects, 238285 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+market: CHK PASS 1 18 mesh objects, 44711 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+images and JSON files: 57 compared byte for byte, 0 different

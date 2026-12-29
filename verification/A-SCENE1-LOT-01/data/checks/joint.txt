@@ -1,0 +1,3 @@
+CHK PASS 8 height step over the joint at 594 points: visible 0.003 cm, walking 0.011 cm
+CHK PASS 8 average colour of 0.5 m squares on both sides of x = 31.4 differs by at most 6.4 of 255: [(1.5, np.float64(36.95)), (1.3, np.float64(37.2)), (3.0, np.float64(37.45)), (0.8, np.float64(37.7)), (2.0, np.float64(37.95)), (3.0, np.float64(38.2)), (3.8, np.float64(38.45)), (2.0, np.float64(38.7)), (6.4, np.float64(38.95))]
+CHK_OK joint

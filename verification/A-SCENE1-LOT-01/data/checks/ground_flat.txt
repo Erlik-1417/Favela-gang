@@ -1,0 +1,10 @@
+CHK      elsewhere: 15 flat squares, hidden, x 8.05 to 16.01, y 21.45 to 50.76, e.g. [(np.float64(13.45), np.float64(21.45)), (np.float64(15.65), np.float64(34.75)), (np.float64(8.05), np.float64(37.05)), (np.float64(8.15), np.float64(37.05)), (np.float64(8.05), np.float64(37.15)), (np.float64(12.85), np.float64(46.95))]
+CHK      small_2: 3 flat squares, hidden, x 17.85 to 17.95, y 34.45 to 34.55, e.g. [(np.float64(17.85), np.float64(34.45)), (np.float64(17.95), np.float64(34.45)), (np.float64(17.95), np.float64(34.55))]
+CHK      yard_gate: 32 flat squares, hidden, x 8.05 to 9.05, y 33.75 to 36.95, e.g. [(np.float64(8.05), np.float64(33.75)), (np.float64(8.05), np.float64(33.85)), (np.float64(8.05), np.float64(33.95)), (np.float64(8.15), np.float64(33.95)), (np.float64(8.85), np.float64(35.05)), (np.float64(8.85), np.float64(35.15))]
+CHK      50 flat squares on the lanes in all; 3338 places to look from
+CHK PASS old terrain the player can see at the passage gate, 5456 points: {}
+CHK      not in the brief, old ground beside a lane that the player can see: 16 points of 10 cm, x 12.70 to 12.70, y 23.50 to 25.20, z 1.69 to 1.81
+CHK      not in the brief, old ground beside a lane that the player can see: 1 points of 10 cm, x 14.80 to 14.80, y 41.20 to 41.20, z -2.60 to -2.60
+CHK      not in the brief, old ground beside a lane that the player can see: 20 points of 10 cm, x 30.10 to 30.20, y 25.00 to 25.90, z 2.42 to 2.42
+CHK      not in the brief, old ground beside a lane that the player can see: 2 points of 10 cm, x 30.10 to 30.20, y 29.10 to 29.10, z 3.20 to 3.20
+CHK_OK

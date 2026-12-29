@@ -1,0 +1,50 @@
+CHK PASS 4 S1_Closure_i: collider MeshCollider before, MeshCollider now, the same 12 triangles True, renderer False -> False
+CHK PASS 4 S1_GateLeaf: collider MeshCollider before, MeshCollider now, the same 12 triangles True, renderer False -> False
+CHK PASS 4 yard gate: -5.95 to 5.60 cm from the middle plane of the old box, s -0.034 to 1.166 of 1.150; 5238 triangles, no collider True
+CHK PASS 4 yard gate, widest gap between post and wall, mm (height): {'S1_E1': (-28.7, np.float64(6.12)), 'S5B_C02': (-15.5, np.float64(5.56))}
+CHK PASS 4 yard gate: 151008 rays from the lane in three directions, through a gap 0
+CHK PASS 4 passage gate: leaf at S1_Mockup/S1_Gate/Hinge/S1_PassageGate_Leaf, frame at S1_Gates_R1/S1_PassageGate_Frame; no colliders True
+CHK PASS 4 leaf: 964 triangles, 45867 points on them, reaches 1.411 m from the axis; against 5731 triangles of walls, windows, sills and ground, and 168 of posts, beam and stops (216 triangles of the fixed hinge pins left out, the leaf turns on them)
+CHK          0.0 deg: to walls, window, sills and ground   51.4 mm (S1_LaneLow at (17.111, 36.018, 2.87)); to posts, beam and stops   3.6 mm
+CHK          3.0 deg: to walls, window, sills and ground   52.3 mm (S1_LaneLow at (17.081, 36.044, 2.87)); to posts, beam and stops   9.0 mm
+CHK          5.0 deg: to walls, window, sills and ground   52.9 mm (S1_LaneLow at (17.078, 36.041, 2.87)); to posts, beam and stops   9.0 mm
+CHK          6.0 deg: to walls, window, sills and ground   53.2 mm (S1_LaneLow at (17.077, 36.04, 2.87)); to posts, beam and stops   8.8 mm
+CHK          9.0 deg: to walls, window, sills and ground   54.1 mm (S1_LaneLow at (17.073, 36.036, 2.87)); to posts, beam and stops   8.3 mm
+CHK         10.0 deg: to walls, window, sills and ground   54.4 mm (S1_LaneLow at (17.072, 36.035, 2.87)); to posts, beam and stops   8.0 mm
+CHK         12.0 deg: to walls, window, sills and ground   55.0 mm (S1_LaneLow at (17.069, 36.033, 2.87)); to posts, beam and stops   7.5 mm
+CHK         15.0 deg: to walls, window, sills and ground   55.9 mm (S1_LaneLow at (17.064, 36.03, 2.87)); to posts, beam and stops   6.5 mm
+CHK         18.0 deg: to walls, window, sills and ground   56.8 mm (S1_LaneLow at (17.06, 36.027, 2.87)); to posts, beam and stops   5.3 mm
+CHK         20.0 deg: to walls, window, sills and ground   57.4 mm (S1_LaneLow at (17.057, 36.025, 2.87)); to posts, beam and stops   4.4 mm
+CHK         21.0 deg: to walls, window, sills and ground   57.7 mm (S1_LaneLow at (17.055, 36.024, 2.87)); to posts, beam and stops   4.3 mm
+CHK         24.0 deg: to walls, window, sills and ground   58.7 mm (S1_LaneLow at (17.05, 36.021, 2.87)); to posts, beam and stops   5.6 mm
+CHK         25.0 deg: to walls, window, sills and ground   59.0 mm (S1_LaneLow at (17.049, 36.021, 2.87)); to posts, beam and stops   6.1 mm
+CHK         27.0 deg: to walls, window, sills and ground   59.6 mm (S1_LaneLow at (17.046, 36.019, 2.87)); to posts, beam and stops   7.1 mm
+CHK         30.0 deg: to walls, window, sills and ground   60.5 mm (S1_LaneLow at (17.04, 36.017, 2.87)); to posts, beam and stops   8.6 mm
+CHK         33.0 deg: to walls, window, sills and ground   60.6 mm (S1_E2_Structure at (17.011, 36.032, 3.184)); to posts, beam and stops  10.5 mm
+CHK         35.0 deg: to walls, window, sills and ground   58.4 mm (S1_E2_Structure at (17.008, 36.032, 3.116)); to posts, beam and stops  12.3 mm
+CHK         36.0 deg: to walls, window, sills and ground   57.3 mm (S1_E2_Structure at (17.006, 36.032, 3.184)); to posts, beam and stops  13.3 mm
+CHK         39.0 deg: to walls, window, sills and ground   53.8 mm (S1_E2_Structure at (17.002, 36.032, 3.116)); to posts, beam and stops  16.6 mm
+CHK         40.0 deg: to walls, window, sills and ground   52.6 mm (S1_E2_Structure at (17.001, 36.032, 3.116)); to posts, beam and stops  17.8 mm
+CHK         42.0 deg: to walls, window, sills and ground   50.2 mm (S1_E2_Structure at (16.998, 36.032, 3.116)); to posts, beam and stops  20.1 mm
+CHK         45.0 deg: to walls, window, sills and ground   46.5 mm (S1_E2_Structure at (16.993, 36.033, 3.184)); to posts, beam and stops  23.4 mm
+CHK         48.0 deg: to walls, window, sills and ground   42.7 mm (S1_E2_Structure at (16.989, 36.033, 3.184)); to posts, beam and stops  26.6 mm
+CHK         50.0 deg: to walls, window, sills and ground   40.1 mm (S1_E2_Structure at (16.986, 36.034, 3.184)); to posts, beam and stops  28.6 mm
+CHK         51.0 deg: to walls, window, sills and ground   38.8 mm (S1_E2_Structure at (16.985, 36.034, 3.184)); to posts, beam and stops  29.6 mm
+CHK         54.0 deg: to walls, window, sills and ground   34.8 mm (S1_E2_Structure at (16.981, 36.035, 3.116)); to posts, beam and stops  32.4 mm
+CHK         55.0 deg: to walls, window, sills and ground   33.4 mm (S1_E2_Structure at (16.979, 36.036, 3.116)); to posts, beam and stops  33.4 mm
+CHK         57.0 deg: to walls, window, sills and ground   30.7 mm (S1_E2_Structure at (16.977, 36.037, 3.116)); to posts, beam and stops  35.1 mm
+CHK         60.0 deg: to walls, window, sills and ground   25.5 mm (S1_E2_Structure at (16.959, 36.022, 2.87)); to posts, beam and stops  37.6 mm
+CHK         61.0 deg: to walls, window, sills and ground   23.7 mm (S1_E2_Structure at (16.957, 36.023, 2.87)); to posts, beam and stops  38.4 mm
+CHK         62.0 deg: to walls, window, sills and ground   21.9 mm (S1_E2_Structure at (16.955, 36.024, 2.87)); to posts, beam and stops  39.2 mm
+CHK         63.0 deg: to walls, window, sills and ground   20.1 mm (S1_E2_Structure at (16.954, 36.024, 2.87)); to posts, beam and stops  40.0 mm
+CHK         64.0 deg: to walls, window, sills and ground   18.3 mm (S1_E2_Structure at (16.952, 36.025, 2.87)); to posts, beam and stops  40.7 mm
+CHK         65.0 deg: to walls, window, sills and ground   16.5 mm (S1_E2_Structure at (16.951, 36.026, 2.87)); to posts, beam and stops  41.4 mm
+CHK         66.0 deg: to walls, window, sills and ground   14.7 mm (S1_E2_Structure at (16.949, 36.027, 2.87)); to posts, beam and stops  42.1 mm
+CHK         69.0 deg: to walls, window, sills and ground    9.3 mm (S1_E2_Structure at (16.945, 36.03, 2.87)); to posts, beam and stops  44.0 mm
+CHK         70.0 deg: to walls, window, sills and ground    7.5 mm (S1_E2_Structure at (16.943, 36.031, 2.87)); to posts, beam and stops  44.6 mm
+CHK         72.0 deg: to walls, window, sills and ground    3.9 mm (S1_E2_Structure at (16.94, 36.034, 2.87)); to posts, beam and stops  45.6 mm
+CHK         75.0 deg: to walls, window, sills and ground    0.5 mm (S1_E2_Structure at (16.929, 36.026, 2.918)); to posts, beam and stops  46.7 mm
+CHK PASS 4 swing 0 to 62.0 degrees: nearest 21.9 mm to the surroundings, 3.6 mm to the frame; fully open 21.9 mm
+CHK PASS 4 passage gate, widest gap between post and wall, mm (height): {'S1_E2': (6.9, np.float64(4.38)), 'S1_C4': (4.5, np.float64(3.46))}
+CHK PASS 10 triangles of both gates together: 6586 of 12,000
+CHK_OK

@@ -1,0 +1,1571 @@
+{
+ "task": "A-SCENE1-LOT-01",
+ "frame": "Blender metres: +X east, +Y north and uphill, +Z up. Unity position = (-X, Z, -Y). Polygons counter-clockwise. s runs from wall_from to wall_to, outward is to the right of that direction. Openings: s and z ranges in metres; k door, window or hole, m leaf, fr frame, gr grille, sh shutters, surr surround, aw awning. S1_F23 has two entries for its street wall: two homes in one block.",
+ "peel": [
+  {
+   "look": "PlasterOld_LotBlue",
+   "scale": 1.35,
+   "cut": 0.7,
+   "below": 0.69,
+   "band": 4.287
+  },
+  {
+   "look": "Dado_Navy",
+   "scale": 1.35,
+   "cut": 0.7,
+   "below": 0.69,
+   "band": 4.287
+  },
+  {
+   "look": "PlasterOld_LotRose",
+   "scale": 1.62,
+   "cut": 0.705,
+   "below": 0.705,
+   "band": -1000.0
+  },
+  {
+   "look": "PlasterOld_LotLime",
+   "scale": 1.22,
+   "cut": 0.7,
+   "below": 0.7,
+   "band": -1000.0
+  },
+  {
+   "look": "PlasterOld_LotMustard",
+   "scale": 1.22,
+   "cut": 0.7,
+   "below": 0.7,
+   "band": -1000.0
+  },
+  {
+   "look": "Dado_LotBrown",
+   "scale": 1.22,
+   "cut": 0.7,
+   "below": 0.7,
+   "band": -1000.0
+  },
+  {
+   "look": "Render_Splash",
+   "scale": 1.45,
+   "cut": 0.735,
+   "below": 0.735,
+   "band": -1000.0
+  },
+  {
+   "look": "PlasterOld_Turq",
+   "scale": 1.31,
+   "cut": 0.705,
+   "below": 0.705,
+   "band": -1000.0
+  },
+  {
+   "look": "PlasterOld_LotMint",
+   "scale": 1.53,
+   "cut": 0.705,
+   "below": 0.705,
+   "band": -1000.0
+  },
+  {
+   "look": "PlasterOld_LotTerra",
+   "scale": 1.11,
+   "cut": 0.695,
+   "below": 0.695,
+   "band": -1000.0
+  },
+  {
+   "look": "PlasterOld_White",
+   "scale": 1.88,
+   "cut": 0.7,
+   "below": 0.69,
+   "band": 4.1
+  },
+  {
+   "look": "Dado_Turq",
+   "scale": 1.88,
+   "cut": 0.7,
+   "below": 0.69,
+   "band": 4.1
+  },
+  {
+   "look": "PlasterInc_Pink",
+   "scale": 1.4,
+   "cut": 0.71,
+   "below": 0.71,
+   "band": -1000.0
+  }
+ ],
+ "ground_height_map": {
+  "min_x": -60.050000000000004,
+  "min_z": -56.050000000000004,
+  "size_x": 32.1,
+  "size_z": 32.1,
+  "min_y": -2.7,
+  "max_y": 6.3
+ },
+ "ground_pieces": [
+  {
+   "name": "A",
+   "uv_rect": [
+    30.35,
+    28.15,
+    43.05,
+    36.95
+   ]
+  },
+  {
+   "name": "B",
+   "uv_rect": [
+    31.35,
+    36.85,
+    43.05,
+    44.05
+   ]
+  },
+  {
+   "name": "C",
+   "uv_rect": [
+    42.95,
+    31.25,
+    46.55,
+    44.05
+   ]
+  },
+  {
+   "name": "D",
+   "uv_rect": [
+    46.45,
+    35.55,
+    54.85,
+    44.65
+   ]
+  },
+  {
+   "name": "F",
+   "uv_rect": [
+    40.35,
+    25.85,
+    42.05,
+    28.25
+   ]
+  }
+ ],
+ "cut_rects": [
+  {
+   "rect": [
+    30.75,
+    29.1,
+    43.0,
+    36.9
+   ]
+  },
+  {
+   "rect": [
+    31.9,
+    28.2,
+    43.0,
+    29.1
+   ]
+  },
+  {
+   "rect": [
+    31.4,
+    36.9,
+    43.0,
+    44.0
+   ]
+  },
+  {
+   "rect": [
+    43.0,
+    31.4,
+    46.5,
+    44.0
+   ]
+  },
+  {
+   "rect": [
+    46.5,
+    38.4,
+    54.8,
+    44.6
+   ]
+  },
+  {
+   "rect": [
+    50.05,
+    35.6,
+    54.8,
+    38.4
+   ]
+  },
+  {
+   "rect": [
+    40.4,
+    25.9,
+    42.0,
+    28.2
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "name": "S1_F1_Structure",
+   "role": "visual",
+   "triangles": 88,
+   "materials": [
+    "S1_Concrete"
+   ],
+   "bbox_min": [
+    31.360000610351562,
+    39.36000061035156,
+    5.900000095367432
+   ],
+   "bbox_max": [
+    34.939998626708984,
+    43.040000915527344,
+    11.35200023651123
+   ]
+  },
+  {
+   "name": "S1_F1_Walls",
+   "role": "visual",
+   "triangles": 182,
+   "materials": [
+    "S1_Brick",
+    "S1_Dado_Navy",
+    "S1_PlasterOld_LotBlue",
+    "S1_Render_Splash"
+   ],
+   "bbox_min": [
+    31.399999618530273,
+    39.400001525878906,
+    0.4000000059604645
+   ],
+   "bbox_max": [
+    34.900001525878906,
+    43.0,
+    11.350000381469727
+   ]
+  },
+  {
+   "name": "S1_F1_Openings",
+   "role": "visual",
+   "triangles": 780,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Door_Metal_Grey",
+    "S1_Frame_Alu",
+    "S1_Frame_White",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_White_Trim"
+   ],
+   "bbox_min": [
+    31.760000228881836,
+    39.29999923706055,
+    3.0769999027252197
+   ],
+   "bbox_max": [
+    34.95000076293945,
+    41.65999984741211,
+    10.699999809265137
+   ]
+  },
+  {
+   "name": "S1_F1_Roof",
+   "role": "visual",
+   "triangles": 354,
+   "materials": [
+    "S1_Concrete",
+    "S1_Rebar"
+   ],
+   "bbox_min": [
+    31.34000015258789,
+    39.34000015258789,
+    11.350000381469727
+   ],
+   "bbox_max": [
+    34.959999084472656,
+    43.060001373291016,
+    12.250399589538574
+   ]
+  },
+  {
+   "name": "S1_F1_Details",
+   "role": "visual",
+   "triangles": 1434,
+   "materials": [
+    "S1_Cable",
+    "S1_Cloth_Blue",
+    "S1_Cloth_Red",
+    "S1_Cloth_White",
+    "S1_Concrete",
+    "S1_Glass",
+    "S1_Metal_Dark",
+    "S1_Meter",
+    "S1_PVC",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    31.97800064086914,
+    39.275001525878906,
+    3.1500000953674316
+   ],
+   "bbox_max": [
+    34.779998779296875,
+    42.5,
+    12.850000381469727
+   ]
+  },
+  {
+   "name": "S1_F23_Structure",
+   "role": "visual",
+   "triangles": 22,
+   "materials": [
+    "S1_Concrete"
+   ],
+   "bbox_min": [
+    34.869998931884766,
+    39.880001068115234,
+    6.085000038146973
+   ],
+   "bbox_max": [
+    41.630001068115234,
+    43.72999954223633,
+    6.25
+   ]
+  },
+  {
+   "name": "S1_F23_Walls",
+   "role": "visual",
+   "triangles": 272,
+   "materials": [
+    "S1_Dado_LotBrown",
+    "S1_PlasterOld_LotLime",
+    "S1_PlasterOld_LotRose"
+   ],
+   "bbox_min": [
+    34.900001525878906,
+    40.5,
+    0.4000000059604645
+   ],
+   "bbox_max": [
+    41.599998474121094,
+    43.70000076293945,
+    9.119999885559082
+   ]
+  },
+  {
+   "name": "S1_F23_Openings",
+   "role": "visual",
+   "triangles": 2482,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Corrugated",
+    "S1_Door_Metal_Green",
+    "S1_Door_Wood",
+    "S1_Frame_Alu",
+    "S1_Frame_White",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_Metal_Dark",
+    "S1_Shutter_White",
+    "S1_White_Trim"
+   ],
+   "bbox_min": [
+    35.36000061035156,
+    39.75,
+    3.1459999084472656
+   ],
+   "bbox_max": [
+    41.650001525878906,
+    42.459999084472656,
+    8.369999885559082
+   ]
+  },
+  {
+   "name": "S1_F23_Roof",
+   "role": "visual",
+   "triangles": 1536,
+   "materials": [
+    "S1_Concrete",
+    "S1_Concrete_Sill",
+    "S1_Corrugated",
+    "S1_PlasterOld_LotLime"
+   ],
+   "bbox_min": [
+    34.79999923706055,
+    40.400001525878906,
+    8.75
+   ],
+   "bbox_max": [
+    41.654998779296875,
+    43.79999923706055,
+    11.178000450134277
+   ]
+  },
+  {
+   "name": "S1_F23_Details",
+   "role": "visual",
+   "triangles": 1804,
+   "materials": [
+    "S1_Cable",
+    "S1_Cloth_Blue",
+    "S1_Cloth_Red",
+    "S1_Cloth_Yellow",
+    "S1_Concrete",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_Metal_Dark",
+    "S1_Meter",
+    "S1_PVC",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    35.029998779296875,
+    39.836299896240234,
+    3.319999933242798
+   ],
+   "bbox_max": [
+    41.0,
+    43.56999969482422,
+    11.084600448608398
+   ]
+  },
+  {
+   "name": "S1_F4_Walls",
+   "role": "visual",
+   "triangles": 838,
+   "materials": [
+    "S1_Brick",
+    "S1_Render_Splash"
+   ],
+   "bbox_min": [
+    43.20000076293945,
+    43.599998474121094,
+    0.4000000059604645
+   ],
+   "bbox_max": [
+    46.79999923706055,
+    47.20000076293945,
+    6.715199947357178
+   ]
+  },
+  {
+   "name": "S1_F4_Openings",
+   "role": "visual",
+   "triangles": 370,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Door_Metal_Blue",
+    "S1_Frame_Alu",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille"
+   ],
+   "bbox_min": [
+    43.65999984741211,
+    43.5,
+    3.3399999141693115
+   ],
+   "bbox_max": [
+    46.15999984741211,
+    43.720001220703125,
+    5.619999885559082
+   ]
+  },
+  {
+   "name": "S1_F4_Roof",
+   "role": "visual",
+   "triangles": 1752,
+   "materials": [
+    "S1_Concrete",
+    "S1_Corrugated"
+   ],
+   "bbox_min": [
+    42.95000076293945,
+    43.349998474121094,
+    6.235000133514404
+   ],
+   "bbox_max": [
+    47.04999923706055,
+    47.45000076293945,
+    6.744999885559082
+   ]
+  },
+  {
+   "name": "S1_F4_Details",
+   "role": "visual",
+   "triangles": 46,
+   "materials": [
+    "S1_Glass",
+    "S1_Meter",
+    "S1_PVC"
+   ],
+   "bbox_min": [
+    44.70000076293945,
+    43.474998474121094,
+    4.900000095367432
+   ],
+   "bbox_max": [
+    45.040000915527344,
+    43.599998474121094,
+    6.199999809265137
+   ]
+  },
+  {
+   "name": "S1_F5_Walls",
+   "role": "visual",
+   "triangles": 98,
+   "materials": [
+    "S1_Dado_LotBrown",
+    "S1_PlasterOld_LotMustard"
+   ],
+   "bbox_min": [
+    46.79999923706055,
+    42.400001525878906,
+    0.4000000059604645
+   ],
+   "bbox_max": [
+    50.400001525878906,
+    46.0,
+    6.699999809265137
+   ]
+  },
+  {
+   "name": "S1_F5_Openings",
+   "role": "visual",
+   "triangles": 636,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Door_Wood",
+    "S1_Frame_Alu",
+    "S1_Frame_White",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_White_Trim"
+   ],
+   "bbox_min": [
+    46.75,
+    42.29999923706055,
+    3.265000104904175
+   ],
+   "bbox_max": [
+    49.84000015258789,
+    44.459999084472656,
+    5.635000228881836
+   ]
+  },
+  {
+   "name": "S1_F5_Roof",
+   "role": "visual",
+   "triangles": 240,
+   "materials": [
+    "S1_Concrete",
+    "S1_Rebar"
+   ],
+   "bbox_min": [
+    46.7400016784668,
+    42.34000015258789,
+    6.699999809265137
+   ],
+   "bbox_max": [
+    50.459999084472656,
+    46.060001373291016,
+    7.600500106811523
+   ]
+  },
+  {
+   "name": "S1_F5_Details",
+   "role": "visual",
+   "triangles": 832,
+   "materials": [
+    "S1_Concrete",
+    "S1_Glass",
+    "S1_Metal_Dark",
+    "S1_Meter",
+    "S1_PVC",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    48.29999923706055,
+    42.275001525878906,
+    3.4000000953674316
+   ],
+   "bbox_max": [
+    50.279998779296875,
+    45.400001525878906,
+    8.199999809265137
+   ]
+  },
+  {
+   "name": "S1_F6_Walls",
+   "role": "visual",
+   "triangles": 44,
+   "materials": [
+    "S1_PlasterOld_Turq"
+   ],
+   "bbox_min": [
+    41.599998474121094,
+    49.400001525878906,
+    2.299999952316284
+   ],
+   "bbox_max": [
+    45.20000076293945,
+    53.20000076293945,
+    8.350000381469727
+   ]
+  },
+  {
+   "name": "S1_F6_Openings",
+   "role": "visual",
+   "triangles": 416,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Frame_White",
+    "S1_Glass",
+    "S1_Grille"
+   ],
+   "bbox_min": [
+    42.13999938964844,
+    49.349998474121094,
+    6.650000095367432
+   ],
+   "bbox_max": [
+    44.7599983215332,
+    49.52000045776367,
+    7.619999885559082
+   ]
+  },
+  {
+   "name": "S1_F6_Roof",
+   "role": "visual",
+   "triangles": 12,
+   "materials": [
+    "S1_Concrete"
+   ],
+   "bbox_min": [
+    41.540000915527344,
+    49.34000015258789,
+    8.350000381469727
+   ],
+   "bbox_max": [
+    45.2599983215332,
+    53.2599983215332,
+    8.5
+   ]
+  },
+  {
+   "name": "S1_F6_Details",
+   "role": "visual",
+   "triangles": 786,
+   "materials": [
+    "S1_Concrete",
+    "S1_Metal_Dark",
+    "S1_PVC",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    43.0,
+    49.301998138427734,
+    5.199999809265137
+   ],
+   "bbox_max": [
+    45.08000183105469,
+    52.20000076293945,
+    9.850000381469727
+   ]
+  },
+  {
+   "name": "S1_F7_Walls",
+   "role": "visual",
+   "triangles": 80,
+   "materials": [
+    "S1_PlasterOld_LotMint"
+   ],
+   "bbox_min": [
+    46.400001525878906,
+    34.599998474121094,
+    -0.10000000149011612
+   ],
+   "bbox_max": [
+    50.20000076293945,
+    38.599998474121094,
+    5.949999809265137
+   ]
+  },
+  {
+   "name": "S1_F7_Openings",
+   "role": "visual",
+   "triangles": 668,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Door_Metal_Maroon",
+    "S1_Frame_Alu",
+    "S1_Frame_White",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_White_Trim"
+   ],
+   "bbox_min": [
+    46.29999923706055,
+    35.2599983215332,
+    2.990000009536743
+   ],
+   "bbox_max": [
+    48.290000915527344,
+    38.650001525878906,
+    5.360000133514404
+   ]
+  },
+  {
+   "name": "S1_F7_Roof",
+   "role": "visual",
+   "triangles": 44,
+   "materials": [
+    "S1_Concrete",
+    "S1_Concrete_Sill",
+    "S1_PlasterOld_LotMint"
+   ],
+   "bbox_min": [
+    46.34000015258789,
+    34.540000915527344,
+    5.949999809265137
+   ],
+   "bbox_max": [
+    50.2599983215332,
+    38.65999984741211,
+    6.550000190734863
+   ]
+  },
+  {
+   "name": "S1_F7_Details",
+   "role": "visual",
+   "triangles": 732,
+   "materials": [
+    "S1_Cable",
+    "S1_Cloth_Blue",
+    "S1_Cloth_Red",
+    "S1_Cloth_White",
+    "S1_Cloth_Yellow",
+    "S1_Glass",
+    "S1_Metal_Dark",
+    "S1_Meter",
+    "S1_PVC"
+   ],
+   "bbox_min": [
+    46.275001525878906,
+    34.974998474121094,
+    3.0999999046325684
+   ],
+   "bbox_max": [
+    46.974998474121094,
+    38.5,
+    7.800000190734863
+   ]
+  },
+  {
+   "name": "S1_A4_Structure",
+   "role": "visual",
+   "triangles": 76,
+   "materials": [
+    "S1_Concrete"
+   ],
+   "bbox_min": [
+    41.77000045776367,
+    26.920000076293945,
+    5.849999904632568
+   ],
+   "bbox_max": [
+    46.029998779296875,
+    31.6299991607666,
+    8.35200023651123
+   ]
+  },
+  {
+   "name": "S1_A4_Walls",
+   "role": "visual",
+   "triangles": 144,
+   "materials": [
+    "S1_Brick",
+    "S1_PlasterOld_LotTerra"
+   ],
+   "bbox_min": [
+    41.79999923706055,
+    26.950000762939453,
+    0.20000000298023224
+   ],
+   "bbox_max": [
+    46.0,
+    31.600000381469727,
+    8.350000381469727
+   ]
+  },
+  {
+   "name": "S1_A4_Openings",
+   "role": "visual",
+   "triangles": 878,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Door_Metal_Green",
+    "S1_Frame_Alu",
+    "S1_Frame_White",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_White_Trim"
+   ],
+   "bbox_min": [
+    41.75,
+    29.510000228881836,
+    2.990000009536743
+   ],
+   "bbox_max": [
+    45.34000015258789,
+    31.700000762939453,
+    7.800000190734863
+   ]
+  },
+  {
+   "name": "S1_A4_Roof",
+   "role": "visual",
+   "triangles": 354,
+   "materials": [
+    "S1_Concrete",
+    "S1_Rebar"
+   ],
+   "bbox_min": [
+    41.7400016784668,
+    26.889999389648438,
+    8.350000381469727
+   ],
+   "bbox_max": [
+    46.060001373291016,
+    31.65999984741211,
+    9.250399589538574
+   ]
+  },
+  {
+   "name": "S1_A4_Details",
+   "role": "visual",
+   "triangles": 852,
+   "materials": [
+    "S1_Concrete",
+    "S1_Glass",
+    "S1_Metal_Dark",
+    "S1_Meter",
+    "S1_PVC",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    41.95000076293945,
+    27.700000762939453,
+    3.0999999046325684
+   ],
+   "bbox_max": [
+    45.5,
+    31.725000381469727,
+    9.850000381469727
+   ]
+  },
+  {
+   "name": "S1_N2_Walls",
+   "role": "visual",
+   "triangles": 850,
+   "materials": [
+    "S1_Dado_Turq",
+    "S1_PlasterOld_White"
+   ],
+   "bbox_min": [
+    36.95000076293945,
+    25.950000762939453,
+    -0.6000000238418579
+   ],
+   "bbox_max": [
+    40.599998474121094,
+    28.450000762939453,
+    5.67549991607666
+   ]
+  },
+  {
+   "name": "S1_N2_Openings",
+   "role": "visual",
+   "triangles": 368,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Door_Wood",
+    "S1_Frame_Alu",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille"
+   ],
+   "bbox_min": [
+    37.63999938964844,
+    28.329999923706055,
+    2.990000009536743
+   ],
+   "bbox_max": [
+    40.13999938964844,
+    28.549999237060547,
+    5.199999809265137
+   ]
+  },
+  {
+   "name": "S1_N2_Roof",
+   "role": "visual",
+   "triangles": 1696,
+   "materials": [
+    "S1_Concrete",
+    "S1_Corrugated"
+   ],
+   "bbox_min": [
+    36.790000915527344,
+    25.790000915527344,
+    5.304999828338623
+   ],
+   "bbox_max": [
+    40.7599983215332,
+    28.610000610351562,
+    5.696000099182129
+   ]
+  },
+  {
+   "name": "S1_N2_Details",
+   "role": "visual",
+   "triangles": 46,
+   "materials": [
+    "S1_Glass",
+    "S1_Meter",
+    "S1_PVC"
+   ],
+   "bbox_min": [
+    38.810001373291016,
+    28.450000762939453,
+    4.349999904632568
+   ],
+   "bbox_max": [
+    39.150001525878906,
+    28.575000762939453,
+    5.300000190734863
+   ]
+  },
+  {
+   "name": "S1_G1_Walls",
+   "role": "visual",
+   "triangles": 108,
+   "materials": [
+    "S1_PlasterInc_Pink"
+   ],
+   "bbox_min": [
+    54.599998474121094,
+    39.599998474121094,
+    0.20000000298023224
+   ],
+   "bbox_max": [
+    58.400001525878906,
+    44.400001525878906,
+    8.949999809265137
+   ]
+  },
+  {
+   "name": "S1_G1_Openings",
+   "role": "visual",
+   "triangles": 508,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Frame_White",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_White_Trim"
+   ],
+   "bbox_min": [
+    54.54999923706055,
+    39.54999923706055,
+    4.380000114440918
+   ],
+   "bbox_max": [
+    55.810001373291016,
+    43.7400016784668,
+    8.15999984741211
+   ]
+  },
+  {
+   "name": "S1_G1_Roof",
+   "role": "visual",
+   "triangles": 240,
+   "materials": [
+    "S1_Concrete",
+    "S1_Rebar"
+   ],
+   "bbox_min": [
+    54.540000915527344,
+    39.540000915527344,
+    8.949999809265137
+   ],
+   "bbox_max": [
+    58.459999084472656,
+    44.459999084472656,
+    9.850500106811523
+   ]
+  },
+  {
+   "name": "S1_G1_Details",
+   "role": "visual",
+   "triangles": 806,
+   "materials": [
+    "S1_Concrete",
+    "S1_Metal_Dark",
+    "S1_PVC",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    54.50199890136719,
+    39.75,
+    3.200000047683716
+   ],
+   "bbox_max": [
+    57.400001525878906,
+    43.20000076293945,
+    10.449999809265137
+   ]
+  },
+  {
+   "name": "S1_G2_Walls",
+   "role": "visual",
+   "triangles": 970,
+   "materials": [
+    "S1_Brick",
+    "S1_Render_Splash"
+   ],
+   "bbox_min": [
+    54.599998474121094,
+    35.20000076293945,
+    0.20000000298023224
+   ],
+   "bbox_max": [
+    58.0,
+    39.599998474121094,
+    6.39300012588501
+   ]
+  },
+  {
+   "name": "S1_G2_Openings",
+   "role": "visual",
+   "triangles": 162,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Door_Metal_Blue",
+    "S1_Frame_Alu",
+    "S1_Glass"
+   ],
+   "bbox_min": [
+    54.5,
+    38.11000061035156,
+    2.9200000762939453
+   ],
+   "bbox_max": [
+    54.720001220703125,
+    38.9900016784668,
+    5.199999809265137
+   ]
+  },
+  {
+   "name": "S1_G2_Roof",
+   "role": "visual",
+   "triangles": 2040,
+   "materials": [
+    "S1_Concrete",
+    "S1_Corrugated"
+   ],
+   "bbox_min": [
+    54.400001525878906,
+    35.0,
+    6.0335001945495605
+   ],
+   "bbox_max": [
+    58.20000076293945,
+    39.79999923706055,
+    6.4120001792907715
+   ]
+  },
+  {
+   "name": "S1_Lot_Steps",
+   "role": "visual",
+   "triangles": 19588,
+   "materials": [
+    "S1_Step"
+   ],
+   "bbox_min": [
+    31.723100662231445,
+    28.450000762939453,
+    2.799999952316284
+   ],
+   "bbox_max": [
+    54.599998474121094,
+    43.599998474121094,
+    3.6029999256134033
+   ]
+  },
+  {
+   "name": "S1_Lot_Wires",
+   "role": "visual",
+   "triangles": 1130,
+   "materials": [
+    "S1_Cable"
+   ],
+   "bbox_min": [
+    30.791400909423828,
+    28.851999282836914,
+    5.891499996185303
+   ],
+   "bbox_max": [
+    46.36669921875,
+    43.566898345947266,
+    9.20829963684082
+   ]
+  },
+  {
+   "name": "S1_LotGate",
+   "role": "visual",
+   "triangles": 924,
+   "materials": [
+    "S1_Gate_LotBlue",
+    "S1_Gate_LotLock",
+    "S1_Gate_LotRust"
+   ],
+   "bbox_min": [
+    40.599998474121094,
+    28.295000076293945,
+    2.9000000953674316
+   ],
+   "bbox_max": [
+    41.79999923706055,
+    28.397199630737305,
+    5.400000095367432
+   ]
+  },
+  {
+   "name": "S1_N2_Joint",
+   "role": "visual",
+   "triangles": 4,
+   "materials": [
+    "S1_Render_Splash"
+   ],
+   "bbox_min": [
+    36.7599983215332,
+    28.239999771118164,
+    2.700000047683716
+   ],
+   "bbox_max": [
+    36.97999954223633,
+    28.34000015258789,
+    5.460000038146973
+   ]
+  },
+  {
+   "name": "S1_Fretes_Coat",
+   "role": "visual",
+   "triangles": 2471,
+   "materials": [
+    "S1_PlasterOld_White",
+    "S1_Render_Grey"
+   ],
+   "bbox_min": [
+    32.02000045776367,
+    28.799999237060547,
+    2.950000047683716
+   ],
+   "bbox_max": [
+    36.779998779296875,
+    28.839000701904297,
+    5.116300106048584
+   ]
+  },
+  {
+   "name": "CL08_D02_PaintEdge",
+   "role": "visual",
+   "triangles": 1516,
+   "materials": [
+    "S1_PlasterInc_Sage",
+    "S1_Render_Grey"
+   ],
+   "bbox_min": [
+    24.35420036315918,
+    48.290199279785156,
+    4.48199987411499
+   ],
+   "bbox_max": [
+    24.747800827026367,
+    48.42300033569336,
+    7.276000022888184
+   ]
+  },
+  {
+   "name": "CL08_D04_PaintEdge",
+   "role": "visual",
+   "triangles": 4314,
+   "materials": [
+    "S1_PlasterOld_White",
+    "S1_Render_Grey"
+   ],
+   "bbox_min": [
+    24.880399703979492,
+    39.11370086669922,
+    3.7720000743865967
+   ],
+   "bbox_max": [
+    27.880599975585938,
+    45.322200775146484,
+    6.565000057220459
+   ]
+  },
+  {
+   "name": "S1_Lot_Steps_Walk",
+   "role": "collider",
+   "triangles": 72,
+   "materials": [
+    "S1_Collider"
+   ],
+   "bbox_min": [
+    31.729999542236328,
+    28.450000762939453,
+    2.799999952316284
+   ],
+   "bbox_max": [
+    54.599998474121094,
+    43.599998474121094,
+    3.6029999256134033
+   ]
+  },
+  {
+   "name": "S1_Fretes_Paint",
+   "role": "visual",
+   "triangles": 2,
+   "materials": [
+    "S1_Lot_Fretes"
+   ],
+   "bbox_min": [
+    32.36000061035156,
+    28.843000411987305,
+    3.640000104904175
+   ],
+   "bbox_max": [
+    36.380001068115234,
+    28.843000411987305,
+    4.840000152587891
+   ]
+  },
+  {
+   "name": "S1_F1_Cracks",
+   "role": "visual",
+   "triangles": 518,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    31.702299118041992,
+    39.395999908447266,
+    3.4691998958587646
+   ],
+   "bbox_max": [
+    34.90399932861328,
+    42.935699462890625,
+    8.390199661254883
+   ]
+  },
+  {
+   "name": "S1_F23_Cracks",
+   "role": "visual",
+   "triangles": 884,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    35.20750045776367,
+    40.49599838256836,
+    3.449199914932251
+   ],
+   "bbox_max": [
+    41.604000091552734,
+    43.6265983581543,
+    9.047800064086914
+   ]
+  },
+  {
+   "name": "S1_F4_Cracks",
+   "role": "visual",
+   "triangles": 54,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    45.60960006713867,
+    43.59600067138672,
+    3.949899911880493
+   ],
+   "bbox_max": [
+    45.816001892089844,
+    43.59600067138672,
+    4.39169979095459
+   ]
+  },
+  {
+   "name": "S1_F5_Cracks",
+   "role": "visual",
+   "triangles": 392,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    46.79600143432617,
+    42.395999908447266,
+    3.4690001010894775
+   ],
+   "bbox_max": [
+    48.3484001159668,
+    45.91400146484375,
+    5.572800159454346
+   ]
+  },
+  {
+   "name": "S1_F6_Cracks",
+   "role": "visual",
+   "triangles": 180,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    41.89080047607422,
+    49.395999908447266,
+    6.2469000816345215
+   ],
+   "bbox_max": [
+    44.5900993347168,
+    49.395999908447266,
+    8.280400276184082
+   ]
+  },
+  {
+   "name": "S1_F7_Cracks",
+   "role": "visual",
+   "triangles": 308,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    46.395999908447266,
+    34.627899169921875,
+    3.8856000900268555
+   ],
+   "bbox_max": [
+    50.16529846191406,
+    38.604000091552734,
+    5.7932000160217285
+   ]
+  },
+  {
+   "name": "S1_A4_Cracks",
+   "role": "visual",
+   "triangles": 272,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    41.79600143432617,
+    27.38479995727539,
+    3.984600067138672
+   ],
+   "bbox_max": [
+    45.703800201416016,
+    31.604000091552734,
+    5.788599967956543
+   ]
+  },
+  {
+   "name": "S1_N2_Cracks",
+   "role": "visual",
+   "triangles": 80,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    37.0078010559082,
+    28.45400047302246,
+    3.7011001110076904
+   ],
+   "bbox_max": [
+    40.35070037841797,
+    28.45400047302246,
+    4.476399898529053
+   ]
+  },
+  {
+   "name": "S1_G1_Cracks",
+   "role": "visual",
+   "triangles": 488,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    54.59600067138672,
+    41.34560012817383,
+    4.788899898529053
+   ],
+   "bbox_max": [
+    54.59600067138672,
+    43.74760055541992,
+    8.033900260925293
+   ]
+  },
+  {
+   "name": "S1_G2_Cracks",
+   "role": "visual",
+   "triangles": 30,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    54.59600067138672,
+    36.65549850463867,
+    3.9649999141693115
+   ],
+   "bbox_max": [
+    54.59600067138672,
+    36.847900390625,
+    4.188899993896484
+   ]
+  },
+  {
+   "name": "S1_Goal_Pile_A",
+   "role": "visual",
+   "triangles": 5420,
+   "materials": [
+    "S1_Lot_Props"
+   ],
+   "bbox_min": [
+    34.16790008544922,
+    29.45400047302246,
+    3.175800085067749
+   ],
+   "bbox_max": [
+    34.572898864746094,
+    29.853700637817383,
+    3.441999912261963
+   ]
+  },
+  {
+   "name": "S1_Goal_Pile_B",
+   "role": "visual",
+   "triangles": 5420,
+   "materials": [
+    "S1_Lot_Props"
+   ],
+   "bbox_min": [
+    34.33570098876953,
+    31.704099655151367,
+    3.1744000911712646
+   ],
+   "bbox_max": [
+    34.7422981262207,
+    32.09600067138672,
+    3.444499969482422
+   ]
+  },
+  {
+   "name": "S1_Goal_Ball",
+   "role": "visual",
+   "triangles": 1840,
+   "materials": [
+    "S1_Lot_Props"
+   ],
+   "bbox_min": [
+    36.88999938964844,
+    31.09000015258789,
+    3.1819000244140625
+   ],
+   "bbox_max": [
+    37.11000061035156,
+    31.309999465942383,
+    3.401900053024292
+   ]
+  },
+  {
+   "name": "S1_LotGround",
+   "role": "visual",
+   "triangles": 59012,
+   "materials": [
+    "S1_Lot_A",
+    "S1_Lot_B",
+    "S1_Lot_C",
+    "S1_Lot_D",
+    "S1_Lot_F"
+   ],
+   "bbox_min": [
+    30.778200149536133,
+    25.84000015258789,
+    2.142199993133545
+   ],
+   "bbox_max": [
+    54.86000061035156,
+    44.65999984741211,
+    5.106299877166748
+   ]
+  },
+  {
+   "name": "S1_LotGround_Walk",
+   "role": "collider",
+   "triangles": 88178,
+   "materials": [
+    "S1_Collider"
+   ],
+   "bbox_min": [
+    30.778200149536133,
+    25.84000015258789,
+    2.148900032043457
+   ],
+   "bbox_max": [
+    54.86000061035156,
+    44.65999984741211,
+    5.106299877166748
+   ]
+  },
+  {
+   "name": "S1_LotGround_Crumbs",
+   "role": "visual",
+   "triangles": 8800,
+   "materials": [
+    "S1_Lot_Clod",
+    "S1_Lot_Crumb"
+   ],
+   "bbox_min": [
+    32.77000045776367,
+    28.539499282836914,
+    3.1684999465942383
+   ],
+   "bbox_max": [
+    54.22959899902344,
+    43.49610137939453,
+    4.950300216674805
+   ]
+  }
+ ],
+ "triangles": {
+  "S1_F1": 2838,
+  "S1_F23": 6116,
+  "S1_F4": 3006,
+  "S1_F5": 1806,
+  "S1_F6": 1258,
+  "S1_F7": 1524,
+  "S1_A4": 2304,
+  "S1_N2": 2964,
+  "S1_G1": 1662,
+  "S1_G2": 3172,
+  "ten_houses": 26650,
+  "houses_closures_cracks": 72481,
+  "visible_ground": 67812,
+  "goal": 12680
+ }
+}

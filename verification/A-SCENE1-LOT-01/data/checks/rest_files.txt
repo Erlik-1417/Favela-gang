@@ -1,0 +1,6 @@
+CHK PASS 11 Assets/Favela: 892 files in A-SCENE1-LANE-05, 887 equal here, different ['Models/Scene1LaneLowR1/favela_scene1_lane_low_r1.fbx', 'Models/Scene1LaneLowR1/favela_scene1_lane_low_r1.json', 'Models/Scene1LaneUpR1/favela_scene1_lane_up_r1.fbx', 'Textures/Scene1/T_S1_LaneUp_E_BaseSmooth.png', 'Textures/Scene1/T_S1_LaneUp_E_Normal.png'], missing []
+CHK PASS 11 132 new files, all under the new names: {'Materials/Scene1/M_S1_': 90, 'Models/Scene1LotR1': 5, 'Models/Scene1MarketR1': 5, 'Textures/Scene1/T_S1_Lot_': 28, 'Textures/Scene1/T_S1_Market_': 4}
+CHK PASS 11 new files without a .meta: []
+CHK PASS 11 137 new or changed files equal those of the Unity copy that was tested, except []
+CHK PASS 11 files of the Unity copy that were not copied back: []
+CHK_OK

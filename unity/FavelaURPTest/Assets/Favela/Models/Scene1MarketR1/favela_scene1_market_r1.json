@@ -1,0 +1,472 @@
+{
+ "task": "A-SCENE1-LOT-01",
+ "frame": "Blender metres: +X east, +Y north and uphill, +Z up. Unity position = (-X, Z, -Y). Polygons counter-clockwise. s runs from wall_from to wall_to, outward is to the right of that direction. Openings: s and z ranges in metres; k door, window or hole, m leaf, fr frame, gr grille, sh shutters, surr surround, aw awning. S1_F23 has two entries for its street wall: two homes in one block.",
+ "peel": [
+  {
+   "look": "PlasterOld_LotCream",
+   "scale": 1.26,
+   "cut": 0.685,
+   "below": 0.705,
+   "band": 4.12
+  },
+  {
+   "look": "Dado_LotRed",
+   "scale": 1.26,
+   "cut": 0.685,
+   "below": 0.705,
+   "band": 4.12
+  }
+ ],
+ "lamp": [
+  26.0,
+  33.95,
+  5.78
+ ],
+ "letters": [
+  {
+   "text": "MERCADINHO",
+   "wall": "east",
+   "s0": 0.75,
+   "s1": 5.62,
+   "z0": 5.86,
+   "cap": 0.6,
+   "accents": []
+  },
+  {
+   "text": "MERCADINHO",
+   "wall": "north",
+   "s0": 0.8,
+   "s1": 4.8,
+   "z0": 6.06,
+   "cap": 0.46,
+   "accents": []
+  },
+  {
+   "text": "ARROZ  FEIJ\u00c3O",
+   "wall": "east",
+   "s0": 0.75,
+   "s1": 2.815,
+   "z0": 5.1,
+   "cap": 0.27,
+   "accents": [
+    "tilde"
+   ]
+  },
+  {
+   "text": "CAF\u00c9  P\u00c3O",
+   "wall": "east",
+   "s0": 0.75,
+   "s1": 2.191,
+   "z0": 4.7,
+   "cap": 0.27,
+   "accents": [
+    "acute",
+    "tilde"
+   ]
+  },
+  {
+   "text": "G\u00c1S  GELO",
+   "wall": "east",
+   "s0": 0.75,
+   "s1": 2.19,
+   "z0": 4.3,
+   "cap": 0.27,
+   "accents": [
+    "acute"
+   ]
+  },
+  {
+   "text": "FIADO",
+   "wall": "north",
+   "s0": 4.2,
+   "s1": 4.699,
+   "z0": 4.9,
+   "cap": 0.17,
+   "accents": []
+  },
+  {
+   "text": "S\u00d3 AMANH\u00c3",
+   "wall": "north",
+   "s0": 4.09,
+   "s1": 4.888,
+   "z0": 4.69,
+   "cap": 0.125,
+   "accents": [
+    "acute",
+    "tilde"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "name": "S1_mkt_Walls",
+   "role": "visual",
+   "triangles": 60,
+   "materials": [
+    "S1_Dado_LotRed",
+    "S1_PlasterOld_LotCream"
+   ],
+   "bbox_min": [
+    21.149999618530273,
+    29.15999984741211,
+    0.20000000298023224
+   ],
+   "bbox_max": [
+    30.850000381469727,
+    36.91999816894531,
+    6.71999979019165
+   ]
+  },
+  {
+   "name": "S1_mkt_Roof",
+   "role": "visual",
+   "triangles": 1404,
+   "materials": [
+    "S1_Concrete",
+    "S1_Metal_Dark",
+    "S1_Rebar",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    21.09600067138672,
+    29.106000900268555,
+    6.71999979019165
+   ],
+   "bbox_max": [
+    30.90399932861328,
+    36.9739990234375,
+    9.0
+   ]
+  },
+  {
+   "name": "S1_mkt_Room",
+   "role": "visual",
+   "triangles": 106,
+   "materials": [
+    "S1_Concrete",
+    "S1_Concrete_Sill",
+    "S1_Floor_Shop",
+    "S1_Wall_Shop",
+    "S1_Wood"
+   ],
+   "bbox_min": [
+    21.200000762939453,
+    31.700000762939453,
+    3.049999952316284
+   ],
+   "bbox_max": [
+    30.850000381469727,
+    37.005001068115234,
+    6.599999904632568
+   ]
+  },
+  {
+   "name": "S1_mkt_Window",
+   "role": "visual",
+   "triangles": 162,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Frame_White",
+    "S1_Metal_Dark",
+    "S1_Shop_Glass",
+    "S1_Shutter_Box",
+    "S1_Wood"
+   ],
+   "bbox_min": [
+    30.389999389648438,
+    34.220001220703125,
+    3.990000009536743
+   ],
+   "bbox_max": [
+    31.049999237060547,
+    36.47999954223633,
+    5.710000038146973
+   ]
+  },
+  {
+   "name": "S1_mkt_Shutters",
+   "role": "visual",
+   "triangles": 964,
+   "materials": [
+    "S1_Metal_Dark",
+    "S1_Shutter_LotRed"
+   ],
+   "bbox_min": [
+    23.100000381469727,
+    36.834999084472656,
+    3.2249999046325684
+   ],
+   "bbox_max": [
+    30.100000381469727,
+    36.93709945678711,
+    5.679999828338623
+   ]
+  },
+  {
+   "name": "S1_mkt_ShutterBox",
+   "role": "visual",
+   "triangles": 36,
+   "materials": [
+    "S1_Shutter_Box"
+   ],
+   "bbox_min": [
+    23.049999237060547,
+    36.91999816894531,
+    5.619999885559082
+   ],
+   "bbox_max": [
+    30.149999618530273,
+    37.15999984741211,
+    5.900000095367432
+   ]
+  },
+  {
+   "name": "S1_mkt_Board",
+   "role": "visual",
+   "triangles": 42,
+   "materials": [
+    "S1_White_Trim",
+    "S1_Wood"
+   ],
+   "bbox_min": [
+    25.899999618530273,
+    36.91999816894531,
+    4.570000171661377
+   ],
+   "bbox_max": [
+    26.8799991607666,
+    36.95399856567383,
+    5.190000057220459
+   ]
+  },
+  {
+   "name": "S1_mkt_Stand",
+   "role": "visual",
+   "triangles": 672,
+   "materials": [
+    "S1_Wood"
+   ],
+   "bbox_min": [
+    25.850000381469727,
+    36.95500183105469,
+    3.1700000762939453
+   ],
+   "bbox_max": [
+    26.889999389648438,
+    37.41999816894531,
+    3.7920000553131104
+   ]
+  },
+  {
+   "name": "S1_mkt_GasCage",
+   "role": "visual",
+   "triangles": 4476,
+   "materials": [
+    "S1_Concrete",
+    "S1_Gas_Blue",
+    "S1_Gas_Grey",
+    "S1_Gate_Brass",
+    "S1_Gate_Steel",
+    "S1_Grille",
+    "S1_Metal_Dark"
+   ],
+   "bbox_min": [
+    30.850000381469727,
+    29.459999084472656,
+    3.049999952316284
+   ],
+   "bbox_max": [
+    31.410999298095703,
+    30.760000228881836,
+    4.243000030517578
+   ]
+  },
+  {
+   "name": "S1_mkt_DrinkCrates",
+   "role": "visual",
+   "triangles": 9580,
+   "materials": [
+    "S1_Crate_Red",
+    "S1_Crate_Yellow",
+    "S1_Gas_Blue",
+    "S1_Gate_Steel",
+    "S1_Glass_Brown"
+   ],
+   "bbox_min": [
+    30.899999618530273,
+    30.989999771118164,
+    3.2137999534606934
+   ],
+   "bbox_max": [
+    31.219999313354492,
+    31.889999389648438,
+    4.028200149536133
+   ]
+  },
+  {
+   "name": "S1_mkt_Lamp",
+   "role": "visual",
+   "triangles": 396,
+   "materials": [
+    "S1_Bulb",
+    "S1_Cable",
+    "S1_Meter",
+    "S1_Rubber_Black"
+   ],
+   "bbox_min": [
+    25.95400047302246,
+    33.90520095825195,
+    5.7179999351501465
+   ],
+   "bbox_max": [
+    26.04599952697754,
+    33.99480056762695,
+    6.600100040435791
+   ]
+  },
+  {
+   "name": "S1_mkt_Walls_Col",
+   "role": "collider",
+   "triangles": 216,
+   "materials": [
+    "S1_Collider"
+   ],
+   "bbox_min": [
+    21.149999618530273,
+    29.15999984741211,
+    0.20000000298023224
+   ],
+   "bbox_max": [
+    30.920000076293945,
+    36.94499969482422,
+    6.900000095367432
+   ]
+  },
+  {
+   "name": "S1_mkt_Front_Col",
+   "role": "collider",
+   "triangles": 72,
+   "materials": [
+    "S1_Collider"
+   ],
+   "bbox_min": [
+    25.850000381469727,
+    29.459999084472656,
+    3.0
+   ],
+   "bbox_max": [
+    31.40999984741211,
+    37.41999816894531,
+    4.243000030517578
+   ]
+  },
+  {
+   "name": "S1_mkt_Room_Col",
+   "role": "collider",
+   "triangles": 84,
+   "materials": [
+    "S1_Collider"
+   ],
+   "bbox_min": [
+    21.739999771118164,
+    31.799999237060547,
+    3.2249999046325684
+   ],
+   "bbox_max": [
+    30.639999389648438,
+    36.400001525878906,
+    5.230000019073486
+   ]
+  },
+  {
+   "name": "S1_mkt_Paint",
+   "role": "visual",
+   "triangles": 18,
+   "materials": [
+    "S1_Market_Paint"
+   ],
+   "bbox_min": [
+    21.151199340820312,
+    29.15999984741211,
+    4.107999801635742
+   ],
+   "bbox_max": [
+    30.854000091552734,
+    36.9474983215332,
+    6.6844000816345215
+   ]
+  },
+  {
+   "name": "S1_mkt_WindowGoods",
+   "role": "visual",
+   "triangles": 14046,
+   "materials": [
+    "S1_Market_Goods"
+   ],
+   "bbox_min": [
+    30.484899520874023,
+    34.35749816894531,
+    4.080599784851074
+   ],
+   "bbox_max": [
+    30.671600341796875,
+    36.34700012207031,
+    4.955599784851074
+   ]
+  },
+  {
+   "name": "S1_mkt_Fruit",
+   "role": "visual",
+   "triangles": 23884,
+   "materials": [
+    "S1_Market_Goods"
+   ],
+   "bbox_min": [
+    25.905799865722656,
+    36.983001708984375,
+    3.5550999641418457
+   ],
+   "bbox_max": [
+    26.85099983215332,
+    37.4015007019043,
+    3.7744998931884766
+   ]
+  },
+  {
+   "name": "S1_mkt_Cracks",
+   "role": "visual",
+   "triangles": 1068,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    21.342199325561523,
+    32.639198303222656,
+    3.461899995803833
+   ],
+   "bbox_max": [
+    30.854000091552734,
+    36.92399978637695,
+    6.651700019836426
+   ]
+  }
+ ],
+ "triangles": {
+  "sum": 56914,
+  "S1_mkt_Walls": 60,
+  "S1_mkt_Roof": 1404,
+  "S1_mkt_Room": 106,
+  "S1_mkt_Window": 162,
+  "S1_mkt_Shutters": 964,
+  "S1_mkt_ShutterBox": 36,
+  "S1_mkt_Board": 42,
+  "S1_mkt_Stand": 672,
+  "S1_mkt_GasCage": 4476,
+  "S1_mkt_DrinkCrates": 9580,
+  "S1_mkt_Lamp": 396,
+  "S1_mkt_Paint": 18,
+  "S1_mkt_WindowGoods": 14046,
+  "S1_mkt_Fruit": 23884,
+  "S1_mkt_Cracks": 1068
+ }
+}

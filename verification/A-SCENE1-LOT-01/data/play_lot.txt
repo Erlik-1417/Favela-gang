@@ -1,0 +1,65 @@
+PASS preset 1, key L: player at (33.20,35.80,3.22), rig yaw -112.5, wanted -112.5
+PASS preset 2, key L: player at (33.20,35.80,3.22), rig yaw -112.5, wanted -112.5
+PASS preset 1, roadworks, lot, walls_1, 219 points: arrived at (34.33,29.50,3.38), 67.0 m, 67.4 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.133 m at (34.18,31.98,3.34), limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 6, S1_Goal_Pile_B 40, S1_Goal_Pile_A 35
+PASS preset 1, finished street, lot, walls_1, 219 points: arrived at (34.33,29.50,3.38), 67.0 m, 67.4 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.133 m at (34.18,31.98,3.34), limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 6, S1_Goal_Pile_B 40, S1_Goal_Pile_A 35
+PASS preset 1, roadworks, lot, goal_1, 18 points: arrived at (32.97,30.80,3.22), 5.6 m, 5.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.001 m, limiter corrections 0
+PASS preset 1, lot, goal_1, back: arrived at (38.43,31.20,3.20), 5.6 m, 5.7 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.002 m, limiter corrections 0
+  ran into: 
+PASS preset 1, finished street, lot, goal_1, 18 points: arrived at (32.97,30.80,3.22), 5.6 m, 5.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.001 m, limiter corrections 0
+PASS preset 1, lot, goal_1, back: arrived at (38.43,31.20,3.20), 5.6 m, 5.7 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.002 m, limiter corrections 0
+  ran into: 
+PASS preset 1, roadworks, lot, shop_1, 154 points: arrived at (28.56,37.94,3.24), 51.0 m, 51.3 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.003 m, limiter corrections 0
+PASS preset 1, lot, shop_1, back: arrived at (28.60,37.93,3.24), 51.0 m, 51.3 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.003 m, limiter corrections 0
+  ran into: 
+PASS preset 1, roadworks, lot, front_1, 90 points: arrived at (22.97,37.20,3.24), 27.3 m, 27.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.024 m, limiter corrections 0
+  ran into: S5C_Edge_D04_Structure 7, S1_Lot_Steps_Walk 1
+PASS preset 1, roadworks, lot, step_S1_F1_4_1, 30 points: arrived at (32.20,38.17,3.24), 5.0 m, 5.2 s, longest without progress 0.12 s, largest frame move above speed 0.000 m, largest frame height change 0.019 m, limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 10
+PASS preset 1, roadworks, lot, step_S1_F23_5_1, 28 points: arrived at (35.80,39.28,3.30), 4.7 m, 4.9 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.018 m, limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 12
+PASS preset 1, roadworks, lot, step_S1_F23_53_1, 30 points: arrived at (40.60,39.27,3.29), 5.0 m, 5.2 s, longest without progress 0.12 s, largest frame move above speed 0.000 m, largest frame height change 0.020 m, limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 14
+PASS preset 1, roadworks, lot, step_S1_F4_5_1, 30 points: arrived at (44.10,42.37,3.50), 5.0 m, 5.2 s, longest without progress 0.12 s, largest frame move above speed 0.000 m, largest frame height change 0.020 m, limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 12
+PASS preset 1, roadworks, lot, step_S1_F5_5_1, 30 points: arrived at (47.70,41.17,3.42), 4.9 m, 7.7 s, longest without progress 0.12 s, largest frame move above speed 0.000 m, largest frame height change 0.015 m, limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 18
+PASS preset 1, roadworks, lot, step_S1_F7_7_1, 29 points: arrived at (45.17,37.40,3.22), 5.0 m, 5.2 s, longest without progress 0.12 s, largest frame move above speed 0.000 m, largest frame height change 0.015 m, limiter corrections 0
+  ran into: 
+PASS preset 1, roadworks, lot, step_S1_A4_7_1, 30 points: arrived at (44.80,32.82,3.21), 5.1 m, 5.3 s, longest without progress 0.07 s, largest frame move above speed 0.000 m, largest frame height change 0.014 m, limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 3
+PASS preset 1, roadworks, lot, step_S1_N2_5_1, 29 points: arrived at (39.70,29.63,3.20), 5.0 m, 5.2 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.013 m, limiter corrections 0
+  ran into: S1_Lot_Steps_Walk 1
+PASS preset 2, roadworks, lot, walls_2, 208 points: arrived at (34.16,31.75,3.41), 66.9 m, 42.5 s, longest without progress 0.05 s, largest frame move above speed 0.000 m, largest frame height change 0.066 m, limiter corrections 0
+  ran into: S1_Goal_Pile_A 11, S1_Goal_Pile_B 4
+PASS preset 2, finished street, lot, walls_2, 208 points: arrived at (34.16,31.75,3.41), 66.9 m, 42.5 s, longest without progress 0.05 s, largest frame move above speed 0.000 m, largest frame height change 0.066 m, limiter corrections 0
+  ran into: S1_Goal_Pile_A 11, S1_Goal_Pile_B 4
+PASS preset 2, roadworks, lot, goal_2, 18 points: arrived at (32.97,30.80,3.22), 5.6 m, 3.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.001 m, limiter corrections 0
+PASS preset 2, lot, goal_2, back: arrived at (38.44,31.20,3.20), 5.7 m, 3.7 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.001 m, limiter corrections 0
+  ran into: 
+PASS preset 2, finished street, lot, goal_2, 18 points: arrived at (32.97,30.80,3.22), 5.6 m, 3.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.001 m, limiter corrections 0
+PASS preset 2, lot, goal_2, back: arrived at (38.44,31.20,3.20), 5.7 m, 3.7 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.001 m, limiter corrections 0
+  ran into: 
+PASS preset 2, roadworks, lot, shop_2, 174 points: arrived at (28.56,37.94,3.24), 52.3 m, 33.4 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.003 m, limiter corrections 0
+PASS preset 2, lot, shop_2, back: arrived at (28.60,37.92,3.24), 52.4 m, 33.6 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.003 m, limiter corrections 0
+  ran into: S1_mkt_Walls_Col 2
+PASS preset 2, roadworks, lot, front_2, 98 points: arrived at (22.85,37.30,3.24), 27.2 m, 17.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.015 m, limiter corrections 0
+  ran into: 
+PASS preset 2, roadworks, lot, step_S1_F1_4_2, 30 points: arrived at (32.20,38.16,3.24), 5.4 m, 3.7 s, longest without progress 0.20 s, largest frame move above speed 0.000 m, largest frame height change 0.021 m, limiter corrections 0
+  ran into: S1_F1 8
+PASS preset 2, roadworks, lot, step_S1_F23_5_2, 27 points: arrived at (35.80,39.26,3.29), 5.0 m, 3.5 s, longest without progress 0.20 s, largest frame move above speed 0.000 m, largest frame height change 0.022 m, limiter corrections 0
+  ran into: S1_F23 8
+PASS preset 2, roadworks, lot, step_S1_F23_53_2, 30 points: arrived at (40.60,39.26,3.29), 5.4 m, 3.7 s, longest without progress 0.20 s, largest frame move above speed 0.000 m, largest frame height change 0.021 m, limiter corrections 0
+  ran into: S1_F23 8
+PASS preset 2, roadworks, lot, step_S1_F4_5_2, 30 points: arrived at (44.10,42.36,3.49), 5.4 m, 3.7 s, longest without progress 0.20 s, largest frame move above speed 0.000 m, largest frame height change 0.021 m, limiter corrections 0
+  ran into: S1_F4 8
+PASS preset 2, roadworks, lot, step_S1_F5_5_2, 30 points: arrived at (47.70,41.17,3.42), 5.1 m, 5.1 s, longest without progress 0.20 s, largest frame move above speed 0.000 m, largest frame height change 0.018 m, limiter corrections 0
+  ran into: 
+PASS preset 2, roadworks, lot, step_S1_F7_7_2, 29 points: arrived at (45.16,37.40,3.22), 5.4 m, 3.7 s, longest without progress 0.20 s, largest frame move above speed 0.000 m, largest frame height change 0.014 m, limiter corrections 0
+  ran into: S1_F7 8
+PASS preset 2, roadworks, lot, step_S1_A4_7_2, 30 points: arrived at (44.80,32.84,3.21), 5.5 m, 3.8 s, longest without progress 0.15 s, largest frame move above speed 0.000 m, largest frame height change 0.017 m, limiter corrections 0
+  ran into: S1_A4 8
+PASS preset 2, roadworks, lot, step_S1_N2_5_2, 29 points: arrived at (39.70,29.63,3.20), 5.3 m, 3.6 s, longest without progress 0.20 s, largest frame move above speed 0.000 m, largest frame height change 0.014 m, limiter corrections 0
+  ran into: 
+PASS Console errors during this part: 0

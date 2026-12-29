@@ -1,0 +1,16 @@
+CHK PASS 2 S1_Stair3 walking surface: 301 places, risers 15.5 to 15.5 cm (first riser 15.5 to 15.5), tops off the data at most 0.0 mm, risers off the data at most 0.8 mm; lowest (0.1549665927886963, 1, np.float64(3.06), 'S1_LaneUp_Walk'), highest (0.1550255417823787, 1, np.float64(0.46), 'S1_LaneUp_Walk')
+CHK PASS 2 S1_Stair3 visible: 966 places on risers off the data at most 7.0 mm, 966 on treads at most 9.7 mm; 112 places in broken places or at cracks left out
+CHK PASS 3 S1_Stair3: 5036 grid points, 127 of them under the thin layer of lane concrete, 149 row ends at a wall, 17 open; no hole, no other ground below, one walking surface everywhere
+CHK PASS 3 S1_Stair3: largest gap to a wall 2 mm (t, side (np.float64(3.96), 1)), over 10 mm at 0 of 149 row ends
+CHK PASS 4 S1_Stair3: outside broken places 4220 points, visible minus walking -1.78 to 0.80 cm; in broken places 572 points, -12.63 to 0.39 cm; 244 points within 1.2 cm of a front edge left out; extremes (-0.01779252290725708, np.float64(19.34), np.float64(49.47)) (0.003927409648895264, np.float64(19.82), np.float64(48.08))
+CHK PASS 3 walking ground in front of the first riser: 4.000 to 4.000 (4.00 wanted)
+CHK PASS 3 visible ground in front of the first riser: 4.000 to 4.000 (4.00 wanted)
+CHK PASS 3 walking ground from step 10 to the landing: largest step over 1 cm 0.31 cm
+CHK PASS 6 walking ground at the landing: highest step, over 2 mm 3.1 mm
+CHK PASS 3 visible ground from step 10 to the landing: largest step over 1 cm 1.55 cm
+CHK PASS 6 visible ground at the landing: highest step, over 2 mm 7.3 mm
+CHK PASS 6 visible ground, x 15.8 to 16.8, y 47.2 to 48.8: 4131 points, 2958 outside the houses, heights 5.207 to 5.560, holes 0 [], old ground or wall on top 0 []; largest rise between points 2 cm apart 15.7 cm
+CHK PASS 6 visible: the filled notch slopes from 5.547 to 5.391 (landing 5.55, step 9 5.395), 444 points
+CHK PASS 6 walking ground, x 15.8 to 16.8, y 47.2 to 48.8: 4131 points, 2958 outside the houses, heights 5.240 to 5.550, holes 0 [], old ground or wall on top 0 []; largest rise between points 2 cm apart 15.5 cm
+CHK PASS 6 walking: the filled notch slopes from 5.550 to 5.399 (landing 5.55, step 9 5.395), 444 points
+CHK_OK

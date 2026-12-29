@@ -1,0 +1,2 @@
+CHK PASS 10 cells of 0.1 m a player reaches inside the market, [shop with its door, store room behind]: {'reach0_1': [3244, 0], 'reach0_2': [2701, 0], 'reach1_1': [3244, 0], 'reach1_2': [2701, 0]}
+CHK_OK shop

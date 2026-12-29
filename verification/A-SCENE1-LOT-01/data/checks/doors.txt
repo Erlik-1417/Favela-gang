@@ -1,0 +1,11 @@
+CHK PASS 3 S1_F1: sill 3.7 to 4.0 cm above ground or step; step 6.9 to 8.0 cm high
+CHK PASS 3 S1_F23: sill 3.7 to 4.0 cm above ground or step; step 6.8 to 8.2 cm high
+CHK PASS 3 S1_F23: sill 3.7 to 4.1 cm above ground or step; step 7.8 to 8.5 cm high
+CHK PASS 3 S1_F4: sill 3.7 to 4.0 cm above ground or step; step 7.3 to 8.1 cm high
+CHK PASS 3 S1_F5: sill 3.7 to 4.0 cm above ground or step; step 7.5 to 8.4 cm high
+CHK PASS 3 S1_F7: sill 3.7 to 3.9 cm above ground or step; step 4.7 to 5.3 cm high
+CHK PASS 3 S1_A4: sill 3.7 to 4.0 cm above ground or step; step 4.5 to 6.4 cm high
+CHK PASS 3 S1_N2: sill 3.7 to 4.0 cm above ground or step; step 4.3 to 5.7 cm high
+CHK PASS 3 S1_G2: sill 3.7 to 3.9 cm above ground or step; step 9.7 to 18.0 cm high
+CHK PASS 3 9 street doors
+CHK_OK doors

@@ -1,0 +1,13 @@
+CHK PASS 2 S1_mkt: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_F1: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_F23: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_F4: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_F5: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_F6: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_F7: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_A4: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_N2: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_G1: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 S1_G2: skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm, inset 0.0
+CHK PASS 2 41 openings, largest difference of an edge 2 mm
+CHK_OK match

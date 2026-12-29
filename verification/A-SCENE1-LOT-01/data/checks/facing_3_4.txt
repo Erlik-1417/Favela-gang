@@ -1,0 +1,4 @@
+CHK PASS 6 149 of 599 eye points, 387400 rays: wrong-facing first hits on new parts {}; 0 rays slipped along an edge, 2 hit a sheet with two sides
+CHK      6 the same on the turned copies of the approved interior, whose meshes had to stay {'S1_mkt_Int_Coolers': (1, [((22.5, 32.4, 4.84), (22.43, 32.63, 4.98))]), 'S1_mkt_Int_Gondola_B': (1, [((24.3, 36.0, 4.84), (25.0, 35.06, 4.61))])}
+CHK PASS 6 rays that end inside a closed house {}
+CHK_OK facing

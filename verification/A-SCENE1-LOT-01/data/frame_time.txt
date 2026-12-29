@@ -1,0 +1,25 @@
+Frame time in the Editor's Game view, 1440 x 810, 240 frames per view after 60 to settle; the scenes take turns. new = Scene1_Lot_R1, old = Scene1_LaneUp_R2
+== new
+cost lot_arrive: frame median 5.25 ms, 95 % 5.74 ms; draw calls 3224, batches 1759, set-pass calls 148, triangles 3018296
+cost lot_market: frame median 6.22 ms, 95 % 6.56 ms; draw calls 4234, batches 2377, set-pass calls 186, triangles 3679623
+cost lot_north: frame median 5.48 ms, 95 % 5.76 ms; draw calls 2921, batches 1303, set-pass calls 142, triangles 3064851
+cost lot_shop: frame median 5.25 ms, 95 % 5.53 ms; draw calls 3300, batches 2171, set-pass calls 179, triangles 3366997
+cost lot_kick: frame median 6.05 ms, 95 % 6.36 ms; draw calls 3174, batches 1936, set-pass calls 185, triangles 3709963
+== old
+cost lot_arrive: frame median 3.62 ms, 95 % 4.13 ms; draw calls 2365, batches 1410, set-pass calls 105, triangles 2456181
+cost lot_market: frame median 3.89 ms, 95 % 4.25 ms; draw calls 3060, batches 1896, set-pass calls 132, triangles 2699226
+cost lot_north: frame median 3.87 ms, 95 % 4.14 ms; draw calls 2027, batches 1074, set-pass calls 127, triangles 2444688
+cost lot_shop: frame median 3.51 ms, 95 % 3.96 ms; draw calls 2860, batches 1878, set-pass calls 149, triangles 2796342
+cost lot_kick: frame median 4.27 ms, 95 % 4.56 ms; draw calls 2612, batches 1644, set-pass calls 154, triangles 3037119
+== new
+cost lot_arrive: frame median 5.23 ms, 95 % 5.72 ms; draw calls 3153, batches 1779, set-pass calls 147, triangles 2999444
+cost lot_market: frame median 6.01 ms, 95 % 6.26 ms; draw calls 4280, batches 2436, set-pass calls 186, triangles 3688522
+cost lot_north: frame median 5.46 ms, 95 % 5.73 ms; draw calls 2795, batches 1327, set-pass calls 142, triangles 3005413
+cost lot_shop: frame median 5.29 ms, 95 % 5.58 ms; draw calls 3318, batches 2202, set-pass calls 177, triangles 3301424
+cost lot_kick: frame median 6.14 ms, 95 % 6.47 ms; draw calls 3185, batches 1987, set-pass calls 184, triangles 3714139
+== old
+cost lot_arrive: frame median 3.63 ms, 95 % 4.14 ms; draw calls 2379, batches 1419, set-pass calls 105, triangles 2468239
+cost lot_market: frame median 3.89 ms, 95 % 4.38 ms; draw calls 3128, batches 1880, set-pass calls 132, triangles 2873189
+cost lot_north: frame median 3.87 ms, 95 % 4.18 ms; draw calls 2051, batches 1069, set-pass calls 127, triangles 2310426
+cost lot_shop: frame median 3.49 ms, 95 % 3.98 ms; draw calls 2887, batches 1882, set-pass calls 150, triangles 2747714
+cost lot_kick: frame median 4.27 ms, 95 % 4.56 ms; draw calls 2581, batches 1646, set-pass calls 154, triangles 3091079

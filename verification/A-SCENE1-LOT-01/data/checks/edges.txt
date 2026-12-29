@@ -1,0 +1,9 @@
+CHK PASS 4 CL08_D02: paint on the side wall 0.00 to 0.40 m wide, mean 0.14; longest straight piece 18 cm
+CHK PASS 4 CL08_D04 west: paint on the side wall 0.01 to 0.29 m wide, mean 0.16; longest straight piece 23 cm
+CHK PASS 4 CL08_D04 south: paint on the side wall 0.00 to 0.36 m wide, mean 0.16; longest straight piece 16 cm
+CHK PASS 4 CL08_D04_Roof: 24 corner points stand forward, 12 of them over a wall, 3.0 to 3.1 cm in front of it
+CHK PASS 4 S5B_C01_Roof: 20 corner points stand forward, 10 of them over a wall, 3.0 to 3.1 cm in front of it
+CHK PASS 4 S5B_C02_Details: 20 corner points stand forward, 20 of them over a wall, 2.9 to 3.0 cm in front of it
+CHK PASS 4 3 named parts with ends that stand forward
+CHK PASS 4 beside the doorstep of S1_E1: 510 points, old ground on top at {}
+CHK_OK edges

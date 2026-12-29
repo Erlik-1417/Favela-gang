@@ -1,0 +1,2225 @@
+[
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Int_Walls:M_Paint_Interior",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Wood_Weathered:M_Metal_Painted_Frame"
+  ],
+  "triangles": 90,
+  "area_m2": 3.0144,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    28.48,
+    19.2,
+    3.26
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Concrete_Gray:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Paint_Turquoise:M_Paint_Turquoise"
+  ],
+  "triangles": 113,
+  "area_m2": 2.7276,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    29.78,
+    24.92,
+    6.41
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Street_cement1:Street_Cement1",
+   "S1_Mockup/S1_Street_cement2:Street_Cement2"
+  ],
+  "triangles": 414,
+  "area_m2": 2.6673,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    43.1,
+    12.29,
+    0.97
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Paint_Turquoise:M_Paint_Turquoise",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Plaster_Old_White:M_Paint_OffWhite"
+  ],
+  "triangles": 173,
+  "area_m2": 2.6514,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    29.87,
+    25.0,
+    7.79
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Concrete_Gray:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Plaster_Old_White:M_Paint_OffWhite"
+  ],
+  "triangles": 124,
+  "area_m2": 2.5709,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    29.9,
+    24.78,
+    7.88
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Brick_Red:M_S1_Brick",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Plaster_Old_White:M_Paint_OffWhite"
+  ],
+  "triangles": 110,
+  "area_m2": 2.4863,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.0,
+    28.71,
+    2.99
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Brick_Red:M_S1_Brick",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Paint_Blue_Faded:M_Paint_BlueFaded"
+  ],
+  "triangles": 127,
+  "area_m2": 2.389,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.0,
+    28.71,
+    5.84
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Shell:M_B2_Foundation",
+   "S1_Mockup/S1_StreetBed:Street_Dirt"
+  ],
+  "triangles": 563,
+  "area_m2": 2.0187,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    39.62,
+    12.35,
+    0.94
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S4_Details:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S4_Details:M_B2_Metal_Dark"
+  ],
+  "triangles": 22,
+  "area_m2": 1.7424,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    42.6,
+    2.96,
+    4.66
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Street_cement2:Street_Cement2",
+   "S1_Mockup/S1_Street_cement3:Street_Cement3"
+  ],
+  "triangles": 224,
+  "area_m2": 1.74,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    9.23,
+    11.96,
+    0.91
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Brick_Red:M_Brick_Ceramic",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Concrete_Gray:M_Concrete_Cast"
+  ],
+  "triangles": 88,
+  "area_m2": 1.6662,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    36.71,
+    23.2,
+    2.94
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S1_Details:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S1_Details:M_B2_Metal_Dark"
+  ],
+  "triangles": 10,
+  "area_m2": 1.45,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.0,
+    2.6,
+    7.79
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_W1_Details:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_W1_Details:M_B2_Metal_Dark"
+  ],
+  "triangles": 10,
+  "area_m2": 1.45,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    19.6,
+    23.7,
+    8.9
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Concrete_Gray:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Paint_Yellow_Dirty:M_Paint_Ochre"
+  ],
+  "triangles": 62,
+  "area_m2": 1.4171,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    36.72,
+    17.6,
+    3.37
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Brick_Red:M_Brick_Ceramic",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Paint_Yellow_Dirty:M_Paint_Ochre"
+  ],
+  "triangles": 89,
+  "area_m2": 1.3257,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.4,
+    23.12,
+    2.77
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Brick_Red:M_Brick_Ceramic",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Paint_Pink_Weathered:M_Paint_Coral"
+  ],
+  "triangles": 94,
+  "area_m2": 1.3047,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    29.93,
+    26.03,
+    2.9
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Paint_Pink_Weathered:M_Paint_Coral",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Plaster_Old_White:M_Paint_OffWhite"
+  ],
+  "triangles": 90,
+  "area_m2": 1.3047,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.15,
+    26.03,
+    2.92
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Concrete_Gray:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Plaster_Old_White:M_Paint_OffWhite"
+  ],
+  "triangles": 62,
+  "area_m2": 1.2729,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.0,
+    28.76,
+    2.99
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Brick_Red:M_Brick_Ceramic",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Concrete_Gray:M_Concrete_Cast"
+  ],
+  "triangles": 60,
+  "area_m2": 1.2729,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    30.0,
+    28.76,
+    2.99
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S3_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S3_Walls:M_B2_Brick"
+  ],
+  "triangles": 36,
+  "area_m2": 1.184,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    30.95,
+    4.58,
+    8.96
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S1_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S1_Walls:M_B2_Brick"
+  ],
+  "triangles": 28,
+  "area_m2": 0.9,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    20.87,
+    1.4,
+    6.04
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Int_Floor:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Int_Walls:M_Paint_Interior"
+  ],
+  "triangles": 17,
+  "area_m2": 0.7622,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    28.48,
+    22.56,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/TERRAIN_Stage1_Concrete_Gray:M_Concrete_Cast",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 29,
+  "area_m2": 0.7303,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.33,
+    21.41,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Street_cement0:Street_Cement0",
+   "S1_Mockup/S1_Street_cement2:Street_Cement2"
+  ],
+  "triangles": 104,
+  "area_m2": 0.6911,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    56.87,
+    12.29,
+    0.92
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Street_cement1:Street_Cement1",
+   "S1_Mockup/S1_Street_cement3:Street_Cement3"
+  ],
+  "triangles": 86,
+  "area_m2": 0.6712,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    50.17,
+    11.96,
+    0.94
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_W1_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_W1_Walls:M_B2_Brick"
+  ],
+  "triangles": 20,
+  "area_m2": 0.66,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    16.95,
+    20.85,
+    7.05
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Concrete_Gray:M_Concrete_Cast",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 36,
+  "area_m2": 0.6046,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    27.05,
+    25.8,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S4_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S4_Walls:M_B2_Brick"
+  ],
+  "triangles": 16,
+  "area_m2": 0.57,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    40.0,
+    7.71,
+    6.11
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Concrete_Gray:M_S1_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/TERRAIN_Stage1_Pavement_Worn:Ground_DarkGrey"
+  ],
+  "triangles": 16,
+  "area_m2": 0.4996,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    33.23,
+    24.36,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Street_cement0:Street_Cement0",
+   "S1_Mockup/S1_Street_cement1:Street_Cement1"
+  ],
+  "triangles": 64,
+  "area_m2": 0.486,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    47.59,
+    7.81,
+    0.84
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E2_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E2_Walls:M_B2_Brick"
+  ],
+  "triangles": 16,
+  "area_m2": 0.406,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    48.52,
+    24.13,
+    7.09
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S3_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S3_Walls:M_B2_PlasterInc_Blue"
+  ],
+  "triangles": 8,
+  "area_m2": 0.33,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    33.75,
+    7.6,
+    6.01
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Tire_Rubber:M_Rubber_Black",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.3039,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    35.1,
+    16.03,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Wood_Weathered:M_Wood_Weathered",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 2,
+  "area_m2": 0.2827,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.35,
+    17.12,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Walls:M_B2_PlasterInc_Grey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.27,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    40.85,
+    22.65,
+    7.39
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S3_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S3_Walls:M_B2_Brick"
+  ],
+  "triangles": 21,
+  "area_m2": 0.264,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    30.72,
+    4.65,
+    7.86
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Passage_Wood_Weathered:M_Wood_Weathered",
+   "CompositionV2_IntegratedR7StageAFinal/TERRAIN_Stage1_Pavement_Worn:Ground_DarkGrey"
+  ],
+  "triangles": 2,
+  "area_m2": 0.2535,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    36.4,
+    23.44,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Glass_Dark:M_Glass_Window",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Window_Sash:M_Metal_Painted_Frame"
+  ],
+  "triangles": 28,
+  "area_m2": 0.2484,
+  "nearest_mm": 0.5,
+  "seen": false,
+  "example": [
+   [
+    34.51,
+    23.08,
+    6.59
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S1_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S1_Walls:M_B2_Brick"
+  ],
+  "triangles": 21,
+  "area_m2": 0.248,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    21.63,
+    7.68,
+    4.94
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Rust_Metal:M_Metal_Rust",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.2168,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.59,
+    17.13,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Glass_Dark:M_Glass_Window",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Window_Sash:M_Metal_Painted_Frame"
+  ],
+  "triangles": 20,
+  "area_m2": 0.198,
+  "nearest_mm": 0.5,
+  "seen": false,
+  "example": [
+   [
+    27.01,
+    17.72,
+    4.2
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S4_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S4_Walls:M_B2_Brick"
+  ],
+  "triangles": 15,
+  "area_m2": 0.192,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    40.07,
+    7.74,
+    5.01
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Glass_Dark:M_Glass_Window",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Window_Sash:M_Metal_Painted_Frame"
+  ],
+  "triangles": 20,
+  "area_m2": 0.18,
+  "nearest_mm": 0.5,
+  "seen": false,
+  "example": [
+   [
+    35.01,
+    24.72,
+    4.2
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Walls:M_B2_Brick"
+  ],
+  "triangles": 4,
+  "area_m2": 0.15,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    42.77,
+    25.7,
+    7.29
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Glass_Dark:M_Glass_Window",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Window_Sash:M_Metal_Painted_Frame"
+  ],
+  "triangles": 16,
+  "area_m2": 0.1296,
+  "nearest_mm": 0.439,
+  "seen": false,
+  "example": [
+   [
+    28.79,
+    26.13,
+    3.68
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S3_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S3_Walls:M_B2_PlasterInc_Blue"
+  ],
+  "triangles": 9,
+  "area_m2": 0.128,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    33.52,
+    7.68,
+    4.91
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Street_cement0:Street_Cement0",
+   "S1_Mockup/S1_Street_cement3:Street_Cement3"
+  ],
+  "triangles": 16,
+  "area_m2": 0.127,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    52.33,
+    11.96,
+    0.9
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Concrete_Gray:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Paint_Pink_Weathered:M_Paint_Coral"
+  ],
+  "triangles": 10,
+  "area_m2": 0.1255,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    29.88,
+    26.13,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_W2_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_W2_Walls:M_S1_PlasterInc_Ochre_Low"
+  ],
+  "triangles": 9,
+  "area_m2": 0.12,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    16.82,
+    26.92,
+    6.45
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Concrete_Gray:M_Concrete_Cast",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 14,
+  "area_m2": 0.1119,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    25.62,
+    17.54,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Concrete_Gray:M_Concrete_Cast",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 20,
+  "area_m2": 0.1092,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    35.75,
+    17.56,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Rust_Metal:M_Metal_Rust",
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Wood_Weathered:M_Wood_Weathered"
+  ],
+  "triangles": 10,
+  "area_m2": 0.1067,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.39,
+    17.08,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Concrete_Gray:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Int_Walls:M_Paint_Interior"
+  ],
+  "triangles": 7,
+  "area_m2": 0.1003,
+  "nearest_mm": 0.002,
+  "seen": false,
+  "example": [
+   [
+    29.46,
+    20.88,
+    5.35
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Concrete_Gray:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/TERRAIN_Stage1_Pavement_Worn:Ground_DarkGrey"
+  ],
+  "triangles": 14,
+  "area_m2": 0.0992,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    33.75,
+    23.24,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Passage_Plastic_White:M_Plastic_OffWhite",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0992,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    25.01,
+    25.83,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Passage_Plastic_Blue:M_Plastic_Blue",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0969,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.56,
+    25.78,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Plastic_White:M_Plastic_OffWhite",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0969,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.76,
+    17.37,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Brick_Red:M_Brick_Ceramic",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Plaster_Old_White:M_Paint_OffWhite"
+  ],
+  "triangles": 3,
+  "area_m2": 0.0912,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.0,
+    28.78,
+    5.28
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E2_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E2_Walls:M_B2_PlasterInc_Pink"
+  ],
+  "triangles": 6,
+  "area_m2": 0.088,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    50.58,
+    23.68,
+    3.04
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Concrete_Gray:M_S1_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Paint_Blue_Faded:M_Paint_BlueFaded"
+  ],
+  "triangles": 6,
+  "area_m2": 0.0853,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.16,
+    24.71,
+    8.1
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Concrete_Gray:M_S1_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Plaster_Old_White:M_Paint_OffWhite"
+  ],
+  "triangles": 6,
+  "area_m2": 0.0853,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.06,
+    24.71,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Walls:M_B2_PlasterOld_Turq"
+  ],
+  "triangles": 6,
+  "area_m2": 0.08,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    40.82,
+    23.22,
+    3.34
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S4_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S4_Walls:M_B2_PlasterInc_Grey"
+  ],
+  "triangles": 6,
+  "area_m2": 0.08,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    41.43,
+    5.59,
+    2.16
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E2_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E2_Walls:M_B2_Brick"
+  ],
+  "triangles": 6,
+  "area_m2": 0.08,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    48.55,
+    24.07,
+    6.09
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Shell:M_B2_RoofSlab",
+   "CompositionV2_IntegratedR7StageAFinal/STAIR_District_Platforms:Stair_NearWhite"
+  ],
+  "triangles": 2,
+  "area_m2": 0.08,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    49.07,
+    18.13,
+    3.75
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Walls:M_B2_PlasterInc_Grey"
+  ],
+  "triangles": 6,
+  "area_m2": 0.072,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    40.82,
+    22.72,
+    6.29
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Concrete_Gray:M_Concrete_Cast",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 2,
+  "area_m2": 0.0707,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    28.06,
+    17.22,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Passage_Rust_Metal:M_Metal_Rust",
+   "CompositionV2_IntegratedR7StageAFinal/TERRAIN_Stage1_Pavement_Worn:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0675,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    34.35,
+    23.42,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_W2_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_W2_Walls:M_B2_Brick"
+  ],
+  "triangles": 6,
+  "area_m2": 0.064,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    21.18,
+    29.37,
+    6.55
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S2_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S2_Walls:M_B2_Brick"
+  ],
+  "triangles": 6,
+  "area_m2": 0.064,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    17.37,
+    1.12,
+    2.07
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Walls:M_B2_PlasterInc_Turq"
+  ],
+  "triangles": 6,
+  "area_m2": 0.064,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    42.77,
+    25.78,
+    3.44
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Street_yard:Street_Yard",
+   "StageB1_Backdrop/BKD_Hills_Ring:M_BKD_Hill_Earth"
+  ],
+  "triangles": 2,
+  "area_m2": 0.0586,
+  "nearest_mm": 1.24,
+  "seen": false,
+  "example": [
+   [
+    56.63,
+    -3.91,
+    -0.6
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Shell:M_B2_Door_Mercadinho",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_M1_Mercadinho_Shell:M_B2_Mercadinho_Ochre"
+  ],
+  "triangles": 2,
+  "area_m2": 0.054,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    48.97,
+    14.86,
+    1.05
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EdgeWall_06:Cement_Grey",
+   "S1_Mockup/S1_EdgeWall_07:Stone_Dark"
+  ],
+  "triangles": 4,
+  "area_m2": 0.0539,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    29.2,
+    12.87,
+    0.3
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EdgeWall_08:Stone_Dark",
+   "S1_Mockup/S1_EdgeWall_09:Brick_RedBrown"
+  ],
+  "triangles": 3,
+  "area_m2": 0.0538,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.91,
+    12.43,
+    0.3
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EdgeWall_01:Render_Ochre",
+   "S1_Mockup/S1_EdgeWall_02:Brick_RedBrown"
+  ],
+  "triangles": 4,
+  "area_m2": 0.0538,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    22.3,
+    12.98,
+    0.3
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S2_Structure:M_B2_Concrete",
+   "S1_Mockup/S1_Base_23_NEW_S2_Structure:M_B2_Foundation"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0477,
+  "nearest_mm": 0.992,
+  "seen": false,
+  "example": [
+   [
+    17.7,
+    7.6,
+    0.65
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/S5A_B03_Structure:M_B2_Concrete",
+   "S1_Mockup/S1_Base_55_S5A_B03_Structure:M_B2_Foundation"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0477,
+  "nearest_mm": 0.992,
+  "seen": false,
+  "example": [
+   [
+    10.99,
+    7.7,
+    0.7
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/S5C_A04_Structure:M_B2_Concrete",
+   "S1_Mockup/S1_Base_52_S5C_A04_Structure:M_B2_Foundation"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0477,
+  "nearest_mm": 0.992,
+  "seen": false,
+  "example": [
+   [
+    46.17,
+    7.95,
+    0.78
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EdgeWall_11:Brick_RedBrown",
+   "S1_Mockup/S1_EdgeWall_12:Render_Ochre"
+  ],
+  "triangles": 3,
+  "area_m2": 0.0447,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    37.21,
+    12.6,
+    0.3
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Street_moto_red:Moto_Red",
+   "S1_Mockup/S1_Street_moto_tyre:Moto_Black"
+  ],
+  "triangles": 8,
+  "area_m2": 0.044,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    31.0,
+    7.95,
+    1.55
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S2_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_S2_Walls:M_B2_PlasterInc_Grey"
+  ],
+  "triangles": 3,
+  "area_m2": 0.04,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    14.02,
+    4.97,
+    2.07
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Walls:M_B2_Brick"
+  ],
+  "triangles": 3,
+  "area_m2": 0.04,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    42.97,
+    25.78,
+    6.29
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/S5B_C04_Openings:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/S5B_C04_Walls:M_B2_Brick"
+  ],
+  "triangles": 8,
+  "area_m2": 0.028,
+  "nearest_mm": 0.001,
+  "seen": false,
+  "example": [
+   [
+    19.79,
+    56.49,
+    13.06
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Int_Floor:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Wood_Weathered:M_Metal_Painted_Frame"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0236,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    28.48,
+    19.16,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Structure:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E1_Structure:M_B2_Plinth"
+  ],
+  "triangles": 2,
+  "area_m2": 0.022,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    40.79,
+    24.87,
+    2.34
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E2_Structure:M_B2_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/NEW_E2_Structure:M_B2_Plinth"
+  ],
+  "triangles": 2,
+  "area_m2": 0.022,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    50.61,
+    21.73,
+    2.04
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EastBankWall_1:Stone_Dark",
+   "S1_Mockup/S1_EdgeWall_12:Render_Ochre"
+  ],
+  "triangles": 2,
+  "area_m2": 0.02,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    37.25,
+    12.59,
+    0.3
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EastBankWall_1:Stone_Dark",
+   "S1_Mockup/S1_EdgeWall_11:Brick_RedBrown"
+  ],
+  "triangles": 2,
+  "area_m2": 0.0186,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    37.25,
+    12.59,
+    0.3
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Corner_R4/S1_Lane:M_S1_Lane_Corner",
+   "S1_Mockup/TERRAIN_District_Zones_LaneEdge_LaneUpEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0108,
+  "nearest_mm": 0.284,
+  "seen": false,
+  "example": [
+   [
+    15.61,
+    38.07,
+    4.0
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Age3/S1_LotSteps_3:Concrete_Grey",
+   "S1_Mockup/S1_Age3/S1_Trench:Earth_Brown"
+  ],
+  "triangles": 9,
+  "area_m2": 0.009,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    31.45,
+    26.2,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/S5A_D05_Roof:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/S5A_D05_Walls:M_B2_PlasterInc_Blue"
+  ],
+  "triangles": 4,
+  "area_m2": 0.0071,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    34.75,
+    55.35,
+    11.36
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Joint_C4_W2:M_S1_Render_Grey_Low",
+   "S1_Mockup/S1_Joint_mkt_W2:New_LightGrey"
+  ],
+  "triangles": 3,
+  "area_m2": 0.006,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    21.25,
+    30.96,
+    1.0
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Galvanized_Steel:M_Metal_Galvanized",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0052,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    22.67,
+    17.54,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Galvanized_Steel:M_Metal_Galvanized",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0047,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.73,
+    17.54,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Galvanized_Steel:M_Metal_Galvanized",
+   "CompositionV2_IntegratedR7StageAFinal/TERRAIN_Stage1_Pavement_Worn:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0039,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    36.51,
+    24.54,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_LaneWall_1:Wall_DullBrownBrick",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 18,
+  "area_m2": 0.0034,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    29.89,
+    25.0,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_Closure_b_Bars:M_B2_Grille",
+   "S1_Mockup/S1_Closure_b_Brick:M_S1_Brick"
+  ],
+  "triangles": 4,
+  "area_m2": 0.0033,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    13.0,
+    23.6,
+    2.37
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_003_Galvanized_Steel:M_Metal_Galvanized",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0026,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    24.13,
+    25.98,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_LaneUp_R1/S1_LaneUp:M_S1_LaneUp_B",
+   "S1_Mockup/TERRAIN_District_Zones_LaneUpEdge:Ground_DarkGrey"
+  ],
+  "triangles": 1,
+  "area_m2": 0.0024,
+  "nearest_mm": 0.823,
+  "seen": false,
+  "example": [
+   [
+    20.0,
+    52.76,
+    4.35
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Concrete_Gray:M_S1_Concrete",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 4,
+  "area_m2": 0.0021,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.07,
+    24.59,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EdgeTop_05:Iron_Rust",
+   "S1_Mockup/S1_Pillar_2:Cement_Grey"
+  ],
+  "triangles": 4,
+  "area_m2": 0.0019,
+  "nearest_mm": 1.0,
+  "seen": false,
+  "example": [
+   [
+    26.49,
+    12.78,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EdgeTop_06:Render_Ochre",
+   "S1_Mockup/S1_EdgeWall_06:Cement_Grey"
+  ],
+  "triangles": 3,
+  "area_m2": 0.0018,
+  "nearest_mm": 0.001,
+  "seen": false,
+  "example": [
+   [
+    26.5,
+    12.75,
+    2.41
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Passage_Cable_Black:M_Cable_Black",
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Passage_Plastic_White:M_Plastic_OffWhite"
+  ],
+  "triangles": 5,
+  "area_m2": 0.0017,
+  "nearest_mm": 0.572,
+  "seen": false,
+  "example": [
+   [
+    31.37,
+    22.79,
+    7.62
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/CL08_D01_Annex_sideleft_Openings:M_B2_ConcreteSill",
+   "CompositionV2_IntegratedR7StageAFinal/CL08_D01_Annex_sideleft_Walls:M_B2_Brick"
+  ],
+  "triangles": 2,
+  "area_m2": 0.0015,
+  "nearest_mm": 0.001,
+  "seen": false,
+  "example": [
+   [
+    34.82,
+    58.76,
+    6.01
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Galvanized_Steel:M_Metal_Galvanized",
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Plastic_White:M_Plastic_OffWhite"
+  ],
+  "triangles": 4,
+  "area_m2": 0.0012,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.72,
+    17.52,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Concrete_Gray:M_Concrete_Cast",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_002_Galvanized_Steel:M_Metal_Galvanized"
+  ],
+  "triangles": 3,
+  "area_m2": 0.001,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    32.71,
+    17.57,
+    8.3
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/S5B_C04_Details:M_B2_PVC",
+   "CompositionV2_IntegratedR7StageAFinal/S5B_C04_Roof:M_B2_Corrugated"
+  ],
+  "triangles": 3,
+  "area_m2": 0.001,
+  "nearest_mm": 0.001,
+  "seen": false,
+  "example": [
+   [
+    22.19,
+    56.95,
+    7.72
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/S5B_F02_Roof:M_B2_Corrugated",
+   "CompositionV2_IntegratedR7StageAFinal/S5B_F02_Walls:M_B2_PlasterOld_Blue"
+  ],
+  "triangles": 3,
+  "area_m2": 0.001,
+  "nearest_mm": 0.002,
+  "seen": false,
+  "example": [
+   [
+    52.04,
+    33.66,
+    10.68
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/S5B_C03_Roof:M_B2_Corrugated",
+   "CompositionV2_IntegratedR7StageAFinal/S5B_C03_Walls:M_S1_PlasterOld_Coral_C03"
+  ],
+  "triangles": 3,
+  "area_m2": 0.001,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    13.88,
+    46.19,
+    13.9
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_001_Concrete_Gray:M_Concrete_Cast",
+   "S1_Mockup/S1_Closure_l_Bars:Bars_NearBlack"
+  ],
+  "triangles": 4,
+  "area_m2": 0.0008,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    22.6,
+    19.09,
+    3.38
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/PROP_Street_Chair_Plastic_Red:M_Plastic_Red",
+   "S1_Mockup/TERRAIN_Stage1_Pavement_Worn_TrenchEdge:Ground_DarkGrey"
+  ],
+  "triangles": 8,
+  "area_m2": 0.0008,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    36.42,
+    17.07,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Concrete_Gray:M_S1_Concrete",
+   "CompositionV2_IntegratedR7StageAFinal/BLD_Residential_004_Galvanized_Steel:M_Metal_Galvanized"
+  ],
+  "triangles": 3,
+  "area_m2": 0.0007,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    36.49,
+    24.56,
+    8.3
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Corner_R4/S5B_C02_Roof:M_B2_Corrugated",
+   "S1_Corner_R4/S5B_C02_Walls:M_S1_C02_PlasterOld_Ochre"
+  ],
+  "triangles": 1,
+  "area_m2": 0.0005,
+  "nearest_mm": 0.008,
+  "seen": false,
+  "example": [
+   [
+    7.14,
+    38.03,
+    7.69
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EdgeTop_03:Bars_NearBlack",
+   "S1_Mockup/S1_EdgeWall_03:Brick_RedBrown"
+  ],
+  "triangles": 1,
+  "area_m2": 0.0004,
+  "nearest_mm": 0.001,
+  "seen": false,
+  "example": [
+   [
+    24.4,
+    12.6,
+    2.41
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Mockup/S1_EdgeTop_13:Bars_NearBlack",
+   "S1_Mockup/S1_EdgeWall_13:Render_Ochre"
+  ],
+  "triangles": 1,
+  "area_m2": 0.0004,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    36.8,
+    17.7,
+    2.4
+   ],
+   null
+  ],
+  "new": false
+ },
+ {
+  "pair": [
+   "S1_Corner_R4/S5B_C02_Openings:M_B2_Frame_White",
+   "S1_Corner_R4/S5B_C02_Walls:M_S1_C02_PlasterOld_Ochre"
+  ],
+  "triangles": 1,
+  "area_m2": 0.0001,
+  "nearest_mm": 0.0,
+  "seen": false,
+  "example": [
+   [
+    8.08,
+    37.37,
+    4.94
+   ],
+   null
+  ],
+  "new": false
+ }
+]

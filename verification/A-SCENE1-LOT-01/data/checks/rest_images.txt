@@ -1,0 +1,4 @@
+CHK PASS 11 T_S1_LaneUp_E_BaseSmooth.png: 12.4 % of the pixels differ, x 30.43 to 31.44, so at most 0.97 m from the joint
+CHK PASS 11 T_S1_LaneUp_E_Normal.png: 10.8 % of the pixels differ, x 30.35 to 31.44, so at most 1.05 m from the joint
+CHK PASS 11 36 images of Textures/Scene1 with the same bytes as before
+CHK_OK

@@ -1,0 +1,94 @@
+{
+ "task": "A-SCENE1-LANE-05",
+ "frame": "Blender metres, +X east, +Y north and uphill, +Z up. Unity position = (-X, Z, -Y).",
+ "hinge_axis_xy": [
+  17.00491,
+  36.11451
+ ],
+ "leaf_direction_xy": [
+  0.666072,
+  -0.745887
+ ],
+ "leaf_length_m": 1.4962,
+ "open_angle_deg": 62.0,
+ "map_pixels": 2048,
+ "metres_per_pixel": 0.002324,
+ "charts": 193,
+ "objects": [
+  {
+   "name": "S1_YardGate",
+   "role": "visual",
+   "triangles": 5238,
+   "materials": [
+    "S1_Gate_Brass",
+    "S1_Gate_Rust",
+    "S1_Gate_Sheet",
+    "S1_Gate_Steel",
+    "S1_Gate_Wood"
+   ],
+   "bbox_min": [
+    8.896499633789062,
+    34.1348991394043,
+    3.859999895095825
+   ],
+   "bbox_max": [
+    9.936699867248535,
+    34.854000091552734,
+    6.21999979019165
+   ],
+   "repaired": false
+  },
+  {
+   "name": "S1_PassageGate_Frame",
+   "role": "visual",
+   "triangles": 384,
+   "materials": [
+    "S1_Gate_Rust",
+    "S1_Gate_Steel"
+   ],
+   "bbox_min": [
+    16.96980094909668,
+    34.97779846191406,
+    2.5799999237060547
+   ],
+   "bbox_max": [
+    18.024599075317383,
+    36.14860153198242,
+    5.045000076293945
+   ],
+   "repaired": false
+  },
+  {
+   "name": "S1_PassageGate_Leaf",
+   "role": "visual",
+   "triangles": 964,
+   "materials": [
+    "S1_Gate_Paint",
+    "S1_Gate_Rust",
+    "S1_Gate_Steel"
+   ],
+   "bbox_min": [
+    17.05470085144043,
+    35.03969955444336,
+    2.869999885559082
+   ],
+   "bbox_max": [
+    17.95439910888672,
+    36.057701110839844,
+    4.960000038146973
+   ],
+   "repaired": false
+  }
+ ],
+ "triangles": {
+  "S1_YardGate": 5238,
+  "S1_PassageGate_Frame": 384,
+  "S1_PassageGate_Leaf": 964,
+  "both_gates": 6586
+ },
+ "coplanar_pairs": [],
+ "textures": {
+  "T_S1_Gates_Base.jpg": 831738,
+  "T_S1_Gates_Normal.png": 1203969
+ }
+}
