@@ -1,0 +1,4 @@
+CHK PASS 4 37 mesh objects, same names; different: ['S1_Lane', 'S1_Lane_Walk']
+CHK PASS 4 S1_Lane: differs in ['co', 'idx', 'nor', 'uv']; 1039 of 20561 vertices moved, height -1.91 to +2.82 cm, sideways 0.000 mm; farthest moved vertex 0.32 m outside a puddle outline (more than 1 mm: 0.26 m)
+CHK PASS 4 S1_Lane_Walk: differs in ['co', 'idx', 'nor', 'uv']; 3097 of 35954 vertices moved, height -0.32 to +2.16 cm, sideways 0.000 mm; farthest moved vertex 0.62 m outside a puddle outline (more than 1 mm: 0.35 m)
+CHK_OK

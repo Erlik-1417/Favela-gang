@@ -1,0 +1,2 @@
+CHK FAIL coplanar overlapping pairs with a new part: 1 {'NEW:S1_E1_Cracks / NEW:S1_E1_Walls': 1} {"('NEW:S1_E1_Cracks', 'NEW:S1_E1_Walls')": [11.45, 34.42, 7.03]}; inside or between the existing houses' own parts (as in R10, unchanged): 62
+CHK_FAIL

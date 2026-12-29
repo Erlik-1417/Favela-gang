@@ -1,0 +1,13 @@
+Favela setup check, Developer A, PowerShell 5.1.26100.10248
+[PASS] git version 2.56.1.windows.1
+[PASS] git-lfs/3.8.1 (GitHub; windows amd64; go 1.27.3; git a662a6db)
+[PASS] 66 LFS working files match HEAD SHA-256 values.
+[PASS] Unity executable 6000.3.12f1 (fca03ac9b0d5). Editor licensing is checked separately through Hub.
+[PASS] Unity project editor pin matches.
+[PASS] URP 17.3.0 is pinned in the manifest and package lock.
+[PASS] Scene and unique reference/sandbox GUID: FavelaCompositionV2PlayableR1
+[PASS] Scene and unique reference/sandbox GUID: FavelaHomeV10Playable
+[PASS] Scene and unique reference/sandbox GUID: Sandbox_Environment
+[PASS] Scene and unique reference/sandbox GUID: Sandbox_Gameplay
+[PASS] Blender 5.3.0.
+Result: 0 failure(s), 0 warning(s).

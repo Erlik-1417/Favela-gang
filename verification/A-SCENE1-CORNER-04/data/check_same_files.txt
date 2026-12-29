@@ -1,0 +1,10 @@
+CHK PASS 5 byte-equal: Shaders/FavelaTriplanarLitBroken.shader
+CHK PASS 5 byte-equal: Textures/Scene1/T_S1_BreakNoise.png
+CHK PASS 5 byte-equal: Textures/Scene1/T_S1_BreakCells.png
+CHK      5 different: M_S1_Lane_Corner.mat
+CHK      5 byte-equal files in Materials/Scene1: 55 of 56
+CHK      files missing here:
+  unity/FavelaURPTest/Assets/Favela/Textures/Scene1/T_S1_Lane_DetailMask.png
+  unity/FavelaURPTest/Assets/Favela/Textures/Scene1/T_S1_Lane_DetailMask.png.meta
+CHK      meta files different:
+  Textures/Scene1/T_S1_Lane_DetailMask.png.meta

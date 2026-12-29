@@ -1,0 +1,7 @@
+CHK PASS 1 smoothness of T_S1_Lane_BaseSmooth: highest 128 (third delivery 246), 1520 x 3120
+CHK PASS 2 Lane: 4.71 % of the pixels changed; farthest 0.62 m outside a puddle outline, 99 % within 0.40 m; pixels per puddle [42225, 66029, 56614, 58550]
+CHK        Lane normal map: 3.45 % changed, farthest 0.40 m outside a puddle outline
+CHK PASS 1 smoothness of T_S1_Wedge_BaseSmooth: highest 20 (third delivery 20), 560 x 420
+CHK PASS 2 Wedge: no pixel changed
+CHK PASS 7 image files together 15,500,134 bytes; T_S1_Lane_DetailMask present: False
+CHK_OK
