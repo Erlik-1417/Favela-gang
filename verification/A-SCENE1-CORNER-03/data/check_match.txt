@@ -1,0 +1,11 @@
+CHK PASS S1_E1: wall skin off the polygon at most 0.0 mm (C3 includes the projecting room), farthest plan corner 0.0 mm
+CHK PASS S1_E1: farthest out below 2.2 m: {'S1_Concrete': 0.037, 'S1_Door_Metal_Grey': 0, 'S1_Glass': 0, 'S1_Frame_Alu': 0, 'S1_Concrete_Sill': 0.1, 'S1_Frame_Wood': 0, 'S1_Grille': 0.028, 'S1_PVC': 0.089, 'S1_Metal_Dark': 0.098}
+CHK PASS S1_E2: wall skin off the polygon at most 20.0 mm (C3 includes the projecting room), farthest plan corner 7.1 mm
+CHK PASS S1_E2: farthest out below 2.2 m: {'S1_Concrete': 0.009, 'S1_Render_Splash': 0.012, 'S1_Frame_Alu': 0, 'S1_Glass': 0, 'S1_Concrete_Sill': 0.08, 'S1_Grille': 0.008, 'S1_Door_Metal_Grey': 0}
+CHK PASS S1_E3: wall skin off the polygon at most 0.0 mm (C3 includes the projecting room), farthest plan corner 0.0 mm
+CHK PASS S1_E3: farthest out below 2.2 m: {'S1_White_Trim': 0.012, 'S1_Frame_White': 0, 'S1_Glass': 0.125, 'S1_Concrete_Sill': 0.1, 'S1_Grille': 0.028, 'S1_Door_Metal_Maroon': 0, 'S1_Frame_Alu': 0, 'S1_Meter': 0.121, 'S1_PVC': 0.088, 'S1_Metal_Dark': 0.098}
+CHK PASS S1_C3: wall skin off the polygon at most 500.0 mm (C3 includes the projecting room), farthest plan corner 0.0 mm
+CHK PASS S1_C3: farthest out below 2.2 m: {'S1_Frame_White': 0, 'S1_Glass': 0.125, 'S1_Concrete_Sill': 0.1, 'S1_Grille': 0.028, 'S1_Frame_Wood': 0, 'S1_Door_Wood': 0, 'S1_Frame_Alu': 0, 'S1_Meter': 0.121, 'S1_PVC': 0.042}
+CHK PASS 23 openings, largest difference of an edge 2 mm
+CHK PASS S5B_C02: 6 groups, farthest vertex 0.0000 mm
+CHK_OK

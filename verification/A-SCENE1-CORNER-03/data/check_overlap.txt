@@ -1,0 +1,2 @@
+CHK PASS coplanar overlapping pairs with a new part: 0 {} {}; inside or between the existing houses' own parts (as in R10, unchanged): 0
+CHK_OK

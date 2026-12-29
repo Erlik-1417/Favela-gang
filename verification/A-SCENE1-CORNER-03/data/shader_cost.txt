@@ -1,0 +1,38 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+Game view found: (x:60.00, y:60.00, width:1440.00, height:831.00), docked False
+PASS Game view 1440x810, open Game views 1, camera 1440x810, aspect 1.778
+plaster: 7 materials on 5 renderers
+shader road                     old                          median ms 4.73 4.73 4.73  mean 4.73  over old +0.00  draw calls 957
+shader road                     now                          median ms 4.69 4.65 4.66  mean 4.67  over old -0.06  draw calls 976
+shader road                     second                       median ms 5.68 5.67 5.67  mean 5.67  over old +0.94  draw calls 977
+shader stair                    old                          median ms 4.83 4.84 4.79  mean 4.82  over old +0.00  draw calls 1030
+shader stair                    now                          median ms 4.84 4.84 4.83  mean 4.83  over old +0.02  draw calls 1017
+shader stair                    second                       median ms 6.30 6.30 6.26  mean 6.29  over old +1.47  draw calls 1015
+shader top                      old                          median ms 5.09 5.10 5.10  mean 5.10  over old +0.00  draw calls 492
+shader top                      now                          median ms 5.10 5.08 5.07  mean 5.08  over old -0.01  draw calls 495
+shader top                      second                       median ms 6.47 6.44 6.47  mean 6.46  over old +1.36  draw calls 493
+shader lane                     old                          median ms 5.33 5.33 5.31  mean 5.32  over old +0.00  draw calls 1220
+shader lane                     now                          median ms 5.34 5.34 5.32  mean 5.33  over old +0.01  draw calls 1200
+shader lane                     second                       median ms 7.75 7.74 7.73  mean 7.74  over old +2.42  draw calls 1224
+shader back                     old                          median ms 5.44 5.47 5.45  mean 5.46  over old +0.00  draw calls 2982
+shader back                     now                          median ms 5.50 5.49 5.51  mean 5.50  over old +0.04  draw calls 2985
+shader back                     second                       median ms 7.95 7.89 7.91  mean 7.91  over old +2.46  draw calls 2991
+shader over2                    old                          median ms 4.29 4.32 4.29  mean 4.30  over old +0.00  draw calls 977
+shader over2                    now                          median ms 4.32 4.38 4.34  mean 4.35  over old +0.04  draw calls 970
+shader over2                    second                       median ms 5.05 5.08 5.07  mean 5.06  over old +0.76  draw calls 971
+shader house                    old                          median ms 4.99 4.98 5.02  mean 5.00  over old +0.00  draw calls 899
+shader house                    now                          median ms 5.06 5.04 5.04  mean 5.05  over old +0.05  draw calls 897
+shader house                    second                       median ms 6.49 6.46 6.47  mean 6.47  over old +1.48  draw calls 891
+shader eye_puddle               old                          median ms 4.38 4.35 4.36  mean 4.36  over old +0.00  draw calls 983
+shader eye_puddle               now                          median ms 4.34 4.35 4.36  mean 4.35  over old -0.01  draw calls 982
+shader eye_puddle               second                       median ms 5.00 4.98 5.02  mean 5.00  over old +0.63  draw calls 988
+shader eye_puddle_2             old                          median ms 4.50 4.53 4.51  mean 4.51  over old +0.00  draw calls 1153
+shader eye_puddle_2             now                          median ms 4.47 4.44 4.44  mean 4.45  over old -0.06  draw calls 1148
+shader eye_puddle_2             second                       median ms 4.66 4.65 4.67  mean 4.66  over old +0.14  draw calls 1175
+shader eye_wedge                old                          median ms 4.88 4.86 4.85  mean 4.87  over old +0.00  draw calls 496
+shader eye_wedge                now                          median ms 4.80 4.83 4.81  mean 4.81  over old -0.05  draw calls 502
+shader eye_wedge                second                       median ms 5.85 5.87 5.85  mean 5.86  over old +0.99  draw calls 498
+shader eye_wedge_child          old                          median ms 4.66 4.68 4.68  mean 4.67  over old +0.00  draw calls 445
+shader eye_wedge_child          now                          median ms 4.59 4.56 4.56  mean 4.57  over old -0.10  draw calls 458
+shader eye_wedge_child          second                       median ms 4.82 4.82 4.84  mean 4.83  over old +0.15  draw calls 464
+PASS Console errors during this part: 0

@@ -1,0 +1,44 @@
+CHK PASS 2 near puddle from the road: average 47.2 (second delivery 19.7), RGB [46.8 45.8 49.1]
+CHK PASS 3 near puddle from the stair: R/G 0.94 (second delivery 2.46), average 47.5, RGB [44.  47.  51.5]
+CHK PASS 4 lane: average difference 1.02 over the whole picture, puddles included; average RGB change [0.33 0.35 0.38]; worst 90 px square 26.0 at x 720, y 540
+CHK PASS 4 top: average difference 0.51 over the whole picture, puddles included; average RGB change [0.23 0.17 0.16]; worst 90 px square 1.7 at x 1170, y 0
+CHK PASS 4 house: average difference 0.65 over the whole picture, puddles included; average RGB change [0.24 0.21 0.21]; worst 90 px square 5.7 at x 630, y 720
+CHK      4 road: average difference 1.81 over the whole picture, puddles included; average RGB change [1.34 1.23 1.22]; worst 90 px square 21.3 at x 540, y 630
+CHK      4 stair: average difference 0.64 over the whole picture, puddles included; average RGB change [0.17 0.11 0.11]; worst 90 px square 1.5 at x 180, y 360
+CHK      4 back: average difference 0.98 over the whole picture, puddles included; average RGB change [0.51 0.23 0.31]; worst 90 px square 18.9 at x 630, y 540
+CHK      4 over2: average difference 0.57 over the whole picture, puddles included; average RGB change [0.15 0.1  0.09]; worst 90 px square 6.0 at x 630, y 450
+CHK      4 eye_wedge: average difference 0.43 over the whole picture, puddles included; average RGB change [ 0.07  0.01 -0.01]; worst 90 px square 7.2 at x 1350, y 0
+CHK      4 eye_wedge_child: average difference 0.42 over the whole picture, puddles included; average RGB change [0.12 0.07 0.07]; worst 90 px square 1.0 at x 900, y 720
+CHK      4 close_turquoise_S1_E3: average difference 0.25 over the whole picture, puddles included; average RGB change [0.05 0.02 0.02]; worst 90 px square 0.5 at x 90, y 90
+CHK      4 close_plaster_S5B_C02: average difference 0.06 over the whole picture, puddles included; average RGB change [0.   0.   0.01]; worst 90 px square 0.3 at x 90, y 0
+CHK      4 close_broken_edge_S1_E3: average difference 1.11 over the whole picture, puddles included; average RGB change [0.1  0.15 0.1 ]; worst 90 px square 10.6 at x 720, y 270
+CHK      places that changed, lane: x 1140-1170 y 90-120 (up to 9); x 1200-1260 y 90-150 (up to 8); x 1230-1260 y 30-60 (up to 10); x 660-750 y 450-510 (up to 19); x 720-840 y 540-630 (up to 43)
+CHK      places that changed, top: none
+CHK      places that changed, house: x 600-690 y 750-780 (up to 19); x 900-930 y 690-720 (up to 15)
+CHK      places that changed, road: x 420-810 y 570-690 (up to 46); x 750-900 y 270-420 (up to 33)
+CHK      places that changed, stair: none
+CHK      places that changed, back: x 630-750 y 570-630 (up to 37); x 690-930 y 720-810 (up to 23); x 750-780 y 510-540 (up to 8)
+CHK      places that changed, over2: x 660-720 y 450-510 (up to 17)
+CHK      places that changed, eye_puddle: x 480-900 y 420-600 (up to 40); x 720-930 y 90-300 (up to 46)
+CHK      places that changed, eye_puddle_2: x 480-660 y 180-270 (up to 62); x 540-600 y 120-150 (up to 10); x 570-960 y 360-810 (up to 53)
+CHK      places that changed, eye_wedge: x 1320-1410 y 0-120 (up to 24)
+CHK      places that changed, eye_wedge_child: none
+CHK      places that changed, close_turquoise_S1_E3: none
+CHK      places that changed, close_plaster_S5B_C02: none
+CHK      places that changed, close_broken_edge_S1_E3: x 570-630 y 0-210 (up to 26); x 630-660 y 240-330 (up to 18); x 690-870 y 300-420 (up to 28); x 810-840 y 450-510 (up to 11); x 810-870 y 540-660 (up to 11); x 840-870 y 210-240 (up to 9); x 870-900 y 720-750 (up to 9); x 900-960 y 90-180 (up to 15); x 960-990 y 30-60 (up to 9)
+CHK PASS puddle_1_up_child.jpg: water average 61, darkest 10 px square 36, strongest R/G 1.06 (second delivery: average 33, R/G 0.70)
+CHK PASS puddle_1_up_adult.jpg: water average 61, darkest 10 px square 42, strongest R/G 1.06 (second delivery: average 35, R/G 0.61)
+CHK PASS puddle_1_down_child.jpg: water average 68, darkest 10 px square 35, strongest R/G 1.15 (second delivery: average 60, R/G 0.71)
+CHK PASS puddle_1_down_adult.jpg: water average 67, darkest 10 px square 47, strongest R/G 1.10 (second delivery: average 56, R/G 0.69)
+CHK PASS puddle_2_up_child.jpg: water average 65, darkest 10 px square 44, strongest R/G 1.23 (second delivery: average 23, R/G 1.37)
+CHK PASS puddle_2_up_adult.jpg: water average 68, darkest 10 px square 46, strongest R/G 1.22 (second delivery: average 32, R/G 1.16)
+CHK PASS puddle_2_down_child.jpg: water average 59, darkest 10 px square 46, strongest R/G 1.12 (second delivery: average 42, R/G 0.78)
+CHK PASS puddle_2_down_adult.jpg: water average 61, darkest 10 px square 51, strongest R/G 1.08 (second delivery: average 52, R/G 0.69)
+CHK PASS puddle_3_up_child.jpg: water average 57, darkest 10 px square 34, strongest R/G 1.11 (second delivery: average 31, R/G 0.68)
+CHK PASS puddle_3_up_adult.jpg: water average 59, darkest 10 px square 39, strongest R/G 1.12 (second delivery: average 34, R/G 0.59)
+CHK PASS puddle_3_down_child.jpg: water average 66, darkest 10 px square 30, strongest R/G 1.19 (second delivery: average 59, R/G 0.73)
+CHK PASS puddle_3_down_adult.jpg: water average 68, darkest 10 px square 44, strongest R/G 1.08 (second delivery: average 58, R/G 0.68)
+CHK PASS puddle_4_up_child.jpg: water average 54, darkest 10 px square 28, strongest R/G 1.11 (second delivery: average 26, R/G 0.79)
+CHK PASS puddle_4_up_adult.jpg: water average 58, darkest 10 px square 42, strongest R/G 1.07 (second delivery: average 31, R/G 0.68)
+CHK PASS puddle_4_down_child.jpg: water average 61, darkest 10 px square 35, strongest R/G 1.22 (second delivery: average 65, R/G 0.73)
+CHK PASS puddle_4_down_adult.jpg: water average 76, darkest 10 px square 38, strongest R/G 1.13 (second delivery: average 63, R/G 0.68)

@@ -1,0 +1,1 @@
+CHK PASS 37 mesh objects before, 37 now; vertices, faces, normals, UVs, materials and position different in: ['S1_C3_Cracks', 'S1_E1_Cracks', 'S1_E3_Cracks', 'S5B_C02_Cracks']; triangles of the crack strips 3542 before, 3600 now
