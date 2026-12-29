@@ -1,0 +1,12 @@
+== scene1_corner_r1: gen2 against gen6
+CHK PASS 1 39 mesh objects, 117970 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+CHK PASS 1 20 images and JSON files of this generator, not byte-equal:
+== scene1_lane_low_r1: gen2 against gen6
+CHK PASS 1 34 mesh objects, 103720 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+CHK PASS 1 4 images and JSON files of this generator, not byte-equal:
+== scene1_lane_up_r1: gen9 against gen10
+CHK PASS 1 37 mesh objects, 147937 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+CHK PASS 1 12 images and JSON files of this generator, not byte-equal:
+== scene1_gates_r1: gen11 against gen12
+CHK PASS 1 3 mesh objects, 13306 points: points, faces, materials, normals, colours and map coordinates equal in both runs; different: []
+CHK PASS 1 3 images and JSON files of this generator, not byte-equal:

@@ -1,0 +1,2 @@
+CHK PASS 3 change of colour across the old lines, of 255: y = 36.6 mean 3.5, largest 9.2; y = 36.9 mean 3.5, largest 15.2; x = 21.0 mean 2.2, largest 5.8; between two such strips elsewhere in the lane mean 5.2, largest 37.5
+CHK_OK

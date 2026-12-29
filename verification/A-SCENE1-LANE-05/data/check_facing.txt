@@ -1,0 +1,9 @@
+CHK PASS 152 of 456 eye points, 456000 rays: 0 back faces of S5B_C02 as supplied in the OBJ; rays that slipped along an edge {}; wrong-facing first hits on new parts 0 {} {}
+CHK PASS rays that get into a new house or past a joint piece (more than 0.45 m deeper than in the last delivery): 0 {}
+CHK_OK
+CHK PASS 152 of 456 eye points, 456000 rays: 0 back faces of S5B_C02 as supplied in the OBJ; rays that slipped along an edge {}; wrong-facing first hits on new parts 0 {} {}
+CHK PASS rays that get into a new house or past a joint piece (more than 0.45 m deeper than in the last delivery): 0 {}
+CHK_OK
+CHK PASS 152 of 456 eye points, 456000 rays: 0 back faces of S5B_C02 as supplied in the OBJ; rays that slipped along an edge {}; wrong-facing first hits on new parts 0 {} {}
+CHK PASS rays that get into a new house or past a joint piece (more than 0.45 m deeper than in the last delivery): 0 {}
+CHK_OK

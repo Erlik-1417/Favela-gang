@@ -1,0 +1,1123 @@
+{
+ "task": "A-SCENE1-LANE-05",
+ "frame": "Blender metres: +X east, +Y north and uphill, +Z up. Unity position = (-X, Z, -Y). Polygons counter-clockwise. s runs from wall_from to wall_to, outward is to the right of that direction. Openings: s and z ranges in metres; k door or window, m leaf, fr frame, gr grille, sh shutters, surr surround, aw awning. base_z, height_m and top_z are those of the grey box.",
+ "ground_height_map": {
+  "min_x": -34.0,
+  "min_z": -61.04,
+  "size_x": 35.04,
+  "size_z": 26.080000000000002,
+  "min_y": -2.6,
+  "max_y": 6.3
+ },
+ "stair_map_m": 4.921081,
+ "stair_map": {
+  "pits": 1246,
+  "stones": 1033,
+  "broken_m2": 0.91,
+  "surface_m2": 20.94
+ },
+ "lane_pieces": [
+  {
+   "name": "A",
+   "uv_rect": [
+    7.86,
+    47.31,
+    16.34,
+    51.04
+   ]
+  },
+  {
+   "name": "B",
+   "uv_rect": [
+    19.66,
+    45.86,
+    26.94,
+    53.64
+   ]
+  },
+  {
+   "name": "C",
+   "uv_rect": [
+    22.16,
+    39.41,
+    27.64,
+    45.94
+   ]
+  },
+  {
+   "name": "D",
+   "uv_rect": [
+    16.96,
+    36.56,
+    24.24,
+    39.49
+   ]
+  },
+  {
+   "name": "E",
+   "uv_rect": [
+    24.16,
+    36.86,
+    31.44,
+    39.49
+   ]
+  }
+ ],
+ "cut_rects": [
+  {
+   "rect": [
+    7.9,
+    48.0,
+    16.95,
+    50.98
+   ]
+  },
+  {
+   "rect": [
+    15.6,
+    47.35,
+    16.95,
+    48.0
+   ]
+  },
+  {
+   "rect": [
+    16.95,
+    47.55,
+    20.3,
+    50.98
+   ]
+  },
+  {
+   "rect": [
+    20.3,
+    45.9,
+    26.9,
+    53.6
+   ]
+  },
+  {
+   "rect": [
+    22.2,
+    39.45,
+    27.6,
+    45.9
+   ]
+  },
+  {
+   "rect": [
+    17.0,
+    36.9,
+    31.4,
+    39.45
+   ]
+  },
+  {
+   "rect": [
+    17.0,
+    36.6,
+    21.2,
+    36.9
+   ]
+  }
+ ],
+ "lane_rects": [
+  {
+   "rect": [
+    7.9,
+    48.0,
+    16.3,
+    51.0
+   ]
+  },
+  {
+   "rect": [
+    15.6,
+    47.35,
+    16.3,
+    48.0
+   ]
+  },
+  {
+   "rect": [
+    19.7,
+    45.9,
+    26.9,
+    53.6
+   ]
+  },
+  {
+   "rect": [
+    22.2,
+    39.45,
+    27.6,
+    45.9
+   ]
+  },
+  {
+   "rect": [
+    17.0,
+    36.9,
+    31.4,
+    39.45
+   ]
+  },
+  {
+   "rect": [
+    17.0,
+    36.6,
+    19.7,
+    36.9
+   ]
+  }
+ ],
+ "cracks_made_and_wanted": {
+  "S1_C2 lime wall 0": [
+   5,
+   5
+  ],
+  "S1_C2 lime wall 1": [
+   2,
+   2
+  ],
+  "S1_C2 blue wall 0": [
+   1,
+   4
+  ],
+  "S1_C2 blue wall 1": [
+   4,
+   4
+  ],
+  "S1_E4 wall 0": [
+   3,
+   3
+  ],
+  "S1_E5 wall 0": [
+   7,
+   7
+  ],
+  "S1_E5 wall 1": [
+   2,
+   2
+  ],
+  "S1_C1 wall 0": [
+   2,
+   2
+  ],
+  "S1_C1 wall 1": [
+   2,
+   2
+  ],
+  "S1_C1 wall 2": [
+   2,
+   2
+  ],
+  "S1_C1 wall 3": [
+   2,
+   2
+  ],
+  "S1_C1 wall 4": [
+   2,
+   2
+  ],
+  "S1_C1 wall 5": [
+   6,
+   6
+  ],
+  "S5B_C03 wall 0": [
+   11,
+   11
+  ],
+  "S5B_C04 wall 0": [
+   7,
+   7
+  ],
+  "S5B_C04 wall 1": [
+   5,
+   5
+  ],
+  "CL08_D02 wall 0": [
+   8,
+   8
+  ],
+  "CL08_D04 white wall 0": [
+   8,
+   8
+  ],
+  "CL08_D04 grey wall 0": [
+   5,
+   5
+  ],
+  "CL08_D04 render wall 0": [
+   9,
+   9
+  ],
+  "CL08_Wedge_D02_D04_LeanTo wall 0": [
+   3,
+   3
+  ]
+ },
+ "joint_points": 249,
+ "joint_gap_closed_m": {
+  "visible": [
+   0.0039900634750722475,
+   0.0019762213260152706
+  ],
+  "walk": [
+   0.002506614062157908,
+   0.005208456248569249
+  ]
+ },
+ "lap_over_landing": {
+  "faces": 6552,
+  "reach_m": [
+   0.035,
+   0.128,
+   0.235
+  ],
+  "highest_m": 0.0062
+ },
+ "relief_m": {
+  "A": [
+   -0.0384,
+   0.0352
+  ],
+  "B": [
+   -0.0275,
+   0.0342
+  ],
+  "C": [
+   -0.029,
+   0.038
+  ],
+  "D": [
+   -0.0157,
+   0.0347
+  ],
+  "E": [
+   -0.015,
+   0.0422
+  ]
+ },
+ "smoothness_max_of_255": {
+  "A": 20,
+  "B": 56,
+  "C": 56,
+  "D": 56,
+  "E": 56
+ },
+ "objects": [
+  {
+   "name": "S1_C2_Structure",
+   "role": "visual",
+   "triangles": 36,
+   "materials": [
+    "S1_Concrete"
+   ],
+   "bbox_min": [
+    5.269999980926514,
+    48.369998931884766,
+    8.350000381469727
+   ],
+   "bbox_max": [
+    16.235000610351562,
+    55.435001373291016,
+    8.619999885559082
+   ]
+  },
+  {
+   "name": "S1_C2_Walls",
+   "role": "visual",
+   "triangles": 314,
+   "materials": [
+    "S1_PlasterOld_BlueLayer",
+    "S1_PlasterOld_Lime",
+    "S1_TileFacade"
+   ],
+   "bbox_min": [
+    5.300000190734863,
+    48.400001525878906,
+    2.9000000953674316
+   ],
+   "bbox_max": [
+    16.200000762939453,
+    55.400001525878906,
+    11.649999618530273
+   ]
+  },
+  {
+   "name": "S1_C2_Openings",
+   "role": "visual",
+   "triangles": 3180,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Corrugated",
+    "S1_Door_Metal_Green",
+    "S1_Frame_Alu",
+    "S1_Frame_White",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_Metal_Dark",
+    "S1_Shutter_Green",
+    "S1_White_Trim"
+   ],
+   "bbox_min": [
+    8.479999542236328,
+    48.400001525878906,
+    5.579999923706055
+   ],
+   "bbox_max": [
+    15.84000015258789,
+    50.52000045776367,
+    10.369999885559082
+   ]
+  },
+  {
+   "name": "S1_C2_Roof",
+   "role": "visual",
+   "triangles": 476,
+   "materials": [
+    "S1_Concrete",
+    "S1_Concrete_Sill",
+    "S1_PlasterOld_Lime",
+    "S1_Rebar"
+   ],
+   "bbox_min": [
+    5.239999771118164,
+    48.34000015258789,
+    11.399999618530273
+   ],
+   "bbox_max": [
+    16.280000686645508,
+    55.47999954223633,
+    12.449999809265137
+   ]
+  },
+  {
+   "name": "S1_C2_Details",
+   "role": "visual",
+   "triangles": 2310,
+   "materials": [
+    "S1_Cable",
+    "S1_Cloth_Blue",
+    "S1_Cloth_Red",
+    "S1_Cloth_White",
+    "S1_Cloth_Yellow",
+    "S1_Concrete",
+    "S1_Glass",
+    "S1_Metal_Dark",
+    "S1_Meter",
+    "S1_PVC",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    9.600000381469727,
+    50.275001525878906,
+    5.599999904632568
+   ],
+   "bbox_max": [
+    16.049999237060547,
+    54.20000076293945,
+    13.199999809265137
+   ]
+  },
+  {
+   "name": "S1_E4_Walls",
+   "role": "visual",
+   "triangles": 560,
+   "materials": [
+    "S1_PlasterInc_RoseReach"
+   ],
+   "bbox_min": [
+    16.399999618530273,
+    42.599998474121094,
+    2.0
+   ],
+   "bbox_max": [
+    18.899999618530273,
+    47.900001525878906,
+    8.5024995803833
+   ]
+  },
+  {
+   "name": "S1_E4_Openings",
+   "role": "visual",
+   "triangles": 208,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille"
+   ],
+   "bbox_min": [
+    17.139999389648438,
+    47.779998779296875,
+    5.949999809265137
+   ],
+   "bbox_max": [
+    18.15999984741211,
+    47.95000076293945,
+    6.920000076293945
+   ]
+  },
+  {
+   "name": "S1_E4_Roof",
+   "role": "visual",
+   "triangles": 1152,
+   "materials": [
+    "S1_Concrete",
+    "S1_Corrugated"
+   ],
+   "bbox_min": [
+    16.219999313354492,
+    42.41999816894531,
+    7.9045000076293945
+   ],
+   "bbox_max": [
+    18.895000457763672,
+    48.08000183105469,
+    8.523200035095215
+   ]
+  },
+  {
+   "name": "S1_E4_Details",
+   "role": "visual",
+   "triangles": 56,
+   "materials": [
+    "S1_Metal_Dark",
+    "S1_PVC"
+   ],
+   "bbox_min": [
+    16.600000381469727,
+    47.900001525878906,
+    5.400000095367432
+   ],
+   "bbox_max": [
+    16.719999313354492,
+    47.99800109863281,
+    8.0
+   ]
+  },
+  {
+   "name": "S1_E5_Walls",
+   "role": "visual",
+   "triangles": 952,
+   "materials": [
+    "S1_Render_Splash"
+   ],
+   "bbox_min": [
+    16.200000762939453,
+    50.900001525878906,
+    2.0
+   ],
+   "bbox_max": [
+    20.399999618530273,
+    52.29999923706055,
+    8.181500434875488
+   ]
+  },
+  {
+   "name": "S1_E5_Openings",
+   "role": "visual",
+   "triangles": 476,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Dado_Turq",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille"
+   ],
+   "bbox_min": [
+    16.84000015258789,
+    50.849998474121094,
+    5.409999847412109
+   ],
+   "bbox_max": [
+    19.8700008392334,
+    51.02000045776367,
+    7.269999980926514
+   ]
+  },
+  {
+   "name": "S1_E5_Roof",
+   "role": "visual",
+   "triangles": 1880,
+   "materials": [
+    "S1_Concrete",
+    "S1_Corrugated"
+   ],
+   "bbox_min": [
+    16.204999923706055,
+    50.70000076293945,
+    7.867000102996826
+   ],
+   "bbox_max": [
+    20.600000381469727,
+    52.5,
+    8.21399974822998
+   ]
+  },
+  {
+   "name": "S1_E5_Details",
+   "role": "visual",
+   "triangles": 46,
+   "materials": [
+    "S1_Glass",
+    "S1_Meter",
+    "S1_PVC"
+   ],
+   "bbox_min": [
+    18.149999618530273,
+    50.775001525878906,
+    6.300000190734863
+   ],
+   "bbox_max": [
+    18.489999771118164,
+    50.900001525878906,
+    7.949999809265137
+   ]
+  },
+  {
+   "name": "S1_C1_Structure",
+   "role": "visual",
+   "triangles": 140,
+   "materials": [
+    "S1_Concrete"
+   ],
+   "bbox_min": [
+    18.8700008392334,
+    39.16999816894531,
+    6.0
+   ],
+   "bbox_max": [
+    23.532699584960938,
+    47.934600830078125,
+    9.152999877929688
+   ]
+  },
+  {
+   "name": "S1_C1_Walls",
+   "role": "visual",
+   "triangles": 302,
+   "materials": [
+    "S1_PlasterOld_Yellow",
+    "S1_Render_Grey"
+   ],
+   "bbox_min": [
+    18.899999618530273,
+    39.20000076293945,
+    0.4000000059604645
+   ],
+   "bbox_max": [
+    23.5,
+    47.900001525878906,
+    9.149999618530273
+   ]
+  },
+  {
+   "name": "S1_C1_Openings",
+   "role": "visual",
+   "triangles": 2460,
+   "materials": [
+    "S1_Concrete_Sill",
+    "S1_Door_Metal_Maroon",
+    "S1_Frame_Alu",
+    "S1_Frame_White",
+    "S1_Frame_Wood",
+    "S1_Glass",
+    "S1_Grille",
+    "S1_Shutter_White",
+    "S1_White_Trim"
+   ],
+   "bbox_min": [
+    19.426000595092773,
+    39.099998474121094,
+    2.9600000381469727
+   ],
+   "bbox_max": [
+    23.494400024414062,
+    47.87009811401367,
+    8.600000381469727
+   ]
+  },
+  {
+   "name": "S1_C1_Roof",
+   "role": "visual",
+   "triangles": 1848,
+   "materials": [
+    "S1_Concrete",
+    "S1_Corrugated",
+    "S1_Rebar"
+   ],
+   "bbox_min": [
+    18.84000015258789,
+    39.13999938964844,
+    9.149999618530273
+   ],
+   "bbox_max": [
+    23.565399169921875,
+    47.969200134277344,
+    11.579999923706055
+   ]
+  },
+  {
+   "name": "S1_C1_Details",
+   "role": "visual",
+   "triangles": 1554,
+   "materials": [
+    "S1_Cable",
+    "S1_Cloth_Blue",
+    "S1_Cloth_Red",
+    "S1_Cloth_White",
+    "S1_Cloth_Yellow",
+    "S1_Concrete",
+    "S1_Glass",
+    "S1_Metal_Dark",
+    "S1_Meter",
+    "S1_PVC",
+    "S1_Tank_Blue"
+   ],
+   "bbox_min": [
+    19.270000457763672,
+    39.329498291015625,
+    3.200000047683716
+   ],
+   "bbox_max": [
+    23.58639907836914,
+    47.72809982299805,
+    11.539999961853027
+   ]
+  },
+  {
+   "name": "S1_LaneUp_Wires",
+   "role": "visual",
+   "triangles": 1582,
+   "materials": [
+    "S1_Cable"
+   ],
+   "bbox_min": [
+    10.941399574279785,
+    41.191001892089844,
+    7.3917999267578125
+   ],
+   "bbox_max": [
+    26.602399826049805,
+    50.922401428222656,
+    9.208399772644043
+   ]
+  },
+  {
+   "name": "S1_C2_Step",
+   "role": "visual",
+   "triangles": 2624,
+   "materials": [
+    "S1_Step"
+   ],
+   "bbox_min": [
+    9.355199813842773,
+    50.09389877319336,
+    5.5
+   ],
+   "bbox_max": [
+    10.465200424194336,
+    50.404998779296875,
+    5.875
+   ]
+  },
+  {
+   "name": "S5B_C03_Bricks",
+   "role": "visual",
+   "triangles": 499,
+   "materials": [
+    "S1_Brick",
+    "S1_Render_Grey"
+   ],
+   "bbox_min": [
+    11.79419994354248,
+    47.3765983581543,
+    6.493100166320801
+   ],
+   "bbox_max": [
+    12.316300392150879,
+    47.74620056152344,
+    7.993000030517578
+   ]
+  },
+  {
+   "name": "S1_C2_Cracks",
+   "role": "visual",
+   "triangles": 472,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    8.604000091552734,
+    48.43429946899414,
+    6.0229997634887695
+   ],
+   "bbox_max": [
+    16.140399932861328,
+    50.395999908447266,
+    11.641900062561035
+   ]
+  },
+  {
+   "name": "S1_E4_Cracks",
+   "role": "visual",
+   "triangles": 116,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    17.042600631713867,
+    47.90399932861328,
+    5.546299934387207
+   ],
+   "bbox_max": [
+    18.63050079345703,
+    47.90399932861328,
+    7.370299816131592
+   ]
+  },
+  {
+   "name": "S1_E5_Cracks",
+   "role": "visual",
+   "triangles": 474,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    19.000699996948242,
+    50.895999908447266,
+    4.047399997711182
+   ],
+   "bbox_max": [
+    20.40399932861328,
+    51.817501068115234,
+    6.216599941253662
+   ]
+  },
+  {
+   "name": "S1_C1_Cracks",
+   "role": "visual",
+   "triangles": 738,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    18.932300567626953,
+    39.19599914550781,
+    3.41510009765625
+   ],
+   "bbox_max": [
+    23.499500274658203,
+    47.89939880371094,
+    6.193600177764893
+   ]
+  },
+  {
+   "name": "S5B_C03_Cracks",
+   "role": "visual",
+   "triangles": 436,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    12.156100273132324,
+    47.54090118408203,
+    8.285300254821777
+   ],
+   "bbox_max": [
+    15.86400032043457,
+    47.72880172729492,
+    11.419599533081055
+   ]
+  },
+  {
+   "name": "S5B_C04_Cracks",
+   "role": "visual",
+   "triangles": 484,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    17.322799682617188,
+    52.061798095703125,
+    5.217400074005127
+   ],
+   "bbox_max": [
+    22.700000762939453,
+    55.78710174560547,
+    7.785600185394287
+   ]
+  },
+  {
+   "name": "CL08_D02_Cracks",
+   "role": "visual",
+   "triangles": 302,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    24.41790008544922,
+    48.625099182128906,
+    4.661499977111816
+   ],
+   "bbox_max": [
+    26.376300811767578,
+    54.68830108642578,
+    7.2118000984191895
+   ]
+  },
+  {
+   "name": "CL08_D04_Cracks",
+   "role": "visual",
+   "triangles": 840,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    25.061199188232422,
+    39.1328010559082,
+    3.8643999099731445
+   ],
+   "bbox_max": [
+    30.680099487304688,
+    44.75870132446289,
+    9.6697998046875
+   ]
+  },
+  {
+   "name": "CL08_Wedge_D02_D04_LeanTo_Cracks",
+   "role": "visual",
+   "triangles": 142,
+   "materials": [
+    "S1_Crack"
+   ],
+   "bbox_min": [
+    25.323200225830078,
+    45.4370002746582,
+    4.005199909210205
+   ],
+   "bbox_max": [
+    25.42959976196289,
+    47.821998596191406,
+    5.439799785614014
+   ]
+  },
+  {
+   "name": "S1_LaneUp",
+   "role": "visual",
+   "triangles": 60271,
+   "materials": [
+    "S1_LaneUp_A",
+    "S1_LaneUp_B",
+    "S1_LaneUp_C",
+    "S1_LaneUp_D",
+    "S1_LaneUp_E"
+   ],
+   "bbox_min": [
+    7.900000095367432,
+    36.540000915527344,
+    2.8505001068115234
+   ],
+   "bbox_max": [
+    31.459999084472656,
+    53.65999984741211,
+    5.844299793243408
+   ]
+  },
+  {
+   "name": "S1_Stair3",
+   "role": "visual",
+   "triangles": 18054,
+   "materials": [
+    "S1_Stair3"
+   ],
+   "bbox_min": [
+    15.66409969329834,
+    47.33000183105469,
+    3.880000114440918
+   ],
+   "bbox_max": [
+    20.250600814819336,
+    50.9197998046875,
+    5.554699897766113
+   ]
+  },
+  {
+   "name": "S1_Stair3_Grass",
+   "role": "visual",
+   "triangles": 2079,
+   "materials": [
+    "S1_Weed"
+   ],
+   "bbox_min": [
+    16.130199432373047,
+    47.73059844970703,
+    4.14900016784668
+   ],
+   "bbox_max": [
+    20.16939926147461,
+    51.00920104980469,
+    5.536399841308594
+   ]
+  },
+  {
+   "name": "S1_LaneUp_Weeds",
+   "role": "visual",
+   "triangles": 624,
+   "materials": [
+    "S1_Weed"
+   ],
+   "bbox_min": [
+    8.839599609375,
+    39.23040008544922,
+    3.229099988937378
+   ],
+   "bbox_max": [
+    23.568099975585938,
+    51.042301177978516,
+    5.936399936676025
+   ]
+  },
+  {
+   "name": "S1_LaneUp_Walk",
+   "role": "collider",
+   "triangles": 104321,
+   "materials": [
+    "S1_Collider"
+   ],
+   "bbox_min": [
+    7.900000095367432,
+    36.540000915527344,
+    2.850600004196167
+   ],
+   "bbox_max": [
+    31.459999084472656,
+    53.65999984741211,
+    5.867199897766113
+   ]
+  },
+  {
+   "name": "S1_Stair3_Walk",
+   "role": "collider",
+   "triangles": 328,
+   "materials": [
+    "S1_Collider"
+   ],
+   "bbox_min": [
+    15.66409969329834,
+    47.33000183105469,
+    3.880000114440918
+   ],
+   "bbox_max": [
+    20.252599716186523,
+    50.9197998046875,
+    5.550000190734863
+   ]
+  },
+  {
+   "name": "S1_C2_Step_Walk",
+   "role": "collider",
+   "triangles": 10,
+   "materials": [
+    "S1_Collider"
+   ],
+   "bbox_min": [
+    9.359999656677246,
+    50.099998474121094,
+    5.5
+   ],
+   "bbox_max": [
+    10.460000038146973,
+    50.400001525878906,
+    5.875
+   ]
+  }
+ ],
+ "triangles": {
+  "S1_C2": 8950,
+  "S1_E4": 1976,
+  "S1_E5": 3354,
+  "S1_C1": 6304,
+  "four_houses": 20584,
+  "visible_lane": 60895,
+  "third_stair": 20133,
+  "cracks": 4004
+ },
+ "coplanar_pairs_in_new_houses": [
+  [
+   "S1_C1_Cracks",
+   45,
+   "S1_C1_Walls",
+   119,
+   0.000116
+  ],
+  [
+   "S1_C1_Cracks",
+   139,
+   "S1_C1_Walls",
+   71,
+   0.000247
+  ],
+  [
+   "S1_C1_Cracks",
+   140,
+   "S1_C1_Walls",
+   71,
+   0.000235
+  ],
+  [
+   "S1_C1_Cracks",
+   144,
+   "S1_C1_Walls",
+   71,
+   0.000223
+  ],
+  [
+   "S1_C1_Cracks",
+   216,
+   "S1_C1_Walls",
+   46,
+   0.000209
+  ],
+  [
+   "S1_C1_Cracks",
+   219,
+   "S1_C1_Walls",
+   46,
+   0.000213
+  ],
+  [
+   "S1_C2_Step",
+   458,
+   "S1_C2_Step_Walk",
+   4,
+   0.000118
+  ],
+  [
+   "S1_C2_Step",
+   461,
+   "S1_C2_Step_Walk",
+   4,
+   0.000118
+  ]
+ ],
+ "textures": {
+  "T_S1_LaneUp_A_BaseSmooth.png": 1266659,
+  "T_S1_LaneUp_A_Normal.png": 1353485,
+  "T_S1_LaneUp_B_BaseSmooth.png": 2285505,
+  "T_S1_LaneUp_B_Normal.png": 2367677,
+  "T_S1_LaneUp_C_BaseSmooth.png": 1310998,
+  "T_S1_LaneUp_C_Normal.png": 1416953,
+  "T_S1_LaneUp_D_BaseSmooth.png": 772201,
+  "T_S1_LaneUp_D_Normal.png": 806945,
+  "T_S1_LaneUp_E_BaseSmooth.png": 916253,
+  "T_S1_LaneUp_E_Normal.png": 903879,
+  "T_S1_LaneUp_GroundHeightMap.png": 60349,
+  "T_S1_Stair3_Base.jpg": 1223260,
+  "T_S1_Stair3_Normal.png": 2353575
+ }
+}

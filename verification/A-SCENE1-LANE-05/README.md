@@ -126,3 +126,131 @@ On the geometry dump and the images of `A-SCENE1-LANE-04`, not in Unity. Sill to
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–12 with commands and numbers, every hidden or helper object added to the scene, every check that did not run, what differs from the pictures, and a short **Play Mode checklist in Turkish** with the exact folder for Unity Hub, the scene, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. Keep the Unity copy until the Owner has walked it.
+
+---
+
+## Delivery Report (implementation session, 2026-12-27)
+
+- **Task ID:** A-SCENE1-LANE-05
+- **Developer role:** A, implementation (Claude Code)
+- **Branch and workspace:** `env/a-scene1-lane-05`, worktree `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-lane-05`, base `a8e4367`. Nothing is committed or pushed.
+- **Unity copy:** `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-lane-05\FavelaURPTest`, scene `Assets/Scene1Production/Scene1_LaneUp_R2.unity`. The old scene for comparison has its own copy in `ref_r1/`.
+
+Automated results only. Nobody has walked the scene by hand yet; criterion 13 is open.
+
+### Modified files (copied from A-SCENE1-LANE-04)
+
+| File | Change |
+| --- | --- |
+| `src/build_scene1_corner_r1.py`, `build_scene1_lane_low_r1.py`, `build_scene1_lane_up_r1.py` | Raised doors, ground painted up to its borders; upper lane also step, brick patches, stair head |
+| `src/favela_res/worn_lane.py`, `polyhouse.py` | Shared parts of the same changes |
+| `scripts/**` | Paths and checks for this task. New: `S1Gates.cs`, `check_gates.py`, `check_ground.py`, `compare_outputs.py` |
+
+### Output assets
+
+- **Gates:** `src/build_scene1_gates_r1.py`, `blend/active/favela_scene1_gates_r1.blend` with report, `Models/Scene1GatesR1/` (FBX, JSON), `T_S1_Gates_Base.jpg`, `T_S1_Gates_Normal.png`, six materials `M_S1_Gate_*`.
+- **Step:** `M_S1_DoorStep.mat`.
+- **Changed in place:** blend, report, FBX and JSON of the three lane parts; nine lane images (`T_S1_Lane_*`, `T_S1_LaneLow_*`, `T_S1_LaneUp_A_*`, `_B_BaseSmooth`, `_D_*`); `M_S1_LaneUp_D.mat` (its image now starts at y 36.56, so the grain is placed anew); `favela_scene1_lane_up_r1.fbx.meta` (material list, same GUID).
+
+### Hidden and helper objects in the test scene
+
+- `S1_Closure_i`, `S1_GateLeaf`: renderer off, collider equal to before.
+- `S1_C2_Step_Walk`: collider of the step, never drawn.
+- `S1_Gates_R1`: holds the yard gate and the fixed frame of the passage gate. `S1_PassageGate_Leaf` hangs under the existing `Hinge`. No colliders of their own.
+- `S1_LaneUp_Walk`, `S1_Stair3_Walk`: walking surfaces as before, cut anew at the changed places.
+- `S5B_C01_Cracks`: removed.
+- Two old terrain objects at the passage gate have new names (`..._LaneUpEdge` added), because the strip was cut there.
+
+### Visual evidence
+
+`captures/`: 20 pictures and `contact_sheet.jpg` (approved, `Scene1_LaneUp_R1`, new). Every picture was opened.
+
+### Validation results
+
+Run from `scripts/`. Results are in `data/`.
+
+| # | Result | Command and numbers |
+| --- | --- | --- |
+| 1 | Pass | `generate.sh`, `check_repeat.py`: two runs of all four generators give equal meshes, images, and JSON. The FBX files differ as files, because Blender writes a time stamp into them |
+| 2 | Pass | `check_gates.py doors`: raised doors 3.9 to 17.2 cm; `S1_E3` 2.4 to 13.4, `S1_A1` 2.5 to 6.2, `S1_D1` 3.3 to 8.3. Step of `S1_C2` 8.3 to 17.7, sill 1.4 cm above the step. Doors at the height of the data within 2 mm. No leaf had to be shortened |
+| 3 | Pass | `check_ground.py`: no visible flat square in the listed areas, no old strip visible at the passage gate (5,456 points). Hidden and left: `small_2` (3 squares), behind and under the yard gate (32), 15 elsewhere. `next_package_leave_as_is` keeps its 38 visible squares. Change of tone across the old lines 2.2 to 3.5 of 255, elsewhere in the lane 5.2 |
+| 4 | Pass | `check_gates.py gates`: yard gate -5.95 to 5.60 cm from the plane, posts set into both walls, 151,008 rays and none gets through. **Passage gate opens 62°**: 21.9 mm clear, 3.6 mm to its own frame. The cement foot of `S1_E2` sets the limit; 63° would leave 20.2 mm, 64° 18.4 mm. Posts 4.5 and 6.9 mm from the walls. Both colliders equal |
+| 5 | Pass | 0 blue triangles, no crack object. Patches 0.553 and 0.063 m², both visible in `up_turn.jpg` |
+| 6 | Pass | `check_stairs.py`: no hole, highest step at the landing 7.3 mm, largest rise 15.7 cm, all other steps equal to the data. The worn edge of the top step slopes up to 1.6 cm per cm, as before |
+| 7 | Pass | `check_geometry.sh`: 0 coplanar pairs, 0 wrong-facing surfaces, 0 open gaps (1,368,000 rays from 456 eye points) |
+| 8 | Pass, one remark | `check_rest.sh`: everything not named is equal in mesh, material, collider, image, and shader. Remark: ground heights in the strip next to the lower lane (y 36.6 to 39.5) differ by up to 5.8 mm visible and 11.9 mm walking, because the mesh was continued to the border there |
+| 9 | Pass | Build exit 0; 0 compile errors, 0 shader errors, 0 unmapped materials. `run_unity.sh play`: 173 checks passed, 0 failed, 0 Console errors, both presets. `run_unity.sh net`: 0 cells leave the map in both street states, passage gate shut and open |
+| 10 | Pass, nearly full | Gates 6,586 triangles, images 2048 pixels. **`Textures/Scene1` 47.51 of 48 MB.** Evidence 10 MB |
+| 11 | Pass | `frame_time.sh`, below. Largest growth 0.06 ms |
+| 12 | Pass | `hashes.sh`: 6,707 files before. Only named files of this worktree changed; main clone, LANE-04 worktree, and its Unity copy are equal. No tracked file changed |
+| 13 | Open | Owner only |
+
+Median frame time in ms, round 1 / round 2:
+
+| View | New | `Scene1_LaneUp_R1` |
+| --- | --- | --- |
+| `yard` | 4.88 / 4.90 | 4.87 / 4.86 |
+| `iron` | 5.40 / 5.43 | 5.39 / 5.37 |
+| `house` | 5.08 / 5.10 | 5.28 / 5.27 |
+| `turn` | 5.96 / 6.00 | 6.06 / 6.07 |
+
+Frame time was measured before the last color change of the passage gate, which touched one image and no geometry.
+
+`tools/test_favela_res_families.py`: exit 0. Its report file is restored.
+
+### What differs from the approved pictures
+
+- **Passage gate:** handle and bolt sit on the left seen from below, the approved picture has them on the right. The hinge of the scene is on the side of `S1_E2` and had to stay. The paint is mottled more softly and has fewer single rust spots.
+- **Yard gate:** boards are darker and redder in the scene light; two boards keep turquoise paint.
+- **All views:** the scene is darker and warmer than the drawing. Light was not part of the task.
+- **`house`:** the awning over the door looks thin, because it is seen edge-on. It moved up with the door and was not reshaped.
+- **`turn`:** the large patch is partly behind the drainpipe.
+
+### Unperformed checks
+
+- Play Mode by hand with keyboard and mouse (criterion 13), and flicker while walking.
+- A build outside the Editor. Frame time comes from the Editor's Game view.
+- Passage gate while it is moving: the swing was checked in steps of 5° on the geometry, not as an animation.
+
+### Runs that did not end cleanly
+
+**Unity crashed while closing after most runs with a window** (exit 139, `D3D12Core.dll`). Each time the test had already ended with `S1TEST_OK`, and one repeat of the captures gave the same 20 pictures byte for byte. It also happens with the old scene, and Windows logged the same crash at 17:51 to 17:53 today, before this scene existed. Runs without a window, the build and the Play tests, ended with exit 0.
+
+### Known limitations and findings
+
+- **An adult does not fit into the end of the filled notch:** there are 0.27 m of room, the body has a radius of 0.30 m. My first walking line went deeper and failed; it now ends where the body fits. Both presets were also pushed into the notch for a second and came out again.
+- The first version of the gates had about a third of its parts inside out. The facing check found it; it is corrected.
+- `M_S1_PlasterInc_Blue_C01` is not in the delivery. My own copy of it was moved to `unity-copies/a-scene1-lane-05/work/unused/`, not deleted.
+- The Editor rewrites `M_S1_GatePaint_Dark.mat` in the Unity copy without a visible change. The delivery keeps the version of LANE-04.
+
+### Open questions
+
+1. **Old ground beside the lane, not in the brief.** Dark strips 10 to 30 cm wide are visible between lane and house: at the doorstep of `S1_E1` (x 12.7 to 12.9, y 30.4 to 31.0, see `fix_door_S1_E1.jpg`) and at x 12.7, y 23.5 to 25.2. The scan also reports places near (27.3, 41), (30.1, 25.5), (30.1, 29.0), (30.8, 36.7), and (14.8, 41.2), which I did not look at in pictures. They are the same in `Scene1_LaneUp_R1`. I left them, because the brief closes the list of areas. Close them in the next package?
+2. **Texture limit.** 0.49 MB are left. Raise the 48 MB, or make existing images smaller before the next package?
+3. **Opening angle.** 62° instead of 77° leaves the passage visibly narrower. The walk test passes left, middle, and right. Is it wide enough for the father and child?
+
+### Approval requirements
+
+Owner's walk (criterion 13), then the director's review. Commit, push, and PR need the Owner's word. Keep the Unity copy until the walk is done.
+
+### Play Mode kontrol listesi (Türkçe)
+
+1. Unity Hub → **Add → Add project from disk** → `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-lane-05\FavelaURPTest`
+2. Şu sahneyi aç: `Assets/Scene1Production/Scene1_LaneUp_R2.unity`. Sonra **Play**'e bas.
+3. Tuşlar: `1`, `2`, `3` oyuncu ayarı · `G` demir geçit kapısını aç/kapat · `K` evin yanındaki yolun iki hali · `R` başa dön.
+
+Bakılacaklar:
+
+- [ ] Evden arsaya kadar yürü ve geri dön. Takıldığın bir yer var mı?
+- [ ] Komşunun tahta kapısı gerçek duruyor mu? Hiç açılmayacağı belli oluyor mu?
+- [ ] Demir kapıyı `G` ile aç ve kapat. Duvara veya pencereye giriyor mu? Açıkken rahat geçiliyor mu?
+- [ ] İki kapı birbirinden yeterince farklı mı?
+- [ ] Demir kapının altındaki zemine bak: Çizgi, bant veya boyasız gri yer görüyor musun?
+- [ ] Yükseltilen kapı eşikleri artık zeminin üstünde mi? Hiçbiri fazla yüksek duruyor mu?
+- [ ] Karolu evin yeni beton basamağına önden ve iki yandan çık. Takılıyor musun?
+- [ ] Üçüncü merdivenin üst başına bak: Kenar doğal mı? Köşedeki koyu çukur gitti mi?
+- [ ] Karolu evin yanındaki tuğla ev ve mercan renkli evdeki iki tuğla yaması iyi mi?
+- [ ] Yeşilimsi evin kapısının solunda, köşede koyu bir zemin şeridi var. Seni rahatsız ediyor mu?
+- [ ] Yürürken kapılarda, zeminde veya duvarlarda titreme var mı?
+
+Unity'yi kapatırken hata penceresi çıkabilir. Eski sahnede de oluyordu.

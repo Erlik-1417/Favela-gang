@@ -1,0 +1,23 @@
+CHK PASS 8 corner: 39 mesh objects before, 33 exactly equal; different, all of them named in the brief: {'S1_C3_Openings': ['points', 'normals', 'uv'], 'S1_C3_Walls': ['points', 'normals', 'uv'], 'S1_E1_Openings': ['points', 'normals', 'uv'], 'S1_E1_Walls': ['points', 'normals', 'uv'], 'S1_E2_Openings': ['points', 'normals', 'uv'], 'S1_E2_Walls': ['points', 'normals', 'uv']}; new []; gone []
+CHK PASS 8 S1_C3_Openings: 198 of 774 points moved, sideways at most 0.000 mm, upwards 3.0 to 3.0 cm
+CHK PASS 8 S1_C3_Walls: 32 of 236 points moved, sideways at most 0.000 mm, upwards 3.0 to 3.0 cm
+CHK PASS 8 S1_E1_Openings: 170 of 754 points moved, sideways at most 0.000 mm, upwards 4.0 to 4.0 cm
+CHK PASS 8 S1_E1_Walls: 48 of 2024 points moved, sideways at most 0.000 mm, upwards 4.0 to 4.0 cm
+CHK PASS 8 S1_E2_Openings: 178 of 914 points moved, sideways at most 0.000 mm, upwards 5.0 to 5.0 cm
+CHK PASS 8 S1_E2_Walls: 64 of 488 points moved, sideways at most 0.000 mm, upwards 5.0 to 5.0 cm
+CHK PASS 8 lane_low: 34 mesh objects before, 29 exactly equal; different, all of them named in the brief: {'S1_A2_Openings': ['points', 'normals', 'uv'], 'S1_A2_Walls': ['points', 'normals', 'uv'], 'S1_C4_Openings': ['points', 'normals', 'uv'], 'S1_C4_Walls': ['points', 'normals', 'uv'], 'S1_LaneLow': ['normals']}; new []; gone []
+CHK PASS 8 S1_A2_Openings: 170 of 698 points moved, sideways at most 0.000 mm, upwards 4.0 to 4.0 cm
+CHK PASS 8 S1_A2_Walls: 76 of 220 points moved, sideways at most 1650.001 mm, upwards -162.0 to 116.0 cm
+CHK PASS 8 S1_C4_Openings: 170 of 1338 points moved, sideways at most 0.000 mm, upwards 4.0 to 4.0 cm
+CHK PASS 8 S1_C4_Walls: 64 of 680 points moved, sideways at most 0.000 mm, upwards 4.0 to 4.0 cm
+CHK PASS 8 lane_up: 35 mesh objects before, 25 exactly equal; different, all of them named in the brief: {'S1_C1_Openings': ['points', 'normals', 'uv'], 'S1_C1_Walls': ['points', 'normals', 'uv'], 'S1_C2_Openings': ['points', 'normals', 'uv'], 'S1_C2_Walls': ['points', 'normals', 'uv'], 'S1_LaneUp': ['points', 'corners', 'faces', 'slots', 'normals', 'uv'], 'S1_LaneUp_Walk': ['points', 'corners', 'faces', 'slots', 'normals', 'uv'], 'S1_LaneUp_Weeds': ['points', 'normals', 'uv'], 'S1_Stair3': ['points', 'corners', 'faces', 'slots', 'normals', 'colours', 'uv'], 'S1_Stair3_Walk': ['points', 'corners', 'faces', 'slots', 'normals', 'uv']}; new ['S1_C2_Step', 'S1_C2_Step_Walk', 'S5B_C03_Bricks']; gone ['S5B_C01_Cracks']
+CHK PASS 8 S1_C1_Openings: 194 of 1906 points moved, sideways at most 0.000 mm, upwards 4.0 to 4.0 cm
+CHK PASS 8 S1_C1_Walls: 48 of 604 points moved, sideways at most 0.000 mm, upwards 4.0 to 4.0 cm
+CHK PASS 8 S1_C2_Openings: 1058 of 3002 points moved, sideways at most 0.000 mm, upwards 9.0 to 9.0 cm
+CHK PASS 8 S1_C2_Walls: 64 of 628 points moved, sideways at most 0.000 mm, upwards 9.0 to 9.0 cm
+CHK PASS 8 heights of S1_LaneUp: 48617 points outside the notch and the landing line, largest change 0.00 mm at None; in the strip next to the lower lane, y < 39.5, up to 5.8 mm; ground that no longer reaches under the wall of S1_E2: 25 points, 25 of them inside its outline; at the stair head up to 13 mm
+CHK PASS 8 heights of S1_LaneUp_Walk: 50479 points outside the notch and the landing line, largest change 0.68 mm at (np.float64(15.26), np.float64(48.71)); in the strip next to the lower lane, y < 39.5, up to 11.9 mm; ground that no longer reaches under the wall of S1_E2: 0 points, 0 of them inside its outline; at the stair head up to 3 mm
+CHK PASS 8 heights of S1_Stair3: 4441 points outside the notch and the landing line, largest change 0.00 mm at None; in the strip next to the lower lane, y < 39.5, up to 0.0 mm; ground that no longer reaches under the wall of S1_E2: 0 points, 0 of them inside its outline; at the stair head up to 149 mm
+CHK PASS 8 heights of S1_Stair3_Walk: 4439 points outside the notch and the landing line, largest change 0.00 mm at None; in the strip next to the lower lane, y < 39.5, up to 0.0 mm; ground that no longer reaches under the wall of S1_E2: 0 points, 0 of them inside its outline; at the stair head up to 147 mm
+CHK PASS 8 heights of S1_LaneLow: 27920 points outside the notch and the landing line, largest change 0.00 mm at None; in the strip next to the lower lane, y < 39.5, up to 0.0 mm; ground that no longer reaches under the wall of S1_E2: 0 points, 0 of them inside its outline; at the stair head up to 0 mm
+CHK_OK

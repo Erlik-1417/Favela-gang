@@ -1,0 +1,31 @@
+PASS preset 1, upper lane, north_1, out, 16 points: arrived at (15.34,50.10,5.61), 6.0 m, 6.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 1, upper lane, north_1, back: arrived at (9.47,49.90,5.78), 6.0 m, 6.0 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+  ran into: 
+PASS preset 1, upper lane, south_1, out, 16 points: arrived at (15.32,47.90,5.57), 6.2 m, 6.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 1, upper lane, south_1, back: arrived at (9.47,47.49,5.61), 6.1 m, 6.2 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.003 m, limiter corrections 0
+  ran into: 
+PASS preset 1, upper lane, west_1, out, 18 points: arrived at (23.00,46.33,3.83), 6.8 m, 6.9 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+PASS preset 1, upper lane, west_1, back: arrived at (23.79,39.66,3.29), 6.8 m, 6.9 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+  ran into: 
+PASS preset 1, upper lane, east_1, out, 28 points: arrived at (24.58,50.32,4.06), 12.1 m, 12.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.037 m, limiter corrections 0
+PASS preset 1, upper lane, east_1, back: arrived at (26.87,39.66,3.32), 12.1 m, 12.2 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+  ran into: S5C_Edge_D02_Structure 17
+PASS preset 1, upper lane, market_1, out, 31 points: arrived at (30.53,37.20,3.24), 12.0 m, 12.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 1, upper lane, market_1, back: arrived at (18.66,37.02,3.07), 11.9 m, 12.0 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.003 m, limiter corrections 0
+  ran into: 
+PASS preset 2, upper lane, north_2, out, 16 points: arrived at (15.34,50.00,5.60), 5.9 m, 3.8 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.024 m, limiter corrections 0
+PASS preset 2, upper lane, north_2, back: arrived at (9.48,49.90,5.82), 6.0 m, 3.9 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.029 m, limiter corrections 0
+  ran into: S1_C2_Step_Walk 15
+PASS preset 2, upper lane, south_2, out, 16 points: arrived at (15.35,48.00,5.58), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 2, upper lane, south_2, back: arrived at (9.46,47.49,5.61), 6.4 m, 4.1 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+  ran into: 
+PASS preset 2, upper lane, west_2, out, 18 points: arrived at (23.10,46.34,3.83), 6.9 m, 4.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.006 m, limiter corrections 0
+PASS preset 2, upper lane, west_2, back: arrived at (23.90,39.67,3.28), 6.9 m, 4.5 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+  ran into: 
+PASS preset 2, upper lane, east_2, out, 28 points: arrived at (24.38,50.33,4.07), 12.1 m, 7.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+PASS preset 2, upper lane, east_2, back: arrived at (26.67,39.66,3.31), 12.2 m, 7.8 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+  ran into: 
+PASS preset 2, upper lane, market_2, out, 31 points: arrived at (30.54,37.30,3.23), 12.1 m, 7.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.006 m, limiter corrections 0
+PASS preset 2, upper lane, market_2, back: arrived at (18.65,36.95,3.06), 12.2 m, 7.7 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.005 m, limiter corrections 0
+  ran into: 
+PASS Console errors during this part: 0
