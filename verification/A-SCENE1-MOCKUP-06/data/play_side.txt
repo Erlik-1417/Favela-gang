@@ -1,0 +1,193 @@
+PASS child walk sidewalk_home from (0.8,11.4): arrived at (59.13,11.40,0.96), 58.3 m, 58.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.007 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.90
+PASS child run  sidewalk_home from (0.8,11.4): arrived at (59.12,11.40,0.96), 58.3 m, 36.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.011 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.90
+PASS child walk sidewalk_home, back from (59.2,11.4): arrived at (0.88,11.40,0.95), 58.3 m, 58.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.009 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.90
+PASS child run  sidewalk_home, back from (59.2,11.4): arrived at (0.88,11.40,0.95), 58.3 m, 36.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.010 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.90
+PASS child walk sidewalk_across from (0.8,5.4): arrived at (59.13,5.25,0.78), 59.5 m, 59.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.061 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.67
+PASS child run  sidewalk_across from (0.8,5.4): arrived at (59.12,5.25,0.78), 59.7 m, 37.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.067 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.61
+PASS child walk sidewalk_across, back from (59.2,5.3): arrived at (0.88,5.35,0.76), 59.5 m, 59.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.67
+PASS child run  sidewalk_across, back from (59.2,5.3): arrived at (0.88,5.35,0.76), 59.7 m, 37.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.066 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.65
+PASS child walk crossing_01 from (3.0,5.4): arrived at (3.00,11.83,0.95), 6.5 m, 6.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.63
+PASS child run  crossing_01 from (3.0,5.4): arrived at (3.00,11.83,0.95), 6.5 m, 4.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.066 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.63
+PASS child walk crossing_01, back from (3.0,11.9): arrived at (3.00,5.43,0.76), 6.5 m, 6.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.63
+PASS child run  crossing_01, back from (3.0,11.9): arrived at (3.00,5.42,0.76), 6.5 m, 4.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.63
+PASS child walk crossing_02 from (9.0,5.5): arrived at (9.00,11.84,0.96), 6.3 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.051 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS child run  crossing_02 from (9.0,5.5): arrived at (9.00,11.84,0.96), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.073 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS child walk crossing_02, back from (9.0,11.9): arrived at (9.00,5.53,0.79), 6.4 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS child run  crossing_02, back from (9.0,11.9): arrived at (9.00,5.53,0.79), 6.4 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS child walk crossing_03 from (15.2,5.4): arrived at (15.20,11.83,0.94), 6.5 m, 6.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.042 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS child run  crossing_03 from (15.2,5.4): arrived at (15.20,11.83,0.94), 6.5 m, 4.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.066 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS child walk crossing_03, back from (15.2,11.9): arrived at (15.20,5.43,0.76), 6.5 m, 6.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS child run  crossing_03, back from (15.2,11.9): arrived at (15.20,5.42,0.76), 6.5 m, 4.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.068 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS child walk crossing_04 from (21.0,5.5): arrived at (21.00,11.83,0.94), 6.4 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child run  crossing_04 from (21.0,5.5): arrived at (21.00,11.83,0.94), 6.4 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.051 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child walk crossing_04, back from (21.0,11.9): arrived at (21.00,5.53,0.75), 6.4 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child run  crossing_04, back from (21.0,11.9): arrived at (21.00,5.53,0.75), 6.4 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child walk crossing_05 from (27.0,5.2): arrived at (27.00,11.83,0.91), 6.7 m, 6.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child run  crossing_05 from (27.0,5.2): arrived at (27.00,11.85,0.91), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.061 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child walk crossing_05, back from (27.0,11.9): arrived at (27.00,5.23,0.73), 6.7 m, 6.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child run  crossing_05, back from (27.0,11.9): arrived at (27.00,5.21,0.73), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child walk crossing_06 from (33.0,5.4): arrived at (33.00,11.73,0.93), 6.4 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child run  crossing_06 from (33.0,5.4): arrived at (33.00,11.73,0.93), 6.4 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.066 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child walk crossing_06, back from (33.0,11.8): arrived at (33.00,5.43,0.74), 6.4 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child run  crossing_06, back from (33.0,11.8): arrived at (33.00,5.43,0.74), 6.4 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.063 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS child walk crossing_07 from (39.0,5.5): arrived at (39.00,11.83,1.01), 6.4 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS child run  crossing_07 from (39.0,5.5): arrived at (39.00,11.83,1.01), 6.4 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.044 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS child walk crossing_07, back from (39.0,11.9): arrived at (39.00,5.53,0.84), 6.4 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.051 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS child run  crossing_07, back from (39.0,11.9): arrived at (39.00,5.53,0.84), 6.4 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS child walk crossing_08 from (45.0,5.5): arrived at (45.00,11.83,1.02), 6.3 m, 6.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.040 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.69
+PASS child run  crossing_08 from (45.0,5.5): arrived at (45.00,11.85,1.02), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.057 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.69
+PASS child walk crossing_08, back from (45.0,11.9): arrived at (45.00,5.58,0.84), 6.3 m, 6.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.69
+PASS child run  crossing_08, back from (45.0,11.9): arrived at (45.00,5.58,0.84), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.69
+PASS child walk crossing_09 from (51.0,5.2): arrived at (51.00,11.83,0.96), 6.7 m, 6.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.036 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.65
+PASS child run  crossing_09 from (51.0,5.2): arrived at (51.00,11.85,0.97), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.052 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.65
+PASS child walk crossing_09, back from (51.0,11.9): arrived at (51.00,5.23,0.79), 6.7 m, 6.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.051 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.65
+PASS child run  crossing_09, back from (51.0,11.9): arrived at (51.00,5.21,0.79), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.65
+PASS child walk crossing_10 from (57.0,5.2): arrived at (57.00,11.83,0.97), 6.7 m, 6.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS child run  crossing_10 from (57.0,5.2): arrived at (57.00,11.85,0.97), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.061 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS child walk crossing_10, back from (57.0,11.9): arrived at (57.00,5.23,0.77), 6.7 m, 6.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS child run  crossing_10, back from (57.0,11.9): arrived at (57.00,5.21,0.77), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS adult walk sidewalk_home from (0.8,11.4): arrived at (59.12,11.40,0.96), 58.3 m, 36.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.202 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.90
+PASS adult run  sidewalk_home from (0.8,11.4): arrived at (59.12,11.40,0.96), 58.3 m, 17.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.213 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.90
+PASS adult walk sidewalk_home, back from (59.2,11.4): arrived at (0.88,11.40,0.95), 58.3 m, 36.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.178 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.90
+PASS adult run  sidewalk_home, back from (59.2,11.4): arrived at (0.88,11.40,0.95), 58.3 m, 17.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.211 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.90
+PASS adult walk sidewalk_across from (0.8,5.6): arrived at (59.13,5.10,0.77), 60.4 m, 37.9 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS adult run  sidewalk_across from (0.8,5.6): arrived at (59.15,5.09,0.77), 66.5 m, 22.9 s, longest without progress 0.45 s, largest frame move above speed 0.000 m, largest frame height change 0.054 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult walk sidewalk_across, back from (59.2,5.1): arrived at (0.86,5.60,0.78), 60.4 m, 38.0 s, longest without progress 0.05 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.61
+PASS adult run  sidewalk_across, back from (59.2,5.1): arrived at (0.88,5.60,0.78), 69.2 m, 24.8 s, longest without progress 0.43 s, largest frame move above speed 0.000 m, largest frame height change 0.074 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult walk crossing_01 from (3.0,5.4): arrived at (3.00,11.83,0.95), 6.4 m, 4.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.63
+PASS adult run  crossing_01 from (3.0,5.4): arrived at (3.00,11.87,0.96), 6.5 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.068 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.63
+PASS adult walk crossing_01, back from (3.0,11.9): arrived at (3.00,5.47,0.77), 6.4 m, 4.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.63
+PASS adult run  crossing_01, back from (3.0,11.9): arrived at (3.00,5.43,0.77), 6.5 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.63
+PASS adult walk crossing_02 from (9.0,5.5): arrived at (9.00,11.84,0.96), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.039 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS adult run  crossing_02 from (9.0,5.5): arrived at (9.00,11.88,0.96), 6.4 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.073 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS adult walk crossing_02, back from (9.0,11.9): arrived at (9.00,5.53,0.85), 6.4 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS adult run  crossing_02, back from (9.0,11.9): arrived at (9.00,5.49,0.88), 6.4 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.062 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS adult walk crossing_03 from (15.4,5.4): arrived at (15.35,11.83,0.94), 6.5 m, 4.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.044 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS adult run  crossing_03 from (15.4,5.4): arrived at (15.35,11.82,0.94), 6.5 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.075 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS adult walk crossing_03, back from (15.4,11.9): arrived at (15.35,5.42,0.76), 6.5 m, 4.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS adult run  crossing_03, back from (15.4,11.9): arrived at (15.35,5.43,0.76), 6.5 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.062 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.62
+PASS adult walk crossing_04 from (21.0,5.5): arrived at (21.00,11.82,0.94), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.035 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult run  crossing_04 from (21.0,5.5): arrived at (21.00,11.86,0.94), 6.4 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.057 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.61
+PASS adult walk crossing_04, back from (21.0,11.9): arrived at (21.00,5.58,0.75), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult run  crossing_04, back from (21.0,11.9): arrived at (21.00,5.54,0.75), 6.4 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.062 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult walk crossing_05 from (27.0,5.2): arrived at (27.00,11.85,0.91), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.037 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult run  crossing_05 from (27.0,5.2): arrived at (27.00,11.85,0.91), 6.7 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.063 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.61
+PASS adult walk crossing_05, back from (27.0,11.9): arrived at (27.00,5.21,0.73), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult run  crossing_05, back from (27.0,11.9): arrived at (27.00,5.20,0.73), 6.7 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.062 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult walk crossing_06 from (33.0,5.4): arrived at (33.00,11.70,0.93), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult run  crossing_06 from (33.0,5.4): arrived at (33.00,11.70,0.93), 6.3 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.068 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.61
+PASS adult walk crossing_06, back from (33.0,11.8): arrived at (33.00,5.46,0.74), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult run  crossing_06, back from (33.0,11.8): arrived at (33.00,5.45,0.74), 6.3 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.067 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.60
+PASS adult walk crossing_07 from (39.0,5.6): arrived at (39.00,11.85,1.02), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS adult run  crossing_07 from (39.0,5.6): arrived at (39.00,11.85,1.02), 6.3 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.048 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS adult walk crossing_07, back from (39.0,11.9): arrived at (39.00,5.61,0.85), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS adult run  crossing_07, back from (39.0,11.9): arrived at (39.00,5.60,0.85), 6.3 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.062 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS adult walk crossing_08 from (45.0,5.5): arrived at (45.00,11.85,1.02), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.036 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.69
+PASS adult run  crossing_08 from (45.0,5.5): arrived at (45.00,11.83,1.02), 6.2 m, 1.9 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.076 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.70
+PASS adult walk crossing_08, back from (45.0,11.9): arrived at (45.00,5.58,0.91), 6.3 m, 4.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.69
+PASS adult run  crossing_08, back from (45.0,11.9): arrived at (45.00,5.54,0.94), 6.4 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.062 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.69
+PASS adult walk crossing_09 from (51.0,5.2): arrived at (51.00,11.85,0.97), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.66
+PASS adult run  crossing_09 from (51.0,5.2): arrived at (51.00,11.85,0.97), 6.7 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.063 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.66
+PASS adult walk crossing_09, back from (51.0,11.9): arrived at (51.00,5.21,0.79), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.66
+PASS adult run  crossing_09, back from (51.0,11.9): arrived at (51.00,5.20,0.79), 6.7 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.062 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.66
+PASS adult walk crossing_10 from (57.0,5.2): arrived at (57.00,11.85,0.97), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.037 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS adult run  crossing_10 from (57.0,5.2): arrived at (57.00,11.85,0.97), 6.7 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.063 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS adult walk crossing_10, back from (57.0,11.9): arrived at (57.00,5.21,0.77), 6.7 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS adult run  crossing_10, back from (57.0,11.9): arrived at (57.00,5.20,0.77), 6.7 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.062 m, limiter corrections 0
+PASS   stayed on the ground, lowest z 0.64
+PASS Console errors during this part: 0

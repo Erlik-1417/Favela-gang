@@ -1,0 +1,45 @@
+PASS roadworks, reach point 1 (45.4,33.5): from the route at (38.3,30.0), 8.4 m walked, ends 0.08 m from it at z 3.22, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 2 (47.6,40.5): from the route at (37.7,30.7), 13.9 m walked, ends 0.08 m from it at z 3.37, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 3 (45,42.8): from the route at (35.5,33.3), 13.4 m walked, ends 0.08 m from it at z 3.52, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 4 (42.4,43): from the route at (35.2,33.8), 12.2 m walked, ends 0.07 m from it at z 3.53, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 5 (38,39.8): from the route at (33.5,35.5), 6.2 m walked, ends 0.08 m from it at z 3.33, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 6 (33.5,38.6): from the route at (31.8,37.1), 2.2 m walked, ends 0.07 m from it at z 3.26, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 7 (34,30): from the route at (36.3,32.4), 3.3 m walked, ends 0.07 m from it at z 3.22, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 8 (41.2,29): from the route at (38.3,30.0), 3.1 m walked, ends 0.07 m from it at z 3.22, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 9 (10.2,35): from the route at (11.8,36.6), 2.2 m walked, ends 0.07 m from it at z 4.19, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 10 (28.8,16.2): from the route at (25.4,16.4), 3.4 m walked, ends 0.08 m from it at z 2.45, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 11 (21.9,18.3): from the route at (20.6,17.0), 1.8 m walked, ends 0.08 m from it at z 2.36, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 12 (15.1,16.2): from the route at (16.8,17.9), 2.3 m walked, ends 0.07 m from it at z 1.23, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 13 (9.4,47.6): from the route at (10.2,47.6), 0.7 m walked, ends 0.08 m from it at z 5.62, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 14 (25.6,13.6): from the route at (25.4,16.4), 2.8 m walked, ends 0.08 m from it at z 1.77, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 15 (21,13.6): from the route at (21.6,16.4), 2.9 m walked, ends 0.07 m from it at z 2.32, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 16 (24.4,55.2): from the route at (22.7,48.0), 7.7 m walked, ends 0.07 m from it at z 4.45, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 17 (21.5,13.8): from the route at (21.6,16.4), 2.5 m walked, ends 0.07 m from it at z 2.38, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 18 (25.4,11.6): from the route at (25.4,16.4), 4.7 m walked, ends 0.07 m from it at z 0.92, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 19 (23.8,11.8): from the route at (25.1,16.4), 5.4 m walked, ends 0.08 m from it at z 0.92, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 20 (26.8,11.8): from the route at (25.4,16.4), 5.1 m walked, ends 0.07 m from it at z 0.91, longest without progress 0.03 s, safety net 0
+PASS roadworks, reach point 21 (48.5,40.5): from the route at (37.7,30.7), 14.7 m walked, ends 0.08 m from it at z 3.38, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 1 (45.4,33.5): from the route at (38.3,30.0), 8.4 m walked, ends 0.08 m from it at z 3.22, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 2 (47.6,40.5): from the route at (37.7,30.7), 13.9 m walked, ends 0.08 m from it at z 3.37, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 3 (45,42.8): from the route at (35.5,33.3), 13.4 m walked, ends 0.08 m from it at z 3.52, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 4 (42.4,43): from the route at (35.2,33.8), 12.2 m walked, ends 0.07 m from it at z 3.53, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 5 (38,39.8): from the route at (33.5,35.5), 6.2 m walked, ends 0.08 m from it at z 3.33, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 6 (33.5,38.6): from the route at (31.8,37.1), 2.2 m walked, ends 0.07 m from it at z 3.26, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 7 (34,30): from the route at (36.3,32.4), 3.3 m walked, ends 0.07 m from it at z 3.22, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 8 (41.2,29): from the route at (38.3,30.0), 3.1 m walked, ends 0.07 m from it at z 3.22, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 9 (10.2,35): from the route at (11.8,36.6), 2.2 m walked, ends 0.07 m from it at z 4.19, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 10 (28.8,16.2): from the route at (25.4,16.4), 3.4 m walked, ends 0.08 m from it at z 2.45, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 11 (21.9,18.3): from the route at (20.6,17.0), 1.8 m walked, ends 0.08 m from it at z 2.36, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 12 (15.1,16.2): from the route at (16.8,17.9), 2.3 m walked, ends 0.07 m from it at z 1.23, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 13 (9.4,47.6): from the route at (10.2,47.6), 0.7 m walked, ends 0.08 m from it at z 5.62, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 14 (25.6,13.6): from the route at (25.4,16.4), 2.8 m walked, ends 0.08 m from it at z 1.77, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 15 (21,13.6): from the route at (21.6,16.4), 2.9 m walked, ends 0.07 m from it at z 2.32, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 16 (24.4,55.2): from the route at (22.7,48.0), 7.7 m walked, ends 0.07 m from it at z 4.45, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 17 (21.5,13.8): from the route at (21.6,16.4), 2.5 m walked, ends 0.07 m from it at z 2.38, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 18 (25.4,11.6): from the route at (25.4,16.4), 4.7 m walked, ends 0.07 m from it at z 0.92, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 19 (23.8,11.8): from the route at (25.1,16.4), 5.4 m walked, ends 0.08 m from it at z 0.92, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 20 (26.8,11.8): from the route at (25.4,16.4), 5.1 m walked, ends 0.07 m from it at z 0.91, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 21 (48.5,40.5): from the route at (37.7,30.7), 14.7 m walked, ends 0.08 m from it at z 3.38, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 22 (35,14): from the route at (25.4,16.4), 10.5 m walked, ends 0.07 m from it at z 2.42, longest without progress 0.03 s, safety net 0
+PASS finished street, reach point 23 (31.4,13.9): from the route at (25.4,16.4), 6.9 m walked, ends 0.06 m from it at z 2.42, longest without progress 0.03 s, safety net 0
+PASS Console errors during this part: 0

@@ -1,0 +1,42 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+terrace_from_the_door_childcam: player (25.60,17.10,2.45), camera (25.16, 17.36, 3.90), distance 0.60
+capture terrace_from_the_door_childcam
+terrace_from_the_door_eye1m: player (25.60,17.10,2.45), camera (25.60, 17.10, 3.45), distance 0.60
+capture terrace_from_the_door_eye1m
+main_street_from_the_west_childcam: player (13.50,8.40,0.70), camera (11.18, 7.91, 2.18), distance 2.40
+capture main_street_from_the_west_childcam
+main_street_from_the_west_eye1m: player (13.50,8.40,0.70), camera (13.50, 8.40, 1.70), distance 2.40
+capture main_street_from_the_west_eye1m
+main_street_beside_the_stair_childcam: player (25.20,11.00,0.75), camera (22.84, 10.80, 2.23), distance 2.40
+capture main_street_beside_the_stair_childcam
+main_street_beside_the_stair_eye1m: player (25.20,11.00,0.75), camera (25.20, 11.00, 1.75), distance 2.40
+capture main_street_beside_the_stair_eye1m
+sidewalk_where_the_father_calls_childcam: player (25.40,11.80,0.92), camera (24.95, 14.13, 2.40), distance 2.40
+capture sidewalk_where_the_father_calls_childcam
+sidewalk_where_the_father_calls_eye1m: player (25.40,11.80,0.92), camera (25.40, 11.80, 1.92), distance 2.40
+capture sidewalk_where_the_father_calls_eye1m
+sidewalk_across_with_the_motorcycle_childcam: player (36.00,8.50,0.68), camera (37.92, 9.89, 2.16), distance 2.40
+capture sidewalk_across_with_the_motorcycle_childcam
+sidewalk_across_with_the_motorcycle_eye1m: player (36.00,8.50,0.68), camera (36.00, 8.50, 1.68), distance 2.40
+capture sidewalk_across_with_the_motorcycle_eye1m
+east_opening_childcam: player (46.00,40.49,3.38), camera (43.67, 40.04, 4.86), distance 2.40
+capture east_opening_childcam
+east_opening_eye1m: player (46.00,40.49,3.38), camera (46.00, 40.49, 4.38), distance 2.40
+capture east_opening_eye1m
+tape_and_sign_from_the_lot_eye1m: player (32.75,31.75,3.22), camera (32.75, 31.75, 4.22), distance 2.40
+capture tape_and_sign_from_the_lot_eye1m
+moment1_eye1m: player (25.45,16.20,2.45), camera (25.45, 16.20, 3.45), distance 2.40
+capture moment1_eye1m
+moment4_eye1m: player (33.20,35.80,3.22), camera (33.20, 35.80, 4.22), distance 2.40
+capture moment4_eye1m
+moment5_eye1m: player (38.30,30.00,3.22), camera (38.30, 30.00, 4.22), distance 2.40
+capture moment5_eye1m
+PASS call_text_on_the_sidewalk: Oğlum, gel buraya!, child at (25.45,11.39,0.91), camera distance 2.36
+capture call_text_on_the_sidewalk
+PASS call_text_at_the_east_opening: Oğlum, uzaklaşma!, child at (49.02,40.50,3.35), camera distance 2.40
+capture call_text_at_the_east_opening
+FAIL drawn against colliders from above, roadworks: 49491 pixels with a surface below, not drawn 9817 TERRAIN_District_Zones 9814, S1_Sign 1, Player 2 first at (49.21, 12.56, 1.01)
+FAIL drawn against colliders from above, finished street: 49491 pixels with a surface below, not drawn 9817 TERRAIN_District_Zones 9815, Player 2 first at (49.21, 12.56, 1.01)
+capture topdown_age3
+capture topdown_later
+PASS Console errors during this part: 0
