@@ -1,0 +1,5 @@
+PASS roadworks, preset 1: random running, 180 s, 435 m, called back 9 times: furthest off the reachable floor 0.070 m at (39.6,28.6), furthest below it 0.00 m, inside a house 0, safety net 0
+PASS roadworks, preset 2: random running, 180 s, 604 m, called back 13 times: furthest off the reachable floor 0.070 m at (50.9,40.1), furthest below it 0.00 m, inside a house 0, safety net 0
+PASS finished street, preset 1: random running, 180 s, 447 m, called back 0 times: furthest off the reachable floor 0.070 m at (10.1,35.2), furthest below it 0.00 m, inside a house 0, safety net 0
+PASS finished street, preset 2: random running, 180 s, 648 m, called back 0 times: furthest off the reachable floor 0.070 m at (30.4,15.2), furthest below it 0.00 m, inside a house 0, safety net 0
+PASS Console errors during this part: 0

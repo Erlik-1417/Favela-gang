@@ -1,0 +1,23 @@
+PASS child walk: R keeps the finished street
+PASS child walk, finished street, door to lot: arrived at (33.15,30.95,3.22), 20.6 m, 20.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.044 m, limiter corrections 0
+PASS   length 20.6 m within 20 +- 2
+PASS child walk, finished street, lot to door: arrived at (25.52,16.21,2.45), 20.6 m, 20.6 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   length 20.6 m within 20 +- 2; father texts 0
+PASS child run: R keeps the finished street
+PASS child run, finished street, door to lot: arrived at (33.16,30.96,3.22), 20.6 m, 12.9 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.075 m, limiter corrections 0
+PASS   length 20.6 m within 20 +- 2
+PASS child run, finished street, lot to door: arrived at (25.52,16.21,2.45), 20.7 m, 13.1 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   length 20.7 m within 20 +- 2; father texts 0
+PASS adult walk: R keeps the finished street
+PASS adult walk, finished street, door to lot: arrived at (33.16,30.96,3.22), 20.6 m, 12.9 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.040 m, limiter corrections 0
+PASS   length 20.6 m within 20 +- 2
+PASS adult walk, finished street, lot to door: arrived at (25.52,16.21,2.45), 20.7 m, 13.1 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   length 20.7 m within 20 +- 2; father texts 0
+PASS adult run: R keeps the finished street
+PASS adult run, finished street, door to lot: arrived at (33.15,30.95,3.22), 20.8 m, 6.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.068 m, limiter corrections 0
+PASS   length 20.8 m within 20 +- 2
+PASS adult run, finished street, lot to door: arrived at (25.52,16.20,2.45), 21.5 m, 6.6 s, longest without progress 0.47 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   length 21.5 m within 20 +- 2; father texts 0
+PASS K back to the roadworks while standing in the lane: the player starts again at the door (25.5,16.2)
+PASS K elsewhere leaves the player where it stands
+PASS Console errors during this part: 0

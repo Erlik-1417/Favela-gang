@@ -1,0 +1,169 @@
+PASS roadworks, child walk 1, stair at x 24.85, down, call on: arrived at (25.36,11.27,0.82), 5.2 m, 7.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.97 mean 2.30 m; called back 0
+PASS roadworks, child walk 1, stair at x 24.85, up, call off: arrived at (25.42,16.13,2.45), 5.2 m, 5.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.064 m, limiter corrections 0
+PASS   camera distance on the stair min 2.39 mean 2.40 m; called back 0
+PASS roadworks, child walk 2, stair at x 25.15, down, call on: arrived at (25.38,11.27,0.82), 5.0 m, 6.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.97 mean 2.30 m; called back 0
+PASS roadworks, child walk 2, stair at x 25.15, up, call off: arrived at (25.43,16.12,2.45), 5.0 m, 5.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.064 m, limiter corrections 0
+PASS   camera distance on the stair min 2.40 mean 2.40 m; called back 0
+PASS roadworks, child walk 3, stair at x 25.45, down, call on: arrived at (25.40,11.27,0.82), 4.9 m, 6.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.95 mean 2.30 m; called back 0
+PASS roadworks, child walk 3, stair at x 25.45, up, call off: arrived at (25.45,16.12,2.45), 4.9 m, 5.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.070 m, limiter corrections 0
+PASS   camera distance on the stair min 2.40 mean 2.40 m; called back 0
+PASS roadworks, child walk 4, stair at x 25.75, down, call on: arrived at (25.43,11.27,0.82), 5.0 m, 6.8 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.94 mean 2.31 m; called back 0
+PASS roadworks, child walk 4, stair at x 25.75, up, call off: arrived at (25.47,16.13,2.45), 5.0 m, 5.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.065 m, limiter corrections 0
+PASS   camera distance on the stair min 2.39 mean 2.40 m; called back 0
+PASS roadworks, child walk 5, stair at x 26.05, down, call on: arrived at (25.44,11.26,0.82), 5.3 m, 7.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.93 mean 2.32 m; called back 0
+PASS roadworks, child walk 5, stair at x 26.05, up, call off: arrived at (25.48,16.13,2.45), 5.3 m, 5.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.089 m, limiter corrections 0
+PASS   camera distance on the stair min 2.39 mean 2.40 m; called back 0
+PASS roadworks, child run 1, stair at x 24.85, down, call on: arrived at (25.36,11.26,0.82), 5.2 m, 4.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.11 mean 2.53 m; called back 0
+PASS roadworks, child run 1, stair at x 24.85, up, call off: arrived at (25.42,16.15,2.45), 5.2 m, 3.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.079 m, limiter corrections 0
+PASS   camera distance on the stair min 2.65 mean 2.73 m; called back 0
+PASS roadworks, child run 2, stair at x 25.15, down, call on: arrived at (25.38,11.27,0.82), 5.0 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.03 mean 2.54 m; called back 0
+PASS roadworks, child run 2, stair at x 25.15, up, call off: arrived at (25.43,16.12,2.45), 5.0 m, 3.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.089 m, limiter corrections 0
+PASS   camera distance on the stair min 2.66 mean 2.73 m; called back 0
+PASS roadworks, child run 3, stair at x 25.45, down, call on: arrived at (25.40,11.28,0.82), 4.9 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.02 mean 2.55 m; called back 0
+PASS roadworks, child run 3, stair at x 25.45, up, call off: arrived at (25.45,16.13,2.45), 4.9 m, 3.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.094 m, limiter corrections 0
+PASS   camera distance on the stair min 2.68 mean 2.74 m; called back 0
+PASS roadworks, child run 4, stair at x 25.75, down, call on: arrived at (25.42,11.27,0.82), 5.0 m, 4.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.03 mean 2.56 m; called back 0
+PASS roadworks, child run 4, stair at x 25.75, up, call off: arrived at (25.46,16.14,2.45), 5.0 m, 3.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.081 m, limiter corrections 0
+PASS   camera distance on the stair min 2.63 mean 2.73 m; called back 0
+PASS roadworks, child run 5, stair at x 26.05, down, call on: arrived at (25.44,11.27,0.82), 5.3 m, 4.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.12 mean 2.57 m; called back 0
+PASS roadworks, child run 5, stair at x 26.05, up, call off: arrived at (25.48,16.14,2.45), 5.3 m, 3.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.088 m, limiter corrections 0
+PASS   camera distance on the stair min 2.65 mean 2.73 m; called back 0
+PASS roadworks, adult walk 1, stair at x 24.85, down, call on: arrived at (25.36,11.26,0.82), 5.2 m, 4.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.036 m, limiter corrections 0
+PASS   camera distance on the stair min 2.10 mean 3.04 m; called back 0
+PASS roadworks, adult walk 1, stair at x 24.85, up, call off: arrived at (25.42,16.15,2.45), 5.2 m, 3.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   camera distance on the stair min 3.39 mean 3.40 m; called back 0
+PASS roadworks, adult walk 2, stair at x 25.15, down, call on: arrived at (25.38,11.27,0.82), 5.0 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.037 m, limiter corrections 0
+PASS   camera distance on the stair min 1.98 mean 3.03 m; called back 0
+PASS roadworks, adult walk 2, stair at x 25.15, up, call off: arrived at (25.43,16.12,2.45), 5.0 m, 3.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.053 m, limiter corrections 0
+PASS   camera distance on the stair min 3.21 mean 3.37 m; called back 0
+PASS roadworks, adult walk 3, stair at x 25.45, down, call on: arrived at (25.40,11.28,0.82), 4.9 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   camera distance on the stair min 1.95 mean 3.03 m; called back 0
+PASS roadworks, adult walk 3, stair at x 25.45, up, call off: arrived at (25.45,16.13,2.45), 4.9 m, 3.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.044 m, limiter corrections 0
+PASS   camera distance on the stair min 3.40 mean 3.40 m; called back 0
+PASS roadworks, adult walk 4, stair at x 25.75, down, call on: arrived at (25.42,11.27,0.82), 5.0 m, 4.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.037 m, limiter corrections 0
+PASS   camera distance on the stair min 1.98 mean 3.03 m; called back 0
+PASS roadworks, adult walk 4, stair at x 25.75, up, call off: arrived at (25.46,16.14,2.45), 5.0 m, 3.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.054 m, limiter corrections 0
+PASS   camera distance on the stair min 3.22 mean 3.37 m; called back 0
+PASS roadworks, adult walk 5, stair at x 26.05, down, call on: arrived at (25.44,11.27,0.82), 5.3 m, 4.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.036 m, limiter corrections 0
+PASS   camera distance on the stair min 2.10 mean 3.04 m; called back 0
+PASS roadworks, adult walk 5, stair at x 26.05, up, call off: arrived at (25.48,16.14,2.45), 5.3 m, 3.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.049 m, limiter corrections 0
+PASS   camera distance on the stair min 3.25 mean 3.37 m; called back 0
+PASS roadworks, adult run 1, stair at x 24.85, down, call on: arrived at (25.36,11.26,0.82), 5.2 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 1.76 mean 2.61 m; called back 0
+PASS roadworks, adult run 1, stair at x 24.85, up, call off: arrived at (25.43,16.16,2.45), 5.3 m, 1.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.077 m, limiter corrections 0
+PASS   camera distance on the stair min 2.13 mean 2.60 m; called back 0
+PASS roadworks, adult run 2, stair at x 25.15, down, call on: arrived at (25.39,11.25,0.82), 5.0 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 1.64 mean 2.75 m; called back 0
+PASS roadworks, adult run 2, stair at x 25.15, up, call off: arrived at (25.43,16.13,2.45), 5.0 m, 1.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.084 m, limiter corrections 0
+PASS   camera distance on the stair min 2.94 mean 3.42 m; called back 0
+PASS roadworks, adult run 3, stair at x 25.45, down, call on: arrived at (25.40,11.25,0.82), 5.0 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 1.59 mean 2.71 m; called back 0
+PASS roadworks, adult run 3, stair at x 25.45, up, call off: arrived at (25.45,16.14,2.45), 4.9 m, 1.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.097 m, limiter corrections 0
+PASS   camera distance on the stair min 3.52 mean 3.65 m; called back 0
+PASS roadworks, adult run 4, stair at x 25.75, down, call on: arrived at (25.42,11.25,0.82), 5.1 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 1.64 mean 2.75 m; called back 0
+PASS roadworks, adult run 4, stair at x 25.75, up, call off: arrived at (25.46,16.15,2.45), 5.1 m, 1.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.083 m, limiter corrections 0
+PASS   camera distance on the stair min 1.46 mean 2.38 m; called back 0
+PASS roadworks, adult run 5, stair at x 26.05, down, call on: arrived at (25.44,11.25,0.82), 5.3 m, 2.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 0.51 mean 1.59 m; called back 0
+PASS roadworks, adult run 5, stair at x 26.05, up, call off: arrived at (25.47,16.17,2.45), 5.4 m, 1.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.092 m, limiter corrections 0
+PASS   camera distance on the stair min 1.42 mean 2.20 m; called back 0
+PASS finished street, child walk 1, stair at x 24.85, down, call on: arrived at (25.36,11.27,0.82), 5.2 m, 7.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.97 mean 2.30 m; called back 0
+PASS finished street, child walk 1, stair at x 24.85, up, call off: arrived at (25.42,16.13,2.45), 5.2 m, 5.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.064 m, limiter corrections 0
+PASS   camera distance on the stair min 2.39 mean 2.40 m; called back 0
+PASS finished street, child walk 2, stair at x 25.15, down, call on: arrived at (25.38,11.27,0.82), 5.0 m, 6.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.97 mean 2.30 m; called back 0
+PASS finished street, child walk 2, stair at x 25.15, up, call off: arrived at (25.43,16.12,2.45), 5.0 m, 5.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.064 m, limiter corrections 0
+PASS   camera distance on the stair min 2.40 mean 2.40 m; called back 0
+PASS finished street, child walk 3, stair at x 25.45, down, call on: arrived at (25.40,11.27,0.82), 4.9 m, 6.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.95 mean 2.30 m; called back 0
+PASS finished street, child walk 3, stair at x 25.45, up, call off: arrived at (25.45,16.12,2.45), 4.9 m, 5.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.070 m, limiter corrections 0
+PASS   camera distance on the stair min 2.40 mean 2.40 m; called back 0
+PASS finished street, child walk 4, stair at x 25.75, down, call on: arrived at (25.43,11.27,0.82), 5.0 m, 6.8 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.94 mean 2.31 m; called back 0
+PASS finished street, child walk 4, stair at x 25.75, up, call off: arrived at (25.47,16.13,2.45), 5.0 m, 5.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.065 m, limiter corrections 0
+PASS   camera distance on the stair min 2.39 mean 2.40 m; called back 0
+PASS finished street, child walk 5, stair at x 26.05, down, call on: arrived at (25.44,11.26,0.82), 5.3 m, 7.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 1.93 mean 2.32 m; called back 0
+PASS finished street, child walk 5, stair at x 26.05, up, call off: arrived at (25.48,16.13,2.45), 5.3 m, 5.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.089 m, limiter corrections 0
+PASS   camera distance on the stair min 2.39 mean 2.40 m; called back 0
+PASS finished street, child run 1, stair at x 24.85, down, call on: arrived at (25.36,11.26,0.82), 5.2 m, 4.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.11 mean 2.53 m; called back 0
+PASS finished street, child run 1, stair at x 24.85, up, call off: arrived at (25.42,16.15,2.45), 5.2 m, 3.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.079 m, limiter corrections 0
+PASS   camera distance on the stair min 2.65 mean 2.73 m; called back 0
+PASS finished street, child run 2, stair at x 25.15, down, call on: arrived at (25.38,11.27,0.82), 5.0 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.03 mean 2.54 m; called back 0
+PASS finished street, child run 2, stair at x 25.15, up, call off: arrived at (25.43,16.12,2.45), 5.0 m, 3.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.089 m, limiter corrections 0
+PASS   camera distance on the stair min 2.66 mean 2.73 m; called back 0
+PASS finished street, child run 3, stair at x 25.45, down, call on: arrived at (25.40,11.28,0.82), 4.9 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.02 mean 2.55 m; called back 0
+PASS finished street, child run 3, stair at x 25.45, up, call off: arrived at (25.45,16.13,2.45), 4.9 m, 3.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.094 m, limiter corrections 0
+PASS   camera distance on the stair min 2.68 mean 2.74 m; called back 0
+PASS finished street, child run 4, stair at x 25.75, down, call on: arrived at (25.42,11.27,0.82), 5.0 m, 4.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.03 mean 2.56 m; called back 0
+PASS finished street, child run 4, stair at x 25.75, up, call off: arrived at (25.46,16.14,2.45), 5.0 m, 3.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.081 m, limiter corrections 0
+PASS   camera distance on the stair min 2.63 mean 2.73 m; called back 0
+PASS finished street, child run 5, stair at x 26.05, down, call on: arrived at (25.44,11.27,0.82), 5.3 m, 4.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS   camera distance on the stair min 2.12 mean 2.57 m; called back 0
+PASS finished street, child run 5, stair at x 26.05, up, call off: arrived at (25.48,16.14,2.45), 5.3 m, 3.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.088 m, limiter corrections 0
+PASS   camera distance on the stair min 2.65 mean 2.73 m; called back 0
+PASS finished street, adult walk 1, stair at x 24.85, down, call on: arrived at (25.36,11.26,0.82), 5.2 m, 4.4 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.036 m, limiter corrections 0
+PASS   camera distance on the stair min 2.10 mean 3.04 m; called back 0
+PASS finished street, adult walk 1, stair at x 24.85, up, call off: arrived at (25.42,16.15,2.45), 5.2 m, 3.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.050 m, limiter corrections 0
+PASS   camera distance on the stair min 3.39 mean 3.40 m; called back 0
+PASS finished street, adult walk 2, stair at x 25.15, down, call on: arrived at (25.38,11.27,0.82), 5.0 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.037 m, limiter corrections 0
+PASS   camera distance on the stair min 1.98 mean 3.03 m; called back 0
+PASS finished street, adult walk 2, stair at x 25.15, up, call off: arrived at (25.43,16.12,2.45), 5.0 m, 3.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.053 m, limiter corrections 0
+PASS   camera distance on the stair min 3.21 mean 3.37 m; called back 0
+PASS finished street, adult walk 3, stair at x 25.45, down, call on: arrived at (25.40,11.28,0.82), 4.9 m, 4.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.033 m, limiter corrections 0
+PASS   camera distance on the stair min 1.95 mean 3.03 m; called back 0
+PASS finished street, adult walk 3, stair at x 25.45, up, call off: arrived at (25.45,16.13,2.45), 4.9 m, 3.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.044 m, limiter corrections 0
+PASS   camera distance on the stair min 3.40 mean 3.40 m; called back 0
+PASS finished street, adult walk 4, stair at x 25.75, down, call on: arrived at (25.42,11.27,0.82), 5.0 m, 4.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.037 m, limiter corrections 0
+PASS   camera distance on the stair min 1.98 mean 3.03 m; called back 0
+PASS finished street, adult walk 4, stair at x 25.75, up, call off: arrived at (25.46,16.14,2.45), 5.0 m, 3.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.054 m, limiter corrections 0
+PASS   camera distance on the stair min 3.22 mean 3.37 m; called back 0
+PASS finished street, adult walk 5, stair at x 26.05, down, call on: arrived at (25.44,11.27,0.82), 5.3 m, 4.5 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.036 m, limiter corrections 0
+PASS   camera distance on the stair min 2.10 mean 3.04 m; called back 0
+PASS finished street, adult walk 5, stair at x 26.05, up, call off: arrived at (25.48,16.14,2.45), 5.3 m, 3.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.049 m, limiter corrections 0
+PASS   camera distance on the stair min 3.25 mean 3.37 m; called back 0
+PASS finished street, adult run 1, stair at x 24.85, down, call on: arrived at (25.36,11.26,0.82), 5.2 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 1.76 mean 2.61 m; called back 0
+PASS finished street, adult run 1, stair at x 24.85, up, call off: arrived at (25.43,16.16,2.45), 5.3 m, 1.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.077 m, limiter corrections 0
+PASS   camera distance on the stair min 2.13 mean 2.60 m; called back 0
+PASS finished street, adult run 2, stair at x 25.15, down, call on: arrived at (25.39,11.25,0.82), 5.0 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 1.64 mean 2.75 m; called back 0
+PASS finished street, adult run 2, stair at x 25.15, up, call off: arrived at (25.43,16.13,2.45), 5.0 m, 1.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.084 m, limiter corrections 0
+PASS   camera distance on the stair min 2.94 mean 3.42 m; called back 0
+PASS finished street, adult run 3, stair at x 25.45, down, call on: arrived at (25.40,11.25,0.82), 5.0 m, 2.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 1.59 mean 2.71 m; called back 0
+PASS finished street, adult run 3, stair at x 25.45, up, call off: arrived at (25.45,16.14,2.45), 4.9 m, 1.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.097 m, limiter corrections 0
+PASS   camera distance on the stair min 3.52 mean 3.65 m; called back 0
+PASS finished street, adult run 4, stair at x 25.75, down, call on: arrived at (25.42,11.25,0.82), 5.1 m, 2.1 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 1.64 mean 2.75 m; called back 0
+PASS finished street, adult run 4, stair at x 25.75, up, call off: arrived at (25.46,16.15,2.45), 5.1 m, 1.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.083 m, limiter corrections 0
+PASS   camera distance on the stair min 1.46 mean 2.38 m; called back 0
+PASS finished street, adult run 5, stair at x 26.05, down, call on: arrived at (25.44,11.25,0.82), 5.3 m, 2.2 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.043 m, limiter corrections 0
+PASS   camera distance on the stair min 0.51 mean 1.59 m; called back 0
+PASS finished street, adult run 5, stair at x 26.05, up, call off: arrived at (25.47,16.17,2.45), 5.4 m, 1.7 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.092 m, limiter corrections 0
+PASS   camera distance on the stair min 1.42 mean 2.20 m; called back 0
+PASS preset 1 stands still 5 s at (25.4,11.5): moved 0.000 m
+PASS preset 1 stands still 5 s at (23.2,12.1): moved 0.000 m
+PASS preset 1 stands still 5 s at (28.6,11.9): moved 0.000 m
+PASS preset 1 stands still 5 s at (25.4,13.45): moved 0.000 m
+PASS preset 2 stands still 5 s at (25.4,11.5): moved 0.000 m
+PASS preset 2 stands still 5 s at (23.2,12.1): moved 0.000 m
+PASS preset 2 stands still 5 s at (28.6,11.9): moved 0.000 m
+PASS preset 2 stands still 5 s at (25.4,13.45): moved 0.000 m
+PASS Console errors during this part: 0

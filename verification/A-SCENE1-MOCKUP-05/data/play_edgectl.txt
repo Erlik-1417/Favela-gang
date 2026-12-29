@@ -1,0 +1,6 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+PASS roadworks, preset 1, player placed on top of each edge piece: recognised 13 of 13, no room to stand 0 
+PASS roadworks, preset 2, player placed on top of each edge piece: recognised 11 of 11, no room to stand 2 piece 02 no room to stand, put at (22.30,12.80,3.25), now (22.34,13.24,3.27), below: S1_Edge_01 0.71, S1_Edge_02 0.71, TERRAIN_S1_Terrace 1.50, beside:  | piece 07 no room to stand, put at (29.20,12.68,3.40), now (29.24,13.12,3.42), below: S1_Edge_07 0.70, S1_Edge_06 0.79, TERRAIN_S1_Terrace 1.65, beside: S1_WashingLine_Posts
+PASS finished street, preset 1, player placed on top of each edge piece: recognised 13 of 13, no room to stand 0 
+PASS finished street, preset 2, player placed on top of each edge piece: recognised 11 of 11, no room to stand 2 piece 02 no room to stand, put at (22.30,12.80,3.25), now (22.34,13.24,3.27), below: S1_Edge_01 0.71, S1_Edge_02 0.71, TERRAIN_S1_Terrace 1.50, beside:  | piece 07 no room to stand, put at (29.20,12.68,3.40), now (29.24,13.12,3.42), below: S1_Edge_07 0.70, S1_Edge_06 0.79, TERRAIN_S1_Terrace 1.65, beside: S1_WashingLine_Posts
+PASS Console errors during this part: 0

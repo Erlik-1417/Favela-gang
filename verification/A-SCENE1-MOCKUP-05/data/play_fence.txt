@@ -1,0 +1,17 @@
+PASS preset 1 walk, fence home_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.15 m
+PASS preset 1 run , fence home_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.15 m
+PASS preset 1 walk, fence home_2: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.25 m
+PASS preset 1 run , fence home_2: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.25 m
+PASS preset 2 walk, fence home_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.31 m
+PASS preset 2 run , fence home_1: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.32 m
+PASS preset 2 walk, fence home_2: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.32 m
+PASS preset 2 run , fence home_2: 27 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the fence 27, highest rise beside it 0.32 m
+PASS preset 1 walk, tape and sign from the lot: 38 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the tape 0, touched the sign 38, highest rise 0.02 m
+PASS preset 1 run , tape and sign from the lot: 38 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the tape 0, touched the sign 38, highest rise 0.02 m
+PASS preset 2 walk, tape and sign from the lot: 33 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the tape 0, touched the sign 33, highest rise 0.02 m
+PASS preset 2 run , tape and sign from the lot: 33 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the tape 0, touched the sign 33, highest rise 0.02 m
+PASS preset 1 walk, tape alone, sign collider switched off for this test, from the lot: 38 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the tape 38, touched the sign 0, highest rise 0.03 m
+PASS preset 1 run , tape alone, sign collider switched off for this test, from the lot: 38 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the tape 38, touched the sign 0, highest rise 0.03 m
+PASS preset 2 walk, tape alone, sign collider switched off for this test, from the lot: 33 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the tape 33, touched the sign 0, highest rise 0.03 m
+PASS preset 2 run , tape alone, sign collider switched off for this test, from the lot: 33 runs at -60 to 60 degrees, passed 0, fell into the trench 0, touched the tape 33, touched the sign 0, highest rise 0.03 m
+PASS Console errors during this part: 0

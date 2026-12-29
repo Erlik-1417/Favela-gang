@@ -1,0 +1,65 @@
+"""mockup_layout.json -> flat text 'key<TAB>id<TAB>numbers' for the Unity builder and runtime (no JSON package in the project)."""
+import json,os,sys
+H=os.path.dirname(os.path.abspath(__file__)); L=json.load(open(H+'/../data/mockup_layout.json',encoding='utf8')); o=[]
+def f(v):
+    r=[]
+    for x in v: r+= f(x) if isinstance(x,(list,tuple)) else [x]
+    return r
+def w(k,i,*v): o.append('\t'.join([k,i]+[repr(float(x)) for x in f(v)]))
+w('spawn','-',L['spawn']['position'],L['spawn']['facing_azimuth_deg'])
+for k in('route_out','route_into_lot','passage'): w(k,'-',L[k])
+import math
+for c in L['closures']:
+    a,b=c['ends_xy']
+    if c['id']=='d': w('gate','-',[(a[0]+b[0])/2,(a[1]+b[1])/2],math.degrees(math.atan2(b[1]-a[1],b[0]-a[0])),math.dist(a,b),c['height_m'])
+    else: w('closure',c['id'],a,b,c['height_m'],{'a':0,'b':1,'c':2,'e':3,'f':2,'g':2,'h':2,'i':0,'j':3,'k':4,'l':2}[c['id']])   # 0 sheet metal, 1 low brick + bars, 2 bars, 3 brick, 4 two sheet leaves + post
+for s in L['stairs']: w('stair',s['id'],s['start'],s['end'],s['risers'],s['width_m'])
+for b in L['new_buildings']: w('building',b['id'],b['base_z'],b['height_m'],b['polygon_xy']); w('storeys',b['id'],b['storeys'])
+for x in L['upper_floor_projections']: w('projection',x['on'],x['rect_xy'],x['underside_above_lane_m'])
+w('open','-',L['open_ground']['polygon_xy'])
+r=L['roadworks']
+for i,q in enumerate(r['trench']): w('trench',str(i+1),q)
+w('trenchfloor','-',r['trench_floor_z'])
+for i,(a,b) in enumerate(zip(r['fence_home'],r['fence_home'][1:])): w('fence','home_%d'%(i+1),a,b,r['fence_height_m'])
+for i,h in enumerate(r['spoil_heaps']): w('heap',str(i+1),h['center'],h['radius'],h['height_m'])
+for i,h in enumerate(r['pipes']): w('pipe',str(i+1),h['start'],h['end'],h.get('center_z',0))
+w('plank','-',r['plank']); s=r['steps']; w('steps','-',s['start'],s['end'],s['risers'],s['x'],s['built_at_age_3'])
+for i,s in enumerate(L['lane_side_walls']): w('lanewall',str(i+1),s['ends_xy'])
+g=L['upper_ground']; w('upper','-',g['z_south'],g['z_north'],g['polygon_xy'])
+w('shortcut','-',[(x,y,0) for x,y in L['short_cut']])
+for n in('cadde','ust','dogu'):
+    c=L['father_call'][n]; w('first',n,c['first_line']); w('turn',n,c['turn_line']); w('back',n,c['walk_back_m']); o+=['text_'+n+'_'+str(i)+'\t'+s for i,s in enumerate(c['text'])]
+for b in L['new_buildings']:
+    if b.get('backdrop_only'): w('backdrop',b['id'],[0])
+for i,x in enumerate(L['view_moments_added']): w('viewadd',x['name'].replace(' ','_'),x['position'],x['look_azimuth_deg'])
+for i,p in enumerate(L['reach_points']+L['reach_points_later']): w('reachpoint' if i<len(L['reach_points']) else 'reachpoint_later',str(i+1),p)
+a=L['climbing_alley']; w('alley','-',a['start'],a['end'],a['risers'],a['width_m'],a['landing_rect_xy'],a['landing_z'])
+for i,x in enumerate(L['lane_views']): w('laneview',str(i+1),x['position'],x['look_azimuth_deg'])
+w('lot','-',L['lot']['polygon_xy']); w('apron','-',L['apron']['rect'])
+for k,v in L['market_openings'].items(): w('opening',k,v)
+p=L['parapet_to_remove']; w('parapet',p['object'],p['x'],p['y'],p['z_above'])
+r=L['rail_to_open']; w('rail',r['object'],r['near'],r['clear_width_m'])
+for v in L['hidden_objects'].values():
+    for n in v: w('hide',n)
+for n in L['hidden_roots']: w('hideroot',n)
+for i,c in enumerate(L['discovery_spots']): w('spot',str(i+1),c)
+for m in L['view_moments']: w('moment',str(m['n']),m['position'],m['look_azimuth_deg'])
+for i,s in enumerate(L['width_stations']): w('station',str(i+1),s['point'],s['travel_azimuth_deg'],s['wall_to_wall_m'])
+# terrace: kinds by the first word of the names in the data
+T=L['terrace']; WALL={'rendered':0,'bare':1,'grey':2,'dark':3}; TOP={'solid':0,'vertical':1,'iron':2,'cobogo':3,'corrugated':4}; k1=lambda d,s:d[s.split()[0]]
+for i,p in enumerate(T['edge_pieces']): w('edge','%02d'%(i+1),p['start'],p['end'],p['wall_width_m'],p['wall_top_z'],p['on_top_height_m'],k1(WALL,p['wall']),k1(TOP,p['on_top']))
+for i,p in enumerate(T['east_bank_wall']): w('bank',str(i+1),p['x'],p['y'],p['width_m'],p['top_z'],k1(WALL,p['wall']))
+for i,p in enumerate(T['pillars']): w('pillar',str(i+1),p['center'],p['size_m'],p['height_above_terrace_m'])
+q=T['stair']; w('homestair','-',q['x'],q['y'],q['bottom_z'],q['top_z'])
+for i,p in enumerate(q['steps']): w('homestep',str(i+1),p['front_edge_y_west'],p['front_edge_y_east'],p['top_z'])
+for i,p in enumerate(T['surface_patches']): w('patch',str(i+1),k1(WALL,p['colour']),p['polygon_xy'])
+q=T['water_tank']; w('tank','-',q['center'],q['radius_m'],q['tank_z'],q['base_size_m'],q['base_height_m']); w('terracez','-',T['height_z'])
+for i,p in enumerate(T['stacked_bricks']): w('bricks',str(i+1),p['rect'],p['height_m'])
+q=T['washing_line']; w('washing','-',q['posts'],q['post_height_m'],q['line_height_m'])
+for p in q['cloths']: w('cloth',p['colour'],p['along'],p['drop_m'])
+q=L['yard_wall']; w('yard','-',q['ends_xy'],q['width_m'],q['top_z'])
+q=L['roadworks']['tape_lot']; w('tape','-',q['ends_xy'],1.15,q['collider_height_m'],q['strip_width_m'],q['strips_height_m'])
+q=L['roadworks']['sign_lot']; w('sign','-',q['center'],q['ground_z'],q['diagonal_m'],q['lowest_corner_above_ground_m'])
+N=H+'/../data/safety_net.txt'   # written by net.py from a dump of the built scene; absent on the very first build
+if os.path.exists(N): o+=open(N,encoding='utf8').read().strip().split('\n')
+open(sys.argv[-1],'w',encoding='utf8',newline='\n').write('\n'.join(o)+'\n')

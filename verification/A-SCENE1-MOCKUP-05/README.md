@@ -154,3 +154,121 @@ On the geometry dump of the fourth mockup, not in Unity, with the plan rebuilt f
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–16 with commands and numbers, every check that did not run, every object hidden, cut, or added beyond this brief, and a short **Play Mode checklist in Turkish** for the Owner with the exact folder to add in Unity Hub, the scene to open, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. The Unity copy must stay in place until the Owner has walked it.
+
+## Implementation Report (2026-12-24)
+
+### Checkpoint
+
+- **Task ID:** `A-SCENE1-MOCKUP-05`
+- **Developer role:** Developer A, implementation session (terminal Claude Code)
+- **Branch and workspace:** `env/a-scene1-mockup-05` in `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-mockup-05`, base commit `2ebf033`. Nothing is committed.
+- **Modified files:** this `README.md` (report appended). New files only in `scripts/`, `data/`, and `captures/`; the folder is about 3 MB.
+- **Output assets:** `Assets/Scene1Mockup/Scene1_Mockup_R5.unity` in `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-05\FavelaURPTest`, outside Git
+- **Visual evidence paths:** `captures/`, 18 JPG, 1280 × 720, 1.3 MB. The implementer looked at every final capture.
+- **Validation results:** criteria 1–3 and 5–16 pass by script, with the notes below. **Criterion 4 misses one limit by 3 mm** (0.083 m against 0.08 m), on old ground that the brief leaves unchanged.
+- **Unperformed checks:** listed below
+- **Known limitations:** listed under findings
+- **Approval requirements:** the Owner's Play Mode (criterion 17). Commit, push, PR, merge, and any deletion need the Owner's approval.
+
+### Commands
+
+From `scripts/`, in Git Bash:
+
+```sh
+sh run_unity.sh build               # exit 0, 0 compile errors
+sh run_unity.sh dump                # exit 0
+sh all_checks.sh all                # flood fills, offline geometry checks, all Play Mode parts, captures
+sh run_unity.sh play edgectl,edge   # final edge test, after its criterion was corrected (note 1)
+```
+
+All parts except `edge` come from the one full run on the final scene. Only the edge test code changed after that. Results: `data/play_*.txt`, `data/geometry_checks.txt`, `data/net_report.txt`, `data/call_runs.csv`. `play_console_all_parts.txt` belongs to the full run, `play_console.txt` to the last edge run.
+
+### Results
+
+| # | Result | Numbers |
+| --- | --- | --- |
+| 1 | PASS | Build exit 0, 0 compile errors, 0 Console errors in Play Mode. The known `UnityEditor.Search` startup exception occurred once per session and is not counted |
+| 2 | PASS | Child 74.0 m out and 73.8 m back, adult 74.1 m and 74.0 m. Longest time without progress 0.22 s, no jump, 0 net corrections, 0 father texts |
+| 3 | PASS | Through the open passage 45.1–45.9 m, both presets, both ways. The closed gate stops both presets from both sides |
+| 4 | **FAIL by 3 mm** | Heights: 1,792 samples, at most 0.017 m off the rule or the old ground. Neighbors: at most 0.083 m, at (38.00, 9.75) to (38.00, 10.00). The fourth mockup's ground has 0.084 m at the same place, so it is the old slope, not the new street. Largest step between samples 1 cm apart: 0.02 m. See finding 1 for the row y 10.0 |
+| 5 | PASS | 80 walks (both states, both presets, walking and running, 5 each, down and up): all arrive, longest time without progress 0.03 s, no jump. Risers 0.149–0.177 m |
+| 6 | PASS, see note 1 | 2,332 runs into the edge, both states: nobody over, through, or onto it, 0 net corrections. Pieces that could not be tested are listed below |
+| 7 | PASS | Home fence: 27 runs per piece, preset, and speed. Tape with sign: 38 (child) and 33 (adult) per speed, and the same again with the sign's collider off so that the tape itself is hit. Passed 0, fell into the trench 0 |
+| 8 | PASS | 20.6–21.5 m, both presets, both ways, walking and running, no jump. Risers 0.156–0.163 m. Narrowest place 1.03 m at (31.41, 24.26) |
+| 9 | PASS | The child reaches all 22 points with roadworks and all 24 in the finished street |
+| 10 | PASS, see note 2 | 240 runs, 0 bad, all three street sides crossed. Furthest past the turn line 0.17 m, back inside after 0.33 s at most, control back after 2.15 s at most, no frame move above the current speed |
+| 11 | PASS | 24 runs of 60 s: at most 0.17 m past the turn line, at most 2.00 s without control, 0 net corrections |
+| 12 | PASS, see note 3 | 355 and 421 pushes with the child, 341 and 399 with the adult (roadworks, finished): 0 escapes, 0 falls below the reachable floor, 0 net corrections, no stop without a real object or a call. Four random runs of 180 s: the same |
+| 13 | PASS | All nine widths equal the plan to 0.01 m, in both states. Closures and lane walls within 0.05 m, except that closure `l` reaches 0.09 m into the home's wall at 1.0 m height, as before, and leaves no gap. Yard wall: no gap at either end from the ground to the top; it overlaps `CL08_D04` by 0.17–0.23 m and `S1_F1` by 0.02 m |
+| 14 | PASS | 21 rays at moment 4 and 42 at moment 5: 0 neighborhood hits within 60 m. From the door only `UTIL_District_Poles`, at 273.5–274.5° |
+| 15 | PASS | 12,584 rays from the upper street and 9,438 from the east: every one hits a neighborhood object |
+| 16 | PASS | 685 files, hashes identical (`data/unity_hashes_before.txt`, `data/unity_hashes_after.txt`). `git status` shows only this task folder |
+| 17 | Not run | Owner only |
+
+**Notes on tests changed after a failure**
+
+1. **Terrace edge (criterion 6).** The first test called every player above z 2.47 "on top", and failed runs that had only crossed a 1.5 cm surface patch. A second version compared heights and failed on stair risers. The final version looks at which collider the player stands on. A control places the player on top of every piece: the child is recognized on 13 of 13. The adult is recognized on 11; on pieces 02 and 07 a pillar fills the short piece and pushes the adult off, so nobody can stand there.
+2. **Call angles, east side of the street (criterion 10).** At 20° the player ran into the terrace wall at (28.9, 12.5) and never reached the turn line. The angles are now −15, −8, 0, 5, and 10 degrees.
+3. **One adult push in the finished street (criterion 12).** The push from (30.5, 19.4) first drops about 3 m from the home's outer stair, and the test ended before the player reached anything. Such a push may now last longer.
+4. **Tape (criterion 7).** The first test demanded contact with the tape, but the sign in front always stops the player first. That is why the tape is now also tested alone.
+5. **Offline checks.** Samples inside wall ends and the trench pipe's top gave false failures. Wall ends are left out (3 samples), the pipe tolerance is 0.33 m, and the row y 10.0 is reported by itself (finding 1).
+6. **Yard wall.** This was a real fault in the scene: the wall stood 1 cm proud of `S1_F1`, and its shaded end looked like a black gap. The east end is now 12 mm north of the plan. The numbers above are from after the fix.
+
+### Checks that did not run
+
+- Manual keyboard and mouse, including the keys pressed by hand. Scripts call the same functions.
+- Edge pieces the player cannot reach. With roadworks: pieces 09–13 and the joints from 08-09 on, for both presets. For the adult, in both states, also piece 02, and in the finished street joints 11-12 and 12-13.
+- Lane wall 2 with the adult: only 3 runs were possible, and none touched the wall itself.
+- Flicker in motion. Only surfaces closer than 4 mm were searched offline.
+- Frame rate
+- `survey_walk.py` was copied and not run.
+
+### Findings
+
+1. **The brief contradicts itself at y 10.** The old ground at y 10.0 lies up to 0.105 m above `street_surface` (41 of 97 samples by more than 0.03 m), and south of y 10 nothing may change. The old height is kept at y 10.0 and ramped out by y 10.3, so there is no step.
+2. **At the door the child camera shows almost only the ground.** At "terrace from the door" the house wall behind pushes the camera to 0.60 m from the child, looking steeply down (`terrace_from_the_door_childcam.jpg`). The terrace is not visible in that view.
+3. **The camera comes very close during the call-back.** Smallest distance for the child: 0.18 m in the street, 0.21 m on the upper street, 0.19 m east of the lot. For the adult in the street: 0.15 m. On the stair: 1.93 m for the child, 0.51 m for the running adult.
+4. **The child does not hesitate on the stair and does not slide.** Standing still for 5 s at three places on the street and one on the stair, both presets moved 0.000 m.
+5. **The upper street no longer needs the full 3 s:** control returns after 1.65 s at most.
+6. **From the child camera the father-sized figure hides half of the sign** (`tape_and_sign_from_the_lot_childcam.jpg`). From 1.0 m eye height the sign reads clearly, but the trench behind it is hardly visible.
+7. **In the finished street the player can still drop about 3 m** from the home's outer stair near (30.5, 19.4) into the lane, onto reachable ground.
+8. **Street width in front of the terrace:** 5.96 m at x 20.5, 5.02 m at x 29, 4.66 m at x 31, 5.25 m at x 34.
+9. **Close surfaces that may flicker:** `S1_Joint_N2_BLD004` with the old dirt ground (0.5 m², known from the fourth mockup). The new terrace pairs lie on undersides or inside other pieces. No pair between `S1_G2` and `S5B_F02` was found.
+
+### Hidden, cut, or added beyond the brief
+
+- **Hidden:** `ALLEY_Decals_001`–`002`, `BLD_Residential_001`–`004_Decals`, and, with roadworks only, `PROP_Street_Brick_Red`, all as in the fourth mockup.
+- **Cut:** the old parapet completely, down to its base. Ground objects inside x 16–39.4, y 10–12.6 and x 20.2–37.2, y 12.6–14.8 are cut and replaced by `TERRAIN_S1_Street` and `TERRAIN_S1_Terrace`.
+- **Blends:** besides the ramp at y 10.0–10.3, one at x 38.6–39.4 for y 12.3–12.6.
+- **Terrace pieces:** wall tops lie 5–15 mm above plan, against flicker. Pieces overlap at the corners, and piece 01 reaches 5 cm into `S1_A1`. The plain colliders are up to about 0.1 m thicker than thin railings. Patches are 1.5 cm high without a collider. A slab closes y 14.80–14.86 under the last riser.
+- **Tape and sign:** the tape is fitted to the walls and slightly longer than plan. The sign has a backing plate and one box collider.
+- **Kept:** all scale figures, including `S1_Figure180_1` at (27, 16.7).
+- **Call:** the early call for a running adult is removed. Every way to a turn line now passes a first line, and the largest overshoot is 0.17 m.
+
+### Open questions
+
+1. Is 0.083 m between neighbors on the old ground at (38, 9.75) acceptable, or may a later revision touch the ground south of y 10?
+2. Should the first view at the door be solved with the child camera (together with Developer B) or with the player's start position?
+3. Should the father-sized figure near the sign move, so that it does not cover it?
+4. Is the 3 m drop from the home's outer stair acceptable in later scenes?
+
+### Play Mode kontrol listesi (Owner)
+
+1. Unity Hub'da **Add > Add project from disk** ile şu klasörü ekle: `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-05\FavelaURPTest`
+2. Unity 6000.3.12f1 ile aç. Project penceresinden `Assets/Scene1Mockup/Scene1_Mockup_R5.unity` sahnesini aç ve Play'e bas.
+3. Tuşlar: `WASD` yürü, fare ile bak, `Shift` koş, `1` çocuk, `2` yetişkin, `3` göz kontrolü, `G` pazarın yanındaki geçidin kapısı, `K` yol çalışması / bitmiş sokak, `R` baştan başla, `Esc` fareyi bırak.
+
+- [ ] Kapıda dur ve bak: çocuk kamerası yere fazla mı bakıyor? `3` ile karşılaştır.
+- [ ] Teras derme çatma bir favela terası gibi mi, yoksa fazla düzenli mi?
+- [ ] Merdivenden in ve çık, yürüyerek ve koşarak: takılma ya da sarsılma var mı?
+- [ ] Ana caddede yürü: düz hissettiriyor mu, hâlâ bir tümsek var mı?
+- [ ] Merdivende ve caddede babanın çağrısı: yazı okunuyor mu, geri dönüş doğal mı, sinir bozucu mu?
+- [ ] Çağrıyı caddenin üç yönünde, üst sokakta ve arsanın doğusunda dene. Kamera rahatsız edecek kadar yaklaşıyor mu?
+- [ ] Terasın kenarlarına yürü ve koş: üstüne çıkabiliyor ya da aşabiliyor musun?
+- [ ] Evden pazara ve boş arsaya yürü. Pazarın yanındaki yeni duvar doğal duruyor mu?
+- [ ] Arsadan şeride ve tabelaya bak: yol çalışması olduğu hemen anlaşılıyor mu?
+- [ ] `K` ile bitmiş sokağa geç ve kapıdan arsaya kestirmeden yürü.
+- [ ] `G` ile kapıyı aç ve pazarın yanındaki geçitten dön.
+- [ ] Yürürken titreyen yüzey görürsen yerini not et.
+
+**Stopped here, as the brief says.** No commit, push, PR, merge, or deletion. The Unity copy stays in place.
