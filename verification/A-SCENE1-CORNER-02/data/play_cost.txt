@@ -1,0 +1,12 @@
+cost road: frame median 5.46 ms, 95 % 6.14 ms; draw calls 963, batches 639, set-pass calls 113, triangles 1773896
+cost stair: frame median 6.08 ms, 95 % 6.73 ms; draw calls 1002, batches 709, set-pass calls 122, triangles 1720871
+cost top: frame median 6.33 ms, 95 % 6.98 ms; draw calls 490, batches 382, set-pass calls 93, triangles 1762007
+cost lane: frame median 7.60 ms, 95 % 8.36 ms; draw calls 1219, batches 744, set-pass calls 119, triangles 1896986
+cost back: frame median 7.70 ms, 95 % 8.32 ms; draw calls 2951, batches 1916, set-pass calls 155, triangles 2575874
+cost over2: frame median 4.58 ms, 95 % 5.01 ms; draw calls 975, batches 657, set-pass calls 92, triangles 1817961
+cost house: frame median 6.21 ms, 95 % 6.96 ms; draw calls 890, batches 617, set-pass calls 104, triangles 1651248
+cost eye_puddle: frame median 4.87 ms, 95 % 5.30 ms; draw calls 984, batches 653, set-pass calls 113, triangles 1632682
+cost eye_puddle_2: frame median 4.49 ms, 95 % 5.03 ms; draw calls 1171, batches 706, set-pass calls 125, triangles 1843288
+cost eye_wedge: frame median 5.70 ms, 95 % 6.17 ms; draw calls 520, batches 362, set-pass calls 99, triangles 1777192
+cost eye_wedge_child: frame median 4.67 ms, 95 % 5.17 ms; draw calls 478, batches 334, set-pass calls 101, triangles 1770420
+PASS Console errors during this part: 0

@@ -120,3 +120,110 @@ Run independent checks side by side, once on the final scene. If one fails, fix 
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–12 with commands and numbers, the puddle tests, every check that did not run, what still differs, anything added beyond the brief, and a short **Play Mode checklist in Turkish** with the exact folder for Unity Hub, the scene, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. Keep the Unity copy until the Owner has walked it.
+
+---
+
+## Implementation report (2026-12-26)
+
+**Task ID:** A-SCENE1-CORNER-02
+**Developer role:** Developer A, implementation agent (terminal Claude Code)
+**Branch and workspace:** `env/a-scene1-corner-02` from `d4bda5a`, worktree `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-corner-02`. Nothing is committed.
+**Modified files:** no tracked file except this README (report appended). The untracked first-delivery files were copied here, then `src/build_scene1_corner_r1.py`, its `.blend`, FBX, maps and `M_S1_*` materials were changed. `src/favela_res/polyhouse.py` is an unchanged copy.
+**Output assets:** `Assets/Favela/Shaders/FavelaTriplanarLitBroken.shader`, `Materials/Scene1/`, `Textures/Scene1/`, `Models/Scene1CornerR1/`, all with `.meta`; `blend/active/favela_scene1_corner_r1.blend`. The scene `Assets/Scene1Production/Scene1_Corner_R2.unity` exists only in the Unity copy.
+**Visual evidence:** [contact_sheet.jpg](captures/contact_sheet.jpg) (first delivery, now, approved), [puddle_tests.jpg](captures/puddle_tests.jpg), single pictures in [captures/](captures/)
+**Approval requirements:** the Owner's Play Mode decision (criterion 13), then explicit approval to commit.
+
+### Results, criteria 1 to 12 (automated)
+
+| # | Result | Numbers and evidence |
+| --- | --- | --- |
+| 1 | Pass | Two generator runs: identical signature file (SHA-256 `70a9a723…`) and identical PNG maps. `tools/blend_signature.py` |
+| 2 | Pass | 28 objects: vertices, faces and materials equal to the first delivery, 0 different. Cracks are separate objects. `scripts/check_same_houses.py` |
+| 3 | Pass | 0 coplanar pairs with a new part. 870,000 rays from 290 eye points, wedge included: 0 wrong-facing faces on new parts. `scripts/check_geometry.sh`. As before, 62 pairs lie inside the existing houses, and 32 rays hit back faces that `S5B_C02` already has |
+| 4 | Pass | Build exit 0, 0 compile errors, 0 shader errors in the logs, 0 Console errors in Play. One Editor exception from `UnityEditor.Search` at startup is not counted; its stack holds only Unity code. Final build report: 37 corner objects, 0 unmapped materials |
+| 5 | Pass | 20,502 rays, 626 in the wedge: 0 holes, 0 old ground, −1.00 to +1.00 cm. Separate 2 cm grid in Blender: 138,603 points, −1.55 to +1.69 cm |
+| 6 | Pass, with a changed target | Home to lot and back, stoop, both lane walls, wedge in and out, presets 1 and 2: all arrive, 0 Console errors. Flood fill, both street states: 0 cells leave the map. See the note on the wedge below |
+| 7 | Pass | Largest channel difference: turquoise 4.1, white 2.1 of 255. `scripts/check_pictures.py` |
+| 8 | Pass | G/R 0.771, B/R 0.480 (approved picture measured the same way: 0.847, 0.621) |
+| 9 | Pass | 75.0 of 255 (first delivery 25.7, approved 67.3) |
+| 10 | Pass | Houses 13,254 of 60,000 triangles, plus 3,542 for cracks. Whole lane 39,011 of 40,000, so little is left. All images in `Textures/Scene1` 13.7 MB of 16 |
+| 11 | Measured: **5 views are more than 1 ms slower** | Table below |
+| 12 | Pass | 1,830 files compared, tracked and copied-before-start: 0 changed or missing. `git status` lists only new files, all in writable paths, plus this README. The first delivery's worktree and copy have no file newer than this task's start |
+
+Commands: `scripts/run_unity.sh build`, `net`, `play walk,stoop,walls,wedge`, `window aa,views,cost`, and the same cost run with `first`.
+
+**Wedge walk (criterion 6).** The first run **failed** for preset 2: the target was the last column of the flood fill, and the capsule stopped at x 6.49. The flood fill uses a radius 1.5 cm smaller than the real capsule, so that column is not a fair target. I moved the target one column (0.2 m) toward the lane. The capsule then arrives, pushes in for one more second to the same x 6.49, and walks out again.
+
+**Cost (criterion 11).** Median ms. "Now" was measured twice and the first delivery three times, alternating, on the same machine, with another Unity window of the Owner open.
+
+| View | First delivery | Now | Now with the old plaster shader | Draw calls first / now |
+| --- | --- | --- | --- | --- |
+| road | 4.54–4.58 | 5.46–5.53 | 4.61 | 967 / 963 |
+| stair | 4.50–5.00 | 6.07–6.08 | 4.62 | 987 / 1002 |
+| top | 4.86–4.90 | 6.33–6.34 | 4.99 | 473 / 490 |
+| lane | 5.08–5.16 | 7.56–7.60 | 5.17 | 1201 / 1219 |
+| back | 5.33–5.35 | 7.70–7.76 | 5.40 | 3011 / 2951 |
+| over2 | 4.17–4.38 | 4.58–4.97 | 4.04 | 947 / 975 |
+
+Stair, top, lane and back are more than 1 ms slower; so is the added house view (4.79–4.89 to 6.21–6.26). **Cause: the new plaster shader.** With the old shader on the same seven materials the six times return to the first delivery's level. The cost grows with the wall area on screen. The likely expensive part is the edge calculation, sampled four times per pixel; I did not measure the parts of the shader one by one.
+
+### What was built
+
+- **Plaster:** the photo at 0.5 tiles per metre, divided by its average, with its own normal and roughness. Same fallen places. Edge order: paint, grey cement ring, brick.
+- **Cracks: separate thin strips**, 4 mm in front of the wall, with one shared small texture. Reason: every crack must start exactly at a broken edge and have a chosen length and number, and the walls themselves must not change. The generator computes the shader's edge itself, so both match. Made: 12 and 22 on `S1_E3`, 5 and 5 on `S1_C3`, as asked.
+- **Wedge:** own mesh and map, no puddle, no large crack; one walking collider for lane and wedge.
+- **Slanted house:** the start color (0.63, 0.55, 0.27) was kept.
+- **Stair foot:** repaired.
+
+### Puddle tests
+
+One capture run each, columns in [puddle_tests.jpg](captures/puddle_tests.jpg): before, a, b, c.
+
+| Test | Result |
+| --- | --- |
+| a. `Box Projection` on | Reflections move a little; it still looks like a stain |
+| b. Dark color in the water | The only one that changes the look: a dark film with faint reflections, but nearly black |
+| c. Flat normals | Hardly any difference alone |
+
+None was enough alone. **Fix used:** flat normals, plus the water as a mirror in the lane material (the detail mask's red channel is now also the metallic map, so the puddle color sets the strength of the reflection). `Box Projection` stays **off**, and no change to the shared file is requested.
+
+### What still differs from the approved pictures
+
+- In `road.jpg` the left half of the near puddle is **almost black**, because it reflects a dark wall. The approved puddle is a lighter grey.
+- Reflections come from one probe, so they are slightly bent and shift against the real walls.
+- The whole scene is warmer and darker, and the brick is redder. Light and brick were non-goals.
+- The dark contact line at broken edges is a little stronger than in the approved close-up.
+- The slanted house is slightly more orange than approved, within the limits.
+
+### Added beyond the brief
+
+- Cracks on `S1_E1` (33) and on the front of `S5B_C02` (8), so these walls match their neighbours. Six more were tried on the street side of `S5B_C02`; none fitted.
+- A few weeds in the wedge.
+- A second ground error, a 5.6 cm pit near (14.9, 33.4), found and repaired.
+- Extra captures: two eye-level puddle views and two wedge views.
+- For comparison, the first delivery was rebuilt in this Unity copy as `Assets/Scene1First/`.
+
+### Checks that did not run, and limits
+
+- **Manual Play Mode (criterion 13): not done.** Flicker in motion was not judged; only still pictures were opened.
+- No standalone player build and no other graphics card.
+- Every Unity run with a window ended with a crash on exit (code 139), after the test had written `S1TEST_OK`. The first delivery showed the same. The cause was not examined.
+- `tools/test_favela_res_families.py` ran with exit 0; its tracked report is unchanged.
+
+### Open questions
+
+1. Is the extra 0.9 to 2.4 ms acceptable, or should the shader be made cheaper before it goes on more houses?
+2. Is the dark near puddle acceptable, or should it be lighter?
+
+### Play Mode kontrol listesi (Türkçe)
+
+1. Unity Hub'da **Add > Add project from disk** ile şu klasörü ekle: `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-corner-02\FavelaURPTest`
+2. Unity 6000.3.12f1 ile aç. `Assets/Scene1Production/Scene1_Corner_R2.unity` sahnesini aç ve Play'e bas.
+3. Tuşlar: `WASD` yürü, fare ile bak, `Shift` koş, `1` çocuk, `2` yetişkin, `3` göz kontrolü, `G` geçidin kapısı, `K` yol çalışması / bitmiş sokak, `R` baştan başla, `Esc` fareyi bırak.
+4. Merdiveni çık, köşeye uzaktan bak. Sıva onayladığın resme benziyor mu?
+5. Turkuaz ve beyaz duvara çok yaklaş. Dökülen yerlerin kenarları ve çatlaklar gerçekçi mi, yakından net mi?
+6. Su birikintilerine farklı yönlerden bak. Su gibi duruyor mu? Yoldan gelirken öndeki birikinti fazla siyah mı?
+7. Eğik evin sarısı doğru mu?
+8. Eğik evle turkuaz ev arasındaki dar köşeye gir ve çık. Takılıyor musun, zeminde ek yeri görüyor musun?
+9. Yürürken çatlaklara, kırık kenarlara ve suya bak. Titreyen bir şey var mı?
+10. Evden arsaya ve geri yürü, `K` ile sokağı değiştir. Eskisi gibi çalışıyor mu?

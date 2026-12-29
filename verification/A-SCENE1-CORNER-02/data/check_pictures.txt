@@ -1,0 +1,5 @@
+CHK PASS 7 turquoise wall, upper paint (200, 420, 40, 440): first [86.2 96.5 82.8], now [ 90.2 100.2  86.1], largest difference 4.1
+CHK PASS 7 turquoise wall, whole (0, 420, 20, 440): first [82.9 90.  77.2], now [84.6 91.4 78.6], largest difference 1.7
+CHK PASS 7 white wall (1140, 1300, 180, 470): first [162.8 140.7 117.7], now [164.9 142.  119.4], largest difference 2.1
+CHK PASS 8 slanted house: now [112.   86.3  53.7], G/R 0.771, B/R 0.480; first 0.669, 0.458; approved 0.847, 0.621
+CHK PASS 9 wedge: now 75.0, first 25.7, approved 67.3

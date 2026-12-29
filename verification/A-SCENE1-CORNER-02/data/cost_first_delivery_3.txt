@@ -1,0 +1,15 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+Game view found: (x:60.00, y:60.00, width:1440.00, height:831.00), docked False
+PASS Game view 1440x810, open Game views 1, camera 1440x810, aspect 1.778
+cost road: frame median 4.54 ms, 95 % 5.06 ms; draw calls 954, batches 601, set-pass calls 104, triangles 1810226
+cost stair: frame median 5.00 ms, 95 % 5.42 ms; draw calls 998, batches 696, set-pass calls 114, triangles 1858346
+cost top: frame median 4.90 ms, 95 % 5.39 ms; draw calls 473, batches 339, set-pass calls 85, triangles 1760366
+cost lane: frame median 5.16 ms, 95 % 5.49 ms; draw calls 1196, batches 672, set-pass calls 106, triangles 1842429
+cost back: frame median 5.35 ms, 95 % 5.80 ms; draw calls 2952, batches 1937, set-pass calls 141, triangles 2585786
+cost over2: frame median 4.36 ms, 95 % 4.78 ms; draw calls 976, batches 620, set-pass calls 83, triangles 1820745
+cost house: frame median 4.89 ms, 95 % 5.38 ms; draw calls 907, batches 609, set-pass calls 89, triangles 1839078
+cost eye_puddle: frame median 4.18 ms, 95 % 4.53 ms; draw calls 977, batches 601, set-pass calls 104, triangles 1816890
+cost eye_puddle_2: frame median 4.39 ms, 95 % 4.78 ms; draw calls 1163, batches 643, set-pass calls 118, triangles 1877941
+cost eye_wedge: frame median 4.89 ms, 95 % 5.35 ms; draw calls 478, batches 303, set-pass calls 87, triangles 1774854
+cost eye_wedge_child: frame median 4.69 ms, 95 % 5.08 ms; draw calls 423, batches 277, set-pass calls 89, triangles 1725254
+PASS Console errors during this part: 0
