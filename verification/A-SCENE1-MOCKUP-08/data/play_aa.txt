@@ -1,0 +1,4 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+active cameras: Main Camera; pipeline asset FavelaURP; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High; allowMSAA True, post-processing True
+PASS anti-aliasing on the active camera
+PASS Console errors during this part: 0

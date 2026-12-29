@@ -94,3 +94,82 @@ On the geometry dump of the fifth mockup, not in Unity: [check_r9.py](../A-SCENE
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–9 with commands and numbers, every check that did not run, anything added beyond this brief, and a short **Play Mode checklist in Turkish** with the exact folder to add in Unity Hub, the scene to open, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. The Unity copy must stay in place until the Owner has walked it.
+
+## Implementation Report (2026-12-24)
+
+### Checkpoint
+
+- **Task ID:** `A-SCENE1-MOCKUP-08`
+- **Developer role:** Developer A, implementation session (terminal Claude Code)
+- **Branch and workspace:** `env/a-scene1-mockup-08` in `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-mockup-08`, base commit `b0963f2`. Nothing is committed.
+- **Modified files:** this `README.md` (report appended). New files only in `scripts/`, `data/`, and `captures/`.
+- **Output assets:** `Assets/Scene1Mockup/Scene1_Mockup_R8.unity` in `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-08\FavelaURPTest`, outside Git
+- **Visual evidence paths:** `captures/`, 7 JPG, 1280 × 720, 0.4 MB
+- **Validation results:** criteria 1–9 pass by script on the final scene. Criterion 10 is the Owner's.
+- **Unperformed checks:** listed below
+- **Known limitations:** listed under findings
+- **Approval requirements:** the Owner's Play Mode (criterion 10). Commit, push, PR, merge, and any deletion need the Owner's approval.
+
+### Commands
+
+From `scripts/`, in Git Bash:
+
+```sh
+sh hashes.sh before
+sh run_unity.sh build     # exit 0, 0 compile errors
+sh all_checks.sh          # offline checks, flood fills, Play Mode in batch mode, then the captures in an Editor window: every part exit 0
+sh hashes.sh after        # PASS hashes identical
+```
+
+### Results
+
+| # | Result | Numbers |
+| --- | --- | --- |
+| 1 | PASS | Build exit 0, 0 compile errors, 0 Console errors in both Play Mode runs. The known `UnityEditor.Search` startup exception occurred once per run and is not counted |
+| 2 | PASS | Four gate groups, the threshold, and both moved cards: largest difference 0.000 m. Gap between gate and walls 0.000 m on both sides, over the full height. Old sheet of `a` and old bars of `g` are gone, no card is left at the old places |
+| 3 | PASS | 24 runs (2 gates, 2 presets, walk and run, −25/0/25 deg, 3 s each, call and safety net off). Every run touched the gate. The body center never came closer than 0.19 m to the gate line; feet at most 0.08 m above the listed ground height |
+| 4 | PASS | 1,545 height samples per state, largest difference from the OBJ 0.000 m. Holes: 0 pixels in 1,134 views from 81 places, including the capture positions of the seventh mockup and of this one |
+| 5 | PASS | Child 74.0 m out, 73.8 m back, `short_cut` 20.6 m. 0 father texts on the route, 0 net corrections |
+| 6 | PASS | 6 runs: back inside after 0.13 s at most, control back after 0.57 s at most, 0 further calls |
+| 7 | PASS | Flood fill, both states: 0 cells leave the map. 60 s of random running per state: 0 escapes, 0 falls, 0 net stops |
+| 8 | PASS | Read back in Play Mode: MSAA 4, SMAA, quality High, on the only active camera. The pair differs clearly in 7,174 pixels: `aa_on` shows an unbroken cable and more complete thin lines on the houses across; the wide black bars change little in a still picture |
+| 9 | PASS | 685 files each in this worktree and in the main clone, hashes identical before and after. `git status` shows only this task folder |
+| 10 | Not run | Owner only |
+
+**Road color:** 0.40 grey. At 0.32 it still looked almost black in `main street beside the stair`. At 0.40, the upper limit of the brief, it reads as dark grey with a blue tint from the shade.
+
+**Frame time:** 3.00 ms with both off, 3.01 ms with both on. This is a whole Editor frame at 1280 × 720, average of 300 frames, on this computer. Two earlier runs also showed no clear difference. It says little about a larger screen.
+
+### Checks that did not run
+
+- Manual keyboard and mouse, and flicker in motion. The still pair does not prove that the flicker is gone.
+- The checks of the seventh mockup outside the criteria: among others road width stations, gaps under the houses, hill and downhill views, sidewalk walks, and the call-back of the adult.
+- Frame time at full screen size
+
+### Findings
+
+1. **The brief's reason for the hidden flicker is not right.** In URP 17.3 a camera with a render texture takes the sample count from that texture only when MSAA is on in the pipeline asset (`UniversalRenderPipeline.cs`, lines 1408–1409). It was off, so the 4x texture of the earlier captures had no effect, and they were not smoothed. Still pictures simply do not show flicker.
+2. **Broken thin lines remain with anti-aliasing on.** Some very thin dark lines still look dashed: at the foot of the gate doors, along the wall behind the motorcycle, and between floors of the houses across. The cause was not examined; shadows or ambient occlusion are possible. They may still shimmer when the camera moves.
+3. **Dark spots on the sidewalk:** the joints between the pieces are closed. What is still dark are the broken spots at the kerb, with earth in them. They are part of the plan's mesh.
+
+### Added beyond the brief, and side effects
+
+- **Captures need an Editor window.** The Game view draws nothing in batch mode, and first attempts gave black or stretched pictures. `run_unity.sh window capture` opens Unity for a few seconds and reads the Game view itself. A black frame or a wrong size now counts as a failure.
+- **Unity window layout of this Windows user.** Those window runs also overwrote Unity's own saved layout, `%APPDATA%\Unity\Editor-5.x\Preferences\Layouts\current\default-6000.dwlt`, with a floating Game view. It was not backed up and was left as it is. A project without its own layout may open that way; `Window > Layouts > Default` resets it. This Unity copy got the layout file of the seventh mockup's copy, so it should open normally; that was not tested.
+
+### Play Mode kontrol listesi (Owner)
+
+1. Unity Hub'da **Add > Add project from disk** ile şu klasörü ekle: `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-08\FavelaURPTest`
+2. Unity 6000.3.12f1 ile aç. Project penceresinden `Assets/Scene1Mockup/Scene1_Mockup_R8.unity` sahnesini aç ve Play'e bas.
+3. Tuşlar: `WASD` yürü, fare ile bak, `Shift` koş, `1` çocuk, `2` yetişkin, `3` göz kontrolü, `G` geçidin kapısı, `K` yol çalışması / bitmiş sokak, `R` baştan başla, `Esc` fareyi bırak.
+
+- [ ] Terasta dur, kamerayı yavaşça çevir: korkuluklar ve karşı evlerin pencere demirleri hâlâ kırılıp titriyor mu?
+- [ ] Karşı evlerin kat çizgilerine ve demir kapıların altındaki ince çizgiye bak: hareket ederken titriyor mu?
+- [ ] Yolun başındaki demir kapı: parmaklık ve kilitli kapı doğru görünüyor mu? Üstüne yürü ve koş, geçilmemeli.
+- [ ] Arsanın yukarısındaki merdivenin kapısı: aynı kontrol.
+- [ ] İkinci sarı noktadaki ev: kapının yeni yeri ve eşiği doğru mu?
+- [ ] Kaldırıma yakından bak: parçaların arasındaki koyu çizgiler gitti mi? Kenardaki kırık yerler rahatsız ediyor mu?
+- [ ] Yolun koyu grisi doğru mu, daha açık mı olmalı?
+- [ ] Evden arsaya yürü. Sonra `K` ile bitmiş sokağa geç ve kestirmeden yürü.
+
+**Stopped here, as the brief says.** No commit, push, PR, or merge. No worktree, branch, or Unity copy was deleted. The Unity copy stays in place.

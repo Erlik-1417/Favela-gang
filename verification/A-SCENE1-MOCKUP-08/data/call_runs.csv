@@ -1,0 +1,7 @@
+run,overshoot_m,back_inside_s,control_back_s,camera_min_m,camera_mean_m
+south preset 1 walk 0,0.017,0.08,0.50,1.32,1.68
+south preset 1 run 0,0.029,0.12,0.53,1.34,1.73
+west preset 1 walk 0,0.013,0.08,0.52,0.33,0.96
+west preset 1 run 0,0.034,0.13,0.57,0.18,0.34
+east preset 1 walk 0,0.013,0.08,0.52,1.37,1.65
+east preset 1 run 0,0.030,0.13,0.57,1.31,1.65

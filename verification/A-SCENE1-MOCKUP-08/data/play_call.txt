@@ -1,0 +1,7 @@
+PASS south, preset 1 walk, 0 deg: went out south, past the turn line 0.02 m, back inside after 0.08 s, control after 0.50 s at 0.43 m inside, southmost y 11.83, jump 0.0000 m, safety net 0, calls in the 3 s after the keys are released 0
+PASS south, preset 1 run , 0 deg: went out south, past the turn line 0.03 m, back inside after 0.12 s, control after 0.53 s at 0.42 m inside, southmost y 11.82, jump 0.0000 m, safety net 0, calls in the 3 s after the keys are released 0
+PASS west, preset 1 walk, 0 deg: went out west, past the turn line 0.01 m, back inside after 0.08 s, control after 0.52 s at 0.42 m inside, southmost y 12.21, jump 0.0000 m, safety net 0, calls in the 3 s after the keys are released 0
+PASS west, preset 1 run , 0 deg: went out west, past the turn line 0.03 m, back inside after 0.13 s, control after 0.57 s at 0.42 m inside, southmost y 12.18, jump 0.0000 m, safety net 0, calls in the 3 s after the keys are released 0
+PASS east, preset 1 walk, 0 deg: went out east, past the turn line 0.01 m, back inside after 0.08 s, control after 0.52 s at 0.42 m inside, southmost y 12.21, jump 0.0000 m, safety net 0, calls in the 3 s after the keys are released 0
+PASS east, preset 1 run , 0 deg: went out east, past the turn line 0.03 m, back inside after 0.13 s, control after 0.57 s at 0.42 m inside, southmost y 12.18, jump 0.0000 m, safety net 0, calls in the 3 s after the keys are released 0
+PASS Console errors during this part: 0

@@ -1,0 +1,21 @@
+== gates
+2 a_frame: built min (14.300, 15.350, 1.050) max (15.900, 15.450, 3.350), largest difference from gates.obj 0.0000 m, collider "" PASS
+2 a_door: built min (14.430, 15.365, 1.200) max (15.310, 15.435, 3.280), largest difference from gates.obj 0.0000 m, collider "" PASS
+2 g_frame: built min (41.600, 43.550, 3.450) max (43.200, 43.650, 5.750), largest difference from gates.obj 0.0000 m, collider "" PASS
+2 g_door: built min (41.960, 43.565, 3.600) max (42.840, 43.635, 5.680), largest difference from gates.obj 0.0000 m, collider "" PASS
+2 e3_threshold: built min (9.180, 41.990, 4.800) max (9.260, 42.950, 5.040), largest difference from gates.obj 0.0000 m, collider "" PASS
+  cards of S1_E3: 6
+2 card door: x 9.185-9.215, y 42.070-42.870, z 5.040-7.020, largest difference 0.0000 m, wall face inside the card True, cards left at the old place on this floor: 0 PASS
+2 card window: x 9.185-9.215, y 39.870-40.770, z 5.790-6.690, largest difference 0.0000 m, wall face inside the card True, cards left at the old place on this floor: 0 PASS
+2 gate a: old visible parts left [], other parts [] PASS
+2 gate a beside its walls ['S1_A1', 'S1_D0']: gap 0.000 to 0.000 m over the full height; collider x 14.300-15.900, z 0.75-3.35, ground 1.15 PASS
+2 gate g: old visible parts left [], other parts [] PASS
+2 gate g beside its walls ['S1_F23', 'S1_F4']: gap 0.000 to 0.000 m over the full height; collider x 41.600-43.200, z 2.95-5.75, ground 3.55 PASS
+== street
+4 groups of street_surface.obj against the layout file, state 0 {'cement0': 1995, 'cement1': 4119, 'cement2': 6321, 'cement3': 3708, 'dirt': 2623, 'moto_red': 48, 'moto_tyre': 480, 'ramp': 4, 'road': 1440, 'yard': 1920} PASS
+4 heights: 1545 samples, largest difference (0.0, 58.0, 12.3, 'S1_Street_cement2') PASS []
+  first thing below z 2.0 there: {'S5A_B04_Structure': 3, 'S5A_B04_Walls': 5, 'S5A_B04_Openings': 3, 'S5C_Edge_B04_Structure': 6, 'S1_Street_cement2': 140, 'S1_Street_road': 990, 'S1_Street_cement1': 114, 'S5A_B03_Structure': 9, 'S5A_B03_Openings': 1, 'S1_Street_cement3': 91, 'NEW_S2_Structure': 22, 'NEW_S2_Openings': 1, 'NEW_S1_Structure': 11, 'S1_Street_dirt': 36, 'NEW_S3_Structure': 24, 'S1_Motorcycle': 14, 'NEW_S3_Openings': 1, 'NEW_S4_Structure': 12, 'S5C_A04_Structure': 16, 'S1_Street_cement0': 23, 'BLD_M1_Mercadinho_Int_Produce': 12, 'S5B_F01_Structure': 10, 'S5B_F01_Walls': 1}
+== street_later
+4 groups of street_surface.obj against the layout file, state 1 {'cement0': 1995, 'cement1': 4119, 'cement2': 6321, 'cement3': 3708, 'dirt': 2623, 'moto_red': 48, 'moto_tyre': 480, 'ramp': 4, 'road': 1440, 'yard': 1920} PASS
+4 heights: 1545 samples, largest difference (0.0, 58.0, 12.3, 'S1_Street_cement2') PASS []
+  first thing below z 2.0 there: {'S5A_B04_Structure': 3, 'S5A_B04_Walls': 5, 'S5A_B04_Openings': 3, 'S5C_Edge_B04_Structure': 6, 'S1_Street_cement2': 140, 'S1_Street_road': 990, 'S1_Street_cement1': 114, 'S5A_B03_Structure': 9, 'S5A_B03_Openings': 1, 'S1_Street_cement3': 91, 'NEW_S2_Structure': 22, 'NEW_S2_Openings': 1, 'NEW_S1_Structure': 11, 'S1_Street_dirt': 36, 'NEW_S3_Structure': 24, 'S1_Motorcycle': 14, 'NEW_S3_Openings': 1, 'NEW_S4_Structure': 12, 'S5C_A04_Structure': 16, 'S1_Street_cement0': 23, 'BLD_M1_Mercadinho_Int_Produce': 12, 'S5B_F01_Structure': 10, 'S5B_F01_Walls': 1}
