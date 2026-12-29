@@ -150,3 +150,107 @@ On the geometry dump of the ninth mockup, not in Unity: [check_corner.py](../A-S
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–10 with commands and numbers, every check that did not run, what still differs from the approved pictures, anything added beyond this brief, and a short **Play Mode checklist in Turkish** with the exact folder to add in Unity Hub, the scene to open, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. The Unity copy must stay in place until the Owner has walked it.
+
+---
+
+## Implementation report (2026-12-25)
+
+**Task ID:** A-SCENE1-CORNER-01
+**Developer role:** Developer A, implementation agent (terminal Claude Code)
+**Branch and workspace:** `env/a-scene1-corner-01` from `59b7af4`, worktree `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-corner-01`. Nothing is committed.
+**Modified files:** no existing file except this README (report appended).
+**Output assets:** the paths in the Outputs table, all present. The new assets have their `.meta` files from the Unity copy. No new shader: `URP/Lit` with detail maps was enough for the lane.
+**Visual evidence:** [contact_sheet.jpg](captures/contact_sheet.jpg) (left: Unity, right: approved), six views and four close-ups in [captures/](captures/)
+**Approval requirements:** the Owner's Play Mode decision (criterion 11), then explicit approval to commit.
+
+### Validation results (automated)
+
+Commands run in Git Bash from the worktree. `S` = `verification/A-SCENE1-CORNER-01/scripts`.
+
+| # | Result | Numbers | Command, evidence |
+| --- | --- | --- | --- |
+| 1 | Pass | Two runs: same signature (SHA-256 `5e5f138d…`), all seven PNGs byte-identical | generator twice, `tools/blend_signature.py`, `cmp` |
+| 2 | Pass | Plan corners within 7.1 mm. Brick skin of `S1_E2` is inset 20 mm, as the data says; other walls 0 mm. 23 of 23 openings within 2 mm. `S5B_C02` groups equal to the OBJ (0.0000 mm). Farthest part below 2.2 m: 0.125 m (meter glass) | `S/check_geometry.sh`, [check_match.txt](data/check_match.txt) |
+| 3 | Pass for the new parts, see note | 0 coplanar pairs with a new part. 0 wrong-facing first hits on new parts and 0 rays into a house, from 828,000 rays at 276 eye points | [check_overlap.txt](data/check_overlap.txt), [check_facing.txt](data/check_facing.txt) |
+| 4 | Within limits | Four houses 13,254 of 60,000 triangles. Visible lane with stair and grass 37,273 of 40,000. PNG 9.39 of 10 MB. Lane maps 1520 x 3120 | [report.json](../../blend/active/favela_scene1_corner_r1.report.json) |
+| 5 | Pass | Build exit 0, 0 compile errors, 0 unmapped or missing materials, 0 shader errors, 0 Console errors in Play. The known `UnityEditor.Search` exception: 1 per run, not counted | `S/run_unity.sh build`, [build_report.txt](data/build_report.txt) |
+| 6 | Pass, see note | 19,876 rays, 0 holes, 0 old ground under the lane. Visible minus walking height -1.00 to +1.00 cm | line `CRITERION 6` in the build report |
+| 7 | Pass | Presets 1 and 2: home to lot and back (74 m), stoop of `S5B_C02`, both lane walls up and down, never stuck. Flood fill, both street states: 0 cells leave the map | `S/run_unity.sh play walk,stoop,walls`, `S/run_unity.sh net`, `data/play_*.txt`, [net_report.txt](data/net_report.txt) |
+| 8 | Pass | Read back in Play Mode: MSAA 4, SMAA High, ambient occlusion active, Interleaved Gradient, Falloff 10 | `S/run_unity.sh window aa,views,cost`, [play_aa.txt](data/play_aa.txt) |
+| 9 | Numbers only | Table below | [play_cost.txt](data/play_cost.txt), [play_cost_baseline.txt](data/play_cost_baseline.txt) |
+| 10 | Pass | 0 changed or missing files under `src/`, `blend/`, `unity/`, in this worktree and in the main clone. `git status` shows only writable paths | `S/hashes.sh before`, `after` |
+
+`tools/test_favela_res_families.py` ran once: exit 0. The tracked report file was restored; a copy of the new result is in `data/families_test_result.json`.
+
+**Notes**
+
+- **Criterion 3.** 13 rays hit back faces inside the supplied `S5B_C02_Walls`. 62 coplanar pairs lie within or between the existing houses' own parts. Both come from approved geometry and were not touched.
+- **Criterion 6.** 456 rays first hit a doorstep of the existing houses C01 and C03. The criterion does not name these steps. They are existing R10 geometry and stay walkable.
+- **Criterion 7.** The first wall walk stopped six times. The same lines stopped at the same places in the rebuilt ninth mockup: they cut across house corners and side steps. The final lines run 0.1 m inside the outermost reachable cells and leave out the side steps. All eight walks then passed.
+
+**Cost**, median frame time in the Editor's Game view, 1440 x 810. The ninth mockup was rebuilt in the same copy (geometry identical to the original dump) and measured **with the same picture settings, ambient occlusion on**. The Owner's Unity was open during both runs.
+
+| View | Ninth mockup | Corner | Draw calls before | Draw calls now |
+| --- | --- | --- | --- | --- |
+| road | 2.83 ms | 4.57 ms | 584 | 1003 |
+| stair | 2.81 ms | 5.00 ms | 576 | 1022 |
+| top | 2.75 ms | 4.78 ms | 287 | 490 |
+| lane | 2.82 ms | 5.04 ms | 792 | 1227 |
+| back | 2.99 ms | 5.28 ms | 2337 | 3008 |
+| over2 | 2.81 ms | 4.53 ms | 614 | 960 |
+
+The increase includes the R10 materials that all existing houses now show again, not only the corner.
+
+### Close-ups, 0.5 m from the surface
+
+| Capture | Honest finding |
+| --- | --- |
+| [Turquoise wall of S1_E3](captures/close_turquoise_S1_E3.jpg) | **Soft.** The plaster grain is blurry and flat at this distance. No visible repeat. The thin side of the door surround shows a rope-like pattern |
+| [Brick of S1_E2](captures/close_brick_S1_E2.jpg) | **Good.** Joints and brick faces stay sharp. The brick surface itself is slightly soft |
+| [Plaster of S5B_C02](captures/close_plaster_S5B_C02.jpg) | **Blurry and flat**, the weakest of the four. The black chips on door and frame look blocky |
+| [Patched lane, looking down](captures/close_lane_down.jpg) | **Slightly soft**, but not flat: crack, patch edge and stones read well. No visible repeat |
+
+No texture was replaced. The two plaster findings come from the existing plaster textures, which all plaster houses share.
+
+### What still differs from the approved pictures
+
+1. **Light.** The scene light is warmer and darker. White walls look cream and sunlit brick looks orange. New tints lean to the cool side to compensate partly.
+2. **The slanted house is orange-brown, not yellow.** These are its R10 materials, as the brief asks.
+3. **Fallen plaster** has softer, rounder edges, and the patches are not in exactly the same places. The existing shader draws them from noise; only scale and amount can be set.
+4. **Puddles** are darker and reflect less bright sky.
+5. **A dark wedge beside the stoop of `S5B_C02`.** West of x = 8.0 the ground lies outside `lane.rect_xy`, so it stays grey and looks almost black in the shade. It shows in the views `top` and `road`. The next brief could extend the area.
+6. Rust on the sheet roof is stronger and in rounder spots. The crack on the left in `road` is fainter.
+7. The plaster relief is weaker than in the drawings.
+
+### Added or decided beyond the brief
+
+- Two tiling concrete detail maps for all lanes, one rust map for sheet roofs, and small grass tufts (from the drawing script).
+- All parts of `S5B_C02` have their own material slots (`S1_C02_*`), so its R10 materials stay separate from the new houses.
+- The bases that the mockup adds under the moved street houses use `M_B2_Foundation` instead of mid grey.
+- The lane is brightened in its colour map, because of the darker scene light.
+- The old ground beside the ramps runs into them over 0.45 m, so no step remains.
+- `scripts/look.sh` runs generator, build, captures and contact sheet in one go.
+
+### Unperformed checks
+
+- No manual keyboard-and-mouse Play Mode. That is the Owner's part, and so are flicker in motion and criterion 11.
+- The father's call and the keys were not tested again. Their code is the ninth mockup's; the route walks only confirmed 0 unwanted texts.
+- The scripted walks ran in the roadworks state. The finished street was checked by flood fill only.
+- No standalone player build, so the frame times are Editor numbers.
+
+### Known limitations
+
+- During work, some capture runs ended with a Unity crash on exit, after the results were written. The final runs ended with exit 0.
+- The test scene and the reflection probe exist only in the Unity copy.
+
+### Play Mode kontrol listesi (Owner)
+
+1. Unity Hub'da **Add > Add project from disk** ile şu klasörü ekle: `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-corner-01\FavelaURPTest`
+2. Unity 6000.3.12f1 ile aç. `Assets/Scene1Production/Scene1_Corner_R1.unity` sahnesini aç ve Play'e bas.
+3. Tuşlar: `WASD` yürü, fare ile bak, `Shift` koş, `1` çocuk, `2` yetişkin, `3` göz kontrolü, `G` geçidin kapısı, `K` yol çalışması / bitmiş sokak, `R` baştan başla, `Esc` fareyi bırak.
+4. Evden arsaya yürü, merdiveni çık. Köşe onaylı resimlere benziyor mu, yaşanmış duruyor mu?
+5. Dar yolda iki duvarın dibinden yürü. Çocuk takılıyor mu, ayakları yere batıyor ya da havada kalıyor mu?
+6. Eğik evin kapı basamağına çık. Yanındaki koyu zemin seni rahatsız ediyor mu?
+7. Duvarlara çok yaklaş. Turkuaz ve turuncu sıva yakından bulanık geliyor mu?
+8. Yürürken pencere demirlerine, tellere ve sac çatıya bak. Titreşim kabul edilebilir mi?
+9. `K` ile sokağı değiştir, babanın seslenişini dene. Eskisi gibi çalışıyor mu?

@@ -1,0 +1,3 @@
+CHK PASS 276 eye points, 828000 rays: 13 back faces of S5B_C02 as supplied in the OBJ; wrong-facing first hits on new parts 0 {} {}
+CHK PASS rays that get into a new house or past a joint piece (more than 0.45 m deeper than in the ninth mockup): 0 {}
+CHK_OK

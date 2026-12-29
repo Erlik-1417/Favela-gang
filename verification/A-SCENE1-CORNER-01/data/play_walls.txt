@@ -1,0 +1,10 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+PASS preset 1, west wall, up the lane: arrived at (9.50,45.33,5.35), 6.7 m, 6.8 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 1, west wall, down the lane: arrived at (9.41,38.66,4.58), 6.7 m, 6.8 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.004 m, limiter corrections 0
+PASS preset 1, east wall, up the lane: arrived at (11.26,45.34,5.33), 6.9 m, 7.0 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.057 m, limiter corrections 0
+PASS preset 1, east wall, down the lane: arrived at (11.40,38.67,4.57), 6.9 m, 7.0 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.038 m, limiter corrections 0
+PASS preset 2, west wall, up the lane: arrived at (9.60,45.32,5.35), 6.7 m, 4.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.006 m, limiter corrections 0
+PASS preset 2, west wall, down the lane: arrived at (9.60,38.67,4.58), 6.8 m, 4.4 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.006 m, limiter corrections 0
+PASS preset 2, east wall, up the lane: arrived at (11.17,45.34,5.36), 6.8 m, 4.3 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.045 m, limiter corrections 0
+PASS preset 2, east wall, down the lane: arrived at (11.30,38.68,4.58), 6.9 m, 4.4 s, longest without progress 0.22 s, largest frame move above speed 0.000 m, largest frame height change 0.036 m, limiter corrections 0
+PASS Console errors during this part: 0

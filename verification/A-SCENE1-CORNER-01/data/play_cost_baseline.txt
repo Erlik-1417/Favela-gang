@@ -1,0 +1,10 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+Game view found: (x:60.00, y:60.00, width:1440.00, height:831.00), docked False
+PASS Game view 1440x810, open Game views 1, camera 1440x810, aspect 1.778
+cost road: frame median 2.83 ms, 95 % 3.85 ms; draw calls 584, batches 313, set-pass calls 38, triangles 1591687
+cost stair: frame median 2.81 ms, 95 % 3.70 ms; draw calls 576, batches 379, set-pass calls 38, triangles 1677448
+cost top: frame median 2.75 ms, 95 % 3.64 ms; draw calls 287, batches 193, set-pass calls 38, triangles 1580105
+cost lane: frame median 2.82 ms, 95 % 3.76 ms; draw calls 792, batches 342, set-pass calls 38, triangles 1685861
+cost back: frame median 2.99 ms, 95 % 4.01 ms; draw calls 2337, batches 1323, set-pass calls 42, triangles 2414166
+cost over2: frame median 2.81 ms, 95 % 3.77 ms; draw calls 614, batches 386, set-pass calls 38, triangles 1680207
+PASS Console errors during this part: 0

@@ -1,0 +1,13 @@
+Game view found: (x:60.00, y:60.00, width:1440.00, height:831.00), docked False
+PASS Game view 1440x810, open Game views 1, camera 1440x810, aspect 1.778
+PASS capture road: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture stair: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture top: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture lane: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture back: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture over2: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture close_turquoise_S1_E3: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture close_brick_S1_E2: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture close_plaster_S5B_C02: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture close_lane_down: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS Console errors during this part: 0

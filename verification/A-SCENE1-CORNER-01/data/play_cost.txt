@@ -1,0 +1,7 @@
+cost road: frame median 4.57 ms, 95 % 5.27 ms; draw calls 1003, batches 631, set-pass calls 106, triangles 1813741
+cost stair: frame median 5.00 ms, 95 % 5.72 ms; draw calls 1022, batches 704, set-pass calls 109, triangles 1899674
+cost top: frame median 4.78 ms, 95 % 5.60 ms; draw calls 490, batches 357, set-pass calls 87, triangles 1763468
+cost lane: frame median 5.04 ms, 95 % 5.81 ms; draw calls 1227, batches 698, set-pass calls 108, triangles 1891330
+cost back: frame median 5.28 ms, 95 % 5.95 ms; draw calls 3008, batches 1956, set-pass calls 141, triangles 2592338
+cost over2: frame median 4.53 ms, 95 % 5.14 ms; draw calls 960, batches 617, set-pass calls 81, triangles 1783029
+PASS Console errors during this part: 0
