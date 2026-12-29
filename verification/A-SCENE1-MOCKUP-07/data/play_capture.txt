@@ -1,0 +1,22 @@
+main_street_from_the_west_eye1m: player (13.50,10.00,0.74), camera (13.50, 10.00, 1.74), distance 0.62
+capture main_street_from_the_west_eye1m
+main_street_beside_the_stair_eye1m: player (25.20,11.30,0.75), camera (25.20, 11.30, 1.75), distance 0.62
+capture main_street_beside_the_stair_eye1m
+home_sidewalk_close_childcam: player (21.20,11.95,0.93), camera (18.86, 11.58, 2.41), distance 2.40
+capture home_sidewalk_close_childcam
+home_sidewalk_close_eye1m: player (21.20,11.95,0.93), camera (21.20, 11.95, 1.93), distance 2.40
+capture home_sidewalk_close_eye1m
+sidewalk_where_the_father_calls_childcam: player (25.40,12.05,0.92), camera (24.95, 13.91, 2.29), distance 1.92
+capture sidewalk_where_the_father_calls_childcam
+sidewalk_where_the_father_calls_eye1m: player (25.40,12.05,0.92), camera (25.40, 12.05, 1.92), distance 1.92
+capture sidewalk_where_the_father_calls_eye1m
+sidewalk_across_with_the_motorcycle_eye1m: player (35.00,10.00,0.71), camera (35.00, 10.00, 1.71), distance 1.92
+capture sidewalk_across_with_the_motorcycle_eye1m
+terrace_from_the_door_eye1m: player (25.60,17.10,2.45), camera (25.60, 17.10, 3.45), distance 1.92
+capture terrace_from_the_door_eye1m
+PASS call_text_on_the_sidewalk: Oğlum, gel buraya!, child at (25.45,11.84,0.92), camera distance 1.99
+capture call_text_on_the_sidewalk
+PASS drawn against colliders from above, roadworks: 49492 pixels with a surface below, not drawn 0 
+PASS drawn against colliders from above, finished street: 49492 pixels with a surface below, not drawn 0 
+capture topdown
+PASS Console errors during this part: 0

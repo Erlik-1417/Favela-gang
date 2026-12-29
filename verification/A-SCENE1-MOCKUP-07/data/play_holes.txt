@@ -1,0 +1,3 @@
+PASS background seen below the horizon, 78 places, 1092 views: 0 pixels inside the neighborhood
+  toward the outside: 0 pixels
+PASS Console errors during this part: 0

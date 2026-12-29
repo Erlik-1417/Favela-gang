@@ -1,0 +1,72 @@
+== street
+groups of street_surface.obj {'cement0': 1738, 'cement1': 3574, 'cement2': 5495, 'cement3': 3258, 'dirt': 671, 'moto_red': 48, 'moto_tyre': 480, 'ramp': 4, 'road': 1440, 'yard': 1920} PASS
+2 main street, state 0
+   x  2: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x  6: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 10: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 14: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 18: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 22: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 26: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 30: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 34: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 38: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 42: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 46: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 50: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 54: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 58: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+  road width: 15 stations, 3.30-3.30 m PASS
+  heights against street_surface.obj: 1545 samples, largest difference (0.0, 58.0, 12.3, 'S1_Street_cement2') PASS
+  first thing below z 2.0 there: {'S5A_B04_Structure': 3, 'S5A_B04_Walls': 5, 'S5A_B04_Openings': 3, 'S5C_Edge_B04_Structure': 6, 'S1_Street_cement2': 135, 'S1_Street_road': 990, 'S1_Street_dirt': 49, 'S1_Street_cement1': 111, 'S5A_B03_Structure': 9, 'S5A_B03_Openings': 1, 'S1_Street_cement3': 87, 'NEW_S2_Structure': 22, 'NEW_S2_Openings': 1, 'NEW_S1_Structure': 11, 'NEW_S3_Structure': 24, 'S1_Motorcycle': 14, 'NEW_S3_Openings': 1, 'NEW_S4_Structure': 12, 'S5C_A04_Structure': 16, 'S1_Street_cement0': 22, 'BLD_M1_Mercadinho_Int_Produce': 12, 'S5B_F01_Structure': 10, 'S5B_F01_Walls': 1}
+== street_later
+groups of street_surface.obj {'cement0': 1738, 'cement1': 3574, 'cement2': 5495, 'cement3': 3258, 'dirt': 671, 'moto_red': 48, 'moto_tyre': 480, 'ramp': 4, 'road': 1440, 'yard': 1920} PASS
+2 main street, state 1
+   x  2: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x  6: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 10: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 14: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 18: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 22: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 26: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 30: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 34: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 38: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 42: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 46: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 50: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 54: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+   x 58: road surface y 8.38 to 11.68 = 3.30 m; raised edge at y 8.38 and 11.68
+  road width: 15 stations, 3.30-3.30 m PASS
+  heights against street_surface.obj: 1545 samples, largest difference (0.0, 58.0, 12.3, 'S1_Street_cement2') PASS
+  first thing below z 2.0 there: {'S5A_B04_Structure': 3, 'S5A_B04_Walls': 5, 'S5A_B04_Openings': 3, 'S5C_Edge_B04_Structure': 6, 'S1_Street_cement2': 135, 'S1_Street_road': 990, 'S1_Street_dirt': 49, 'S1_Street_cement1': 111, 'S5A_B03_Structure': 9, 'S5A_B03_Openings': 1, 'S1_Street_cement3': 87, 'NEW_S2_Structure': 22, 'NEW_S2_Openings': 1, 'NEW_S1_Structure': 11, 'NEW_S3_Structure': 24, 'S1_Motorcycle': 14, 'NEW_S3_Openings': 1, 'NEW_S4_Structure': 12, 'S5C_A04_Structure': 16, 'S1_Street_cement0': 22, 'BLD_M1_Mercadinho_Int_Produce': 12, 'S5B_F01_Structure': 10, 'S5B_F01_Walls': 1}
+== through
+groups of street_surface.obj {'cement0': 1738, 'cement1': 3574, 'cement2': 5495, 'cement3': 3258, 'dirt': 671, 'moto_red': 48, 'moto_tyre': 480, 'ramp': 4, 'road': 1440, 'yard': 1920} PASS
+2 rays from above, 0.25 m grid, y 4.7 to 12.35, x 0 to 60, every surface on the way, state 0
+  7712 rays, TERRAIN hits {} without any street surface 0 [] PASS
+  poles across (x, south face y, north face y, foot z): [(14.9, (8.08, 8.28, 0.87)), (26.0, (8.09, 8.29, 0.63)), (47.5, (8.08, 8.28, 0.7)), (57.5, (8.08, 8.28, 0.93))] kerb at y 8.38 PASS
+  pole parts over the road below 2.2 m: 0
+== through_later
+groups of street_surface.obj {'cement0': 1738, 'cement1': 3574, 'cement2': 5495, 'cement3': 3258, 'dirt': 671, 'moto_red': 48, 'moto_tyre': 480, 'ramp': 4, 'road': 1440, 'yard': 1920} PASS
+2 rays from above, 0.25 m grid, y 4.7 to 12.35, x 0 to 60, every surface on the way, state 1
+  7712 rays, TERRAIN hits {} without any street surface 0 [] PASS
+  poles across (x, south face y, north face y, foot z): [(14.9, (8.08, 8.28, 0.87)), (26.0, (8.09, 8.29, 0.63)), (47.5, (8.08, 8.28, 0.7)), (57.5, (8.08, 8.28, 0.93))] kerb at y 8.38 PASS
+  pole parts over the road below 2.2 m: 0
+== views
+8 downhill view from the door, azimuth 269-282: {'sky': 7, 'UTIL_District_Poles': 1, 'BKD_Favela_South_Lower': 6} PASS
+8 hillside above the near houses, 14.5 deg upward, 60 m
+  moment 4 az 7-27: 21 rays, neighborhood hits [] PASS
+     allowed backdrop hits [(9.0, 51.2, 'BKD_Favela_East'), (10.0, 51.0, 'BKD_Favela_East'), (11.0, 50.8, 'BKD_Favela_East'), (12.0, 50.7, 'BKD_Favela_East'), (13.0, 50.5, 'BKD_Favela_East'), (14.0, 50.4, 'BKD_Favela_East'), (15.0, 41.0, 'BKD_Favela_NE_Near'), (16.0, 41.0, 'BKD_Favela_NE_Near'), (17.0, 41.0, 'BKD_Favela_NE_Near'), (18.0, 41.1, 'BKD_Favela_NE_Near'), (19.0, 41.1, 'BKD_Favela_NE_Near'), (20.0, 41.2, 'BKD_Favela_NE_Near'), (21.0, 41.3, 'BKD_Favela_NE_Near'), (22.0, 52.3, 'BKD_Favela_NE_Near'), (23.0, 52.1, 'BKD_Favela_NE_Near'), (24.0, 51.9, 'BKD_Favela_NE_Near')]
+     highest neighborhood angle per 5 deg: [(7, np.float64(8.0)), (12, np.float64(12.5)), (17, np.float64(12.0)), (22, np.float64(9.0)), (27, np.float64(10.0))]
+  moment 5 az 29-70: 42 rays, neighborhood hits [] PASS
+     allowed backdrop hits [(29.0, 38.6, 'BKD_Favela_NE_Near'), (30.0, 38.8, 'BKD_Favela_NE_Near'), (31.0, 39.0, 'BKD_Favela_NE_Near'), (32.0, 39.2, 'BKD_Favela_NE_Near'), (33.0, 51.2, 'BKD_Favela_NE_Near'), (36.0, 55.1, 'BKD_Favela_NE_Near'), (37.0, 51.2, 'BKD_Favela_NE_Near'), (38.0, 50.5, 'BKD_Favela_NE_Near'), (39.0, 50.8, 'BKD_Favela_NE_Near'), (40.0, 51.0, 'BKD_Favela_NE_Near'), (41.0, 51.3, 'BKD_Favela_NE_Near'), (42.0, 51.6, 'BKD_Favela_NE_Near'), (43.0, 51.9, 'BKD_Favela_NE_Near'), (44.0, 47.2, 'BKD_Favela_NE_Near'), (45.0, 47.3, 'BKD_Favela_NE_Near'), (46.0, 47.3, 'BKD_Favela_NE_Near'), (47.0, 47.4, 'BKD_Favela_NE_Near'), (48.0, 47.5, 'BKD_Favela_NE_Near'), (49.0, 47.7, 'BKD_Favela_NE_Near'), (50.0, 47.8, 'BKD_Favela_NE_Near'), (51.0, 57.7, 'BKD_Favela_NE_Near'), (52.0, 57.7, 'BKD_Favela_NE_Near')]
+     highest neighborhood angle per 5 deg: [(29, np.float64(13.5)), (34, np.float64(13.5)), (39, np.float64(13.0)), (44, np.float64(9.5)), (49, np.float64(9.5)), (54, np.float64(12.5)), (59, np.float64(13.0)), (64, np.float64(9.5)), (69, np.float64(10.0))]
+== gaps1
+3 gaps under the moved houses
+  2466 rays, 0 of them start inside a wall or slab and do not count, 6 pass over a step that reaches below the street, 0 meet a joint under 1 cm inside the building model, open 0 [] PASS
+== gaps2
+3 gaps under the moved houses
+  4285 rays, 4 of them start inside a wall or slab and do not count, 0 pass over a step that reaches below the street, 0 meet a joint under 1 cm inside the building model, open 0 [] PASS
+== gaps3
+3 gaps under the moved houses
+  2358 rays, 0 of them start inside a wall or slab and do not count, 0 pass over a step that reaches below the street, 1 meet a joint under 1 cm inside the building model, open 0 [] PASS

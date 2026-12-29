@@ -96,3 +96,90 @@ On the geometry dump of the fifth mockup, not in Unity, with the street, moves, 
 Append below this brief: the checkpoint fields from `docs/DEVELOPMENT_WORKFLOW.md`, results for criteria 1–9 with commands and numbers, every check that did not run, anything added beyond this brief, and a short **Play Mode checklist in Turkish** with the exact folder to add in Unity Hub, the scene to open, and the keys.
 
 **Stop there.** Do not commit, push, open a PR, merge, or delete anything. The Unity copy must stay in place until the Owner has walked it.
+
+## Implementation Report (2026-12-24)
+
+### Checkpoint
+
+- **Task ID:** `A-SCENE1-MOCKUP-07`
+- **Developer role:** Developer A, implementation session (terminal Claude Code)
+- **Branch and workspace:** `env/a-scene1-mockup-07` in `C:\Users\erlik\Desktop\archer\Favela-gang-a-scene1-mockup-07`, base commit `f40ab58`. Nothing is committed.
+- **Modified files:** this `README.md` (report appended). New files only in `scripts/`, `data/`, and `captures/`.
+- **Output assets:** `Assets/Scene1Mockup/Scene1_Mockup_R7.unity` in `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-07\FavelaURPTest`, outside Git
+- **Visual evidence paths:** `captures/`, 10 JPG, 1280 × 720, 0.75 MB. The implementer looked at all of them; the final set was viewed at half size.
+- **Validation results:** criteria 1–9 pass by script on the final scene. Criterion 10 is the Owner's.
+- **Unperformed checks:** listed below
+- **Known limitations:** listed under findings
+- **Approval requirements:** the Owner's Play Mode (criterion 10). Commit, push, PR, merge, and any deletion need the Owner's approval.
+
+### Commands
+
+From `scripts/`, in Git Bash:
+
+```sh
+sh hashes.sh before
+sh run_unity.sh build            # exit 0, 0 compile errors
+sh all_checks.sh                 # flood fills, offline checks, Play Mode
+NONET=1 sh all_checks.sh         # last run, after the last build: every part exit 0
+sh hashes.sh after               # PASS hashes identical
+```
+
+The last build only added a surface without a collider. The list of colliders and their triangle counts was compared and is unchanged, so the flood fills of the run before it were kept. Everything else below is from the last run.
+
+### Results
+
+| # | Result | Numbers |
+| --- | --- | --- |
+| 1 | PASS | Build exit 0, 0 compile errors, 0 Console errors in Play Mode. The known `UnityEditor.Search` startup exception occurred once and is not counted |
+| 2 | PASS | Road 3.30 m at all 15 stations. 1,545 height samples, largest difference from the OBJ 0.000 m. 7,712 rays from above: 0 meet a `TERRAIN_*` object, 0 miss the street. Same in both states |
+| 3 | PASS, see notes 1–3 | Drawn ground: 0 of 49,492 points missing, in both states. Holes: 0 pixels in 1,092 views from 78 places. 9,109 rays under the moved houses: 0 open. Poles at y 8.08–8.29, all south of the kerb (8.38), foot in the ground |
+| 4 | PASS | Child 74.0 m out, 73.8 m back, short cut 20.6 m. 0 father texts on the route, 0 net corrections, longest time without progress 0.13 s |
+| 5 | PASS | 16 runs, both presets: all arrive. Longest time without progress 0.03 s, no jump. The sidewalk runs follow its middle (y 12.00–12.05) and never step on the road |
+| 6 | PASS | 36 runs, 0 bad. At most 0.17 m past the turn line, back inside after 0.33 s at most, control back after 0.93 s at most, 0 further calls in the 3 s after the keys are released. Southernmost center of the child y 11.81, of the adult y 11.70 |
+| 7 | PASS | Flood fill from the door, both states: 0 cells leave the map. 60 s of random running per state: 0 escapes, 0 falls, 0 net stops |
+| 8 | PASS | 21 and 42 hill rays: 0 neighborhood hits. Downhill: 7 sky, 6 `BKD_Favela_South_Lower`, 1 `UTIL_District_Poles` |
+| 9 | PASS | 685 files each in this worktree and in the main clone, hashes identical before and after. `git status` shows only this task folder |
+| 10 | Not run | Owner only |
+
+**Faults found and fixed, and tests changed**
+
+1. **Slits at the foot of the kerb.** The first build passed the old hole check, but the capture `main street beside the stair` showed a spot of sky at the kerb. The old check looks only from places the player reaches; these slits, a few millimetres wide, show only from the road. The six capture positions were added to the check. It then failed with 1,916 pixels (`data/negative_control_holes.txt`). A hidden sheet under both sidewalks, 2 cm below the road edge, closes them.
+2. **Open step at y 12.35.** The remaining 1,305 pixels were a different gap: the old ground is cut there and stands up to about 4 cm above the new concrete, for example near (14, 12.35). A thin upright strip closes it. Now 0 pixels.
+3. **Gap check under the houses.** One ray was open, at (12.36, 2.60). It ran into a 2 mm joint between the wall and the foundation of `S5A_B03`, inside the building model itself and 0.57 m above the ground. A ray now counts as open only if it is also open 5 mm above or below.
+4. **Sidewalk path.** In the first run it followed the kerb edge (y 11.70) and also passed. It now follows the middle.
+
+### Checks that did not run
+
+- Manual keyboard and mouse. Scripts call the same functions.
+- The checks of the sixth mockup outside the criteria: among others the sidewalk across, crossings, terrace edge, fence and tape, the calls at the upper street and east of the lot, the gate and passage, lane widths, cable ends, and flickering surfaces.
+- The call-back ran only with roadworks, not in the finished street.
+- Frame rate and flicker in motion
+
+### Findings
+
+1. **Compared with the reference,** `main street beside the stair` has the same layout and forms. In the scene's own light the road is almost black and the street darker overall. The road color is that of the sixth mockup.
+2. **Dark lines in the concrete:** where two poured pieces meet, the mesh has narrow open joints with dirt under them. Close up, one shows as a short dark line, at the bottom left of `main street beside the stair`. Along the kerb face a thin brown line runs between the upper and lower part. Both come from the plan's mesh; nothing was drawn or added.
+3. **Walking back:** 8 of 36 runs ended a little early at a wall or step, still 0.33–0.34 m inside the line. Six are the adult on the west side, two the child on the stair.
+4. **Camera during the call-back:** smallest distance for the child 1.14 m to the south, 0.53 m to the east, 0.18 m to the west. Left for Developer B, as the brief says.
+
+### Added beyond the brief
+
+- `S1_StreetBed`, without a collider: the hidden sheet and the upright strip of notes 1 and 2. The brief allows this when a hole appears.
+- `yard` has its own flat ground color; in the sixth mockup it used the terrain material.
+
+### Play Mode kontrol listesi (Owner)
+
+1. Unity Hub'da **Add > Add project from disk** ile şu klasörü ekle: `C:\Users\erlik\Desktop\archer\unity-copies\a-scene1-mockup-07\FavelaURPTest`
+2. Unity 6000.3.12f1 ile aç. Project penceresinden `Assets/Scene1Mockup/Scene1_Mockup_R7.unity` sahnesini aç ve Play'e bas.
+3. Tuşlar: `WASD` yürü, fare ile bak, `Shift` koş, `1` çocuk, `2` yetişkin, `3` göz kontrolü, `G` geçidin kapısı, `K` yol çalışması / bitmiş sokak, `R` baştan başla, `Esc` fareyi bırak.
+
+- [ ] Kapıdan ve terastan caddeye bak: 3,3 m'lik yol gerçek bir favela sokağı gibi mi?
+- [ ] Kaldırıma in ve betona yakından bak: kaba dökülmüş beton gibi mi? Parçaların arasındaki ince koyu aralıklar rahatsız ediyor mu?
+- [ ] Kaldırımın genişliği (0,72 m) doğru mu?
+- [ ] Yola doğru yürü: baba doğru anda çağırıyor mu? 0,4 m'lik geri dönüş "geri geliyor" gibi okunuyor mu? Merdivenin önünde, batıda ve doğuda dene.
+- [ ] Kapıdan bakınca karşıdaki direk (x 26) rahatsız ediyor mu?
+- [ ] Karşıdaki evler, direkler ve motosiklet yerinde mi? Altlarında boşluk var mı?
+- [ ] Evden arsaya yürü. Sonra `K` ile bitmiş sokağa geç ve kestirmeden yürü.
+- [ ] Delik, gökyüzü görünen yer ya da titreyen yüzey görürsen yerini not et.
+
+**Stopped here, as the brief says.** No commit, push, PR, merge, or deletion. The Unity copy stays in place.

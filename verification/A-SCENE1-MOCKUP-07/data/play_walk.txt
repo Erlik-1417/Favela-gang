@@ -1,0 +1,8 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+PASS child walk, home to lot: arrived at (33.15,35.85,3.22), 74.0 m, 74.0 s, longest without progress 0.05 s, largest frame move above speed 0.000 m, largest frame height change 0.071 m, limiter corrections 0
+PASS   length 74.0 m within 74 +- 3
+PASS child walk, lot to home: arrived at (25.38,16.35,2.45), 73.8 m, 73.9 s, longest without progress 0.13 s, largest frame move above speed 0.000 m, largest frame height change 0.054 m, limiter corrections 0
+PASS   length 73.8 m within 74 +- 3
+PASS father texts on the route: 0
+PASS child walk, finished street, short cut to the lot: arrived at (33.15,30.95,3.22), 20.6 m, 20.6 s, longest without progress 0.03 s, largest frame move above speed 0.000 m, largest frame height change 0.044 m, limiter corrections 0
+PASS Console errors during this part: 0

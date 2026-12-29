@@ -1,0 +1,20 @@
+start pose (25.45,16.20,2.45) yaw 0 preset 1 gate open False
+  worst view so far: 779 pixels from view main_street_from_the_west (13.5, 10.0), eye 1 m above z 0.72, pitch 31, turn 2
+FAIL background seen below the horizon, 78 places, 1092 views: 1916 pixels inside the neighborhood
+  toward the outside: 0 pixels
+  685 px hole near (14, 13) seen from view main_street_from_the_west (13.5, 10.0)
+  202 px hole near (12, 8) seen from view main_street_from_the_west (13.5, 10.0)
+  180 px hole near (27, 12) seen from view main_street_beside_the_stair (25.2, 11.3)
+  110 px hole near (15, 13) seen from view main_street_from_the_west (13.5, 10.0)
+  88 px hole near (37, 12) seen from view sidewalk_across_with_the_motorcycle (35.0, 10.0)
+  34 px hole near (28, 12) seen from view main_street_beside_the_stair (25.2, 11.3)
+  28 px hole near (12, 13) seen from view main_street_from_the_west (13.5, 10.0)
+  28 px hole near (39, 12) seen from view sidewalk_across_with_the_motorcycle (35.0, 10.0)
+  22 px hole near (14, 12) seen from view main_street_from_the_west (13.5, 10.0)
+  20 px hole near (31, 12) seen from view sidewalk_across_with_the_motorcycle (35.0, 10.0)
+  16 px hole near (32, 12) seen from view sidewalk_across_with_the_motorcycle (35.0, 10.0)
+  6 px hole near (21, 12) seen from view main_street_beside_the_stair (25.2, 11.3)
+  6 px hole near (30, 12) seen from view sidewalk_across_with_the_motorcycle (35.0, 10.0)
+  5 px hole near (23, 12) seen from view main_street_beside_the_stair (25.2, 11.3)
+  4 px hole near (38, 12) seen from view sidewalk_across_with_the_motorcycle (35.0, 10.0)
+PASS Console errors during this part: 0
