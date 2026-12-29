@@ -1,0 +1,21 @@
+Frame time in the Editor's Game view, 1440 x 810, 240 frames per view after 60 to settle; the scenes take turns. new = Scene1_LaneUp_R1, old = Scene1_LaneLow_R3
+== new
+cost low_lane: frame median 6.10 ms, 95 % 7.00 ms; draw calls 2976, batches 1680, set-pass calls 195, triangles 2880915
+cost up_turn: frame median 5.99 ms, 95 % 6.97 ms; draw calls 4209, batches 2174, set-pass calls 184, triangles 3384236
+cost up_down: frame median 6.44 ms, 95 % 6.92 ms; draw calls 4415, batches 2336, set-pass calls 182, triangles 3454817
+cost up_south: frame median 6.02 ms, 95 % 6.66 ms; draw calls 3825, batches 2436, set-pass calls 189, triangles 3278693
+== old
+cost low_lane: frame median 5.93 ms, 95 % 7.07 ms; draw calls 2569, batches 1441, set-pass calls 175, triangles 2577000
+cost up_turn: frame median 4.49 ms, 95 % 4.99 ms; draw calls 3872, batches 1891, set-pass calls 130, triangles 2866507
+cost up_down: frame median 3.93 ms, 95 % 4.58 ms; draw calls 4049, batches 2056, set-pass calls 129, triangles 3061412
+cost up_south: frame median 4.24 ms, 95 % 5.10 ms; draw calls 3622, batches 2295, set-pass calls 172, triangles 2971739
+== new
+cost low_lane: frame median 6.07 ms, 95 % 7.08 ms; draw calls 2976, batches 1691, set-pass calls 195, triangles 2887858
+cost up_turn: frame median 6.05 ms, 95 % 6.60 ms; draw calls 4214, batches 2170, set-pass calls 185, triangles 3361903
+cost up_down: frame median 6.31 ms, 95 % 6.83 ms; draw calls 4390, batches 2336, set-pass calls 181, triangles 3484022
+cost up_south: frame median 5.92 ms, 95 % 6.38 ms; draw calls 3829, batches 2408, set-pass calls 188, triangles 3253897
+== old
+cost low_lane: frame median 6.02 ms, 95 % 7.74 ms; draw calls 2587, batches 1449, set-pass calls 175, triangles 2566021
+cost up_turn: frame median 4.49 ms, 95 % 5.09 ms; draw calls 3839, batches 1918, set-pass calls 130, triangles 2869890
+cost up_down: frame median 3.96 ms, 95 % 5.07 ms; draw calls 4026, batches 2051, set-pass calls 130, triangles 2826682
+cost up_south: frame median 4.21 ms, 95 % 4.75 ms; draw calls 3638, batches 2297, set-pass calls 172, triangles 2950421

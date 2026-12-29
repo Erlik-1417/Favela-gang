@@ -1,0 +1,7 @@
+CHK      9 up_turn: with against without the probes of the upper lane, mean 2.22, largest 73, 1.91 % of the pixels differ by more than 16
+CHK      9 up_down: with against without the probes of the upper lane, mean 2.90, largest 59, 1.01 % of the pixels differ by more than 16
+CHK      9 up_upst: with against without the probes of the upper lane, mean 3.79, largest 75, 2.92 % of the pixels differ by more than 16
+CHK      9 up_south: with against without the probes of the upper lane, mean 2.64, largest 123, 0.88 % of the pixels differ by more than 16
+CHK      9 up_backn: with against without the probes of the upper lane, mean 3.95, largest 95, 4.13 % of the pixels differ by more than 16
+CHK      9 up_near_render: with against without the probes of the upper lane, mean 3.41, largest 33, 2.23 % of the pixels differ by more than 16
+CHK      9 low_lane: with against without the probes of the upper lane, mean 0.05, largest 30, 0.00 % of the pixels differ by more than 16

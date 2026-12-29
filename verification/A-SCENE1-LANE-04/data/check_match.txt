@@ -1,0 +1,10 @@
+CHK PASS S1_C2: 628 points of the walls, skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm
+CHK PASS S1_C2: farthest out below 2.2 m: {'S1_Frame_White': 0, 'S1_Glass': 0.125, 'S1_Concrete_Sill': 0.1, 'S1_Grille': 0.028, 'S1_Door_Metal_Green': 0, 'S1_Frame_Alu': 0, 'S1_Metal_Dark': 0.1, 'S1_White_Trim': 0.012, 'S1_Frame_Wood': 0, 'S1_PVC': 0.09, 'S1_Meter': 0.121}
+CHK PASS S1_E4: 1120 points of the walls, skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm
+CHK PASS S1_E4: farthest out below 2.2 m: {'S1_Frame_Wood': 0, 'S1_Glass': 0, 'S1_Concrete_Sill': 0.05, 'S1_Grille': 0.028, 'S1_PVC': 0.09, 'S1_Metal_Dark': 0.098}
+CHK PASS S1_E5: 1904 points of the walls, skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm
+CHK PASS S1_E5: farthest out below 2.2 m: {'S1_Dado_Turq': 0.012, 'S1_Frame_Wood': 0, 'S1_Glass': 0.125, 'S1_Concrete_Sill': 0.05, 'S1_Grille': 0.028, 'S1_Meter': 0.121, 'S1_PVC': 0.042}
+CHK PASS S1_C1: 604 points of the walls, skin off the plan at most 0.0 mm, farthest plan corner 0.0 mm
+CHK PASS S1_C1: farthest out below 2.2 m: {'S1_Concrete': 0.046, 'S1_White_Trim': 0.012, 'S1_Door_Metal_Maroon': 0, 'S1_Glass': 0.125, 'S1_Frame_Alu': 0, 'S1_Concrete_Sill': 0.1, 'S1_Frame_White': 0, 'S1_Grille': 0.028, 'S1_Meter': 0.121, 'S1_PVC': 0.09, 'S1_Metal_Dark': 0.098}
+CHK PASS 26 openings, largest difference of an edge 2 mm
+CHK_OK

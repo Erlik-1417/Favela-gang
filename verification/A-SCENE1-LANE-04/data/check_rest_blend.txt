@@ -1,0 +1,4 @@
+CHK PASS 7 corner: 39 mesh objects, 117970 points; different: {'S1_Lane': ['points', 'corners', 'normals', 'uv'], 'S1_Lane_Walk': ['points', 'corners', 'normals', 'uv']}; first different point at y {'S1_Lane': 47.1, 'S1_Lane_Walk': 46.9}, from 46.8 on allowed
+CHK PASS 7 lane_low: 34 mesh objects, 103720 points; different: {}; first different point at y {}, from 46.8 on allowed
+CHK PASS 10 triangles: houses with their cracks {'S1_C1': 7042, 'S1_C2': 6788, 'S1_E4': 2092, 'S1_E5': 3828} = 19750 of 60,000; visible lane with grass 53841 of 55,000; stair with crumbs and grass 18303 of 30,000; cracks on the existing houses 2434, wires 1582, walking surfaces 103735
+CHK_OK

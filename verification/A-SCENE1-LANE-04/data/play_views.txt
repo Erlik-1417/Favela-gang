@@ -1,0 +1,23 @@
+Game view found: (x:60.00, y:60.00, width:1440.00, height:831.00), docked False
+PASS Game view 1440x810, open Game views 1, camera 1440x810, aspect 1.778
+PASS capture stair: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture low_lane: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture stair1: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_north: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_turn: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_down: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_upst: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_south: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_market: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_backn: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_stub: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_over: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_joint: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_joint_child: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_near_tiles: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_near_blue: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_near_reach: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_near_notch: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_near_stair: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS capture up_near_render: Game view 1440x810, camera to the screen True, black False; MSAA 4, SubpixelMorphologicalAntiAliasing, quality High
+PASS Console errors during this part: 0

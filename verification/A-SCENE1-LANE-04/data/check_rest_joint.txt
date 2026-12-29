@@ -1,0 +1,5 @@
+CHK FAIL 6 colour in the maps, 16 pairs of 0.5 m squares on both sides of y = 48 (squares without a piece of the lane, under houses: []): largest difference 39.5 of 255 at x 12.5, smoothness 10.6; all [(8.0, 1.0), (8.5, 19.6), (9.0, 9.4), (9.5, 7.8), (10.0, 4.9), (10.5, 23.9), (11.0, 20.1), (11.5, 12.8), (12.0, 18.3), (12.5, 39.5), (13.0, 23.7), (13.5, 37.4), (14.0, 35.0), (14.5, 36.4), (15.0, 30.3), (15.5, 16.4)]
+CHK      6 the same with squares that touch the line only: strips 5 cm deep and 10 cm long on both sides of y = 48: mean 4.9, largest 26.8 of 255; between two such strips inside one map, 5 to 15 cm from the line: mean 5.7, largest 38.4
+CHK      6 for comparison, neighbouring 0.5 m squares inside the new lane, far from the line: mean 16.2, largest 41.2, 30 of 39 above 8; across the line 13 of 16
+CHK PASS 8 smoothness of the new lane, largest value of each map: {'A': 20, 'B': 56, 'C': 56, 'D': 56, 'E': 56}, 128 allowed
+CHK_FAIL
